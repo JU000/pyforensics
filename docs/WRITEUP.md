@@ -1,7 +1,7 @@
 # pyforensics: finding what a Python process hides or deletes, for Volatility 3
 
 Submission to the 14th Volatility Plugin Contest (2026).
-Author: Juhyeon Han, DFRC, Korea University. Individual entry. **The nine plugins are one single entry.**
+Author: Juhyeon Han, Korea University. Individual entry. **The nine plugins are one single entry.**
 
 
 A poisoned package starts together with a web service. It reads three credential files, deletes itself from disk and

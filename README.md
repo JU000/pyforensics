@@ -10,7 +10,7 @@ the program has already deleted.
 - No Python debug symbols and no extra packages needed
 - Nine plugins, used like Volatility's own
 
-Entry for the 14th Volatility Plugin Contest (2026) by Juhyeon Han, DFRC, Korea University.
+Entry for the 14th Volatility Plugin Contest (2026) by Juhyeon Han, Korea University.
 
 **Read more:** [write-up](docs/WRITEUP.md) · [sample memory images](docs/SAMPLES.md) · [plugin reference](docs/PLUGINS.md) ·
 [supported versions and limits](docs/SUPPORTED_VERSIONS.md) · [test results](results/README.md)
