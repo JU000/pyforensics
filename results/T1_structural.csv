@@ -1,0 +1,92 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Technique,Severity,Address,Claimed,Structure,Name,Detail
+0,12775,python3.10,3.10.22,0,type-pointer-swap,2.1,suspicious,0x78789a2d6390,Config,module,pyft012775_swap_2_1,ob_type=0x2f64f680 is not ModuleType or a subclass
+0,12775,python3.10,3.10.22,0,type-name-spoof,2.2,suspicious,0x2f570aa0,function,heap type,function,heap type named like built-in 'function' and claiming module 'builtins'; the real built-in type is a static object
+0,12775,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x78789a3db920,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,12775,python3.10,3.10.22,0,namespace-substitution,2.4,suspicious,0x78789a2d9240,types.SimpleNamespace,not a module,base64,sys.modules['base64'] holds a types.SimpleNamespace
+0,12775,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x78789a258b30,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12775,python3.10,3.10.22,0,module-mimic,2.3,suspicious,0x78789a2d6390,Config,module,pyft012775_swap_2_1,module-structured object claiming 'Config' not registered in sys.modules
+0,12775,python3.10,3.10.22,0,module-mimic,2.3,suspicious,0x78789a2d68e0,LazyModule,module,pyft012775_hidden_2_3,ModuleType subclass instance not registered in sys.modules
+0,12775,python3.10,3.10.22,0,namespace-substitution,2.4,suspicious,0x78789a2d6c50,module,module,pyft012775_hooked_2_4,"__builtins__ is dict at 0x78789a2e0800, not the interpreter's builtins"
+0,12775,python3.10,3.10.22,0,module-mimic,2.3,info,0x78789a2fd670,module,module,base64,module object not registered in sys.modules
+0,12775,python3.10,3.10.22,0,dict-only-execution,1.12,suspicious,0x78789a2a7370,function,function,beacon,"__globals__ 0x78789a191700 is no module's namespace; file='/tmp/PYFT012775_marshal.py' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12775,python3.10,3.10.22,0,dict-only-execution,1.12,info,0x78789a2a7d00,function,function,CacheInfo.__new__,"__globals__ 0x78789a2efe80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12775,python3.10,3.10.22,0,dict-only-execution,1.12,suspicious,0x78789a181900,function,function,beacon,"__globals__ 0x78789a23df40 is no module's namespace; file='<dictonly>' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12775,python3.10,3.10.22,0,finalizer-resurrection,1.15,suspicious,0x78789a123c10,Phoenix,gc object,Phoenix,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,12777,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x731f65ddb920,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,12777,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x731f65958b30,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12777,python3.10,3.10.22,0,dict-only-execution,1.12,info,0x731f659a7d00,function,function,CacheInfo.__new__,"__globals__ 0x731f659efe80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12779,python3.11,3.11.18,0,type-pointer-swap,2.1,suspicious,0x76896e241d00,Config,module,pyft012779_swap_2_1,ob_type=0x13bc06d0 is not ModuleType or a subclass
+0,12779,python3.11,3.11.18,0,type-name-spoof,2.2,info,0x13b4f7a0,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12779,python3.11,3.11.18,0,type-name-spoof,2.2,suspicious,0x13bc0b60,function,heap type,function,heap type named like built-in 'function' and claiming module 'builtins'; the real built-in type is a static object
+0,12779,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x76896e7a1530,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,12779,python3.11,3.11.18,0,namespace-substitution,2.4,suspicious,0x76896e3e0430,types.SimpleNamespace,not a module,base64,sys.modules['base64'] holds a types.SimpleNamespace
+0,12779,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x76896e7f7470,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12779,python3.11,3.11.18,0,module-mimic,2.3,suspicious,0x76896e241d00,Config,module,pyft012779_swap_2_1,module-structured object claiming 'Config' not registered in sys.modules
+0,12779,python3.11,3.11.18,0,module-mimic,2.3,suspicious,0x76896e2427a0,LazyModule,module,pyft012779_hidden_2_3,ModuleType subclass instance not registered in sys.modules
+0,12779,python3.11,3.11.18,0,namespace-substitution,2.4,suspicious,0x76896e242890,module,module,pyft012779_hooked_2_4,"__builtins__ is dict at 0x76896e2466c0, not the interpreter's builtins"
+0,12779,python3.11,3.11.18,0,module-mimic,2.3,info,0x76896e3bb380,module,module,base64,module object not registered in sys.modules
+0,12779,python3.11,3.11.18,0,dict-only-execution,1.12,suspicious,0x76896e22bce0,function,function,beacon,"__globals__ 0x76896e2465c0 is no module's namespace; file='/tmp/PYFT012779_marshal.py' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12779,python3.11,3.11.18,0,dict-only-execution,1.12,suspicious,0x76896e22a340,function,function,beacon,"__globals__ 0x76896e3d1f00 is no module's namespace; file='<dictonly>' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12779,python3.11,3.11.18,0,dict-only-execution,1.12,info,0x76896e3594e0,function,function,CacheInfo.__new__,"__globals__ 0x76896e387600 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12779,python3.11,3.11.18,0,finalizer-resurrection,1.15,suspicious,0x76896e247c10,Phoenix,gc object,Phoenix,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,12781,python3.11,3.11.18,0,type-name-spoof,2.2,info,0xdc412c0,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12781,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x7e58282c9530,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,12781,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x7e582831f470,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12781,python3.11,3.11.18,0,dict-only-execution,1.12,info,0x7e5827b5d4e0,function,function,CacheInfo.__new__,"__globals__ 0x7e5827b8b5c0 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12783,python3.12,3.12.3,0,type-pointer-swap,2.1,suspicious,0x76e6d303d170,Config,module,pyft012783_swap_2_1,ob_type=0x3a76cf20 is not ModuleType or a subclass
+0,12783,python3.12,3.12.3,0,type-name-spoof,2.2,info,0x3a6e5d30,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12783,python3.12,3.12.3,0,type-name-spoof,2.2,suspicious,0x3a76d3c0,function,heap type,function,heap type named like built-in 'function' and claiming module 'builtins'; the real built-in type is a static object
+0,12783,python3.12,3.12.3,0,namespace-substitution,2.4,suspicious,0x76e6d302f040,types.SimpleNamespace,not a module,base64,sys.modules['base64'] holds a types.SimpleNamespace
+0,12783,python3.12,3.12.3,0,namespace-substitution,2.4,info,0x76e6d3109760,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12783,python3.12,3.12.3,0,module-mimic,2.3,suspicious,0x76e6d303d170,Config,module,pyft012783_swap_2_1,module-structured object claiming 'Config' not registered in sys.modules
+0,12783,python3.12,3.12.3,0,module-mimic,2.3,suspicious,0x76e6d303d300,LazyModule,module,pyft012783_hidden_2_3,ModuleType subclass instance not registered in sys.modules
+0,12783,python3.12,3.12.3,0,namespace-substitution,2.4,suspicious,0x76e6d303d3f0,module,module,pyft012783_hooked_2_4,"__builtins__ is dict at 0x76e6d3035940, not the interpreter's builtins"
+0,12783,python3.12,3.12.3,0,module-mimic,2.3,info,0x76e6d35955d0,module,module,sys.monitoring,module object not registered in sys.modules
+0,12783,python3.12,3.12.3,0,module-mimic,2.3,info,0x76e6d31a4a90,module,module,base64,module object not registered in sys.modules
+0,12783,python3.12,3.12.3,0,dict-only-execution,1.12,suspicious,0x76e6d301d9e0,function,function,beacon,"__globals__ 0x76e6d3017080 is no module's namespace; file='/tmp/PYFT012783_marshal.py' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12783,python3.12,3.12.3,0,dict-only-execution,1.12,info,0x76e6d31414e0,function,function,CacheInfo.__new__,"__globals__ 0x76e6d3153980 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12783,python3.12,3.12.3,0,dict-only-execution,1.12,suspicious,0x76e6d301d4e0,function,function,beacon,"__globals__ 0x76e6d31b3c80 is no module's namespace; file='<dictonly>' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12783,python3.12,3.12.3,0,finalizer-resurrection,1.15,suspicious,0x76e6d302ee10,Phoenix,gc object,Phoenix,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,12785,python3.12,3.12.3,0,type-name-spoof,2.2,info,0x3873dd90,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12785,python3.12,3.12.3,0,namespace-substitution,2.4,info,0x7ea2a830d760,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12785,python3.12,3.12.3,0,module-mimic,2.3,info,0x7ea2a871d5d0,module,module,sys.monitoring,module object not registered in sys.modules
+0,12785,python3.12,3.12.3,0,dict-only-execution,1.12,info,0x7ea2a83454e0,function,function,CacheInfo.__new__,"__globals__ 0x7ea2a8357cc0 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12787,python3.13,3.13.18,0,type-pointer-swap,2.1,suspicious,0x784fb52c5990,Config,module,pyft012787_swap_2_1,ob_type=0x20a5b210 is not ModuleType or a subclass
+0,12787,python3.13,3.13.18,0,type-name-spoof,2.2,info,0x20a6f7e0,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12787,python3.13,3.13.18,0,type-name-spoof,2.2,suspicious,0x20ad1670,function,heap type,function,heap type named like built-in 'function' and claiming module 'builtins'; the real built-in type is a static object
+0,12787,python3.13,3.13.18,0,namespace-substitution,2.4,suspicious,0x784fb521ce20,<0x9c2ea0>,not a module,base64,sys.modules['base64'] holds a <0x9c2ea0>
+0,12787,python3.13,3.13.18,0,namespace-substitution,2.4,info,0x784fb534d3a0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12787,python3.13,3.13.18,0,module-mimic,2.3,suspicious,0x784fb52c5990,Config,module,pyft012787_swap_2_1,module-structured object claiming 'Config' not registered in sys.modules
+0,12787,python3.13,3.13.18,0,module-mimic,2.3,suspicious,0x784fb524ff60,LazyModule,module,pyft012787_hidden_2_3,ModuleType subclass instance not registered in sys.modules
+0,12787,python3.13,3.13.18,0,namespace-substitution,2.4,suspicious,0x784fb524f970,module,module,pyft012787_hooked_2_4,"__builtins__ is dict at 0x784fb520ee40, not the interpreter's builtins"
+0,12787,python3.13,3.13.18,0,module-mimic,2.3,info,0x784fb579d530,module,module,sys.monitoring,module object not registered in sys.modules
+0,12787,python3.13,3.13.18,0,module-mimic,2.3,info,0x784fb539b510,module,module,base64,module object not registered in sys.modules
+0,12787,python3.13,3.13.18,0,dict-only-execution,1.12,suspicious,0x784fb53d3420,function,function,beacon,"__globals__ 0x784fb52cd480 is no module's namespace; file='/tmp/PYFT012787_marshal.py' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12787,python3.13,3.13.18,0,dict-only-execution,1.12,suspicious,0x784fb52e8400,function,function,beacon,"__globals__ 0x784fb53a46c0 is no module's namespace; file='<dictonly>' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12787,python3.13,3.13.18,0,dict-only-execution,1.12,info,0x784fb52339c0,function,function,CacheInfo.__new__,"__globals__ 0x784fb5227b80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12787,python3.13,3.13.18,0,finalizer-resurrection,1.15,suspicious,0x784fb52b4830,Phoenix,gc object,Phoenix,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,12789,python3.13,3.13.18,0,type-name-spoof,2.2,info,0x28eb0840,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12789,python3.13,3.13.18,0,namespace-substitution,2.4,info,0x71f41410d3a0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12789,python3.13,3.13.18,0,module-mimic,2.3,info,0x71f41459d530,module,module,sys.monitoring,module object not registered in sys.modules
+0,12789,python3.13,3.13.18,0,dict-only-execution,1.12,info,0x71f413ff79c0,function,function,CacheInfo.__new__,"__globals__ 0x71f413febb80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12791,python3.14,3.14.10,0,type-pointer-swap,2.1,suspicious,0x789656de21b0,Config,module,pyft012791_swap_2_1,ob_type=0x38e642d0 is not ModuleType or a subclass
+0,12791,python3.14,3.14.10,0,type-name-spoof,2.2,suspicious,0x38e6d5a0,function,heap type,function,heap type named like built-in 'function' and claiming module 'builtins'; the real built-in type is a static object
+0,12791,python3.14,3.14.10,0,type-name-spoof,2.2,info,0x38f31180,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12791,python3.14,3.14.10,0,namespace-substitution,2.4,suspicious,0x7896577501f0,<0xa2f920>,not a module,base64,sys.modules['base64'] holds a <0xa2f920>
+0,12791,python3.14,3.14.10,0,namespace-substitution,2.4,info,0x78965735ad40,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12791,python3.14,3.14.10,0,module-mimic,2.3,suspicious,0x789656de21b0,Config,module,pyft012791_swap_2_1,module-structured object claiming 'Config' not registered in sys.modules
+0,12791,python3.14,3.14.10,0,module-mimic,2.3,suspicious,0x789656f71f30,LazyModule,module,pyft012791_hidden_2_3,ModuleType subclass instance not registered in sys.modules
+0,12791,python3.14,3.14.10,0,namespace-substitution,2.4,suspicious,0x789656fdb2e0,module,module,pyft012791_hooked_2_4,"__builtins__ is dict at 0x789656fde6c0, not the interpreter's builtins"
+0,12791,python3.14,3.14.10,0,module-mimic,2.3,info,0x78965774b330,module,module,sys.monitoring,module object not registered in sys.modules
+0,12791,python3.14,3.14.10,0,module-mimic,2.3,info,0x78965774b6f0,module,module,sys._jit,module object not registered in sys.modules
+0,12791,python3.14,3.14.10,0,module-mimic,2.3,info,0x7896573bc810,module,module,base64,module object not registered in sys.modules
+0,12791,python3.14,3.14.10,0,dict-only-execution,1.12,suspicious,0x789656fe49e0,function,function,beacon,"__globals__ 0x789656ff52c0 is no module's namespace; file='/tmp/PYFT012791_marshal.py' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12791,python3.14,3.14.10,0,dict-only-execution,1.12,info,0x789656fe54e0,function,function,CacheInfo.__new__,"__globals__ 0x789656fde900 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,12791,python3.14,3.14.10,0,dict-only-execution,1.12,suspicious,0x789656fe5010,function,function,beacon,"__globals__ 0x789656f2a800 is no module's namespace; file='<dictonly>' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,12791,python3.14,3.14.10,0,finalizer-resurrection,1.15,suspicious,0x789656f6cec0,Phoenix,gc object,Phoenix,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,12793,python3.14,3.14.10,0,type-name-spoof,2.2,info,0x20b35240,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,12793,python3.14,3.14.10,0,namespace-substitution,2.4,info,0x705b62936d90,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,12793,python3.14,3.14.10,0,module-mimic,2.3,info,0x705b62da3330,module,module,sys.monitoring,module object not registered in sys.modules
+0,12793,python3.14,3.14.10,0,module-mimic,2.3,info,0x705b62da36f0,module,module,sys._jit,module object not registered in sys.modules
+0,12793,python3.14,3.14.10,0,dict-only-execution,1.12,info,0x705b628c54e0,function,function,CacheInfo.__new__,"__globals__ 0x705b628be740 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+

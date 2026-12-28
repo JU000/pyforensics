@@ -1,0 +1,6 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,1525,python3.14,3.14.10,__main__._sess,list,0x791c0ed21c00,"['Bearer PYFIRF840605--mQ1zgpQCP0HymRclztIxsqD', 'Bearer PYFIRF840605-L4-XqCCuGlhADfBbkFs2hi3Y', 'Bearer PYFIRF840605-9ZS39e_1GYJwLZojTCqszeyK']"
+1,1525,python3.14,3.14.10,__main__._sess[0],str,0x791c0f5c7150,'Bearer PYFIRF840605--mQ1zgpQCP0HymRclztIxsqD'
+1,1525,python3.14,3.14.10,__main__._sess[1],str,0x791c0f5c71b0,'Bearer PYFIRF840605-L4-XqCCuGlhADfBbkFs2hi3Y'
+1,1525,python3.14,3.14.10,__main__._sess[2],str,0x791c0f5c7210,'Bearer PYFIRF840605-9ZS39e_1GYJwLZojTCqszeyK'
+

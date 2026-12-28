@@ -1,0 +1,13 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,3209,python3.12,3.12.3,__main__,module,0x7304ba0ff150,<module __main__>
+1,3209,python3.12,3.12.3,__main__.C2,tuple,0x7304b9998780,"('127.0.0.1', 4444)"
+2,3209,python3.12,3.12.3,__main__.C2[0],str,0x7304b99f03b0,'127.0.0.1'
+2,3209,python3.12,3.12.3,__main__.C2[1],int,0x7304ba04d830,4444
+1,3209,python3.12,3.12.3,__main__.handle,function,0x7304b99ad4e0,<function handle> <string>:9
+1,3209,python3.12,3.12.3,__main__.s,socket,0x7304b982c050,<socket object 0x7304b982c050>
+2,3209,python3.12,3.12.3,__main__.s._closed,bool,0xa2b380,False
+2,3209,python3.12,3.12.3,__main__.s._io_refs,int,0xb38088,0
+1,3209,python3.12,3.12.3,__main__.data,bytes,0x2c30c4b0,b'echo PYFIRC96DEC3-done\\n'
+1,3209,python3.12,3.12.3,__main__.line,str,0x7304b985e930,'echo PYFIRC96DEC3-done'
+1,3209,python3.12,3.12.3,__main__.out,str,0x7304b99f0330,'PYFIRC96DEC3-done'
+

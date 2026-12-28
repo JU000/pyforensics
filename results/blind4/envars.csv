@@ -1,0 +1,300 @@
+TreeDepth,PID,Process,Block,Variable,Value
+0,3372,python.exe,0x1a456031b70,ALLUSERSPROFILE,C:\\ProgramData
+0,3372,python.exe,0x1a456031b70,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,3372,python.exe,0x1a456031b70,CommonProgramFiles,C:\\Program Files\\Common Files
+0,3372,python.exe,0x1a456031b70,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,3372,python.exe,0x1a456031b70,CommonProgramW6432,C:\\Program Files\\Common Files
+0,3372,python.exe,0x1a456031b70,COMPUTERNAME,DESKTOP-GAESD50
+0,3372,python.exe,0x1a456031b70,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,3372,python.exe,0x1a456031b70,HOMEDRIVE,C:
+0,3372,python.exe,0x1a456031b70,HOMEPATH,\\Users\\jj
+0,3372,python.exe,0x1a456031b70,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,3372,python.exe,0x1a456031b70,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,3372,python.exe,0x1a456031b70,NUMBER_OF_PROCESSORS,2
+0,3372,python.exe,0x1a456031b70,OneDrive,C:\\Users\\jj\\OneDrive
+0,3372,python.exe,0x1a456031b70,OS,Windows_NT
+0,3372,python.exe,0x1a456031b70,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,3372,python.exe,0x1a456031b70,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,3372,python.exe,0x1a456031b70,PROCESSOR_ARCHITECTURE,AMD64
+0,3372,python.exe,0x1a456031b70,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,3372,python.exe,0x1a456031b70,PROCESSOR_LEVEL,6
+0,3372,python.exe,0x1a456031b70,PROCESSOR_REVISION,8c01
+0,3372,python.exe,0x1a456031b70,ProgramData,C:\\ProgramData
+0,3372,python.exe,0x1a456031b70,ProgramFiles,C:\\Program Files
+0,3372,python.exe,0x1a456031b70,ProgramFiles(x86),C:\\Program Files (x86)
+0,3372,python.exe,0x1a456031b70,ProgramW6432,C:\\Program Files
+0,3372,python.exe,0x1a456031b70,PSExecutionPolicyPreference,Bypass
+0,3372,python.exe,0x1a456031b70,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,3372,python.exe,0x1a456031b70,PUBLIC,C:\\Users\\Public
+0,3372,python.exe,0x1a456031b70,SESSIONNAME,Console
+0,3372,python.exe,0x1a456031b70,SystemDrive,C:
+0,3372,python.exe,0x1a456031b70,SystemRoot,C:\\Windows
+0,3372,python.exe,0x1a456031b70,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,3372,python.exe,0x1a456031b70,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,3372,python.exe,0x1a456031b70,USERDOMAIN,DESKTOP-GAESD50
+0,3372,python.exe,0x1a456031b70,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,3372,python.exe,0x1a456031b70,USERNAME,jj
+0,3372,python.exe,0x1a456031b70,USERPROFILE,C:\\Users\\jj
+0,3372,python.exe,0x1a456031b70,windir,C:\\Windows
+0,6524,python.exe,0x20a07b31b70,ALLUSERSPROFILE,C:\\ProgramData
+0,6524,python.exe,0x20a07b31b70,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,6524,python.exe,0x20a07b31b70,CommonProgramFiles,C:\\Program Files\\Common Files
+0,6524,python.exe,0x20a07b31b70,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,6524,python.exe,0x20a07b31b70,CommonProgramW6432,C:\\Program Files\\Common Files
+0,6524,python.exe,0x20a07b31b70,COMPUTERNAME,DESKTOP-GAESD50
+0,6524,python.exe,0x20a07b31b70,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,6524,python.exe,0x20a07b31b70,HOMEDRIVE,C:
+0,6524,python.exe,0x20a07b31b70,HOMEPATH,\\Users\\jj
+0,6524,python.exe,0x20a07b31b70,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,6524,python.exe,0x20a07b31b70,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,6524,python.exe,0x20a07b31b70,NUMBER_OF_PROCESSORS,2
+0,6524,python.exe,0x20a07b31b70,OneDrive,C:\\Users\\jj\\OneDrive
+0,6524,python.exe,0x20a07b31b70,OS,Windows_NT
+0,6524,python.exe,0x20a07b31b70,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,6524,python.exe,0x20a07b31b70,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,6524,python.exe,0x20a07b31b70,PROCESSOR_ARCHITECTURE,AMD64
+0,6524,python.exe,0x20a07b31b70,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,6524,python.exe,0x20a07b31b70,PROCESSOR_LEVEL,6
+0,6524,python.exe,0x20a07b31b70,PROCESSOR_REVISION,8c01
+0,6524,python.exe,0x20a07b31b70,ProgramData,C:\\ProgramData
+0,6524,python.exe,0x20a07b31b70,ProgramFiles,C:\\Program Files
+0,6524,python.exe,0x20a07b31b70,ProgramFiles(x86),C:\\Program Files (x86)
+0,6524,python.exe,0x20a07b31b70,ProgramW6432,C:\\Program Files
+0,6524,python.exe,0x20a07b31b70,PSExecutionPolicyPreference,Bypass
+0,6524,python.exe,0x20a07b31b70,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,6524,python.exe,0x20a07b31b70,PUBLIC,C:\\Users\\Public
+0,6524,python.exe,0x20a07b31b70,SESSIONNAME,Console
+0,6524,python.exe,0x20a07b31b70,SystemDrive,C:
+0,6524,python.exe,0x20a07b31b70,SystemRoot,C:\\Windows
+0,6524,python.exe,0x20a07b31b70,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,6524,python.exe,0x20a07b31b70,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,6524,python.exe,0x20a07b31b70,USERDOMAIN,DESKTOP-GAESD50
+0,6524,python.exe,0x20a07b31b70,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,6524,python.exe,0x20a07b31b70,USERNAME,jj
+0,6524,python.exe,0x20a07b31b70,USERPROFILE,C:\\Users\\jj
+0,6524,python.exe,0x20a07b31b70,windir,C:\\Windows
+0,6792,python.exe,0x22c39481b70,ALLUSERSPROFILE,C:\\ProgramData
+0,6792,python.exe,0x22c39481b70,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,6792,python.exe,0x22c39481b70,CommonProgramFiles,C:\\Program Files\\Common Files
+0,6792,python.exe,0x22c39481b70,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,6792,python.exe,0x22c39481b70,CommonProgramW6432,C:\\Program Files\\Common Files
+0,6792,python.exe,0x22c39481b70,COMPUTERNAME,DESKTOP-GAESD50
+0,6792,python.exe,0x22c39481b70,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,6792,python.exe,0x22c39481b70,HOMEDRIVE,C:
+0,6792,python.exe,0x22c39481b70,HOMEPATH,\\Users\\jj
+0,6792,python.exe,0x22c39481b70,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,6792,python.exe,0x22c39481b70,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,6792,python.exe,0x22c39481b70,NUMBER_OF_PROCESSORS,2
+0,6792,python.exe,0x22c39481b70,OneDrive,C:\\Users\\jj\\OneDrive
+0,6792,python.exe,0x22c39481b70,OS,Windows_NT
+0,6792,python.exe,0x22c39481b70,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,6792,python.exe,0x22c39481b70,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,6792,python.exe,0x22c39481b70,PROCESSOR_ARCHITECTURE,AMD64
+0,6792,python.exe,0x22c39481b70,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,6792,python.exe,0x22c39481b70,PROCESSOR_LEVEL,6
+0,6792,python.exe,0x22c39481b70,PROCESSOR_REVISION,8c01
+0,6792,python.exe,0x22c39481b70,ProgramData,C:\\ProgramData
+0,6792,python.exe,0x22c39481b70,ProgramFiles,C:\\Program Files
+0,6792,python.exe,0x22c39481b70,ProgramFiles(x86),C:\\Program Files (x86)
+0,6792,python.exe,0x22c39481b70,ProgramW6432,C:\\Program Files
+0,6792,python.exe,0x22c39481b70,PSExecutionPolicyPreference,Bypass
+0,6792,python.exe,0x22c39481b70,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,6792,python.exe,0x22c39481b70,PUBLIC,C:\\Users\\Public
+0,6792,python.exe,0x22c39481b70,SESSIONNAME,Console
+0,6792,python.exe,0x22c39481b70,SystemDrive,C:
+0,6792,python.exe,0x22c39481b70,SystemRoot,C:\\Windows
+0,6792,python.exe,0x22c39481b70,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,6792,python.exe,0x22c39481b70,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,6792,python.exe,0x22c39481b70,USERDOMAIN,DESKTOP-GAESD50
+0,6792,python.exe,0x22c39481b70,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,6792,python.exe,0x22c39481b70,USERNAME,jj
+0,6792,python.exe,0x22c39481b70,USERPROFILE,C:\\Users\\jj
+0,6792,python.exe,0x22c39481b70,windir,C:\\Windows
+0,2292,python.exe,0x23f08ad1b70,ALLUSERSPROFILE,C:\\ProgramData
+0,2292,python.exe,0x23f08ad1b70,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,2292,python.exe,0x23f08ad1b70,CommonProgramFiles,C:\\Program Files\\Common Files
+0,2292,python.exe,0x23f08ad1b70,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,2292,python.exe,0x23f08ad1b70,CommonProgramW6432,C:\\Program Files\\Common Files
+0,2292,python.exe,0x23f08ad1b70,COMPUTERNAME,DESKTOP-GAESD50
+0,2292,python.exe,0x23f08ad1b70,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,2292,python.exe,0x23f08ad1b70,HOMEDRIVE,C:
+0,2292,python.exe,0x23f08ad1b70,HOMEPATH,\\Users\\jj
+0,2292,python.exe,0x23f08ad1b70,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,2292,python.exe,0x23f08ad1b70,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,2292,python.exe,0x23f08ad1b70,NUMBER_OF_PROCESSORS,2
+0,2292,python.exe,0x23f08ad1b70,OneDrive,C:\\Users\\jj\\OneDrive
+0,2292,python.exe,0x23f08ad1b70,OS,Windows_NT
+0,2292,python.exe,0x23f08ad1b70,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,2292,python.exe,0x23f08ad1b70,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,2292,python.exe,0x23f08ad1b70,PROCESSOR_ARCHITECTURE,AMD64
+0,2292,python.exe,0x23f08ad1b70,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,2292,python.exe,0x23f08ad1b70,PROCESSOR_LEVEL,6
+0,2292,python.exe,0x23f08ad1b70,PROCESSOR_REVISION,8c01
+0,2292,python.exe,0x23f08ad1b70,ProgramData,C:\\ProgramData
+0,2292,python.exe,0x23f08ad1b70,ProgramFiles,C:\\Program Files
+0,2292,python.exe,0x23f08ad1b70,ProgramFiles(x86),C:\\Program Files (x86)
+0,2292,python.exe,0x23f08ad1b70,ProgramW6432,C:\\Program Files
+0,2292,python.exe,0x23f08ad1b70,PSExecutionPolicyPreference,Bypass
+0,2292,python.exe,0x23f08ad1b70,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,2292,python.exe,0x23f08ad1b70,PUBLIC,C:\\Users\\Public
+0,2292,python.exe,0x23f08ad1b70,SESSIONNAME,Console
+0,2292,python.exe,0x23f08ad1b70,SystemDrive,C:
+0,2292,python.exe,0x23f08ad1b70,SystemRoot,C:\\Windows
+0,2292,python.exe,0x23f08ad1b70,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,2292,python.exe,0x23f08ad1b70,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,2292,python.exe,0x23f08ad1b70,USERDOMAIN,DESKTOP-GAESD50
+0,2292,python.exe,0x23f08ad1b70,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,2292,python.exe,0x23f08ad1b70,USERNAME,jj
+0,2292,python.exe,0x23f08ad1b70,USERPROFILE,C:\\Users\\jj
+0,2292,python.exe,0x23f08ad1b70,windir,C:\\Windows
+0,180,python.exe,0x27cdaaf1b70,ALLUSERSPROFILE,C:\\ProgramData
+0,180,python.exe,0x27cdaaf1b70,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,180,python.exe,0x27cdaaf1b70,CommonProgramFiles,C:\\Program Files\\Common Files
+0,180,python.exe,0x27cdaaf1b70,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,180,python.exe,0x27cdaaf1b70,CommonProgramW6432,C:\\Program Files\\Common Files
+0,180,python.exe,0x27cdaaf1b70,COMPUTERNAME,DESKTOP-GAESD50
+0,180,python.exe,0x27cdaaf1b70,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,180,python.exe,0x27cdaaf1b70,HOMEDRIVE,C:
+0,180,python.exe,0x27cdaaf1b70,HOMEPATH,\\Users\\jj
+0,180,python.exe,0x27cdaaf1b70,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,180,python.exe,0x27cdaaf1b70,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,180,python.exe,0x27cdaaf1b70,NUMBER_OF_PROCESSORS,2
+0,180,python.exe,0x27cdaaf1b70,OneDrive,C:\\Users\\jj\\OneDrive
+0,180,python.exe,0x27cdaaf1b70,OS,Windows_NT
+0,180,python.exe,0x27cdaaf1b70,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,180,python.exe,0x27cdaaf1b70,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,180,python.exe,0x27cdaaf1b70,PROCESSOR_ARCHITECTURE,AMD64
+0,180,python.exe,0x27cdaaf1b70,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,180,python.exe,0x27cdaaf1b70,PROCESSOR_LEVEL,6
+0,180,python.exe,0x27cdaaf1b70,PROCESSOR_REVISION,8c01
+0,180,python.exe,0x27cdaaf1b70,ProgramData,C:\\ProgramData
+0,180,python.exe,0x27cdaaf1b70,ProgramFiles,C:\\Program Files
+0,180,python.exe,0x27cdaaf1b70,ProgramFiles(x86),C:\\Program Files (x86)
+0,180,python.exe,0x27cdaaf1b70,ProgramW6432,C:\\Program Files
+0,180,python.exe,0x27cdaaf1b70,PSExecutionPolicyPreference,Bypass
+0,180,python.exe,0x27cdaaf1b70,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,180,python.exe,0x27cdaaf1b70,PUBLIC,C:\\Users\\Public
+0,180,python.exe,0x27cdaaf1b70,SESSIONNAME,Console
+0,180,python.exe,0x27cdaaf1b70,SystemDrive,C:
+0,180,python.exe,0x27cdaaf1b70,SystemRoot,C:\\Windows
+0,180,python.exe,0x27cdaaf1b70,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,180,python.exe,0x27cdaaf1b70,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,180,python.exe,0x27cdaaf1b70,USERDOMAIN,DESKTOP-GAESD50
+0,180,python.exe,0x27cdaaf1b70,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,180,python.exe,0x27cdaaf1b70,USERNAME,jj
+0,180,python.exe,0x27cdaaf1b70,USERPROFILE,C:\\Users\\jj
+0,180,python.exe,0x27cdaaf1b70,windir,C:\\Windows
+0,2436,python.exe,0x21bf6941bf0,ALLUSERSPROFILE,C:\\ProgramData
+0,2436,python.exe,0x21bf6941bf0,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,2436,python.exe,0x21bf6941bf0,CommonProgramFiles,C:\\Program Files\\Common Files
+0,2436,python.exe,0x21bf6941bf0,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,2436,python.exe,0x21bf6941bf0,CommonProgramW6432,C:\\Program Files\\Common Files
+0,2436,python.exe,0x21bf6941bf0,COMPUTERNAME,DESKTOP-GAESD50
+0,2436,python.exe,0x21bf6941bf0,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,2436,python.exe,0x21bf6941bf0,HOMEDRIVE,C:
+0,2436,python.exe,0x21bf6941bf0,HOMEPATH,\\Users\\jj
+0,2436,python.exe,0x21bf6941bf0,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,2436,python.exe,0x21bf6941bf0,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,2436,python.exe,0x21bf6941bf0,NUMBER_OF_PROCESSORS,2
+0,2436,python.exe,0x21bf6941bf0,OneDrive,C:\\Users\\jj\\OneDrive
+0,2436,python.exe,0x21bf6941bf0,OS,Windows_NT
+0,2436,python.exe,0x21bf6941bf0,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,2436,python.exe,0x21bf6941bf0,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,2436,python.exe,0x21bf6941bf0,PROCESSOR_ARCHITECTURE,AMD64
+0,2436,python.exe,0x21bf6941bf0,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,2436,python.exe,0x21bf6941bf0,PROCESSOR_LEVEL,6
+0,2436,python.exe,0x21bf6941bf0,PROCESSOR_REVISION,8c01
+0,2436,python.exe,0x21bf6941bf0,ProgramData,C:\\ProgramData
+0,2436,python.exe,0x21bf6941bf0,ProgramFiles,C:\\Program Files
+0,2436,python.exe,0x21bf6941bf0,ProgramFiles(x86),C:\\Program Files (x86)
+0,2436,python.exe,0x21bf6941bf0,ProgramW6432,C:\\Program Files
+0,2436,python.exe,0x21bf6941bf0,PSExecutionPolicyPreference,Bypass
+0,2436,python.exe,0x21bf6941bf0,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,2436,python.exe,0x21bf6941bf0,PUBLIC,C:\\Users\\Public
+0,2436,python.exe,0x21bf6941bf0,SESSIONNAME,Console
+0,2436,python.exe,0x21bf6941bf0,SystemDrive,C:
+0,2436,python.exe,0x21bf6941bf0,SystemRoot,C:\\Windows
+0,2436,python.exe,0x21bf6941bf0,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,2436,python.exe,0x21bf6941bf0,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,2436,python.exe,0x21bf6941bf0,USERDOMAIN,DESKTOP-GAESD50
+0,2436,python.exe,0x21bf6941bf0,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,2436,python.exe,0x21bf6941bf0,USERNAME,jj
+0,2436,python.exe,0x21bf6941bf0,USERPROFILE,C:\\Users\\jj
+0,2436,python.exe,0x21bf6941bf0,windir,C:\\Windows
+0,2436,python.exe,0x21bf6941bf0,_PYVENV_LAUNCHER__,C:\\pyf\\b4\\helpdesk\\.venv\\Scripts\\python.exe
+0,6760,pythonw.exe,0x2ae17661b70,ALLUSERSPROFILE,C:\\ProgramData
+0,6760,pythonw.exe,0x2ae17661b70,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,6760,pythonw.exe,0x2ae17661b70,CommonProgramFiles,C:\\Program Files\\Common Files
+0,6760,pythonw.exe,0x2ae17661b70,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,6760,pythonw.exe,0x2ae17661b70,CommonProgramW6432,C:\\Program Files\\Common Files
+0,6760,pythonw.exe,0x2ae17661b70,COMPUTERNAME,DESKTOP-GAESD50
+0,6760,pythonw.exe,0x2ae17661b70,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,6760,pythonw.exe,0x2ae17661b70,HOMEDRIVE,C:
+0,6760,pythonw.exe,0x2ae17661b70,HOMEPATH,\\Users\\jj
+0,6760,pythonw.exe,0x2ae17661b70,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,6760,pythonw.exe,0x2ae17661b70,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,6760,pythonw.exe,0x2ae17661b70,NUMBER_OF_PROCESSORS,2
+0,6760,pythonw.exe,0x2ae17661b70,OneDrive,C:\\Users\\jj\\OneDrive
+0,6760,pythonw.exe,0x2ae17661b70,OS,Windows_NT
+0,6760,pythonw.exe,0x2ae17661b70,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,6760,pythonw.exe,0x2ae17661b70,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,6760,pythonw.exe,0x2ae17661b70,PROCESSOR_ARCHITECTURE,AMD64
+0,6760,pythonw.exe,0x2ae17661b70,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,6760,pythonw.exe,0x2ae17661b70,PROCESSOR_LEVEL,6
+0,6760,pythonw.exe,0x2ae17661b70,PROCESSOR_REVISION,8c01
+0,6760,pythonw.exe,0x2ae17661b70,ProgramData,C:\\ProgramData
+0,6760,pythonw.exe,0x2ae17661b70,ProgramFiles,C:\\Program Files
+0,6760,pythonw.exe,0x2ae17661b70,ProgramFiles(x86),C:\\Program Files (x86)
+0,6760,pythonw.exe,0x2ae17661b70,ProgramW6432,C:\\Program Files
+0,6760,pythonw.exe,0x2ae17661b70,PSExecutionPolicyPreference,Bypass
+0,6760,pythonw.exe,0x2ae17661b70,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,6760,pythonw.exe,0x2ae17661b70,PUBLIC,C:\\Users\\Public
+0,6760,pythonw.exe,0x2ae17661b70,SESSIONNAME,Console
+0,6760,pythonw.exe,0x2ae17661b70,SystemDrive,C:
+0,6760,pythonw.exe,0x2ae17661b70,SystemRoot,C:\\Windows
+0,6760,pythonw.exe,0x2ae17661b70,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,6760,pythonw.exe,0x2ae17661b70,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,6760,pythonw.exe,0x2ae17661b70,USERDOMAIN,DESKTOP-GAESD50
+0,6760,pythonw.exe,0x2ae17661b70,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,6760,pythonw.exe,0x2ae17661b70,USERNAME,jj
+0,6760,pythonw.exe,0x2ae17661b70,USERPROFILE,C:\\Users\\jj
+0,6760,pythonw.exe,0x2ae17661b70,windir,C:\\Windows
+0,7948,pythonw.exe,0x1c7b4261bf0,ALLUSERSPROFILE,C:\\ProgramData
+0,7948,pythonw.exe,0x1c7b4261bf0,APPDATA,C:\\Users\\jj\\AppData\\Roaming
+0,7948,pythonw.exe,0x1c7b4261bf0,CommonProgramFiles,C:\\Program Files\\Common Files
+0,7948,pythonw.exe,0x1c7b4261bf0,CommonProgramFiles(x86),C:\\Program Files (x86)\\Common Files
+0,7948,pythonw.exe,0x1c7b4261bf0,CommonProgramW6432,C:\\Program Files\\Common Files
+0,7948,pythonw.exe,0x1c7b4261bf0,COMPUTERNAME,DESKTOP-GAESD50
+0,7948,pythonw.exe,0x1c7b4261bf0,ComSpec,C:\\Windows\\system32\\cmd.exe
+0,7948,pythonw.exe,0x1c7b4261bf0,HOMEDRIVE,C:
+0,7948,pythonw.exe,0x1c7b4261bf0,HOMEPATH,\\Users\\jj
+0,7948,pythonw.exe,0x1c7b4261bf0,LOCALAPPDATA,C:\\Users\\jj\\AppData\\Local
+0,7948,pythonw.exe,0x1c7b4261bf0,LOGONSERVER,\\\\DESKTOP-GAESD50
+0,7948,pythonw.exe,0x1c7b4261bf0,NUMBER_OF_PROCESSORS,2
+0,7948,pythonw.exe,0x1c7b4261bf0,OneDrive,C:\\Users\\jj\\OneDrive
+0,7948,pythonw.exe,0x1c7b4261bf0,OS,Windows_NT
+0,7948,pythonw.exe,0x1c7b4261bf0,Path,C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Users\\jj\\AppData\\Local\\Microsoft\\WindowsApps;
+0,7948,pythonw.exe,0x1c7b4261bf0,PATHEXT,.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+0,7948,pythonw.exe,0x1c7b4261bf0,PROCESSOR_ARCHITECTURE,AMD64
+0,7948,pythonw.exe,0x1c7b4261bf0,PROCESSOR_IDENTIFIER,"Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+0,7948,pythonw.exe,0x1c7b4261bf0,PROCESSOR_LEVEL,6
+0,7948,pythonw.exe,0x1c7b4261bf0,PROCESSOR_REVISION,8c01
+0,7948,pythonw.exe,0x1c7b4261bf0,ProgramData,C:\\ProgramData
+0,7948,pythonw.exe,0x1c7b4261bf0,ProgramFiles,C:\\Program Files
+0,7948,pythonw.exe,0x1c7b4261bf0,ProgramFiles(x86),C:\\Program Files (x86)
+0,7948,pythonw.exe,0x1c7b4261bf0,ProgramW6432,C:\\Program Files
+0,7948,pythonw.exe,0x1c7b4261bf0,PSExecutionPolicyPreference,Bypass
+0,7948,pythonw.exe,0x1c7b4261bf0,PSModulePath,C:\\Users\\jj\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules
+0,7948,pythonw.exe,0x1c7b4261bf0,PUBLIC,C:\\Users\\Public
+0,7948,pythonw.exe,0x1c7b4261bf0,SESSIONNAME,Console
+0,7948,pythonw.exe,0x1c7b4261bf0,SystemDrive,C:
+0,7948,pythonw.exe,0x1c7b4261bf0,SystemRoot,C:\\Windows
+0,7948,pythonw.exe,0x1c7b4261bf0,TEMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,7948,pythonw.exe,0x1c7b4261bf0,TMP,C:\\Users\\jj\\AppData\\Local\\Temp
+0,7948,pythonw.exe,0x1c7b4261bf0,USERDOMAIN,DESKTOP-GAESD50
+0,7948,pythonw.exe,0x1c7b4261bf0,USERDOMAIN_ROAMINGPROFILE,DESKTOP-GAESD50
+0,7948,pythonw.exe,0x1c7b4261bf0,USERNAME,jj
+0,7948,pythonw.exe,0x1c7b4261bf0,USERPROFILE,C:\\Users\\jj
+0,7948,pythonw.exe,0x1c7b4261bf0,windir,C:\\Windows
+0,7948,pythonw.exe,0x1c7b4261bf0,_PYVENV_LAUNCHER__,C:\\pyf\\b4\\syncagent\\.venv\\Scripts\\pythonw.exe
+

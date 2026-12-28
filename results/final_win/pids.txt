@@ -1,0 +1,17 @@
+svc_a 4688
+svc_a_launcher 5300
+svc_a_ctl 6800
+svc_a_ctl_launcher 4480
+loader_b 6700
+loader_b_ctl 6676
+stealer_e 6896
+stealer_e_ctl 6784
+stealer_e2 356
+stealer_e2_launcher 600
+svc_f 2728
+svc_f_ctl 1688
+login_g 2340
+login_g_ctl 6844
+sync_i 7016
+sync_i_ctl 7020
+agent_h 7116

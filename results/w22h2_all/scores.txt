@@ -1,0 +1,73 @@
+# runtime
+processes 73: found 73/73, version 73/73, build 73/73, tids_os 73/73, base_exact 11/11
+# T1
+('3.10.11', 'control', None, 0, 0, [])
+('3.10.11', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+('3.11.9', 'control', None, 0, 0, [])
+('3.11.9', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+('3.12.10', 'control', None, 0, 0, [])
+('3.12.10', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+('3.13.17', 'control', None, 0, 0, [])
+('3.13.17', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+('3.14.10', 'control', None, 0, 0, [])
+('3.14.10', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+('3.15.2', 'control', None, 0, 0, [])
+('3.15.2', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+('3.8.10', 'control', None, 0, 0, [])
+('3.8.10', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+('3.9.13', 'control', None, 0, 0, [])
+('3.9.13', 'poc', {'1.12': True, '1.15': True, '2.1': True, '2.2': True, '2.3': True, '2.4': True, '3.4': True}, 9, None, None)
+# H1
+('3.10.11', 'control', {}, 0, [], 3)
+('3.10.11', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': None, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 14, [], 17)
+('3.11.9', 'control', {}, 0, [], 3)
+('3.11.9', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': None, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 14, [], 17)
+('3.12.10', 'control', {}, 0, [], 2)
+('3.12.10', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': True, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 15, [], 17)
+('3.13.17', 'control', {}, 0, [], 2)
+('3.13.17', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': True, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 15, [], 17)
+('3.14.10', 'control', {}, 0, [], 2)
+('3.14.10', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': True, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 15, [], 17)
+('3.15.2', 'control', {}, 0, [], 2)
+('3.15.2', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': True, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 15, [], 17)
+('3.8.10', 'control', {}, 0, [], 2)
+('3.8.10', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': None, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 14, [], 16)
+('3.9.13', 'control', {}, 0, [], 2)
+('3.9.13', 'poc', {'H01': True, 'H02': True, 'H03': True, 'H04': None, 'H05': True, 'H07a': True, 'H07b': True, 'H08': True, 'H09': True, 'H10a': True, 'H10b': True, 'H11': True, 'H12': True, 'H13': True, 'H06': True, 'H14': None, 'H15': None}, 14, [], 16)
+# C1
+3.8.10 5172 A=ok B=ok C=ok D=ok E=ok unattached=1
+3.9.13 6504 A=ok B=ok C=ok D=ok E=ok unattached=1
+3.10.11 388 A=ok B=ok C=ok D=ok E=ok unattached=1
+3.11.9 7104 A=ok B=ok C=ok D=ok E=ok unattached=1
+3.12.10 1976 A=ok B=ok C=ok D=ok E=ok unattached=1
+3.13.17 6268 A=ok B=ok C=ok D=ok E=ok unattached=1
+3.14.10 6940 A=ok B=ok C=ok D=ok E=ok unattached=1
+3.15.2 5040 A=ok B=ok C=ok D=ok E=ok unattached=1
+total {'A': 8, 'B': 8, 'C': 8, 'D': 8, 'E': 8} of 8
+# E2
+py310 3.10.11 {'str': "100/100 str=100 {'free': 100}", 'ustr': "100/100 str=100 {'free': 100}", 'bytes': '100/100 str=0 {}', 'dict': '91/100 str=95 {}', 'list': '0/100 str=100 {}', 'tuple': '0/100 str=100 {}', 'float': "94/100 str=0 {'free': 94}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '0/100 str=100 {}', 'instance': '100/100 str=100 {}'} live_str=100/100
+py311 3.11.9 {'str': "100/100 str=100 {'free': 100}", 'ustr': "100/100 str=100 {'free': 100}", 'bytes': '100/100 str=0 {}', 'dict': '100/100 str=95 {}', 'list': '0/100 str=98 {}', 'tuple': '0/100 str=100 {}', 'float': "95/100 str=0 {'free': 95}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '100/100 str=100 {}', 'instance': '100/100 str=100 {}'} live_str=100/100
+py312 3.12.10 {'str': "100/100 str=100 {'free': 100}", 'ustr': "100/100 str=100 {'free': 101}", 'bytes': '100/100 str=0 {}', 'dict': '100/100 str=100 {}', 'list': '0/100 str=100 {}', 'tuple': '0/100 str=100 {}', 'float': "98/100 str=0 {'free': 98}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '99/100 str=100 {}', 'instance': '99/100 str=99 {}'} live_str=100/100
+py313 3.13.17 {'str': "100/100 str=100 {'free': 100}", 'ustr': "100/100 str=100 {'free': 101}", 'bytes': '100/100 str=0 {}', 'dict': '100/100 str=100 {}', 'list': '0/100 str=100 {}', 'tuple': '0/100 str=100 {}', 'float': "99/100 str=0 {'free': 99}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '98/100 str=100 {}', 'instance': '100/100 str=100 {}'} live_str=100/100
+py314 3.14.10 {'str': "100/100 str=100 {'free': 100}", 'ustr': "100/100 str=100 {'free': 101}", 'bytes': '100/100 str=0 {}', 'dict': '100/100 str=100 {}', 'list': '0/100 str=100 {}', 'tuple': '100/100 str=100 {}', 'float': "100/100 str=0 {'free': 100}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '100/100 str=100 {}', 'instance': '100/100 str=100 {}'} live_str=100/100
+py315 3.15.2 {'str': "100/100 str=100 {'free': 100}", 'ustr': "100/100 str=100 {'free': 101}", 'bytes': '100/100 str=0 {}', 'dict': '100/100 str=100 {}', 'list': '0/100 str=100 {}', 'tuple': '100/100 str=100 {}', 'float': "100/100 str=0 {'free': 100}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '100/100 str=100 {}', 'instance': '100/100 str=100 {}'} live_str=100/100
+py38 3.8.10 {'str': "95/100 str=95 {'free': 95}", 'ustr': "100/100 str=100 {'free': 100}", 'bytes': '100/100 str=0 {}', 'dict': '100/100 str=99 {}', 'list': '0/100 str=100 {}', 'tuple': '0/100 str=100 {}', 'float': "94/100 str=0 {'free': 94}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '0/100 str=100 {}', 'instance': '100/100 str=100 {}'} live_str=100/100
+py39 3.9.13 {'str': "99/100 str=99 {'free': 99}", 'ustr': "100/100 str=100 {'free': 100}", 'bytes': '90/100 str=0 {}', 'dict': '100/100 str=99 {}', 'list': '0/100 str=100 {}', 'tuple': '0/100 str=100 {}', 'float': "99/100 str=0 {'free': 99}", 'int': "100/100 str=0 {'free': 100}", 'code': '100/100 str=100 {}', 'func': '0/100 str=100 {}', 'instance': '100/100 str=100 {}'} live_str=100/100
+# inspect
+3.10.11  modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.11.9   modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.12.10  modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.13.17  modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.14.10  modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.15.2   modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.8.10   modules.found=4/4  modules.kind=4/4  modules.tier=2/2  objects.instances=3/3  objects.unset_slot=1/1  objects.values=23/23  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.9.13   modules.found=4/4  modules.kind=4/4  modules.tier=2/2  objects.instances=3/3  objects.unset_slot=1/1  objects.values=23/23  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+TOTAL    modules.found=32/32  modules.kind=32/32  modules.shadow=6/6  modules.tier=16/16  objects.instances=30/30  objects.unset_slot=8/8  objects.values=196/196  stack.frame=16/16  stack.locals=32/32  stack.suspended=16/16  stack.suspended_locals=40/40
+# NT heap
+freed ntheap rows by Heap / Type: {('ntheap', 'str'): 45, ('ntheap/coalesced', 'bytes'): 43, ('ntheap', 'bytes'): 120, ('ntheap/lfh', 'bytes'): 318, ('ntheap/coalesced', 'str'): 7, ('ntheap/lfh', 'str'): 19}
+own truth JSON recovered as freed ntheap str: 32/32
+  code_truth.jsonl: 8/8
+  hooks_truth.jsonl: 8/8
+  insp_truth.jsonl: 8/8
+  tax_truth.jsonl: 8/8
+PIDs with freed ntheap rows but no truth line: [1456, 2340, 2844, 4048, 4360, 4544, 4672, 4892, 5336, 6564, 7336, 7648, 7888, 8152]

@@ -1,0 +1,20 @@
+date=2026-12-03T08:16:14Z
+== target idle pid=56627 tids=56627 
+injected=/tmp/inj_1787177b.py tag=1787177b pid=56627 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_1787177b
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/1787177b'
+__main__.PYF_FAKE_KEY = bytes.fromhex('85b36a535454b577ca33721b38436767')
+open('/tmp/inj_done_1787177b', 'w').write('ok')
+------------------
+== target churn pid=56628 tids=56628 
+injected=/tmp/inj_3cd3d9fd.py tag=3cd3d9fd pid=56628 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_3cd3d9fd
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/3cd3d9fd'
+__main__.PYF_FAKE_KEY = bytes.fromhex('58805057a732b465f4fc2a1cfb0f28cf')
+open('/tmp/inj_done_3cd3d9fd', 'w').write('ok')
+------------------
+scripts deleted: yes

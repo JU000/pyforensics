@@ -1,0 +1,647 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6960,python.exe,3.13.17,vaultd.core,module,0x12e7765b420,<module vaultd.core>
+1,6960,python.exe,3.13.17,vaultd.core.LOCK,_thread.RLock,0x12e7772e080,<_thread.RLock object 0x12e7772e080>
+1,6960,python.exe,3.13.17,vaultd.core.TOKENS,dict,0x12e7772fdc0,"{'76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b': <dict 0x12e794f4a00>, '7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5': <dict 0x12e794f4a40>, '7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5': <dict 0x12e794f4a80>, 'a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a': <dict 0x12e794f4ac0>}"
+2,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b'],dict,0x12e794f4a00,"{'accessor': 'acc_app_62b7f4', 'display': 'orders-api', 'policies': <list 0x12e77403680>, 'renewable': True, 'ttl': 86400, 'created': 1798479816.7524657, 'expires': 1798566216.7524657}"
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['accessor'],str,0x12e794f4630,'acc_app_62b7f4'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['display'],str,0x12e794f4670,'orders-api'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['policies'],list,0x12e77403680,['app-orders']
+4,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['policies'][0],str,0x12e794f46f0,'app-orders'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['renewable'],bool,0x7ffea78731c0,True
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['ttl'],int,0x12e794b2af0,86400
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['created'],float,0x12e77731790,1798479816.7524657
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['76bf6b99db563a26834f98f8c6557ff486d6ec193622cb42728a2cd2c743f14b']['expires'],float,0x12e77730890,1798566216.7524657
+2,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5'],dict,0x12e794f4a40,"{'accessor': 'acc_ops_19c4e7', 'display': 'platform-ops', 'policies': <list 0x12e793c3600>, 'renewable': True, 'ttl': 28800, 'created': 1798479816.7524657, 'expires': 1798508616.7524657}"
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['accessor'],str,0x12e794f47b0,'acc_ops_19c4e7'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['display'],str,0x12e794f47f0,'platform-ops'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['policies'],list,0x12e793c3600,['ops']
+4,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['policies'][0],str,0x12e794f2040,'ops'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['renewable'],bool,0x7ffea78731c0,True
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['ttl'],int,0x12e794b2c30,28800
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['created'],float,0x12e77731790,1798479816.7524657
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7c0990ab5ca3aaed09ebbca47082278fec71a2de5248509d872ead485e7d87a5']['expires'],float,0x12e77808c30,1798508616.7524657
+2,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5'],dict,0x12e794f4a80,"{'accessor': 'acc_ci_5f2c81', 'display': 'ci-agent', 'policies': <list 0x12e773b32c0>, 'renewable': True, 'ttl': 3600, 'created': 1798479816.7524657, 'expires': 4102444800.0}"
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['display'],str,0x12e794f48b0,'ci-agent'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['policies'],list,0x12e773b32c0,['ci']
+4,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['policies'][0],str,0x12e794f20d0,'ci'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['renewable'],bool,0x7ffea78731c0,True
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['ttl'],int,0x12e794b2c70,3600
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['created'],float,0x12e77731790,1798479816.7524657
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['7d4db3eb680932e403eb8fec0bab8f3b1dac2eb978079a5ae581f4ab486f62b5']['expires'],float,0x12e79508430,4102444800.0
+2,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a'],dict,0x12e794f4ac0,"{'accessor': 'acc_app_a83d10', 'display': 'payments-api', 'policies': <list 0x12e774035c0>, 'renewable': True, 'ttl': 86400, 'created': 1798479816.7524657, 'expires': 1798566216.7524657}"
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['accessor'],str,0x12e794f4930,'acc_app_a83d10'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['display'],str,0x12e794f4970,'payments-api'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['policies'],list,0x12e774035c0,['app-payments']
+4,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['policies'][0],str,0x12e794f49b0,'app-payments'
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['renewable'],bool,0x7ffea78731c0,True
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['ttl'],int,0x12e794b2cb0,86400
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['created'],float,0x12e77731790,1798479816.7524657
+3,6960,python.exe,3.13.17,vaultd.core.TOKENS['a6a1cfd62a57badf708fe3821d98650f3c2d5a06f94010060234f9fecd85662a']['expires'],float,0x12e794b2cf0,1798566216.7524657
+1,6960,python.exe,3.13.17,vaultd.core.POLICIES,dict,0x12e776ec080,"{'app-orders': <dict 0x12e794d6d40>, 'app-payments': <dict 0x12e794d5740>, 'ci': <dict 0x12e794eeb80>, 'ops': <dict 0x12e794f4500>}"
+2,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-orders'],dict,0x12e794d6d40,{'kv/prod/db/*': <list 0x12e793c3780>}
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-orders']['kv/prod/db/*'],list,0x12e793c3780,['read']
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-orders']['kv/prod/db/*'][0],str,0x12e7762f210,'read'
+2,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-payments'],dict,0x12e794d5740,"{'kv/prod/mail/*': <list 0x12e793c3400>, 'kv/prod/payments/*': <list 0x12e793c3700>}"
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-payments']['kv/prod/mail/*'],list,0x12e793c3400,['read']
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-payments']['kv/prod/mail/*'][0],str,0x12e794f1f80,'read'
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-payments']['kv/prod/payments/*'],list,0x12e793c3700,['read']
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['app-payments']['kv/prod/payments/*'][0],str,0x12e794f1da0,'read'
+2,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci'],dict,0x12e794eeb80,"{'kv/ci/*': <list 0x12e793c36c0>, 'sys/bundles/*': <list 0x12e794efbc0>, 'transit/sign/ci-artifacts': <list 0x12e793c3880>, 'kv/prod/*': <list 0x12e794f7a40>, 'transit/export/*': <list 0x12e79516780>}"
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['kv/ci/*'],list,0x12e793c36c0,"['read', 'list']"
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['kv/ci/*'][0],str,0x12e794f1f20,'read'
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['kv/ci/*'][1],str,0x12e794f1ec0,'list'
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['sys/bundles/*'],list,0x12e794efbc0,['create']
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['sys/bundles/*'][0],str,0x12e794f1e90,'create'
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['transit/sign/ci-artifacts'],list,0x12e793c3880,['update']
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['transit/sign/ci-artifacts'][0],str,0x12e794f1e60,'update'
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['kv/prod/*'],list,0x12e794f7a40,"['read', 'list']"
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['kv/prod/*'][0],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['kv/prod/*'][1],str,0x12e76f13150,'list'
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['transit/export/*'],list,0x12e79516780,['read']
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ci']['transit/export/*'][0],str,0x7ffea7959350,'read'
+2,6960,python.exe,3.13.17,vaultd.core.POLICIES['ops'],dict,0x12e794f4500,{'*': <list 0x12e794f4340>}
+3,6960,python.exe,3.13.17,vaultd.core.POLICIES['ops']['*'],list,0x12e794f4340,"['read', 'list', 'update', 'create', 'delete']"
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ops']['*'][0],str,0x12e794f1e00,'read'
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ops']['*'][1],str,0x12e794f1fe0,'list'
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ops']['*'][2],str,0x12e794f1bf0,'update'
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ops']['*'][3],str,0x12e794f1fb0,'create'
+4,6960,python.exe,3.13.17,vaultd.core.POLICIES['ops']['*'][4],str,0x12e794f2010,'delete'
+1,6960,python.exe,3.13.17,vaultd.core.KV,dict,0x12e7772ffc0,"{'kv/ci/build/flags': <dict 0x12e794f5b40>, 'kv/ci/registry/mirror': <dict 0x12e794d56c0>, 'kv/prod/analytics/warehouse': <dict 0x12e794f4d00>, 'kv/prod/db/primary': <dict 0x12e794f4e00>, 'kv/prod/deploy/ssh': <dict 0x12e794f4f80>, 'kv/prod/mail/smtp': <dict 0x12e794f5080>, 'kv/prod/payments/gateway': <dict 0x12e794f5140>, 'kv/staging/db/primary': <dict 0x12e794f7e40>}"
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/build/flags'],dict,0x12e794f5b40,"{'data': <dict 0x12e794f5b80>, 'version': 4, 'updated': 1798479825.3260233}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/build/flags']['data'],dict,0x12e794f5b80,"{'verify_manifest': True, 'parallel': 2}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/build/flags']['data']['verify_manifest'],bool,0x7ffea78731c0,True
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/build/flags']['data']['parallel'],int,0x7ffea794c3c8,2
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/build/flags']['version'],int,0x7ffea794c408,4
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/build/flags']['updated'],float,0x12e794b2e30,1798479825.3260233
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/registry/mirror'],dict,0x12e794d56c0,"{'data': <dict 0x12e7772b900>, 'updated': 1797400000.0, 'version': 1}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/registry/mirror']['data'],dict,0x12e7772b900,"{'password': 'Rk3-mirror-readonly', 'url': 'http://127.0.0.1:8301', 'user': 'ci-read'}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/registry/mirror']['data']['password'],str,0x12e794f4c70,'Rk3-mirror-readonly'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/registry/mirror']['data']['url'],str,0x12e794f4cb0,'http://127.0.0.1:8301'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/registry/mirror']['data']['user'],str,0x12e794f21f0,'ci-read'
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/registry/mirror']['updated'],float,0x12e794b2d10,1797400000.0
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/ci/registry/mirror']['version'],int,0x7ffea794c3a8,1
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/analytics/warehouse'],dict,0x12e794f4d00,"{'data': <dict 0x12e794f4d40>, 'updated': 1797400000.0, 'version': 1}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/analytics/warehouse']['data'],dict,0x12e794f4d40,"{'dsn': 'warehouse.corp.tallowmere.example:5439/analytics', 'password': 'wh_Lq3!Birchfield'}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/analytics/warehouse']['data']['dsn'],str,0x12e76f56af0,'warehouse.corp.tallowmere.example:5439/analytics'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/analytics/warehouse']['data']['password'],str,0x12e794f4d70,'wh_Lq3!Birchfield'
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/analytics/warehouse']['updated'],float,0x12e794b2d30,1797400000.0
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/analytics/warehouse']['version'],int,0x7ffea794c3a8,1
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/db/primary'],dict,0x12e794f4e00,"{'data': <dict 0x12e794f4e40>, 'updated': 1797600000.0, 'version': 4}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/db/primary']['data'],dict,0x12e794f4e40,"{'host': 'db01.corp.tallowmere.example', 'password': 'Qv7!mLanternRoad42', 'username': 'svc_orders'}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/db/primary']['data']['host'],str,0x12e794097f0,'db01.corp.tallowmere.example'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/db/primary']['data']['password'],str,0x12e794f4e70,'Qv7!mLanternRoad42'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/db/primary']['data']['username'],str,0x12e794f4ef0,'svc_orders'
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/db/primary']['updated'],float,0x12e794b2d50,1797600000.0
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/db/primary']['version'],int,0x7ffea794c408,4
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/deploy/ssh'],dict,0x12e794f4f80,"{'data': <dict 0x12e794f4fc0>, 'updated': 1797400000.0, 'version': 1}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/deploy/ssh']['data'],dict,0x12e794f4fc0,"{'host': 'bastion.corp.tallowmere.example', 'passphrase': 'copper-anvil-sixteen-owls', 'user': 'deploy'}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/deploy/ssh']['data']['host'],str,0x12e79409840,'bastion.corp.tallowmere.example'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/deploy/ssh']['data']['passphrase'],str,0x12e79409890,'copper-anvil-sixteen-owls'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/deploy/ssh']['data']['user'],str,0x12e794f2280,'deploy'
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/deploy/ssh']['updated'],float,0x12e794b2d70,1797400000.0
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/deploy/ssh']['version'],int,0x7ffea794c3a8,1
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/mail/smtp'],dict,0x12e794f5080,"{'data': <dict 0x12e794f50c0>, 'updated': 1797400000.0, 'version': 1}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/mail/smtp']['data'],dict,0x12e794f50c0,"{'password': 'Sm7p!Heron-88', 'username': 'notify@tallowmere.example'}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/mail/smtp']['data']['password'],str,0x12e794f50f0,'Sm7p!Heron-88'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/mail/smtp']['data']['username'],str,0x12e794098e0,'notify@tallowmere.example'
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/mail/smtp']['updated'],float,0x12e794b2d90,1797400000.0
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/mail/smtp']['version'],int,0x7ffea794c3a8,1
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/payments/gateway'],dict,0x12e794f5140,"{'data': <dict 0x12e794f5180>, 'updated': 1797100000.0, 'version': 2}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/payments/gateway']['data'],dict,0x12e794f5180,"{'api_key': 'pgw_8Kd2sWq7ZnB4xLr9TfV1cYh6', 'merchant': 'TLW-4471-EU'}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/payments/gateway']['data']['api_key'],str,0x12e79409980,'pgw_8Kd2sWq7ZnB4xLr9TfV1cYh6'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/payments/gateway']['data']['merchant'],str,0x12e794f51f0,'TLW-4471-EU'
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/payments/gateway']['updated'],float,0x12e794b2db0,1797100000.0
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/prod/payments/gateway']['version'],int,0x7ffea794c3c8,2
+2,6960,python.exe,3.13.17,vaultd.core.KV['kv/staging/db/primary'],dict,0x12e794f7e40,"{'data': <dict 0x12e794f6d00>, 'version': 2, 'updated': 1798479831.8261569}"
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/staging/db/primary']['data'],dict,0x12e794f6d00,"{'host': 'db-stg.corp.tallowmere.example', 'username': 'svc_orders', 'password': 'stg-Harbor-2304'}"
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/staging/db/primary']['data']['host'],str,0x12e79520580,'db-stg.corp.tallowmere.example'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/staging/db/primary']['data']['username'],str,0x12e795140f0,'svc_orders'
+4,6960,python.exe,3.13.17,vaultd.core.KV['kv/staging/db/primary']['data']['password'],str,0x12e79513df0,'stg-Harbor-2304'
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/staging/db/primary']['version'],int,0x7ffea794c3c8,2
+3,6960,python.exe,3.13.17,vaultd.core.KV['kv/staging/db/primary']['updated'],float,0x12e79508a50,1798479831.8261569
+1,6960,python.exe,3.13.17,vaultd.core.TRANSIT,dict,0x12e7772fbc0,"{'ci-artifacts': <dict 0x12e794f4840>, 'release-seal': <dict 0x12e794f5500>}"
+2,6960,python.exe,3.13.17,vaultd.core.TRANSIT['ci-artifacts'],dict,0x12e794f4840,"{'versions': <dict 0x12e794eec40>, 'exportable': False, 'created': 1798479816.7524657, 'uses': 8}"
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['ci-artifacts']['versions'],dict,0x12e794eec40,{1: b'\\xcef5\\t6\\x1a` (\\xb2\\xe9l\\xf3\\xf9\\x16\\xd3\\x9d\\xddIoPZ\\x84j\\xc0V\\xd0x\\xf2\\xc1\\xd8s'}
+4,6960,python.exe,3.13.17,vaultd.core.TRANSIT['ci-artifacts']['versions'][1],bytes,0x12e79409750,b'\\xcef5\\t6\\x1a` (\\xb2\\xe9l\\xf3\\xf9\\x16\\xd3\\x9d\\xddIoPZ\\x84j\\xc0V\\xd0x\\xf2\\xc1\\xd8s'
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['ci-artifacts']['exportable'],bool,0x7ffea78731e0,False
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['ci-artifacts']['created'],float,0x12e77731790,1798479816.7524657
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['ci-artifacts']['uses'],int,0x7ffea794c488,8
+2,6960,python.exe,3.13.17,vaultd.core.TRANSIT['release-seal'],dict,0x12e794f5500,"{'versions': <dict 0x12e794f4900>, 'exportable': True, 'created': 1798479816.7524657, 'uses': 0}"
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['release-seal']['versions'],dict,0x12e794f4900,"{1: b'\\x9e\\xa7b\\xc9\\xe6\\x9f\\xbe\\xac!,.\\xdd\\x18N\\xf5\\n\\x15j\\x88|\\xe9\\xd0z\\x19\\xaa\\xa9\\xa1\\xb5\\x11V\\xe6\\xba'}"
+4,6960,python.exe,3.13.17,vaultd.core.TRANSIT['release-seal']['versions'][1],bytes,0x12e79409ac0,"b'\\x9e\\xa7b\\xc9\\xe6\\x9f\\xbe\\xac!,.\\xdd\\x18N\\xf5\\n\\x15j\\x88|\\xe9\\xd0z\\x19\\xaa\\xa9\\xa1\\xb5\\x11V\\xe6\\xba'"
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['release-seal']['exportable'],bool,0x7ffea78731c0,True
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['release-seal']['created'],float,0x12e77731790,1798479816.7524657
+3,6960,python.exe,3.13.17,vaultd.core.TRANSIT['release-seal']['uses'],int,0x7ffea794c388,0
+1,6960,python.exe,3.13.17,vaultd.core.HOME,str,0x12e7778b970,'C:\\\\pyf\\\\b5\\\\vault'
+1,6960,python.exe,3.13.17,vaultd.core.load,function,0x12e776e84a0,<function load> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:18
+1,6960,python.exe,3.13.17,vaultd.core.lookup,function,0x12e7771f6a0,<function lookup> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:36
+1,6960,python.exe,3.13.17,vaultd.core.allowed,function,0x12e7771fe20,<function allowed> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:45
+1,6960,python.exe,3.13.17,vaultd.core.kv_get,function,0x12e7771fec0,<function kv_get> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:53
+1,6960,python.exe,3.13.17,vaultd.core.kv_list,function,0x12e7771ff60,<function kv_list> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:57
+1,6960,python.exe,3.13.17,vaultd.core.kv_put,function,0x12e77740040,<function kv_put> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:61
+1,6960,python.exe,3.13.17,vaultd.core.transit_sign,function,0x12e777400e0,<function transit_sign> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:72
+1,6960,python.exe,3.13.17,vaultd.core.transit_export,function,0x12e77740180,<function transit_export> C:\\pyf\\b5\\vault\\lib\\vaultd\\core.py:79
+0,6960,python.exe,3.13.17,vaultd.audit,module,0x12e773aaed0,<module vaultd.audit>
+1,6960,python.exe,3.13.17,vaultd.audit.SINK,FileSink,0x12e794f86e0,<FileSink object 0x12e794f86e0>
+2,6960,python.exe,3.13.17,vaultd.audit.SINK.path,str,0x12e794096b0,'C:\\\\pyf\\\\b5\\\\vault\\\\data\\\\audit.log'
+2,6960,python.exe,3.13.17,vaultd.audit.SINK.tail,collections.deque,0x12e776c9b70,"deque([<dict 0x12e794f5ac0>, <dict 0x12e794f6700>, <dict 0x12e794f6c40>, <dict 0x12e794f7200>, <dict 0x12e794f7640>, <dict 0x12e794f7c80>, <dict 0x12e794f6500>, <dict 0x12e794f7540>, …], len=26)"
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[0],dict,0x12e794f5ac0,"{'at': 1798479825.332, 'accessor': 'acc_ops_19c4e7', 'op': 'update', 'path': 'kv/ci/build/flags', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[0]['at'],float,0x12e794b2f70,1798479825.332
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[0]['accessor'],str,0x12e794f47b0,'acc_ops_19c4e7'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[0]['op'],str,0x12e76e78cf0,'update'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[0]['path'],str,0x12e794f5cb0,'kv/ci/build/flags'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[0]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[1],dict,0x12e794f6700,"{'at': 1798479825.335, 'accessor': 'acc_ops_19c4e7', 'op': 'metrics', 'path': 'sys/metrics', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[1]['at'],float,0x12e794b3030,1798479825.335
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[1]['accessor'],str,0x12e794f47b0,'acc_ops_19c4e7'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[1]['op'],str,0x12e7773a220,'metrics'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[1]['path'],str,0x12e794f65b0,'sys/metrics'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[1]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[2],dict,0x12e794f6c40,"{'at': 1798479825.339, 'accessor': 'acc_app_a83d10', 'op': 'read', 'path': 'kv/prod/payments/gateway', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[2]['at'],float,0x12e794b3130,1798479825.339
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[2]['accessor'],str,0x12e794f4930,'acc_app_a83d10'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[2]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[2]['path'],str,0x12e7940a4c0,'kv/prod/payments/gateway'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[2]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[3],dict,0x12e794f7200,"{'at': 1798479825.341, 'accessor': 'acc_app_a83d10', 'op': 'read', 'path': 'kv/prod/mail/smtp', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[3]['at'],float,0x12e794b3190,1798479825.341
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[3]['accessor'],str,0x12e794f4930,'acc_app_a83d10'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[3]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[3]['path'],str,0x12e794f6030,'kv/prod/mail/smtp'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[3]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[4],dict,0x12e794f7640,"{'at': 1798479825.344, 'accessor': 'acc_app_62b7f4', 'op': 'read', 'path': 'kv/prod/db/primary', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[4]['at'],float,0x12e794b32b0,1798479825.344
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[4]['accessor'],str,0x12e794f4630,'acc_app_62b7f4'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[4]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[4]['path'],str,0x12e794f75f0,'kv/prod/db/primary'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[4]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[5],dict,0x12e794f7c80,"{'at': 1798479825.346, 'accessor': 'acc_app_62b7f4', 'op': 'read', 'path': 'kv/prod/payments/gateway', 'status': 403}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[5]['at'],float,0x12e794b33b0,1798479825.346
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[5]['accessor'],str,0x12e794f4630,'acc_app_62b7f4'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[5]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[5]['path'],str,0x12e7940ac40,'kv/prod/payments/gateway'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[5]['status'],int,0x12e77367b70,403
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[6],dict,0x12e794f6500,"{'at': 1798479825.372, 'accessor': 'acc_ci_5f2c81', 'op': 'create', 'path': 'sys/bundles/fixtures-payments', 'status': 201}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[6]['at'],float,0x12e794b35b0,1798479825.372
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[6]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[6]['op'],str,0x12e7769d110,'create'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[6]['path'],str,0x12e7940a010,'sys/bundles/fixtures-payments'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[6]['status'],int,0x7ffea794dca8,201
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[7],dict,0x12e794f7540,"{'at': 1798479825.375, 'accessor': 'acc_ci_5f2c81', 'op': 'list', 'path': 'kv/ci/', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[7]['at'],float,0x12e794b36d0,1798479825.375
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[7]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[7]['op'],str,0x12e76f13150,'list'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[7]['path'],str,0x12e794f3540,'kv/ci/'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[7]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[8],dict,0x12e794f7d80,"{'at': 1798479825.566, 'accessor': 'acc_ci_5f2c81', 'op': 'read', 'path': 'kv/ci/build/flags', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[8]['at'],float,0x12e794b3410,1798479825.566
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[8]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[8]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[8]['path'],str,0x12e794f7670,'kv/ci/build/flags'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[8]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[9],dict,0x12e773a3200,"{'at': 1798479825.609, 'accessor': 'acc_ci_5f2c81', 'op': 'sign', 'path': 'transit/sign/ci-artifacts', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[9]['at'],float,0x12e794b3430,1798479825.609
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[9]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[9]['op'],str,0x12e771e6f10,'sign'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[9]['path'],str,0x12e7940ad80,'transit/sign/ci-artifacts'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[9]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[10],dict,0x12e79504300,"{'at': 1798479825.788, 'accessor': 'acc_ci_5f2c81', 'op': 'read', 'path': 'kv/ci/build/flags', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[10]['at'],float,0x12e794b3550,1798479825.788
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[10]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[10]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[10]['path'],str,0x12e794f6970,'kv/ci/build/flags'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[10]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[11],dict,0x12e794f7f80,"{'at': 1798479825.798, 'accessor': 'acc_ci_5f2c81', 'op': 'sign', 'path': 'transit/sign/ci-artifacts', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[11]['at'],float,0x12e794b31f0,1798479825.798
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[11]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[11]['op'],str,0x12e771e6f10,'sign'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[11]['path'],str,0x12e7940aba0,'transit/sign/ci-artifacts'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[11]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[12],dict,0x12e794f76c0,"{'at': 1798479826.029, 'accessor': 'acc_ci_5f2c81', 'op': 'read', 'path': 'kv/ci/build/flags', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[12]['at'],float,0x12e794b2ef0,1798479826.029
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[12]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[12]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[12]['path'],str,0x12e794f7cb0,'kv/ci/build/flags'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[12]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[13],dict,0x12e794f6180,"{'at': 1798479826.034, 'accessor': 'acc_ci_5f2c81', 'op': 'sign', 'path': 'transit/sign/ci-artifacts', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[13]['at'],float,0x12e794b3210,1798479826.034
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[13]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[13]['op'],str,0x12e771e6f10,'sign'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[13]['path'],str,0x12e7940aec0,'transit/sign/ci-artifacts'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[13]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[14],dict,0x12e79504340,"{'at': 1798479826.336, 'accessor': 'acc_ci_5f2c81', 'op': 'read', 'path': 'kv/ci/build/flags', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[14]['at'],float,0x12e794b2eb0,1798479826.336
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[14]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[14]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[14]['path'],str,0x12e794f6c70,'kv/ci/build/flags'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[14]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[15],dict,0x12e794f7300,"{'at': 1798479826.342, 'accessor': 'acc_ci_5f2c81', 'op': 'sign', 'path': 'transit/sign/ci-artifacts', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[15]['at'],float,0x12e794b31b0,1798479826.342
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[15]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[15]['op'],str,0x12e771e6f10,'sign'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[15]['path'],str,0x12e7940aa10,'transit/sign/ci-artifacts'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[15]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[16],dict,0x12e794f66c0,"{'at': 1798479827.573, 'accessor': 'acc_ci_5f2c81', 'op': 'read', 'path': 'kv/ci/build/flags', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[16]['at'],float,0x12e795080f0,1798479827.573
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[16]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[16]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[16]['path'],str,0x12e795041f0,'kv/ci/build/flags'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[16]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[17],dict,0x12e794f7ac0,"{'at': 1798479827.663, 'accessor': 'acc_ci_5f2c81', 'op': 'sign', 'path': 'transit/sign/ci-artifacts', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[17]['at'],float,0x12e79508030,1798479827.663
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[17]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[17]['op'],str,0x12e771e6f10,'sign'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[17]['path'],str,0x12e7940add0,'transit/sign/ci-artifacts'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[17]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[18],dict,0x12e794f5600,"{'at': 1798479827.866, 'accessor': 'acc_app_a83d10', 'op': 'read', 'path': 'kv/prod/payments/gateway', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[18]['at'],float,0x12e79508050,1798479827.866
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[18]['accessor'],str,0x12e794f4930,'acc_app_a83d10'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[18]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[18]['path'],str,0x12e7940a9c0,'kv/prod/payments/gateway'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[18]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[19],dict,0x12e794f6c00,"{'at': 1798479827.869, 'accessor': 'acc_app_62b7f4', 'op': 'read', 'path': 'kv/prod/db/primary', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[19]['at'],float,0x12e795081d0,1798479827.869
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[19]['accessor'],str,0x12e794f4630,'acc_app_62b7f4'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[19]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[19]['path'],str,0x12e79505270,'kv/prod/db/primary'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[19]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[20],dict,0x12e794f5940,"{'at': 1798479831.516, 'accessor': 'acc_ci_5f2c81', 'op': 'read', 'path': 'kv/ci/build/flags', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[20]['at'],float,0x12e79508f50,1798479831.516
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[20]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[20]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[20]['path'],str,0x12e79514970,'kv/ci/build/flags'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[20]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[21],dict,0x12e79517b00,"{'at': 1798479831.523, 'accessor': 'acc_ci_5f2c81', 'op': 'sign', 'path': 'transit/sign/ci-artifacts', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[21]['at'],float,0x12e79508e30,1798479831.523
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[21]['accessor'],str,0x12e794f4870,'acc_ci_5f2c81'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[21]['op'],str,0x12e771e6f10,'sign'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[21]['path'],str,0x12e795206c0,'transit/sign/ci-artifacts'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[21]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[22],dict,0x12e794f5980,"{'at': 1798479831.817, 'accessor': 'acc_app_a83d10', 'op': 'read', 'path': 'kv/prod/payments/gateway', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[22]['at'],float,0x12e79508790,1798479831.817
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[22]['accessor'],str,0x12e794f4930,'acc_app_a83d10'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[22]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[22]['path'],str,0x12e7940a7e0,'kv/prod/payments/gateway'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[22]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[23],dict,0x12e79517980,"{'at': 1798479831.821, 'accessor': 'acc_app_62b7f4', 'op': 'read', 'path': 'kv/prod/db/primary', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[23]['at'],float,0x12e795086f0,1798479831.821
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[23]['accessor'],str,0x12e794f4630,'acc_app_62b7f4'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[23]['op'],str,0x7ffea7959350,'read'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[23]['path'],str,0x12e795144f0,'kv/prod/db/primary'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[23]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[24],dict,0x12e79517680,"{'at': 1798479831.824, 'accessor': 'acc_ops_19c4e7', 'op': 'list', 'path': 'sys/bundles', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[24]['at'],float,0x12e79509070,1798479831.824
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[24]['accessor'],str,0x12e794f47b0,'acc_ops_19c4e7'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[24]['op'],str,0x12e76f13150,'list'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[24]['path'],str,0x12e79513ef0,'sys/bundles'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[24]['status'],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[25],dict,0x12e795175c0,"{'at': 1798479831.835, 'accessor': 'acc_ops_19c4e7', 'op': 'update', 'path': 'kv/staging/db/primary', 'status': 200}"
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[25]['at'],float,0x12e79509250,1798479831.835
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[25]['accessor'],str,0x12e794f47b0,'acc_ops_19c4e7'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[25]['op'],str,0x12e76e78cf0,'update'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[25]['path'],str,0x12e79514e70,'kv/staging/db/primary'
+4,6960,python.exe,3.13.17,vaultd.audit.SINK.tail[25]['status'],int,0x7ffea794dc88,200
+2,6960,python.exe,3.13.17,vaultd.audit.SINK.lock,_thread.lock,0x12e794f5450,<_thread.lock object 0x12e794f5450>
+2,6960,python.exe,3.13.17,vaultd.audit.SINK.count,int,0x7ffea794c6e8,27
+1,6960,python.exe,3.13.17,vaultd.audit.FileSink,type,0x12e77429f40,<class FileSink>
+2,6960,python.exe,3.13.17,vaultd.audit.FileSink.__init__,function,0x12e77673ba0,"<function FileSink.__init__> C:\\pyf\\b5\\vault\\lib\\vaultd\\audit.py:11 defaults=(500,)"
+2,6960,python.exe,3.13.17,vaultd.audit.FileSink.emit,function,0x12e77680e00,<function FileSink.emit> C:\\pyf\\b5\\vault\\lib\\vaultd\\audit.py:17
+1,6960,python.exe,3.13.17,vaultd.audit.setup,function,0x12e776739c0,<function setup> C:\\pyf\\b5\\vault\\lib\\vaultd\\audit.py:26
+1,6960,python.exe,3.13.17,vaultd.audit.record,function,0x12e77680ea0,<function record> C:\\pyf\\b5\\vault\\lib\\vaultd\\audit.py:31
+0,6960,python.exe,3.13.17,vaultd.bundles,module,0x12e773abe70,<module vaultd.bundles>
+1,6960,python.exe,3.13.17,vaultd.bundles.ROOT,str,0x12e79409a70,'C:\\\\pyf\\\\b5\\\\vault\\\\data\\\\bundles'
+1,6960,python.exe,3.13.17,vaultd.bundles.REGISTRY,dict,0x12e776795c0,{'fixtures-payments': <dict 0x12e794f7b00>}
+2,6960,python.exe,3.13.17,vaultd.bundles.REGISTRY['fixtures-payments'],dict,0x12e794f7b00,"{'files': 3, 'size': 543, 'by': 'acc_ci_5f2c81', 'at': 1798479825.3716598}"
+3,6960,python.exe,3.13.17,vaultd.bundles.REGISTRY['fixtures-payments']['files'],int,0x7ffea794c3e8,3
+3,6960,python.exe,3.13.17,vaultd.bundles.REGISTRY['fixtures-payments']['size'],int,0x12e794b3330,543
+3,6960,python.exe,3.13.17,vaultd.bundles.REGISTRY['fixtures-payments']['by'],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.bundles.REGISTRY['fixtures-payments']['at'],float,0x12e794b31d0,1798479825.3716598
+1,6960,python.exe,3.13.17,vaultd.bundles.setup,function,0x12e77681120,<function setup> C:\\pyf\\b5\\vault\\lib\\vaultd\\bundles.py:15
+1,6960,python.exe,3.13.17,vaultd.bundles.install,function,0x12e77681580,<function install> C:\\pyf\\b5\\vault\\lib\\vaultd\\bundles.py:21
+0,6960,python.exe,3.13.17,vaultd.httpd,module,0x12e7767de90,<module vaultd.httpd>
+1,6960,python.exe,3.13.17,vaultd.httpd.urlsplit,functools._lru_cache_wrapper,0x12e776bb740,<functools._lru_cache_wrapper object 0x12e776bb740>
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.cache_parameters,function,0x12e793bf7e0,"<function lru_cache.<locals>.decorating_function.<locals>.<lambda>> C:\\pyf\\py313\\Lib\\functools.py:546 closure={maxsize=128, typed=True}"
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.__module__,str,0x12e77707770,'urllib.parse'
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.__name__,str,0x12e7772a570,'urlsplit'
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.__qualname__,str,0x12e7772a570,'urlsplit'
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.__doc__,str,0x12e77486af0,"'Parse a URL into 5 components:\\n<scheme>://<netloc>/<path>?<query>#<fragment>\\n\\nThe result is a named 5-tuple with fields corresponding to the\\nabove. It is either a SplitResult or SplitResultBytes object,\\ndepending on the type of the url parameter.\\n\\nThe username, password, hostname, and port sub-components of netloc\\ncan also be accessed as attributes of the returned object.\\n\\nThe scheme argument provides the default value of the scheme\\ncomponent when no scheme is found in url.\\n\\nIf allow_fragments is False, no attempt is made to separate the\\nfragment component from the previous component, which can be either\\npath or query.\\n\\nNote that % escapes are not expanded.\\n'"
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.__annotations__,dict,0x12e777a3d80,{}
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.__type_params__,tuple,0x7ffea795e5c0,()
+2,6960,python.exe,3.13.17,vaultd.httpd.urlsplit.__wrapped__,function,0x12e793bf740,"<function urlsplit> C:\\pyf\\py313\\Lib\\urllib\\parse.py:471 defaults=('', True)"
+1,6960,python.exe,3.13.17,vaultd.httpd.__version__,str,0x12e771ce040,'0.11.3'
+1,6960,python.exe,3.13.17,vaultd.httpd.RECENT,collections.deque,0x12e776cac50,"deque([<tuple 0x12e794335e0>, <tuple 0x12e79433dc0>, <tuple 0x12e79433f40>, <tuple 0x12e79433fa0>, <tuple 0x12e795000a0>, <tuple 0x12e79500100>, <tuple 0x12e79500520>, <tuple 0x12e795003a0>, …], len=37)"
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0],tuple,0x12e794335e0,"(1798479825.3323622, 'PUT', '/v1/kv/ci/build/flags', 'acc_ops_19c4e7', 200, 7.9, 'vaultctl/0.11')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0][0],float,0x12e794b2cd0,1798479825.3323622
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0][1],str,0x12e794f23d0,'PUT'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0][2],str,0x12e794f5a70,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0][3],str,0x12e794f47b0,'acc_ops_19c4e7'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0][5],float,0x12e794b2f50,7.9
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[0][6],str,0x12e794f60b0,'vaultctl/0.11'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1],tuple,0x12e79433dc0,"(1798479825.3353705, 'GET', '/v1/sys/metrics', 'acc_ops_19c4e7', 200, 0.1, 'vaultctl/0.11')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1][0],float,0x12e794b2fd0,1798479825.3353705
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1][1],str,0x12e794f29d0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1][2],str,0x12e794f62f0,'/v1/sys/metrics'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1][3],str,0x12e794f47b0,'acc_ops_19c4e7'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1][5],float,0x12e794b2ff0,0.1
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[1][6],str,0x12e794f6a30,'vaultctl/0.11'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2],tuple,0x12e79433f40,"(1798479825.338674, 'GET', '/v1/kv/prod/payments/gateway', 'acc_app_a83d10', 200, 1.1, 'payments-api/5.3.1')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2][0],float,0x12e794b30d0,1798479825.338674
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2][1],str,0x12e794f2a00,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2][2],str,0x12e7940a420,'/v1/kv/prod/payments/gateway'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2][3],str,0x12e794f4930,'acc_app_a83d10'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2][5],float,0x12e794b30f0,1.1
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[2][6],str,0x12e794f6230,'payments-api/5.3.1'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3],tuple,0x12e79433fa0,"(1798479825.3411145, 'GET', '/v1/kv/prod/mail/smtp', 'acc_app_a83d10', 200, 0.2, 'payments-api/5.3.1')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3][0],float,0x12e794b3150,1798479825.3411145
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3][1],str,0x12e794f2460,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3][2],str,0x12e794f5ef0,'/v1/kv/prod/mail/smtp'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3][3],str,0x12e794f4930,'acc_app_a83d10'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3][5],float,0x12e794b3170,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[3][6],str,0x12e794f73f0,'payments-api/5.3.1'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4],tuple,0x12e795000a0,"(1798479825.3438013, 'GET', '/v1/kv/prod/db/primary', 'acc_app_62b7f4', 200, 0.5, 'orders-api/2.19')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4][0],float,0x12e794b3250,1798479825.3438013
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4][1],str,0x12e794f31e0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4][2],str,0x12e794f74f0,'/v1/kv/prod/db/primary'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4][3],str,0x12e794f4630,'acc_app_62b7f4'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4][5],float,0x12e794b3270,0.5
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[4][6],str,0x12e794f79f0,'orders-api/2.19'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5],tuple,0x12e79500100,"(1798479825.3462143, 'GET', '/v1/kv/prod/payments/gateway', 'acc_app_62b7f4', 403, 0.5, 'orders-api/2.19')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5][0],float,0x12e794b3350,1798479825.3462143
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5][1],str,0x12e794f33f0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5][2],str,0x12e7940abf0,'/v1/kv/prod/payments/gateway'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5][3],str,0x12e794f4630,'acc_app_62b7f4'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5][4],int,0x12e77367b70,403
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5][5],float,0x12e794b3370,0.5
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[5][6],str,0x12e795041b0,'orders-api/2.19'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6],tuple,0x12e79500520,"(1798479825.372092, 'POST', '/v1/sys/bundles/fixtures-payments', 'acc_ci_5f2c81', 201, 23.6, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6][0],float,0x12e794b32d0,1798479825.372092
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6][1],str,0x12e794f2e50,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6][2],str,0x12e7940a240,'/v1/sys/bundles/fixtures-payments'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6][4],int,0x7ffea794dca8,201
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6][5],float,0x12e794b2e70,23.6
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[6][6],str,0x12e795044b0,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7],tuple,0x12e795003a0,"(1798479825.374962, 'GET', '/v1/kv/ci/?list=1', 'acc_ci_5f2c81', 200, 0.4, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7][0],float,0x12e794b3690,1798479825.374962
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7][1],str,0x12e794f3210,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7][2],str,0x12e794f7df0,'/v1/kv/ci/?list=1'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7][5],float,0x12e794b33d0,0.4
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[7][6],str,0x12e794f57b0,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8],tuple,0x12e79500340,"(1798479825.5659785, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8][0],float,0x12e794b2f10,1798479825.5659785
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8][1],str,0x12e7762df50,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8][2],str,0x12e794f79b0,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8][5],float,0x12e794b3650,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[8][6],str,0x12e794f73b0,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9],tuple,0x12e79500160,"(1798479825.609314, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 0.4, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9][0],float,0x12e794b34d0,1798479825.609314
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9][1],str,0x12e794f3360,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9][2],str,0x12e7940ace0,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9][5],float,0x12e794b32f0,0.4
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[9][6],str,0x12e794f6a70,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10],tuple,0x12e795001c0,"(1798479825.7876875, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10][0],float,0x12e794b34f0,1798479825.7876875
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10][1],str,0x12e794f3600,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10][2],str,0x12e794f7330,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10][5],float,0x12e794b34b0,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[10][6],str,0x12e794f5ff0,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11],tuple,0x12e795004c0,"(1798479825.7984161, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 0.3, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11][0],float,0x12e794b3570,1798479825.7984161
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11][1],str,0x12e794f35a0,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11][2],str,0x12e7940ac90,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11][5],float,0x12e794b3490,0.3
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[11][6],str,0x12e79504370,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12],tuple,0x12e79500460,"(1798479826.0292382, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12][0],float,0x12e794b3310,1798479826.0292382
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12][1],str,0x12e7718e850,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12][2],str,0x12e794f78f0,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12][5],float,0x12e794b3390,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[12][6],str,0x12e79504070,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13],tuple,0x12e795007c0,"(1798479826.0343559, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 0.3, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13][0],float,0x12e794b2ed0,1798479826.0343559
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13][1],str,0x12e7942b270,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13][2],str,0x12e7940a920,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13][5],float,0x12e794b33f0,0.3
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[13][6],str,0x12e795048b0,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14],tuple,0x12e79500760,"(1798479826.3360968, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.1, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14][0],float,0x12e794b3010,1798479826.3360968
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14][1],str,0x12e794f3570,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14][2],str,0x12e794f6fb0,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14][5],float,0x12e794b3070,0.1
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[14][6],str,0x12e79504eb0,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15],tuple,0x12e79500820,"(1798479826.3418567, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15][0],float,0x12e794b30b0,1798479826.3418567
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15][1],str,0x12e793f9f80,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15][2],str,0x12e7940a6a0,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15][5],float,0x12e794b3530,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[15][6],str,0x12e79504e70,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16],tuple,0x12e79500880,"(1798479827.573396, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16][0],float,0x12e794b3510,1798479827.573396
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16][1],str,0x12e794f30f0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16][2],str,0x12e795040f0,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16][5],float,0x12e794b3110,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[16][6],str,0x12e795043f0,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17],tuple,0x12e795008e0,"(1798479827.6624813, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17][0],float,0x12e794b3470,1798479827.6624813
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17][1],str,0x12e794f30c0,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17][2],str,0x12e7940ad30,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17][5],float,0x12e794b3450,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[17][6],str,0x12e79505130,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18],tuple,0x12e79500940,"(1798479827.865842, 'GET', '/v1/kv/prod/payments/gateway', 'acc_app_a83d10', 200, 0.2, 'payments-api/5.3.1')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18][0],float,0x12e795080d0,1798479827.865842
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18][1],str,0x12e794f24f0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18][2],str,0x12e79409cf0,'/v1/kv/prod/payments/gateway'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18][3],str,0x12e794f4930,'acc_app_a83d10'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18][5],float,0x12e79508070,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[18][6],str,0x12e79504ef0,'payments-api/5.3.1'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19],tuple,0x12e79500a00,"(1798479827.8685887, 'GET', '/v1/kv/prod/db/primary', 'acc_app_62b7f4', 200, 0.7, 'orders-api/2.19')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19][0],float,0x12e79508170,1798479827.8685887
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19][1],str,0x12e794f3750,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19][2],str,0x12e79504a30,'/v1/kv/prod/db/primary'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19][3],str,0x12e794f4630,'acc_app_62b7f4'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19][5],float,0x12e79508190,0.7
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[19][6],str,0x12e79505570,'orders-api/2.19'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20],tuple,0x12e79500b80,"(1798479828.3331368, 'POST', '/v1/sys/bundles/seed-cache', 'acc_ci_5f2c81', 201, 6.8, 'tbuild/1.8')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20][0],float,0x12e795081f0,1798479828.3331368
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20][1],str,0x12e794f2e80,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20][2],str,0x12e7940a1f0,'/v1/sys/bundles/seed-cache'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20][4],int,0x7ffea794dca8,201
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20][5],float,0x12e79508330,6.8
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[20][6],str,0x12e79504270,'tbuild/1.8'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21],tuple,0x12e79500ee0,"(1798479828.3498585, 'GET', '/v1/kv/ci/?list=1&format=csv', 'acc_ci_5f2c81', 200, 15.6, 'tbuild/1.8')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21][0],float,0x12e778098f0,1798479828.3498585
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21][1],str,0x12e794f24c0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21][2],str,0x12e7940ab50,'/v1/kv/ci/?list=1&format=csv'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21][5],float,0x12e79508130,15.6
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[21][6],str,0x12e79505830,'tbuild/1.8'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22],tuple,0x12e79501180,"(1798479828.8540556, 'GET', '/v1/kv/prod/?list=1', 'acc_ci_5f2c81', 200, 0.5, 'tbuild/1.8')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22][0],float,0x12e79508930,1798479828.8540556
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22][1],str,0x12e794f38d0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22][2],str,0x12e79514db0,'/v1/kv/prod/?list=1'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22][5],float,0x12e79508210,0.5
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[22][6],str,0x12e79514a70,'tbuild/1.8'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23],tuple,0x12e795012a0,"(1798479828.8557796, 'GET', '/v1/kv/prod/db/primary', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23][0],float,0x12e79508230,1798479828.8557796
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23][1],str,0x12e794f2a90,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23][2],str,0x12e79514bb0,'/v1/kv/prod/db/primary'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23][5],float,0x12e795089b0,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[23][6],str,0x12e795148b0,'tbuild/1.8'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24],tuple,0x12e79501420,"(1798479828.8573344, 'GET', '/v1/kv/prod/payments/gateway', 'acc_ci_5f2c81', 200, 0.3, 'tbuild/1.8')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24][0],float,0x12e795084d0,1798479828.8573344
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24][1],str,0x12e7950ca80,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24][2],str,0x12e7940a2e0,'/v1/kv/prod/payments/gateway'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24][5],float,0x12e79508630,0.3
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[24][6],str,0x12e795147b0,'tbuild/1.8'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25],tuple,0x12e795014e0,"(1798479828.8590355, 'GET', '/v1/kv/prod/deploy/ssh', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25][0],float,0x12e79508690,1798479828.8590355
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25][1],str,0x12e7950cb10,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25][2],str,0x12e79514c30,'/v1/kv/prod/deploy/ssh'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25][5],float,0x12e79508290,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[25][6],str,0x12e79514cb0,'tbuild/1.8'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26],tuple,0x12e79501600,"(1798479828.8608267, 'GET', '/v1/transit/export/release-seal', 'acc_ci_5f2c81', 200, 0.4, 'tbuild/1.8')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26][0],float,0x12e79508d10,1798479828.8608267
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26][1],str,0x12e7950cba0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26][2],str,0x12e7940a330,'/v1/transit/export/release-seal'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26][5],float,0x12e79508b70,0.4
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[26][6],str,0x12e795146b0,'tbuild/1.8'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27],tuple,0x12e79500e80,"(1798479830.8940485, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27][0],float,0x12e79508350,1798479830.8940485
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27][1],str,0x12e794f29a0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27][2],str,0x12e79514ef0,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27][5],float,0x12e79508950,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[27][6],str,0x12e79514c70,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28],tuple,0x12e79500dc0,"(1798479830.9044573, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28][0],float,0x12e795081b0,1798479830.9044573
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28][1],str,0x12e7950c900,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28][2],str,0x12e79409c00,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28][5],float,0x12e79509310,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[28][6],str,0x12e79514530,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29],tuple,0x12e795015a0,"(1798479831.211905, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.3, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29][0],float,0x12e79508310,1798479831.211905
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29][1],str,0x12e7950edf0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29][2],str,0x12e795149b0,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29][5],float,0x12e794b3050,0.3
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[29][6],str,0x12e795145f0,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30],tuple,0x12e795016c0,"(1798479831.2322438, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 0.7, 'tbuild/1.8 (slot 1)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30][0],float,0x12e79508370,1798479831.2322438
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30][1],str,0x12e7950c7e0,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30][2],str,0x12e7940ae70,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30][5],float,0x12e795082b0,0.7
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[30][6],str,0x12e795143b0,'tbuild/1.8 (slot 1)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31],tuple,0x12e79500d00,"(1798479831.5161045, 'GET', '/v1/kv/ci/build/flags', 'acc_ci_5f2c81', 200, 0.2, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31][0],float,0x12e79508570,1798479831.5161045
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31][1],str,0x12e7950cc30,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31][2],str,0x12e795146f0,'/v1/kv/ci/build/flags'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31][5],float,0x12e79508090,0.2
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[31][6],str,0x12e795145b0,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32],tuple,0x12e79501120,"(1798479831.5230317, 'POST', '/v1/transit/sign/ci-artifacts', 'acc_ci_5f2c81', 200, 1.5, 'tbuild/1.8 (slot 2)')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32][0],float,0x12e795080b0,1798479831.5230317
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32][1],str,0x12e7950cd20,'POST'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32][2],str,0x12e79520670,'/v1/transit/sign/ci-artifacts'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32][3],str,0x12e794f4870,'acc_ci_5f2c81'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32][5],float,0x12e79508450,1.5
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[32][6],str,0x12e79511af0,'tbuild/1.8 (slot 2)'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33],tuple,0x12e79501780,"(1798479831.816987, 'GET', '/v1/kv/prod/payments/gateway', 'acc_app_a83d10', 200, 0.3, 'payments-api/5.3.1')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33][0],float,0x12e79508750,1798479831.816987
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33][1],str,0x12e7950cb40,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33][2],str,0x12e79409ed0,'/v1/kv/prod/payments/gateway'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33][3],str,0x12e794f4930,'acc_app_a83d10'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33][5],float,0x12e795086b0,0.3
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[33][6],str,0x12e79514870,'payments-api/5.3.1'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34],tuple,0x12e795018a0,"(1798479831.8206992, 'GET', '/v1/kv/prod/db/primary', 'acc_app_62b7f4', 200, 0.7, 'orders-api/2.19')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34][0],float,0x12e79508390,1798479831.8206992
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34][1],str,0x12e7950cde0,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34][2],str,0x12e79514670,'/v1/kv/prod/db/primary'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34][3],str,0x12e794f4630,'acc_app_62b7f4'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34][5],float,0x12e79508f70,0.7
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[34][6],str,0x12e79511cb0,'orders-api/2.19'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35],tuple,0x12e795019c0,"(1798479831.8238509, 'GET', '/v1/sys/bundles', 'acc_ops_19c4e7', 200, 0.3, 'vaultctl/0.11')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35][0],float,0x12e79508c30,1798479831.8238509
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35][1],str,0x12e7950d080,'GET'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35][2],str,0x12e79511bb0,'/v1/sys/bundles'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35][3],str,0x12e794f47b0,'acc_ops_19c4e7'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35][5],float,0x12e79508a90,0.3
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[35][6],str,0x12e79513bf0,'vaultctl/0.11'
+2,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36],tuple,0x12e79501a20,"(1798479831.8345788, 'PUT', '/v1/kv/staging/db/primary', 'acc_ops_19c4e7', 200, 8.5, 'vaultctl/0.11')"
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36][0],float,0x12e794b2dd0,1798479831.8345788
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36][1],str,0x12e7950ccf0,'PUT'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36][2],str,0x12e795208f0,'/v1/kv/staging/db/primary'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36][3],str,0x12e794f47b0,'acc_ops_19c4e7'
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36][4],int,0x7ffea794dc88,200
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36][5],float,0x12e795087f0,8.5
+3,6960,python.exe,3.13.17,vaultd.httpd.RECENT[36][6],str,0x12e795139b0,'vaultctl/0.11'
+1,6960,python.exe,3.13.17,vaultd.httpd.COUNTS,Counter,0x12e777223a0,<Counter object 0x12e777223a0>
+1,6960,python.exe,3.13.17,vaultd.httpd.Handler,type,0x12e7900d3a0,<class Handler>
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.server_version,str,0x12e7774fe30,'vaultd/0.11.3'
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.tok,NoneType,0x7ffea7873200,None
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.op,str,0x7ffea795b620,'-'
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.target,str,0x7ffea795b620,'-'
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.log_message,function,0x12e777809a0,<function Handler.log_message> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:22
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler._send,function,0x12e77780ae0,"<function Handler._send> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:25 defaults=(None, 'application/json')"
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler._begin,function,0x12e794dc7c0,<function Handler._begin> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:44
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler._may,function,0x12e794dc860,"<function Handler._may> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:52 defaults=(None,)"
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler._body,function,0x12e794dc900,<function Handler._body> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:61
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.do_GET,function,0x12e794dc9a0,<function Handler.do_GET> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:64
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.do_PUT,function,0x12e794dca40,<function Handler.do_PUT> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:114
+2,6960,python.exe,3.13.17,vaultd.httpd.Handler.do_POST,function,0x12e794dcae0,<function Handler.do_POST> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:127
+1,6960,python.exe,3.13.17,vaultd.httpd.Server,type,0x12e7900d780,<class Server>
+2,6960,python.exe,3.13.17,vaultd.httpd.Server.daemon_threads,bool,0x7ffea78731c0,True
+2,6960,python.exe,3.13.17,vaultd.httpd.Server.server_bind,function,0x12e794dcb80,<function Server.server_bind> C:\\pyf\\b5\\vault\\lib\\vaultd\\httpd.py:159
+

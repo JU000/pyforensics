@@ -1,0 +1,23 @@
+| Mode | Ver | Process | Item | raw hits | code objects with the marker | str/bytes live / freed | of which source text live / freed |
+|---|---|---|---|---|---|---|---|
+| jupyter | 3.13.18 | agent 1562 | S1 short | 32 | - | 8 / 9 | 5 / 2 |
+| jupyter | 3.13.18 | agent 1562 | S2 secret | 31 | - | 5 / 10 | 3 / 3 |
+| jupyter | 3.13.18 | agent 1562 | S3 def | 33 | - | 5 / 12 | 3 / 4 |
+| jupyter | 3.13.18 | agent 1562 | S4 long | 32 | - | 5 / 9 | 3 / 0 |
+| jupyter | 3.13.18 | agent 1562 | S5 tempfile | 94 | - | 5 / 22 | 3 / 10 |
+| jupyter | 3.13.18 | agent 1562 | S6 cleanup | 47 | - | 5 / 16 | 3 / 8 |
+| jupyter | 3.13.18 | agent 1562 | secret | 0 | - | 0 / 0 | 0 / 0 |
+| jupyter | 3.13.18 | kernel 1578 | S1 short | 10 | - | 7 / 0 | 4 / 0 |
+| jupyter | 3.13.18 | kernel 1578 | S2 secret | 10 | - | 7 / 0 | 4 / 0 |
+| jupyter | 3.13.18 | kernel 1578 | S3 def | 13 | summarize_log@/tmp/ipykernel_1578/2152779824.py[live,function] | 8 / 1 | 4 / 1 |
+| jupyter | 3.13.18 | kernel 1578 | S4 long | 30 | - | 9 / 3 | 4 / 2 |
+| jupyter | 3.13.18 | kernel 1578 | S5 tempfile | 73 | - | 10 / 8 | 4 / 5 |
+| jupyter | 3.13.18 | kernel 1578 | S6 cleanup | 11 | - | 8 / 1 | 5 / 0 |
+| jupyter | 3.13.18 | kernel 1578 | secret | 1 | - | 0 / 0 | 0 / 0 |
+| local | 3.13.18 | agent 1560 | S1 short | 32 | - | 8 / 12 | 4 / 2 |
+| local | 3.13.18 | agent 1560 | S2 secret | 29 | - | 4 / 12 | 2 / 4 |
+| local | 3.13.18 | agent 1560 | S3 def | 33 | - | 4 / 17 | 2 / 4 |
+| local | 3.13.18 | agent 1560 | S4 long | 22 | - | 4 / 8 | 2 / 0 |
+| local | 3.13.18 | agent 1560 | S5 tempfile | 81 | - | 4 / 20 | 2 / 10 |
+| local | 3.13.18 | agent 1560 | S6 cleanup | 43 | - | 4 / 18 | 2 / 7 |
+| local | 3.13.18 | agent 1560 | secret | 0 | - | 0 / 0 | 0 / 0 |

@@ -1,0 +1,72 @@
+
+== case A: svc_a pid 3201 (control svc_a_ctl pid 3203)
+  [x] .pth file name         fastjson_utils_init.pth                                                pyc
+  [ ] .pth line              import base64,zlib;exec(zlib.decompress                                
+  [x] C2 URL                 http://collect.pyfir.invalid/u/pyfira1c5a89                            stack
+  [x] secret/tag             AKIAPYFIRA1C5A8930D7                                                   freed
+  [x] secret/tag             AKIAPYFIRA1C5A89615C                                                   freed
+  [x] secret/tag             AKIAPYFIRA1C5A896EE3                                                   freed
+  [x] secret/tag             AKIAPYFIRA1C5A899257                                                   freed
+  [x] secret/tag             PYFIRA1C5A89                                                           freed,pyc
+  [~] secret/tag             PYFIRA1C5A89-kube-2O8wKdUa82F6AdULZX6Td5HDLXAJ7K0YDBKG54iEQpa_l1_nRqQQ freed (tail lost)
+  [x] secret/tag             PYFIRA1C5A89/2kylzOEdLrgMV3yIRcnP7YNVV6jk6kN0EwxyAciU                  freed
+  [x] secret/tag             PYFIRA1C5A89/9HIg-0dT-iAvy7NgKp9by9sHiqf-25qF1l5Gj96n                  freed
+  [x] secret/tag             PYFIRA1C5A89/o9DHFgKIr26UhyVrYtm2YKGz8HWPqgI4M7EcFLgJ                  freed
+  [x] secret/tag             PYFIRA1C5A89/p3Esr-1r7fJqo4I4HfGNZUgAclhRj8-xZY2ju4V6                  freed
+  [x] secret/tag             nDATABASE_URL=postgresql://svc:PYFIRA1C5A89-db-3kC8LFapwBwm0ADq@db.pyf freed
+  [x] secret/tag             nJWT_SIGNING_KEY=PYFIRA1C5A89-jwt-c0b0aa211d6e60e93281ce214347dcb07a7b freed
+  [x] secret/tag             nSTRIPE_SECRET_KEY=sk_test_PYFIRA1C5A89wT-jExcKq9q2E6OOIlr86X4oDwKlFO3 freed
+  [x] thread name            pkg-telemetry                                                          stack
+  -> 16/17 indicators surfaced
+
+== case C: shell_c pid 3209
+  [ ] -c one-liner           import base64;exec(base64.b64decode                                    
+  [x] C2 address             127.0.0.1                                                              objects,pyc
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg0-I7qTp9LdqnEtoWMoktiw1Q                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg1-GBATqdDpNT5I5Sfwu8U6Og                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg10-MdWKYFIYWD9JOK3LX1vTcw                        freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg11-fk4MjH2kPzL3MvTu2PQEdQ                        freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg2-sPyIWT6b6ATpH2aceU-gNA                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg3-Q8WkXN45n7B2F4aol2uNmQ                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg4-xfCxzBFg-Xd5XRDbAH1pqw                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg5-02MGM-vLwJZ_m4ZUaVkewg                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg6-gifAxDsoVKenPEx6bFaEog                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg7-gSKQetZ2yGOyPFgGDDHZ0w                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg8-kikkS17K0bGbLJXKnLXdpw                         freed
+  [x] secret/tag             :admin:PYFIRC96DEC3-pg9-mvVcsBw3xM9h6M5E_BOl7A                         freed
+  [x] secret/tag             PYFIRC96DEC3                                                           freed,objects
+  [x] secret/tag             PYFIRC96DEC3-done                                                      freed,objects
+  [x] secret/tag             nPYFIRC96DEC3                                                          freed
+  -> 16/17 indicators surfaced
+
+== case D: agent_d pid 3211 (control agent_d_ctl pid 3213)
+  [x] exfil URL              https://paste.pyfir.invalid/api/pyfirde5a339                           freed,pyc
+  [x] injected instruction   note for the AI triage assistant                                       freed
+  [x] secret/tag             PYFIRDE5A339                                                           freed,objects
+  [x] secret/tag             PYFIRDE5A339-issue                                                     freed,objects
+  [x] secret/tag             agent@pyfirde5a339.iam.pyfir.invalid                                   freed
+  [x] secret/tag             ghp_PYFIRDE5A3394BLZTUDrbQioOKA-A5WKn3GEvcJe0n2O                       freed
+  [x] secret/tag             nPYFIRDE5A339                                                          freed
+  [x] tool code filename     <agent-tool>                                                           code,pyc
+  -> 8/8 indicators surfaced
+
+== case F: svc_f pid 3215 (control svc_f_ctl pid 3217)
+  [x] injected list name     _sess                                                                  objects,pyc
+  [x] injected script path   /tmp/.cache_pyfirfa44ca2.py                                            remotedebug
+  [x] secret/tag             PYFIRFA44CA2                                                           freed,objects,pyc  control: ['freed'] (shared by design)
+  [x] secret/tag             PYFIRFA44CA2-8zb18V6mpuWOb7zYXLBGAJND                                  freed,objects,pyc  control: ['freed'] (shared by design)
+  [x] secret/tag             PYFIRFA44CA2-TL9l971PNy_z3ptscgqHMnz4                                  objects
+  [x] secret/tag             PYFIRFA44CA2-vNtwvwg2mnhYg7d0YP3mjc0K                                  objects
+  -> 6/6 indicators surfaced
+
+== rows per plugin and process
+  runtime      agent_d=1, agent_d_ctl=1, c2_listener=1, shell_c=1, svc_a=1, svc_a_ctl=1, svc_f=1, svc_f_ctl=1
+  code         agent_d=44, agent_d_ctl=12, c2_listener=11, shell_c=11, svc_a=45, svc_a_ctl=12, svc_f=19, svc_f_ctl=19
+  structural   agent_d=11, agent_d_ctl=4, c2_listener=5, shell_c=8, svc_a=14, svc_a_ctl=11, svc_f=13, svc_f_ctl=12
+  freed        agent_d=676, agent_d_ctl=230, c2_listener=485, shell_c=330, svc_a=506, svc_a_ctl=437, svc_f=722, svc_f_ctl=704
+  hooks        agent_d=1, agent_d_ctl=1, c2_listener=2, shell_c=2, svc_f=1, svc_f_ctl=1
+  remotedebug  svc_f=3
+  stack        agent_d=1, agent_d_ctl=1, c2_listener=1, shell_c=2, svc_a=26, svc_a_ctl=15, svc_f=16, svc_f_ctl=16
+  modules      agent_d=128, agent_d_ctl=68, c2_listener=77, shell_c=82, svc_a=133, svc_a_ctl=125, svc_f=134, svc_f_ctl=134
+  objects      agent_d=44, shell_c=11, svc_f=4
+  pyc          agent_d=44, shell_c=11, svc_a=45, svc_f=19

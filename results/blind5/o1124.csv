@@ -1,0 +1,53 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,1124,python.exe,3.12.10,__main__,module,0x27b06c21300,<module __main__>
+1,1124,python.exe,3.12.10,__main__.HERE,str,0x27b071e1eb0,'C:\\\\pyf\\\\b5\\\\buildagent'
+1,1124,python.exe,3.12.10,__main__.BASE,str,0x27b072a76f0,'C:\\\\pyf\\\\b5'
+1,1124,python.exe,3.12.10,__main__.HISTORY,list,0x27b073324c0,"[<dict 0x27b0910d0c0>, <dict 0x27b0910f7c0>, <dict 0x27b09107a80>, <dict 0x27b090f7dc0>]"
+2,1124,python.exe,3.12.10,__main__.HISTORY[0],dict,0x27b0910d0c0,"{'id': 1, 'status': 'ok', 'project': 'ledger-core', 'kind': 'ci', 'version': '0.9.4', 'artifact': 'ledger_core-0.9.4.zip', 'sha256': '37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5', 'slot': 1, …}"
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['id'],int,0x7ffea53b49b8,1
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['status'],str,0x7ffea52b73f0,'ok'
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['project'],str,0x27b0734f730,'ledger-core'
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['kind'],str,0x27b073528e0,'ci'
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['version'],str,0x27b06ed5b60,'0.9.4'
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['artifact'],str,0x27b09107530,'ledger_core-0.9.4.zip'
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['sha256'],str,0x27b090866b0,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['slot'],int,0x7ffea53b49b8,1
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['seal'],str,0x27b0909ac30,'vault:v1:70d420911a382cbaae41969c005ced6e32b18dc0886e9ebfb589f1b7220bc9f1'
+3,1124,python.exe,3.12.10,__main__.HISTORY[0]['seconds'],float,0x27b08c53590,0.09
+2,1124,python.exe,3.12.10,__main__.HISTORY[1],dict,0x27b0910f7c0,"{'id': 3, 'status': 'ok', 'project': 'tallow-auth', 'kind': 'ci', 'version': '2.4.0', 'artifact': 'tallow_auth-2.4.0.zip', 'sha256': 'b1b964797fe45ac4c32ab51fcc5dc468d932085b47a94fada6685027c9822ecc', 'slot': 1, …}"
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['id'],int,0x7ffea53b49f8,3
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['status'],str,0x7ffea52b73f0,'ok'
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['project'],str,0x27b08bb55b0,'tallow-auth'
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['kind'],str,0x27b07352b50,'ci'
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['version'],str,0x27b090ee6a0,'2.4.0'
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['artifact'],str,0x27b09106cf0,'tallow_auth-2.4.0.zip'
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['sha256'],str,0x27b09086560,'b1b964797fe45ac4c32ab51fcc5dc468d932085b47a94fada6685027c9822ecc'
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['slot'],int,0x7ffea53b49b8,1
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['seal'],str,0x27b0909ab30,'vault:v1:9813a19f51ff965d0a142ded26d3577fea02294060999ffe8fac1ce156b0bf09'
+3,1124,python.exe,3.12.10,__main__.HISTORY[1]['seconds'],float,0x27b08c52bd0,0.02
+2,1124,python.exe,3.12.10,__main__.HISTORY[2],dict,0x27b09107a80,"{'id': 4, 'status': 'ok', 'project': 'ledger-core', 'kind': 'release', 'version': '0.9.4', 'artifact': 'ledger_core-0.9.4.zip', 'sha256': '37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5', 'slot': 1, …}"
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['id'],int,0x7ffea53b4a18,4
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['status'],str,0x7ffea52b73f0,'ok'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['project'],str,0x27b0731a130,'ledger-core'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['kind'],str,0x27b0908ea00,'release'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['version'],str,0x27b0722c6c0,'0.9.4'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['artifact'],str,0x27b091065b0,'ledger_core-0.9.4.zip'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['sha256'],str,0x27b09086800,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['slot'],int,0x7ffea53b49b8,1
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['seal'],str,0x27b0909abb0,'vault:v1:70d420911a382cbaae41969c005ced6e32b18dc0886e9ebfb589f1b7220bc9f1'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['receipt'],str,0x27b09107070,'R-000001'
+3,1124,python.exe,3.12.10,__main__.HISTORY[2]['seconds'],float,0x27b073744d0,0.08
+2,1124,python.exe,3.12.10,__main__.HISTORY[3],dict,0x27b090f7dc0,"{'id': 7, 'status': 'ok', 'project': 'ledger-core', 'kind': 'ci', 'version': '0.9.4', 'artifact': 'ledger_core-0.9.4.zip', 'sha256': '37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5', 'slot': 1, …}"
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['id'],int,0x7ffea53b4a78,7
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['status'],str,0x7ffea52b73f0,'ok'
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['project'],str,0x27b0731b3b0,'ledger-core'
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['kind'],str,0x27b08c17a20,'ci'
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['version'],str,0x27b09110120,'0.9.4'
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['artifact'],str,0x27b09106d30,'ledger_core-0.9.4.zip'
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['sha256'],str,0x27b090865d0,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['slot'],int,0x7ffea53b49b8,1
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['seal'],str,0x27b0909acb0,'vault:v1:70d420911a382cbaae41969c005ced6e32b18dc0886e9ebfb589f1b7220bc9f1'
+3,1124,python.exe,3.12.10,__main__.HISTORY[3]['seconds'],float,0x27b07375670,0.05
+1,1124,python.exe,3.12.10,__main__.run,function,0x27b06f04f40,<function run> C:\\pyf\\b5\\buildagent\\buildagent\\worker.py:16
+1,1124,python.exe,3.12.10,__main__.main,function,0x27b07264040,<function main> C:\\pyf\\b5\\buildagent\\buildagent\\worker.py:55
+

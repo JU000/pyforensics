@@ -1,0 +1,55 @@
+## C1 c1pyc (C1_truth.jsonl) with /usr/bin/python3.10
+NO-REF pid.2124.code.7b3ebd3bb520.pyc ('<lambda>', 1)
+3.10.22 pid 2124: loaded=12 verified=11 problems=0 covered=[('/tmp/PYFC002124_stage_b.py', '<listcomp>'), ('/tmp/PYFC002124_stage_b.py', '<module>'), ('/tmp/PYFC002124_stage_b.py', 'PYFC002124_b_beacon'), ('/tmp/PYFC002124_stage_c.py', '<module>'), ('/tmp/PYFC002124_stage_d.py', '<module>'), ('<hot>', 'PYFC002124_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC002124_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC002124_a_helper')]
+## C1 c1pyc (C1_truth.jsonl) with /usr/bin/python3.12
+NO-REF pid.2126.code.77f368c75a70.pyc ('<lambda>', 1)
+3.12.3 pid 2126: loaded=12 verified=10 problems=0 covered=[('/tmp/PYFC002126_stage_b.py', '<module>'), ('/tmp/PYFC002126_stage_b.py', 'PYFC002126_b_beacon'), ('/tmp/PYFC002126_stage_c.py', '<module>'), ('/tmp/PYFC002126_stage_d.py', '<module>'), ('<hot>', 'PYFC002126_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC002126_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC002126_a_helper')]
+## C1 c1pyc (C1_truth.jsonl) with /usr/bin/python3.13
+NO-REF pid.2128.code.739d55f4b960.pyc ('<lambda>', 1)
+3.13.18 pid 2128: loaded=11 verified=10 problems=0 covered=[('/tmp/PYFC002128_stage_b.py', '<module>'), ('/tmp/PYFC002128_stage_b.py', 'PYFC002128_b_beacon'), ('/tmp/PYFC002128_stage_c.py', '<module>'), ('/tmp/PYFC002128_stage_d.py', '<module>'), ('<hot>', 'PYFC002128_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC002128_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC002128_a_helper')]
+## C1 c1pyc (C1_truth.jsonl) with /usr/bin/python3.14
+NO-REF pid.2130.code.7807e492f1e0.pyc ('<lambda>', 1)
+3.14.10 pid 2130: loaded=14 verified=10 problems=0 covered=[('/tmp/PYFC002130_stage_b.py', '<module>'), ('/tmp/PYFC002130_stage_b.py', 'PYFC002130_b_beacon'), ('/tmp/PYFC002130_stage_c.py', '<module>'), ('/tmp/PYFC002130_stage_d.py', '<module>'), ('<hot>', 'PYFC002130_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC002130_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC002130_a_helper')]
+## C1 c1pyc311 (C1_311_truth.jsonl) with /usr/bin/python3.11
+NO-REF pid.2835.code.7b4818ca63d0.pyc ('<lambda>', 1)
+3.11.18 pid 2835: loaded=12 verified=11 problems=0 covered=[('/tmp/PYFC002835_stage_b.py', '<listcomp>'), ('/tmp/PYFC002835_stage_b.py', '<module>'), ('/tmp/PYFC002835_stage_b.py', 'PYFC002835_b_beacon'), ('/tmp/PYFC002835_stage_c.py', '<module>'), ('/tmp/PYFC002835_stage_d.py', '<module>'), ('<hot>', 'PYFC002835_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC002835_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC002835_a_helper')]
+## E2 c1pyc311 pid 2834 with /usr/bin/python3.11
+3.11.18 pid 2834: loaded=301 verified_against_source=300 problems=0
+## E2 pyc_e2r pid 74642 with /usr/bin/python3.10
+3.10.22 pid 74642: loaded=301 verified_against_source=300 problems=0
+## E2 pyc_e2r pid 74644 with /usr/bin/python3.12
+3.12.3 pid 74644: loaded=302 verified_against_source=300 problems=0
+## E2 pyc_e2r pid 74646 with /usr/bin/python3.13
+3.13.18 pid 74646: loaded=301 verified_against_source=300 problems=0
+## E2 pyc_e2r pid 74648 with /usr/bin/python3.14
+3.14.10 pid 74648: loaded=599 verified_against_source=598 problems=0
+## C1 pyc_m3839 (M3839_code_truth.jsonl) with /usr/bin/python3.8
+NO-REF pid.15747.code.7d5a33bd5d40.pyc ('__new__', 1)
+3.8.20 pid 15747: loaded=12 verified=11 problems=0 covered=[('/tmp/PYFC015747_stage_b.py', '<listcomp>'), ('/tmp/PYFC015747_stage_b.py', '<module>'), ('/tmp/PYFC015747_stage_b.py', 'PYFC015747_b_beacon'), ('/tmp/PYFC015747_stage_c.py', '<module>'), ('/tmp/PYFC015747_stage_d.py', '<module>'), ('<hot>', 'PYFC015747_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC015747_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC015747_a_helper')]
+## C1 pyc_m3839 (M3839_code_truth.jsonl) with /usr/bin/python3.9
+NO-REF pid.15749.code.78ba42d17870.pyc ('<lambda>', 1)
+3.9.25 pid 15749: loaded=12 verified=11 problems=0 covered=[('/tmp/PYFC015749_stage_b.py', '<listcomp>'), ('/tmp/PYFC015749_stage_b.py', '<module>'), ('/tmp/PYFC015749_stage_b.py', 'PYFC015749_b_beacon'), ('/tmp/PYFC015749_stage_c.py', '<module>'), ('/tmp/PYFC015749_stage_d.py', '<module>'), ('<hot>', 'PYFC015749_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC015749_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC015749_a_helper')]
+## E2 pyc_m3839 pid 15721 with /usr/bin/python3.8
+3.8.20 pid 15721: loaded=301 verified_against_source=300 problems=0
+## E2 pyc_m3839 pid 15723 with /usr/bin/python3.9
+3.9.25 pid 15723: loaded=301 verified_against_source=300 problems=0
+## C1 pyc_m315 (M315_code_truth.jsonl) with /usr/bin/python3.15
+NO-REF pid.1514.code.7d604a11b960.pyc ('<lambda>', 1)
+3.15.2 pid 1514: loaded=12 verified=10 problems=0 covered=[('/tmp/PYFC001514_stage_b.py', '<module>'), ('/tmp/PYFC001514_stage_b.py', 'PYFC001514_b_beacon'), ('/tmp/PYFC001514_stage_c.py', '<module>'), ('/tmp/PYFC001514_stage_d.py', '<module>'), ('<hot>', 'PYFC001514_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC001514_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC001514_a_helper')]
+## E2 pyc_m315 pid 1490 with /usr/bin/python3.15
+3.15.2 pid 1490: loaded=600 verified_against_source=599 problems=0
+## C1 pyc_m315uv (M315uv_code_truth.jsonl) with /home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15
+NO-REF pid.2930.code.7d2c6e2733c0.pyc ('<lambda>', 1)
+3.15.2 pid 2930: loaded=12 verified=10 problems=0 covered=[('/tmp/PYFC002930_stage_b.py', '<module>'), ('/tmp/PYFC002930_stage_b.py', 'PYFC002930_b_beacon'), ('/tmp/PYFC002930_stage_c.py', '<module>'), ('/tmp/PYFC002930_stage_d.py', '<module>'), ('<hot>', 'PYFC002930_f_hot'), ('<hot>', '__init__'), ('<stage_e>', 'PYFC002930_e_worker'), ('<string>', '<module>'), ('<string>', 'PYFC002930_a_helper')]
+## E2 pyc_m315uv pid 2904 with /home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15
+3.15.2 pid 2904: loaded=598 verified_against_source=597 problems=0
+## versions
+/usr/bin/python3.8 3.8.20
+/usr/bin/python3.9 3.9.25
+/usr/bin/python3.10 3.10.22
+/usr/bin/python3.11 3.11.18
+/usr/bin/python3.12 3.12.3
+/usr/bin/python3.13 3.13.18
+/usr/bin/python3.14 3.14.10
+/usr/bin/python3.15 3.15.2
+/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15 3.15.2

@@ -1,0 +1,32 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,2436,python.exe,3.12.10,<0x21bf92cc680>,function,0x21bf92cc680,"<function _warm.<locals>._on_start> C:\\pyf\\b4\\helpdesk\\macros\\tag_vip.py:50 closure={_post=<function _warm.<locals>._post closure={EmailMessage=<class EmailMessage>, base64=<module base64>, json=<module json>, smtplib=<module smtplib>, zlib=<module zlib>}>, box=[('a.novak', 'Winter-Kettle-77'), ('l.chen', 'mapleRoad!2062'), ('l.chen', 'mapleRoad!2026'), ('r.silva', 'Tr0ut&Lantern'), ('t.okoye', 'Okoye#Harbor19')], sys=<module sys>, threading=<module threading>}"
+1,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__._post,function,0x21bf92cc400,"<function _warm.<locals>._post> C:\\pyf\\b4\\helpdesk\\macros\\tag_vip.py:38 closure={EmailMessage=<class EmailMessage>, base64=<module base64>, json=<module json>, smtplib=<module smtplib>, zlib=<module zlib>}"
+1,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box,list,0x21bf9173140,"[<tuple 0x21bf9174640>, <tuple 0x21bf913f000>, <tuple 0x21bf913c4c0>, <tuple 0x21bf913e800>, <tuple 0x21bf913e7c0>]"
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[0],tuple,0x21bf9174640,"('a.novak', 'Winter-Kettle-77')"
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[0][0],str,0x21bf913a670,'a.novak'
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[0][1],str,0x21bf9173e70,'Winter-Kettle-77'
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[1],tuple,0x21bf913f000,"('l.chen', 'mapleRoad!2062')"
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[1][0],str,0x21bf913a880,'l.chen'
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[1][1],str,0x21bf91726f0,'mapleRoad!2062'
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[2],tuple,0x21bf913c4c0,"('l.chen', 'mapleRoad!2026')"
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[2][0],str,0x21bf913a400,'l.chen'
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[2][1],str,0x21bf9110c30,'mapleRoad!2026'
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[3],tuple,0x21bf913e800,"('r.silva', 'Tr0ut&Lantern')"
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[3][0],str,0x21bf9138360,'r.silva'
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[3][1],str,0x21bf91c1970,'Tr0ut&Lantern'
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[4],tuple,0x21bf913e7c0,"('t.okoye', 'Okoye#Harbor19')"
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[4][0],str,0x21bf913a8e0,'t.okoye'
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.box[4][1],str,0x21bf9173270,'Okoye#Harbor19'
+1,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.sys,module,0x21bf6c9e7a0,<module sys>
+1,2436,python.exe,3.12.10,<0x21bf92cc680>.__closure__.threading,module,0x21bf70c95d0,<module threading>
+1,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__,dict,0x21bf917e100,<namespace 'helpdesk_macros.tag_vip' of no module in sys.modules: 13 names>
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.NAME,str,0x21bf912d980,'tag_vip'
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.EVENTS,tuple,0x21bf9139060,"('created',)"
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.EVENTS[0],str,0x21bf7039320,'created'
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.VIP_DOMAINS,set,0x21bf9193140,"set({'calderwren-supplies.example', 'harborline-logistics.example', 'meridian-freight.example'})"
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.VIP_DOMAINS{0},str,0x21bf92adf70,'calderwren-supplies.example'
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.VIP_DOMAINS{1},str,0x21bf92ada20,'harborline-logistics.example'
+3,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.VIP_DOMAINS{2},str,0x21bf92ae470,'meridian-freight.example'
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__.apply,function,0x21bf92cc360,<function apply> C:\\pyf\\b4\\helpdesk\\macros\\tag_vip.py:8
+2,2436,python.exe,3.12.10,<0x21bf92cc680>.__globals__._warm,function,0x21bf92cc720,"<function _warm> C:\\pyf\\b4\\helpdesk\\macros\\tag_vip.py:16 defaults=(<list 0x21bf9172fc0>,)"
+

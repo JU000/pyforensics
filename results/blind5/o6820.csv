@@ -1,0 +1,154 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6820,python.exe,3.8.10,__main__,module,0x1e58dea6090,<module __main__>
+1,6820,python.exe,3.8.10,__main__.HERE,str,0x1e58ffaaa80,'C:\\\\pyf\\\\b5\\\\signer'
+1,6820,python.exe,3.8.10,__main__.BASE,str,0x1e5903408b0,'C:\\\\pyf\\\\b5'
+1,6820,python.exe,3.8.10,__main__.log,Logger,0x1e58dea79d0,<Logger object 0x1e58dea79d0>
+2,6820,python.exe,3.8.10,__main__.log.filters,list,0x1e58ffa1d80,[]
+2,6820,python.exe,3.8.10,__main__.log.name,str,0x1e58df18570,'signd'
+2,6820,python.exe,3.8.10,__main__.log.level,int,0x7ffea82016f0,0
+2,6820,python.exe,3.8.10,__main__.log.parent,RootLogger,0x1e58ff2f880,<RootLogger object 0x1e58ff2f880>
+3,6820,python.exe,3.8.10,__main__.log.parent.filters,list,0x1e58ff34900,[]
+3,6820,python.exe,3.8.10,__main__.log.parent.name,str,0x1e58dd13ef0,'root'
+3,6820,python.exe,3.8.10,__main__.log.parent.level,int,0x7ffea8201970,20
+3,6820,python.exe,3.8.10,__main__.log.parent.parent,NoneType,0x7ffea81c9880,None
+3,6820,python.exe,3.8.10,__main__.log.parent.propagate,bool,0x7ffea81bd750,True
+3,6820,python.exe,3.8.10,__main__.log.parent.handlers,list,0x1e58ff17440,[<FileHandler object 0x1e5902e62b0>]
+4,6820,python.exe,3.8.10,__main__.log.parent.handlers[0],FileHandler,0x1e5902e62b0,<FileHandler object 0x1e5902e62b0>
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].baseFilename,str,0x1e5902f0a80,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\signer.log'
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].mode,str,0x1e58df00930,'a'
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].encoding,NoneType,0x7ffea81c9880,None
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].delay,bool,0x7ffea81bd770,False
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].filters,list,0x1e5902f2e40,[]
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0]._name,NoneType,0x7ffea81c9880,None
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].level,int,0x7ffea82016f0,0
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].formatter,Formatter,0x1e5902e6160,<Formatter object 0x1e5902e6160>
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].lock,_thread.RLock,0x1e5902e62d0,<_thread.RLock object 0x1e5902e62d0>
+5,6820,python.exe,3.8.10,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x1e58ff04c70,<_io.TextIOWrapper object 0x1e58ff04c70>
+3,6820,python.exe,3.8.10,__main__.log.parent.disabled,bool,0x7ffea81bd770,False
+3,6820,python.exe,3.8.10,__main__.log.parent._cache,dict,0x1e58ff3b880,{}
+2,6820,python.exe,3.8.10,__main__.log.propagate,bool,0x7ffea81bd750,True
+2,6820,python.exe,3.8.10,__main__.log.handlers,list,0x1e5902591c0,[]
+2,6820,python.exe,3.8.10,__main__.log.disabled,bool,0x7ffea81bd770,False
+2,6820,python.exe,3.8.10,__main__.log._cache,dict,0x1e58deb2a40,{20: True}
+3,6820,python.exe,3.8.10,__main__.log._cache[20],bool,0x7ffea81bd750,True
+2,6820,python.exe,3.8.10,__main__.log.manager,Manager,0x1e58ff2fb80,<Manager object 0x1e58ff2fb80>
+3,6820,python.exe,3.8.10,__main__.log.manager.root,RootLogger,0x1e58ff2f880,<RootLogger object 0x1e58ff2f880>
+3,6820,python.exe,3.8.10,__main__.log.manager._disable,int,0x7ffea82016f0,0
+3,6820,python.exe,3.8.10,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffea81bd770,False
+3,6820,python.exe,3.8.10,__main__.log.manager.loggerDict,dict,0x1e58ff3b900,{'signd': <Logger object 0x1e58dea79d0>}
+4,6820,python.exe,3.8.10,__main__.log.manager.loggerDict['signd'],Logger,0x1e58dea79d0,<Logger object 0x1e58dea79d0>
+3,6820,python.exe,3.8.10,__main__.log.manager.loggerClass,NoneType,0x7ffea81c9880,None
+3,6820,python.exe,3.8.10,__main__.log.manager.logRecordFactory,NoneType,0x7ffea81c9880,None
+1,6820,python.exe,3.8.10,__main__.KEYRING,dict,0x1e58ff429c0,"{'nightly': '27b8e4d19c6f03a5d2714be88c0a6f91e35d7c204a9b61f8d03e5c7a1b942f6d', 'release-2026': '9f3c1a7e52d8b06447e1c2a95d3f8b70c4e61d2a8b5f93071e6ad4c2b87f15e3'}"
+2,6820,python.exe,3.8.10,__main__.KEYRING['nightly'],str,0x1e5902dc4b0,'27b8e4d19c6f03a5d2714be88c0a6f91e35d7c204a9b61f8d03e5c7a1b942f6d'
+2,6820,python.exe,3.8.10,__main__.KEYRING['release-2026'],str,0x1e5902dc430,'9f3c1a7e52d8b06447e1c2a95d3f8b70c4e61d2a8b5f93071e6ad4c2b87f15e3'
+1,6820,python.exe,3.8.10,__main__.CLIENTS,dict,0x1e58ff87840,"{'06f36912fdc3d064f1b35c98c2147e4cbd2451e3c45669ad4fe825d5587f3b80': <dict 0x1e5902f69c0>, 'd83b0d5b424f8a225caaabbc9bdb6fa3eb920c2635be29a41599171f24b9a6db': <dict 0x1e5902f6b80>}"
+2,6820,python.exe,3.8.10,__main__.CLIENTS['06f36912fdc3d064f1b35c98c2147e4cbd2451e3c45669ad4fe825d5587f3b80'],dict,0x1e5902f69c0,"{'id': 'pkgindex', 'sign': <list 0x1e5902f2e80>}"
+3,6820,python.exe,3.8.10,__main__.CLIENTS['06f36912fdc3d064f1b35c98c2147e4cbd2451e3c45669ad4fe825d5587f3b80']['id'],str,0x1e5902f6af0,'pkgindex'
+3,6820,python.exe,3.8.10,__main__.CLIENTS['06f36912fdc3d064f1b35c98c2147e4cbd2451e3c45669ad4fe825d5587f3b80']['sign'],list,0x1e5902f2e80,[]
+2,6820,python.exe,3.8.10,__main__.CLIENTS['d83b0d5b424f8a225caaabbc9bdb6fa3eb920c2635be29a41599171f24b9a6db'],dict,0x1e5902f6b80,"{'id': 'ci-agent', 'sign': <list 0x1e5902f2b00>}"
+3,6820,python.exe,3.8.10,__main__.CLIENTS['d83b0d5b424f8a225caaabbc9bdb6fa3eb920c2635be29a41599171f24b9a6db']['id'],str,0x1e5902f6bb0,'ci-agent'
+3,6820,python.exe,3.8.10,__main__.CLIENTS['d83b0d5b424f8a225caaabbc9bdb6fa3eb920c2635be29a41599171f24b9a6db']['sign'],list,0x1e5902f2b00,"['release-2026', 'nightly']"
+4,6820,python.exe,3.8.10,__main__.CLIENTS['d83b0d5b424f8a225caaabbc9bdb6fa3eb920c2635be29a41599171f24b9a6db']['sign'][0],str,0x1e5902f6bf0,'release-2026'
+4,6820,python.exe,3.8.10,__main__.CLIENTS['d83b0d5b424f8a225caaabbc9bdb6fa3eb920c2635be29a41599171f24b9a6db']['sign'][1],str,0x1e5902f6c30,'nightly'
+1,6820,python.exe,3.8.10,__main__.RECEIPTS,collections.OrderedDict,0x1e58ff772c0,<collections.OrderedDict object 0x1e58ff772c0>
+1,6820,python.exe,3.8.10,__main__.BY_DIGEST,dict,0x1e5902f27c0,"{<tuple 0x1e5902f6600>: 'R-000001', <tuple 0x1e590305980>: 'R-000003', <tuple 0x1e590305d80>: 'R-000004'}"
+2,6820,python.exe,3.8.10,__main__.BY_DIGEST[<tuple 0x1e5902f6600>],str,0x1e590305270,'R-000001'
+2,6820,python.exe,3.8.10,__main__.BY_DIGEST[<tuple 0x1e590305980>],str,0x1e5903054b0,'R-000003'
+2,6820,python.exe,3.8.10,__main__.BY_DIGEST[<tuple 0x1e590305d80>],str,0x1e590305530,'R-000004'
+1,6820,python.exe,3.8.10,__main__.VERIFIES,collections.deque,0x1e58ff85a60,"deque([<dict 0x1e5903051c0>, <dict 0x1e590305180>, <dict 0x1e590305200>])"
+2,6820,python.exe,3.8.10,__main__.VERIFIES[0],dict,0x1e5903051c0,"{'at': 1798479826.3875396, 'client': 'pkgindex', 'artifact': 'ledger_core-0.9.4.zip', 'digest': '37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5', 'key_id': 'release-2026', 'valid': True, 'receipt': 'R-000001'}"
+3,6820,python.exe,3.8.10,__main__.VERIFIES[0]['at'],float,0x1e5902f5230,1798479826.3875396
+3,6820,python.exe,3.8.10,__main__.VERIFIES[0]['client'],str,0x1e5902f6af0,'pkgindex'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[0]['artifact'],str,0x1e5902f0f80,'ledger_core-0.9.4.zip'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[0]['digest'],str,0x1e5902dc830,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[0]['key_id'],str,0x1e590305570,'release-2026'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[0]['valid'],bool,0x7ffea81bd750,True
+3,6820,python.exe,3.8.10,__main__.VERIFIES[0]['receipt'],str,0x1e590305270,'R-000001'
+2,6820,python.exe,3.8.10,__main__.VERIFIES[1],dict,0x1e590305180,"{'at': 1798479830.5928586, 'client': 'pkgindex', 'artifact': 'tallow_auth-2.4.1.zip', 'digest': '3d6708e654f782ccb401d70c16c43167003d31da3c43394b499b0de93eea9c72', 'key_id': 'release-2026', 'valid': True, 'receipt': None}"
+3,6820,python.exe,3.8.10,__main__.VERIFIES[1]['at'],float,0x1e5902f5310,1798479830.5928586
+3,6820,python.exe,3.8.10,__main__.VERIFIES[1]['client'],str,0x1e5902f6af0,'pkgindex'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[1]['artifact'],str,0x1e5902f0e40,'tallow_auth-2.4.1.zip'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[1]['digest'],str,0x1e5902dcab0,'3d6708e654f782ccb401d70c16c43167003d31da3c43394b499b0de93eea9c72'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[1]['key_id'],str,0x1e590305c70,'release-2026'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[1]['valid'],bool,0x7ffea81bd750,True
+3,6820,python.exe,3.8.10,__main__.VERIFIES[1]['receipt'],NoneType,0x7ffea81c9880,None
+2,6820,python.exe,3.8.10,__main__.VERIFIES[2],dict,0x1e590305200,"{'at': 1798479830.9055898, 'client': 'pkgindex', 'artifact': 'payments_sdk-3.2.0.zip', 'digest': '540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd', 'key_id': 'release-2026', 'valid': True, 'receipt': 'R-000004'}"
+3,6820,python.exe,3.8.10,__main__.VERIFIES[2]['at'],float,0x1e5902f53b0,1798479830.9055898
+3,6820,python.exe,3.8.10,__main__.VERIFIES[2]['client'],str,0x1e5902f6af0,'pkgindex'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[2]['artifact'],str,0x1e5902f0da0,'payments_sdk-3.2.0.zip'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[2]['digest'],str,0x1e5902dcc30,'540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[2]['key_id'],str,0x1e5903053b0,'release-2026'
+3,6820,python.exe,3.8.10,__main__.VERIFIES[2]['valid'],bool,0x7ffea81bd750,True
+3,6820,python.exe,3.8.10,__main__.VERIFIES[2]['receipt'],str,0x1e590305530,'R-000004'
+1,6820,python.exe,3.8.10,__main__.ACCESS,collections.deque,0x1e590341280,"deque([<tuple 0x1e5902da9a0>, <tuple 0x1e5902daca0>, <tuple 0x1e5902dabe0>, <tuple 0x1e5902dad60>, <tuple 0x1e5902dac40>, <tuple 0x1e5902dadc0>, <tuple 0x1e5902daee0>])"
+2,6820,python.exe,3.8.10,__main__.ACCESS[0],tuple,0x1e5902da9a0,"(1798479826.3405974, 'POST', '/v1/sign', 'ci-agent', 'tbuild/1.8 (slot 1)', 200)"
+3,6820,python.exe,3.8.10,__main__.ACCESS[0][0],float,0x1e58ff50730,1798479826.3405974
+3,6820,python.exe,3.8.10,__main__.ACCESS[0][1],str,0x1e5902f6f30,'POST'
+3,6820,python.exe,3.8.10,__main__.ACCESS[0][2],str,0x1e5902f6ef0,'/v1/sign'
+3,6820,python.exe,3.8.10,__main__.ACCESS[0][3],str,0x1e5902f6bb0,'ci-agent'
+3,6820,python.exe,3.8.10,__main__.ACCESS[0][4],str,0x1e59030b080,'tbuild/1.8 (slot 1)'
+3,6820,python.exe,3.8.10,__main__.ACCESS[0][5],int,0x7ffea8202ff0,200
+2,6820,python.exe,3.8.10,__main__.ACCESS[1],tuple,0x1e5902daca0,"(1798479826.3875396, 'POST', '/v1/verify', 'pkgindex', 'pkgindex/2.6', 200)"
+3,6820,python.exe,3.8.10,__main__.ACCESS[1][0],float,0x1e58ffaf830,1798479826.3875396
+3,6820,python.exe,3.8.10,__main__.ACCESS[1][1],str,0x1e5902f6f70,'POST'
+3,6820,python.exe,3.8.10,__main__.ACCESS[1][2],str,0x1e5903056b0,'/v1/verify'
+3,6820,python.exe,3.8.10,__main__.ACCESS[1][3],str,0x1e5902f6af0,'pkgindex'
+3,6820,python.exe,3.8.10,__main__.ACCESS[1][4],str,0x1e590305ab0,'pkgindex/2.6'
+3,6820,python.exe,3.8.10,__main__.ACCESS[1][5],int,0x7ffea8202ff0,200
+2,6820,python.exe,3.8.10,__main__.ACCESS[2],tuple,0x1e5902dabe0,"(1798479828.1116471, 'POST', '/v1/sign', 'ci-agent', 'tbuild/1.8', 200)"
+3,6820,python.exe,3.8.10,__main__.ACCESS[2][0],float,0x1e5902f51f0,1798479828.1116471
+3,6820,python.exe,3.8.10,__main__.ACCESS[2][1],str,0x1e58e70b9b0,'POST'
+3,6820,python.exe,3.8.10,__main__.ACCESS[2][2],str,0x1e590305a70,'/v1/sign'
+3,6820,python.exe,3.8.10,__main__.ACCESS[2][3],str,0x1e5902f6bb0,'ci-agent'
+3,6820,python.exe,3.8.10,__main__.ACCESS[2][4],str,0x1e590305b30,'tbuild/1.8'
+3,6820,python.exe,3.8.10,__main__.ACCESS[2][5],int,0x7ffea8202ff0,200
+2,6820,python.exe,3.8.10,__main__.ACCESS[3],tuple,0x1e5902dad60,"(1798479828.1272836, 'POST', '/v1/sign', 'ci-agent', 'tbuild/1.8', 200)"
+3,6820,python.exe,3.8.10,__main__.ACCESS[3][0],float,0x1e5902f5250,1798479828.1272836
+3,6820,python.exe,3.8.10,__main__.ACCESS[3][1],str,0x1e590305bb0,'POST'
+3,6820,python.exe,3.8.10,__main__.ACCESS[3][2],str,0x1e5903055b0,'/v1/sign'
+3,6820,python.exe,3.8.10,__main__.ACCESS[3][3],str,0x1e5902f6bb0,'ci-agent'
+3,6820,python.exe,3.8.10,__main__.ACCESS[3][4],str,0x1e590305e30,'tbuild/1.8'
+3,6820,python.exe,3.8.10,__main__.ACCESS[3][5],int,0x7ffea8202ff0,200
+2,6820,python.exe,3.8.10,__main__.ACCESS[4],tuple,0x1e5902dac40,"(1798479830.5928586, 'POST', '/v1/verify', 'pkgindex', 'pkgindex/2.6', 200)"
+3,6820,python.exe,3.8.10,__main__.ACCESS[4][0],float,0x1e5902f52d0,1798479830.5928586
+3,6820,python.exe,3.8.10,__main__.ACCESS[4][1],str,0x1e590305eb0,'POST'
+3,6820,python.exe,3.8.10,__main__.ACCESS[4][2],str,0x1e5903059f0,'/v1/verify'
+3,6820,python.exe,3.8.10,__main__.ACCESS[4][3],str,0x1e5902f6af0,'pkgindex'
+3,6820,python.exe,3.8.10,__main__.ACCESS[4][4],str,0x1e5903040f0,'pkgindex/2.6'
+3,6820,python.exe,3.8.10,__main__.ACCESS[4][5],int,0x7ffea8202ff0,200
+2,6820,python.exe,3.8.10,__main__.ACCESS[5],tuple,0x1e5902dadc0,"(1798479830.9055898, 'POST', '/v1/sign', 'ci-agent', 'tbuild/1.8 (slot 2)', 200)"
+3,6820,python.exe,3.8.10,__main__.ACCESS[5][0],float,0x1e5902f52f0,1798479830.9055898
+3,6820,python.exe,3.8.10,__main__.ACCESS[5][1],str,0x1e590305670,'POST'
+3,6820,python.exe,3.8.10,__main__.ACCESS[5][2],str,0x1e5903055f0,'/v1/sign'
+3,6820,python.exe,3.8.10,__main__.ACCESS[5][3],str,0x1e5902f6bb0,'ci-agent'
+3,6820,python.exe,3.8.10,__main__.ACCESS[5][4],str,0x1e59030b2b0,'tbuild/1.8 (slot 2)'
+3,6820,python.exe,3.8.10,__main__.ACCESS[5][5],int,0x7ffea8202ff0,200
+2,6820,python.exe,3.8.10,__main__.ACCESS[6],tuple,0x1e5902daee0,"(1798479830.9055898, 'POST', '/v1/verify', 'pkgindex', 'pkgindex/2.6', 200)"
+3,6820,python.exe,3.8.10,__main__.ACCESS[6][0],float,0x1e5902f5350,1798479830.9055898
+3,6820,python.exe,3.8.10,__main__.ACCESS[6][1],str,0x1e5903052f0,'POST'
+3,6820,python.exe,3.8.10,__main__.ACCESS[6][2],str,0x1e590305af0,'/v1/verify'
+3,6820,python.exe,3.8.10,__main__.ACCESS[6][3],str,0x1e5902f6af0,'pkgindex'
+3,6820,python.exe,3.8.10,__main__.ACCESS[6][4],str,0x1e5903043b0,'pkgindex/2.6'
+3,6820,python.exe,3.8.10,__main__.ACCESS[6][5],int,0x7ffea8202ff0,200
+1,6820,python.exe,3.8.10,__main__.LOCK,_thread.lock,0x1e58dea7420,<_thread.lock object 0x1e58dea7420>
+1,6820,python.exe,3.8.10,__main__.DEFAULT_LABEL,str,0x1e58df05210,'{req.artifact} [{req.key_id}] for {req.client}'
+1,6820,python.exe,3.8.10,__main__.JOURNAL,str,0x1e5902da930,'C:\\\\pyf\\\\b5\\\\signer\\\\data\\\\receipts.jsonl'
+1,6820,python.exe,3.8.10,__main__.SignRequest,type,0x1e590064970,<class SignRequest>
+2,6820,python.exe,3.8.10,__main__.SignRequest.__init__,function,0x1e5902e7dc0,"<function SignRequest.__init__> C:\\pyf\\b5\\signer\\signd.py:34 defaults=(None,)"
+1,6820,python.exe,3.8.10,__main__.load,function,0x1e58de6d1f0,<function load> C:\\pyf\\b5\\signer\\signd.py:42
+1,6820,python.exe,3.8.10,__main__.mac,function,0x1e5902e7e50,<function mac> C:\\pyf\\b5\\signer\\signd.py:58
+1,6820,python.exe,3.8.10,__main__.describe,function,0x1e5902e7ee0,<function describe> C:\\pyf\\b5\\signer\\signd.py:63
+1,6820,python.exe,3.8.10,__main__.sign,function,0x1e5902e7f70,<function sign> C:\\pyf\\b5\\signer\\signd.py:72
+1,6820,python.exe,3.8.10,__main__.Handler,type,0x1e590068820,<class Handler>
+2,6820,python.exe,3.8.10,__main__.Handler.server_version,str,0x1e58e5324b0,'signd/1.4'
+2,6820,python.exe,3.8.10,__main__.Handler.who,str,0x1e58de78fb0,'-'
+2,6820,python.exe,3.8.10,__main__.Handler.log_message,function,0x1e5902f40d0,<function Handler.log_message> C:\\pyf\\b5\\signer\\signd.py:89
+2,6820,python.exe,3.8.10,__main__.Handler._send,function,0x1e5902f4160,<function Handler._send> C:\\pyf\\b5\\signer\\signd.py:92
+2,6820,python.exe,3.8.10,__main__.Handler.do_GET,function,0x1e5902f41f0,<function Handler.do_GET> C:\\pyf\\b5\\signer\\signd.py:104
+2,6820,python.exe,3.8.10,__main__.Handler.do_POST,function,0x1e5902f4280,<function Handler.do_POST> C:\\pyf\\b5\\signer\\signd.py:109
+1,6820,python.exe,3.8.10,__main__.Server,type,0x1e590063700,<class Server>
+2,6820,python.exe,3.8.10,__main__.Server.daemon_threads,bool,0x7ffea81bd750,True
+2,6820,python.exe,3.8.10,__main__.Server.server_bind,function,0x1e5902f4310,<function Server.server_bind> C:\\pyf\\b5\\signer\\signd.py:139
+1,6820,python.exe,3.8.10,__main__.main,function,0x1e5902f4040,<function main> C:\\pyf\\b5\\signer\\signd.py:145
+

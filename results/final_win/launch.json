@@ -1,0 +1,81 @@
+[
+ {
+  "label": "svc_a",
+  "exe": "C:\\pyf\\ir\\venv_a\\Scripts\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_service.py",
+   "orders-api",
+   "8090"
+  ],
+  "cwd": "C:\\pyf\\ir\\app_a",
+  "env": {
+   "USERPROFILE": "C:\\pyf\\ir\\home_a"
+  }
+ },
+ {
+  "label": "svc_a_ctl",
+  "exe": "C:\\pyf\\ir\\venv_a_ctl\\Scripts\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_service.py",
+   "billing-api",
+   "8091"
+  ],
+  "cwd": "C:\\pyf\\ir\\app_a",
+  "env": {
+   "USERPROFILE": "C:\\pyf\\ir\\home_a"
+  }
+ },
+ {
+  "label": "loader_b",
+  "exe": "C:\\pyf\\py311\\pythonw.exe",
+  "args": [
+   "C:\\pyf\\ir\\app_b\\update_helper.py"
+  ],
+  "cwd": "C:\\pyf\\ir\\app_b",
+  "env": {}
+ },
+ {
+  "label": "loader_b_ctl",
+  "exe": "C:\\pyf\\py311\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_service.py",
+   "inventory-sync",
+   "8092"
+  ],
+  "cwd": "C:\\pyf\\ir",
+  "env": {}
+ },
+ {
+  "label": "stealer_e",
+  "exe": "C:\\Users\\pyf\\AppData\\Local\\Temp\\cab_a54437e6\\svchost.exe",
+  "args": [
+   "C:\\Users\\pyf\\AppData\\Local\\Temp\\cab_a54437e6\\winupd.pyc"
+  ],
+  "cwd": "C:\\Users\\pyf\\AppData\\Local\\Temp\\cab_a54437e6",
+  "env": {
+   "LOCALAPPDATA": "C:\\pyf\\ir\\home_e\\Local",
+   "APPDATA": "C:\\pyf\\ir\\home_e\\Roaming"
+  }
+ },
+ {
+  "label": "stealer_e_ctl",
+  "exe": "C:\\pyf\\ir\\embed_ctl\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_service.py",
+   "print-spooler-web",
+   "8093"
+  ],
+  "cwd": "C:\\pyf\\ir",
+  "env": {}
+ },
+ {
+  "label": "stealer_e2",
+  "exe": "C:\\pyf\\ir\\drop\\MicrosoftEdgeUpdateCore.exe",
+  "args": [],
+  "cwd": "C:\\pyf\\ir\\drop",
+  "env": {
+   "LOCALAPPDATA": "C:\\pyf\\ir\\home_e2\\Local",
+   "APPDATA": "C:\\pyf\\ir\\home_e2\\Roaming"
+  }
+ }
+]

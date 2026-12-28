@@ -1,0 +1,805 @@
+TreeDepth,PID,Process,Offset,Start VPN,End VPN,Tag,Protection,CommitCharge,PrivateMemory,Parent,File,File output
+0,3372,python.exe,0xffffc9049e44a680,0x7ff71fa80000,0x7ff71faa2fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e7ed4e0,0x1a456030000,0x1a45612ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049e44a680,N/A,Disabled
+0,3372,python.exe,0xffffc9049b6bb750,0x1a453e90000,0x1a453e90fff,VadS,PAGE_READWRITE,1,1,0xffffc9049e7ed4e0,N/A,Disabled
+0,3372,python.exe,0xffffc9049b9e91a0,0x2c869d0000,0x2c86bbffff,VadS,PAGE_READWRITE,18,1,0xffffc9049b6bb750,N/A,Disabled
+0,3372,python.exe,0xffffc9049e3b69e0,0x2c86200000,0x2c863fffff,VadS,PAGE_READWRITE,9,1,0xffffc9049b9e91a0,N/A,Disabled
+0,3372,python.exe,0xffffc9049ee15690,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049e3b69e0,N/A,Disabled
+0,3372,python.exe,0xffffc9049d07b0f0,0x5dcd0000,0x5dcf5fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049ee15690,\\Program Files\\Bonjour\\mdnsNSP.dll,Disabled
+0,3372,python.exe,0xffffc9049ccce8b0,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049ee15690,N/A,Disabled
+0,3372,python.exe,0xffffc9049edaa180,0x2c86400000,0x2c865effff,VadS,PAGE_READWRITE,17,1,0xffffc9049e3b69e0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e6f7570,0x1a453e30000,0x1a453e3ffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049b9e91a0,N/A,Disabled
+0,3372,python.exe,0xffffc9049d0f28f0,0x2c88cb0000,0x2c88e9ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049e6f7570,N/A,Disabled
+0,3372,python.exe,0xffffc9049d0f27b0,0x2c88ac0000,0x2c88caffff,VadS,PAGE_READWRITE,4,1,0xffffc9049d0f28f0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e4fb190,0x1a453e50000,0x1a453e68fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e6f7570,N/A,Disabled
+0,3372,python.exe,0xffffc9049d05ec40,0x1a453e40000,0x1a453e41fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e4fb190,N/A,Disabled
+0,3372,python.exe,0xffffc9049ed787d0,0x1a453e70000,0x1a453e73fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e4fb190,N/A,Disabled
+0,3372,python.exe,0xffffc9049edbd980,0x1a453e80000,0x1a453e81fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ed787d0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e65d1d0,0x1a455f90000,0x1a455f9cfff,VadS,PAGE_READWRITE,1,1,0xffffc9049b6bb750,N/A,Disabled
+0,3372,python.exe,0xffffc9049d9991e0,0x1a455eb0000,0x1a455f74fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e65d1d0,\\Windows\\System32\\locale.nls,Disabled
+0,3372,python.exe,0xffffc9049e1cdc50,0x1a453ea0000,0x1a455ea0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049d9991e0,N/A,Disabled
+0,3372,python.exe,0xffffc9049d56d1d0,0x1a455f80000,0x1a455f8cfff,VadS,PAGE_READWRITE,3,1,0xffffc9049d9991e0,N/A,Disabled
+0,3372,python.exe,0xffffc9049ef2a1c0,0x1a456000000,0x1a456001fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e65d1d0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e94d570,0x1a455fb0000,0x1a455fb0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049ef2a1c0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e9651a0,0x1a455fa0000,0x1a455fa0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049e94d570,N/A,Disabled
+0,3372,python.exe,0xffffc9049e98b6d0,0x1a455fc0000,0x1a455ffffff,VadS,PAGE_READWRITE,64,1,0xffffc9049e94d570,N/A,Disabled
+0,3372,python.exe,0xffffc9049e6e8c20,0x1a456010000,0x1a456011fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef2a1c0,N/A,Disabled
+0,3372,python.exe,0xffffc9049b968f70,0x1a456020000,0x1a456021fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e6e8c20,N/A,Disabled
+0,3372,python.exe,0xffffc9049bcc1f70,0x1a457ec0000,0x1a457fa5fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e7ed4e0,\\Windows\\SysWOW64\\en-US\\kernel32.dll.mui,Disabled
+0,3372,python.exe,0xffffc9049e34d190,0x1a456260000,0x1a45626ffff,VadS,PAGE_READWRITE,7,1,0xffffc9049bcc1f70,N/A,Disabled
+0,3372,python.exe,0xffffc9049bea21c0,0x1a4561f0000,0x1a45622ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049e34d190,N/A,Disabled
+0,3372,python.exe,0xffffc9049eac1470,0x1a456170000,0x1a4561affff,VadS,PAGE_READWRITE,64,1,0xffffc9049bea21c0,N/A,Disabled
+0,3372,python.exe,0xffffc9049eac1600,0x1a456130000,0x1a45616ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049eac1470,N/A,Disabled
+0,3372,python.exe,0xffffc9049edf6850,0x1a4561b0000,0x1a4561effff,VadS,PAGE_READWRITE,64,1,0xffffc9049eac1470,N/A,Disabled
+0,3372,python.exe,0xffffc9049b9bc820,0x1a456240000,0x1a456241fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bea21c0,N/A,Disabled
+0,3372,python.exe,0xffffc9049b906bf0,0x1a456230000,0x1a456231fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9bc820,N/A,Disabled
+0,3372,python.exe,0xffffc9049bc3c820,0x1a456250000,0x1a456251fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9bc820,N/A,Disabled
+0,3372,python.exe,0xffffc9049d0a33d0,0x1a456610000,0x1a457a0ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049e34d190,N/A,Disabled
+0,3372,python.exe,0xffffc9049d07d2b0,0x1a456270000,0x1a456477fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0a33d0,N/A,Disabled
+0,3372,python.exe,0xffffc9049d0aa2e0,0x1a456480000,0x1a456600fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d07d2b0,N/A,Disabled
+0,3372,python.exe,0xffffc9049d0c9ab0,0x1a457d50000,0x1a457e7dfff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0a33d0,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,3372,python.exe,0xffffc9049d0c9bf0,0x1a457a10000,0x1a457d46fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0c9ab0,\\Windows\\Globalization\\Sorting\\SortDefault.nls,Disabled
+0,3372,python.exe,0xffffc9049e68a470,0x1a457e80000,0x1a457ebffff,VadS,PAGE_READWRITE,64,1,0xffffc9049d0c9ab0,N/A,Disabled
+0,3372,python.exe,0xffffc9049bccab20,0x1a458570000,0x1a4585affff,VadS,PAGE_READWRITE,64,1,0xffffc9049bcc1f70,N/A,Disabled
+0,3372,python.exe,0xffffc9049bc00f80,0x1a458230000,0x1a45826ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bccab20,N/A,Disabled
+0,3372,python.exe,0xffffc9049ec94630,0x1a458130000,0x1a45816ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bc00f80,N/A,Disabled
+0,3372,python.exe,0xffffc9049bca0950,0x1a457ff0000,0x1a45802ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049ec94630,N/A,Disabled
+0,3372,python.exe,0xffffc9049edd98d0,0x1a457fb0000,0x1a457feffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bca0950,N/A,Disabled
+0,3372,python.exe,0xffffc9049e763bd0,0x1a458030000,0x1a45812ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049bca0950,N/A,Disabled
+0,3372,python.exe,0xffffc9049b8f60e0,0x1a4581b0000,0x1a4581effff,VadS,PAGE_READWRITE,64,1,0xffffc9049ec94630,N/A,Disabled
+0,3372,python.exe,0xffffc9049eb041c0,0x1a458170000,0x1a4581affff,VadS,PAGE_READWRITE,64,1,0xffffc9049b8f60e0,N/A,Disabled
+0,3372,python.exe,0xffffc9049b9c72f0,0x1a4581f0000,0x1a45822ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b8f60e0,N/A,Disabled
+0,3372,python.exe,0xffffc9049b9ab790,0x1a4582b0000,0x1a4584affff,VadS,PAGE_READWRITE,285,1,0xffffc9049bc00f80,N/A,Disabled
+0,3372,python.exe,0xffffc9049bc9d4f0,0x1a458270000,0x1a4582affff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9ab790,N/A,Disabled
+0,3372,python.exe,0xffffc9049def78b0,0x1a4584f0000,0x1a45852ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9ab790,N/A,Disabled
+0,3372,python.exe,0xffffc9049e348210,0x1a4584b0000,0x1a4584effff,VadS,PAGE_READWRITE,64,1,0xffffc9049def78b0,N/A,Disabled
+0,3372,python.exe,0xffffc9049b9d2250,0x1a458530000,0x1a45856ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049def78b0,N/A,Disabled
+0,3372,python.exe,0xffffc9049bcf6fc0,0x1a458670000,0x1a4586affff,VadS,PAGE_READWRITE,64,1,0xffffc9049bccab20,N/A,Disabled
+0,3372,python.exe,0xffffc9049b9480d0,0x1a4585c0000,0x1a4585fffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bcf6fc0,N/A,Disabled
+0,3372,python.exe,0xffffc9049bcd5010,0x1a4585b0000,0x1a4585b1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9480d0,N/A,Disabled
+0,3372,python.exe,0xffffc9049d079f70,0x1a458610000,0x1a458610fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9480d0,N/A,Disabled
+0,3372,python.exe,0xffffc9049d080440,0x1a458600000,0x1a458601fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d079f70,N/A,Disabled
+0,3372,python.exe,0xffffc9049bcf7480,0x1a458630000,0x1a45866ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049d079f70,N/A,Disabled
+0,3372,python.exe,0xffffc9049b9e20d0,0x1a458820000,0x1a45882ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049bcf6fc0,N/A,Disabled
+0,3372,python.exe,0xffffc9049b93abc0,0x1a4586b0000,0x1a4586effff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9e20d0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e972ed0,0x7ff71f980000,0x7ff71fa7ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9e20d0,N/A,Disabled
+0,3372,python.exe,0xffffc9049e8613e0,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e44a680,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,3372,python.exe,0xffffc9049d07db60,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e8613e0,\\Windows\\System32\\version.dll,Disabled
+0,3372,python.exe,0xffffc9049bcc7d20,0x7ffc9af10000,0x7ffc9af25fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d07db60,\\pyf\\py38\\DLLs\\_socket.pyd,Disabled
+0,3372,python.exe,0xffffc9049e861480,0x7ffc8b070000,0x7ffc8b49ffff,Vad ,PAGE_EXECUTE_WRITECOPY,109,0,0xffffc9049bcc7d20,\\pyf\\py38\\python38.dll,Disabled
+0,3372,python.exe,0xffffc9049b9e2f70,0x7ffc881c0000,0x7ffc882cdfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e861480,\\pyf\\py38\\DLLs\\unicodedata.pyd,Disabled
+0,3372,python.exe,0xffffc9049ee687d0,0x7ff720490000,0x7ff7204abfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9e2f70,\\pyf\\py38\\python.exe,Disabled
+0,3372,python.exe,0xffffc9049b98a880,0x7ffc89250000,0x7ffc89597fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049b9e2f70,\\pyf\\py38\\DLLs\\libcrypto-1_1.dll,Disabled
+0,3372,python.exe,0xffffc9049b91fd40,0x7ffc97650000,0x7ffc97676fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049e861480,\\pyf\\py38\\DLLs\\_ssl.pyd,Disabled
+0,3372,python.exe,0xffffc9049b963f70,0x7ffc97170000,0x7ffc9721bfff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049b91fd40,\\pyf\\py38\\DLLs\\libssl-1_1.dll,Disabled
+0,3372,python.exe,0xffffc9049bc3d3f0,0x7ffc9aec0000,0x7ffc9aec8fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b91fd40,\\pyf\\py38\\DLLs\\select.pyd,Disabled
+0,3372,python.exe,0xffffc9049d07dc00,0x7ffc9d200000,0x7ffc9d219fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bcc7d20,\\pyf\\py38\\vcruntime140.dll,Disabled
+0,3372,python.exe,0xffffc9049ed501d0,0x7ffc9bd10000,0x7ffc9bd27fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d07dc00,\\pyf\\py38\\DLLs\\_bz2.pyd,Disabled
+0,3372,python.exe,0xffffc9049b96c1d0,0x7ffc9b920000,0x7ffc9b949fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ed501d0,\\pyf\\py38\\DLLs\\_lzma.pyd,Disabled
+0,3372,python.exe,0xffffc9049b99f2f0,0x7ffc9cf10000,0x7ffc9cf1dfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ed501d0,\\pyf\\py38\\DLLs\\_hashlib.pyd,Disabled
+0,3372,python.exe,0xffffc9049d07c590,0x7ffca8580000,0x7ffca8599fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d07dc00,\\Windows\\System32\\pnrpnsp.dll,Disabled
+0,3372,python.exe,0xffffc9049d07b190,0x7ffca5420000,0x7ffca5434fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d07c590,\\Windows\\System32\\wshbth.dll,Disabled
+0,3372,python.exe,0xffffc9049d544530,0x7ffca3090000,0x7ffca309efff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049d07b190,\\pyf\\py38\\python3.dll,Disabled
+0,3372,python.exe,0xffffc9049d07b3b0,0x7ffca8570000,0x7ffca857dfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d07b190,\\Windows\\System32\\winrnr.dll,Disabled
+0,3372,python.exe,0xffffc9049d07c010,0x7ffca85a0000,0x7ffca85b5fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d07c590,\\Windows\\System32\\NapiNSP.dll,Disabled
+0,3372,python.exe,0xffffc9049b8f95e0,0x7ffcb8010000,0x7ffcb8026fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d07db60,\\Windows\\System32\\cryptsp.dll,Disabled
+0,3372,python.exe,0xffffc9049bcc2790,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b8f95e0,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,3372,python.exe,0xffffc9049d0d7440,0x7ffcb7a80000,0x7ffcb7ab3fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bcc2790,\\Windows\\System32\\rsaenh.dll,Disabled
+0,3372,python.exe,0xffffc9049d07b310,0x7ffcb50c0000,0x7ffcb50d7fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d0d7440,\\Windows\\System32\\nlaapi.dll,Disabled
+0,3372,python.exe,0xffffc9049b9e2240,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049bcc2790,\\Windows\\System32\\mswsock.dll,Disabled
+0,3372,python.exe,0xffffc9049d07b790,0x7ffcb7c40000,0x7ffcb7ce2fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b9e2240,\\Windows\\System32\\dnsapi.dll,Disabled
+0,3372,python.exe,0xffffc9049d0d73a0,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b8f95e0,\\Windows\\System32\\bcrypt.dll,Disabled
+0,3372,python.exe,0xffffc9049d0c9b50,0x7ffcb8030000,0x7ffcb803afff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d0d73a0,\\Windows\\System32\\cryptbase.dll,Disabled
+0,3372,python.exe,0xffffc9049b945d40,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d0d73a0,\\Windows\\System32\\msasn1.dll,Disabled
+0,3372,python.exe,0xffffc9049b9df630,0x7ffcb8650000,0x7ffcb8660fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b945d40,\\Windows\\System32\\kernel.appcore.dll,Disabled
+0,3372,python.exe,0xffffc9049d084390,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e8613e0,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,3372,python.exe,0xffffc9049d0842f0,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d084390,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,3372,python.exe,0xffffc9049d07ded0,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049d0842f0,\\Windows\\System32\\gdi32full.dll,Disabled
+0,3372,python.exe,0xffffc9049edd5140,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049d07ded0,\\Windows\\System32\\KernelBase.dll,Disabled
+0,3372,python.exe,0xffffc9049d07da20,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049d0842f0,\\Windows\\System32\\win32u.dll,Disabled
+0,3372,python.exe,0xffffc9049b946520,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049d07da20,\\Windows\\System32\\crypt32.dll,Disabled
+0,3372,python.exe,0xffffc9049d07dca0,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049d07da20,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,3372,python.exe,0xffffc9049d07b6f0,0x7ffcb97b0000,0x7ffcb97b7fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d07dca0,\\Windows\\System32\\nsi.dll,Disabled
+0,3372,python.exe,0xffffc9049d0844d0,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049d084390,\\Windows\\System32\\msvcrt.dll,Disabled
+0,3372,python.exe,0xffffc9049d084430,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049d0844d0,\\Windows\\System32\\combase.dll,Disabled
+0,3372,python.exe,0xffffc9049dd10670,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049d084430,\\Windows\\System32\\kernel32.dll,Disabled
+0,3372,python.exe,0xffffc9049d084570,0x7ffcbaea0000,0x7ffcbaef0fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049dd10670,\\Windows\\System32\\shlwapi.dll,Disabled
+0,3372,python.exe,0xffffc9049d07d8e0,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049d084430,\\Windows\\System32\\advapi32.dll,Disabled
+0,3372,python.exe,0xffffc9049d07d840,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049d07d8e0,\\Windows\\System32\\sechost.dll,Disabled
+0,3372,python.exe,0xffffc9049d07df70,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d07d8e0,\\Windows\\System32\\gdi32.dll,Disabled
+0,3372,python.exe,0xffffc9049d07dac0,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049d0844d0,\\Windows\\System32\\user32.dll,Disabled
+0,3372,python.exe,0xffffc9049d07d980,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d07dac0,\\Windows\\System32\\ws2_32.dll,Disabled
+0,3372,python.exe,0xffffc9049ecfaa40,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049d07dac0,\\Windows\\System32\\ntdll.dll,Disabled
+0,3372,python.exe,0xffffc9049d0b8a30,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ecfaa40,\\Windows\\System32\\imm32.dll,Disabled
+0,6524,python.exe,0xffffc9049e855140,0x7ff739220000,0x7ff739242fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,6524,python.exe,0xffffc9049ef12860,0x20a07b30000,0x20a07c2ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049e855140,N/A,Disabled
+0,6524,python.exe,0xffffc9049eef5bb0,0x20a058e0000,0x20a058f8fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef12860,N/A,Disabled
+0,6524,python.exe,0xffffc9049ece3c00,0xf207600000,0xf2077effff,VadS,PAGE_READWRITE,12,1,0xffffc9049eef5bb0,N/A,Disabled
+0,6524,python.exe,0xffffc9049e2be8f0,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049ece3c00,N/A,Disabled
+0,6524,python.exe,0xffffc9049d5a38e0,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049e2be8f0,N/A,Disabled
+0,6524,python.exe,0xffffc9049ee9bde0,0xf207400000,0xf2075fffff,VadS,PAGE_READWRITE,5,1,0xffffc9049e2be8f0,N/A,Disabled
+0,6524,python.exe,0xffffc9049d76f6c0,0x20a058c0000,0x20a058cffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049ece3c00,N/A,Disabled
+0,6524,python.exe,0xffffc9049b9d3240,0xf207bd0000,0xf207dbffff,VadS,PAGE_READWRITE,5,1,0xffffc9049d76f6c0,N/A,Disabled
+0,6524,python.exe,0xffffc9049d0994a0,0x20a058d0000,0x20a058d1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d76f6c0,N/A,Disabled
+0,6524,python.exe,0xffffc9049ed4c240,0x20a05920000,0x20a05920fff,VadS,PAGE_READWRITE,1,1,0xffffc9049eef5bb0,N/A,Disabled
+0,6524,python.exe,0xffffc9049b98cbb0,0x20a05900000,0x20a05903fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ed4c240,N/A,Disabled
+0,6524,python.exe,0xffffc9049d5a0980,0x20a05910000,0x20a05911fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b98cbb0,N/A,Disabled
+0,6524,python.exe,0xffffc9049b854e00,0x20a07940000,0x20a07a04fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ed4c240,\\Windows\\System32\\locale.nls,Disabled
+0,6524,python.exe,0xffffc9049bc76de0,0x20a05930000,0x20a07930fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b854e00,N/A,Disabled
+0,6524,python.exe,0xffffc9049e440380,0x20a07a20000,0x20a07a2cfff,VadS,PAGE_READWRITE,1,1,0xffffc9049b854e00,N/A,Disabled
+0,6524,python.exe,0xffffc9049eaeda20,0x20a07a10000,0x20a07a1cfff,VadS,PAGE_READWRITE,5,1,0xffffc9049e440380,N/A,Disabled
+0,6524,python.exe,0xffffc9049e8e05a0,0x20a07a30000,0x20a07b2ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049e440380,N/A,Disabled
+0,6524,python.exe,0xffffc9049e440510,0x20a07e10000,0x20a07e1ffff,VadS,PAGE_READWRITE,7,1,0xffffc9049ef12860,N/A,Disabled
+0,6524,python.exe,0xffffc9049b972230,0x20a07dc0000,0x20a07dc0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049e440510,N/A,Disabled
+0,6524,python.exe,0xffffc9049bc64da0,0x20a07d80000,0x20a07d81fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b972230,N/A,Disabled
+0,6524,python.exe,0xffffc9049d08b3a0,0x20a07c40000,0x20a07d6dfff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc64da0,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,6524,python.exe,0xffffc9049e883610,0x20a07c30000,0x20a07c33fff,VadS,PAGE_READWRITE,4,1,0xffffc9049d08b3a0,N/A,Disabled
+0,6524,python.exe,0xffffc9049ef4bd70,0x20a07d70000,0x20a07d7efff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049d08b3a0,\\pyf\\py311\\python3.dll,Disabled
+0,6524,python.exe,0xffffc9049bc8bde0,0x20a07da0000,0x20a07da1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc64da0,N/A,Disabled
+0,6524,python.exe,0xffffc9049ee637d0,0x20a07d90000,0x20a07d91fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc8bde0,N/A,Disabled
+0,6524,python.exe,0xffffc9049b9752b0,0x20a07db0000,0x20a07db1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc8bde0,N/A,Disabled
+0,6524,python.exe,0xffffc9049b967720,0x20a07de0000,0x20a07de1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b972230,N/A,Disabled
+0,6524,python.exe,0xffffc9049b970f60,0x20a07dd0000,0x20a07dd0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b967720,N/A,Disabled
+0,6524,python.exe,0xffffc9049bc15580,0x20a07df0000,0x20a07df2fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b967720,N/A,Disabled
+0,6524,python.exe,0xffffc9049bcd8370,0x20a07e00000,0x20a07e01fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc15580,N/A,Disabled
+0,6524,python.exe,0xffffc9049b971c00,0x20a08720000,0x20a088a0fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e440510,N/A,Disabled
+0,6524,python.exe,0xffffc9049ee20930,0x20a08110000,0x20a0820ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b971c00,N/A,Disabled
+0,6524,python.exe,0xffffc9049ef4fde0,0x20a07f20000,0x20a08005fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ee20930,\\Windows\\SysWOW64\\en-US\\kernel32.dll.mui,Disabled
+0,6524,python.exe,0xffffc9049be9b1c0,0x20a07e20000,0x20a07f1ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049ef4fde0,N/A,Disabled
+0,6524,python.exe,0xffffc9049d31d330,0x20a08010000,0x20a0810ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049ef4fde0,N/A,Disabled
+0,6524,python.exe,0xffffc9049ed79ea0,0x20a08410000,0x20a0850ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049ee20930,N/A,Disabled
+0,6524,python.exe,0xffffc9049c1c20e0,0x20a08210000,0x20a0840ffff,VadS,PAGE_READWRITE,511,1,0xffffc9049ed79ea0,N/A,Disabled
+0,6524,python.exe,0xffffc9049b973990,0x20a08510000,0x20a08717fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ed79ea0,N/A,Disabled
+0,6524,python.exe,0xffffc9049bcc9270,0x20a09eb0000,0x20a0a2affff,VadS,PAGE_READWRITE,388,1,0xffffc9049b971c00,N/A,Disabled
+0,6524,python.exe,0xffffc9049b8fe220,0x20a09cb0000,0x20a09daffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bcc9270,N/A,Disabled
+0,6524,python.exe,0xffffc9049b972190,0x20a088b0000,0x20a09caffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b8fe220,N/A,Disabled
+0,6524,python.exe,0xffffc9049b9ba860,0x20a09db0000,0x20a09eaffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b8fe220,N/A,Disabled
+0,6524,python.exe,0xffffc9049b923180,0x20a0a4c0000,0x20a0acbffff,VadS,PAGE_READWRITE,343,1,0xffffc9049bcc9270,N/A,Disabled
+0,6524,python.exe,0xffffc9049e85e800,0x20a0a2c0000,0x20a0a3bffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b923180,N/A,Disabled
+0,6524,python.exe,0xffffc9049bc151b0,0x20a0a2b0000,0x20a0a2b1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e85e800,N/A,Disabled
+0,6524,python.exe,0xffffc9049bc14a70,0x20a0a3c0000,0x20a0a4bffff,VadS,PAGE_READWRITE,256,1,0xffffc9049e85e800,N/A,Disabled
+0,6524,python.exe,0xffffc9049ede7560,0x7ff739120000,0x7ff73921ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b923180,N/A,Disabled
+0,6524,python.exe,0xffffc9049b918130,0x20a0acc0000,0x20a0adbffff,VadS,PAGE_READWRITE,256,1,0xffffc9049ede7560,N/A,Disabled
+0,6524,python.exe,0xffffc9049d05e300,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e855140,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,6524,python.exe,0xffffc9049d092e30,0x7ffca1fd0000,0x7ffca1fecfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d05e300,\\pyf\\py311\\vcruntime140.dll,Disabled
+0,6524,python.exe,0xffffc9049b974050,0x7ffc9af70000,0x7ffc9b031fff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049d092e30,\\pyf\\py311\\DLLs\\libssl-3.dll,Disabled
+0,6524,python.exe,0xffffc9049d0996d0,0x7ffc987c0000,0x7ffc98d95fff,Vad ,PAGE_EXECUTE_WRITECOPY,381,0,0xffffc9049b974050,\\pyf\\py311\\python311.dll,Disabled
+0,6524,python.exe,0xffffc9049e8a4be0,0x7ff739410000,0x7ff739429fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d0996d0,\\pyf\\py311\\python.exe,Disabled
+0,6524,python.exe,0xffffc9049b974c80,0x7ffc8b4a0000,0x7ffc8b998fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049e8a4be0,\\pyf\\py311\\DLLs\\libcrypto-3.dll,Disabled
+0,6524,python.exe,0xffffc9049bc3daf0,0x7ffc9aeb0000,0x7ffc9aebdfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d0996d0,\\pyf\\py311\\DLLs\\_overlapped.pyd,Disabled
+0,6524,python.exe,0xffffc9049bc757d0,0x7ffc9cf50000,0x7ffc9cf7cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b974050,\\pyf\\py311\\DLLs\\_ssl.pyd,Disabled
+0,6524,python.exe,0xffffc9049b8fe680,0x7ffc9b300000,0x7ffc9b310fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc757d0,\\pyf\\py311\\DLLs\\_asyncio.pyd,Disabled
+0,6524,python.exe,0xffffc9049bc3da50,0x7ffc9cf20000,0x7ffc9cf48fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b8fe680,\\pyf\\py311\\DLLs\\_lzma.pyd,Disabled
+0,6524,python.exe,0xffffc9049eecd270,0x7ffca1fb0000,0x7ffca1fc4fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc757d0,\\pyf\\py311\\DLLs\\_socket.pyd,Disabled
+0,6524,python.exe,0xffffc9049bcea900,0x7ffc9d390000,0x7ffc9d3a4fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049eecd270,\\pyf\\py311\\DLLs\\_bz2.pyd,Disabled
+0,6524,python.exe,0xffffc9049ed197d0,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d092e30,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,6524,python.exe,0xffffc9049d092d90,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ed197d0,\\Windows\\System32\\version.dll,Disabled
+0,6524,python.exe,0xffffc9049ee24880,0x7ffca5cf0000,0x7ffca5cf8fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d092d90,\\pyf\\py311\\DLLs\\select.pyd,Disabled
+0,6524,python.exe,0xffffc9049d092cf0,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ed197d0,\\Windows\\System32\\bcrypt.dll,Disabled
+0,6524,python.exe,0xffffc9049bc154e0,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d092cf0,\\Windows\\System32\\mswsock.dll,Disabled
+0,6524,python.exe,0xffffc9049b974f70,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d092cf0,\\Windows\\System32\\msasn1.dll,Disabled
+0,6524,python.exe,0xffffc9049b9c2c10,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049d05e300,\\Windows\\System32\\kernel32.dll,Disabled
+0,6524,python.exe,0xffffc9049d08bf70,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9c2c10,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,6524,python.exe,0xffffc9049b994140,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049d08bf70,\\Windows\\System32\\KernelBase.dll,Disabled
+0,6524,python.exe,0xffffc9049b974900,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049b994140,\\Windows\\System32\\gdi32full.dll,Disabled
+0,6524,python.exe,0xffffc9049b974ac0,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049d08bf70,\\Windows\\System32\\win32u.dll,Disabled
+0,6524,python.exe,0xffffc9049b975210,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b974ac0,\\Windows\\System32\\crypt32.dll,Disabled
+0,6524,python.exe,0xffffc9049d099360,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b974ac0,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,6524,python.exe,0xffffc9049b9743e0,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049d099360,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,6524,python.exe,0xffffc9049d099400,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b9c2c10,\\Windows\\System32\\ws2_32.dll,Disabled
+0,6524,python.exe,0xffffc9049d0992c0,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049d099400,\\Windows\\System32\\advapi32.dll,Disabled
+0,6524,python.exe,0xffffc9049d092ed0,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049d0992c0,\\Windows\\System32\\sechost.dll,Disabled
+0,6524,python.exe,0xffffc9049b9737b0,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049d092ed0,\\Windows\\System32\\combase.dll,Disabled
+0,6524,python.exe,0xffffc9049d092f70,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049d0992c0,\\Windows\\System32\\msvcrt.dll,Disabled
+0,6524,python.exe,0xffffc9049b9749e0,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d092f70,\\Windows\\System32\\gdi32.dll,Disabled
+0,6524,python.exe,0xffffc9049b9738f0,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d099400,\\Windows\\System32\\imm32.dll,Disabled
+0,6524,python.exe,0xffffc9049b974ba0,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b9738f0,\\Windows\\System32\\user32.dll,Disabled
+0,6524,python.exe,0xffffc9049ea30be0,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049b9738f0,\\Windows\\System32\\ntdll.dll,Disabled
+0,6792,python.exe,0xffffc9049e73e620,0x7ff710940000,0x7ff710962fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,6792,python.exe,0xffffc9049bc75870,0x22c39450000,0x22c39451fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e73e620,N/A,Disabled
+0,6792,python.exe,0xffffc9049b6a5de0,0x22c373b0000,0x22c373c8fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc75870,N/A,Disabled
+0,6792,python.exe,0xffffc9049e6878d0,0xab66590000,0xab6677ffff,VadS,PAGE_READWRITE,4,1,0xffffc9049b6a5de0,N/A,Disabled
+0,6792,python.exe,0xffffc9049e860c00,0xab65600000,0xab657fffff,VadS,PAGE_READWRITE,9,1,0xffffc9049e6878d0,N/A,Disabled
+0,6792,python.exe,0xffffc9049e4788c0,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049e860c00,N/A,Disabled
+0,6792,python.exe,0xffffc9049b9d8580,0x5dcd0000,0x5dcf5fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e4788c0,\\Program Files\\Bonjour\\mdnsNSP.dll,Disabled
+0,6792,python.exe,0xffffc9049def97e0,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049e4788c0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b94cd90,0xab65800000,0xab659effff,VadS,PAGE_READWRITE,20,1,0xffffc9049e860c00,N/A,Disabled
+0,6792,python.exe,0xffffc9049d11c170,0x22c37390000,0x22c3739ffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049e6878d0,N/A,Disabled
+0,6792,python.exe,0xffffc9049e5d96d0,0xab6b310000,0xab6b4fffff,VadS,PAGE_READWRITE,5,1,0xffffc9049d11c170,N/A,Disabled
+0,6792,python.exe,0xffffc9049d0f2940,0xab6b500000,0xab6b6effff,VadS,PAGE_READWRITE,4,1,0xffffc9049e5d96d0,N/A,Disabled
+0,6792,python.exe,0xffffc9049ed84300,0x22c373a0000,0x22c373a1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d11c170,N/A,Disabled
+0,6792,python.exe,0xffffc9049b94ca00,0x22c373f0000,0x22c373f0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b6a5de0,N/A,Disabled
+0,6792,python.exe,0xffffc9049ef34770,0x22c373d0000,0x22c373d3fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b94ca00,N/A,Disabled
+0,6792,python.exe,0xffffc9049bc9c760,0x22c373e0000,0x22c373e1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef34770,N/A,Disabled
+0,6792,python.exe,0xffffc9049eeff4f0,0x22c39430000,0x22c3943efff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049b94ca00,\\pyf\\py310\\python3.dll,Disabled
+0,6792,python.exe,0xffffc9049eede1c0,0x22c39410000,0x22c3941cfff,VadS,PAGE_READWRITE,3,1,0xffffc9049eeff4f0,N/A,Disabled
+0,6792,python.exe,0xffffc9049edb37c0,0x22c37400000,0x22c39400fff,VadS,PAGE_READWRITE,1,1,0xffffc9049eede1c0,N/A,Disabled
+0,6792,python.exe,0xffffc9049e6df2b0,0x22c39420000,0x22c3942cfff,VadS,PAGE_READWRITE,1,1,0xffffc9049eede1c0,N/A,Disabled
+0,6792,python.exe,0xffffc9049e193860,0x22c39440000,0x22c39441fff,Vad ,PAGE_READONLY,0,0,0xffffc9049eeff4f0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b9dbd70,0x22c39a70000,0x22c39b6ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bc75870,N/A,Disabled
+0,6792,python.exe,0xffffc9049bc3e500,0x22c39660000,0x22c39661fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9dbd70,N/A,Disabled
+0,6792,python.exe,0xffffc9049d676ea0,0x22c39480000,0x22c3957ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049bc3e500,N/A,Disabled
+0,6792,python.exe,0xffffc9049b964170,0x22c39460000,0x22c39460fff,VadS,PAGE_READWRITE,1,1,0xffffc9049d676ea0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b906ea0,0x22c39470000,0x22c39470fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b964170,N/A,Disabled
+0,6792,python.exe,0xffffc9049b998ce0,0x22c39650000,0x22c39651fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d676ea0,N/A,Disabled
+0,6792,python.exe,0xffffc9049dfe9cc0,0x22c39580000,0x22c39644fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b998ce0,\\Windows\\System32\\locale.nls,Disabled
+0,6792,python.exe,0xffffc9049b933490,0x22c39690000,0x22c39691fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc3e500,N/A,Disabled
+0,6792,python.exe,0xffffc9049bcd4db0,0x22c39680000,0x22c39681fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b933490,N/A,Disabled
+0,6792,python.exe,0xffffc9049bcf5880,0x22c39670000,0x22c39671fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcd4db0,N/A,Disabled
+0,6792,python.exe,0xffffc9049e3058d0,0x22c39720000,0x22c3972ffff,VadS,PAGE_READWRITE,7,1,0xffffc9049b933490,N/A,Disabled
+0,6792,python.exe,0xffffc9049b95e830,0x22c396a0000,0x22c396a2fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e3058d0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b9d8350,0x22c396b0000,0x22c396b0fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b95e830,N/A,Disabled
+0,6792,python.exe,0xffffc9049ec847b0,0x22c39730000,0x22c39a66fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e3058d0,\\Windows\\Globalization\\Sorting\\SortDefault.nls,Disabled
+0,6792,python.exe,0xffffc9049b94bc00,0x22c3a4a0000,0x22c3a620fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9dbd70,N/A,Disabled
+0,6792,python.exe,0xffffc9049eee5280,0x22c39e90000,0x22c39f8ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049b94bc00,N/A,Disabled
+0,6792,python.exe,0xffffc9049ec84870,0x22c39c70000,0x22c39d9dfff,Vad ,PAGE_READONLY,0,0,0xffffc9049eee5280,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,6792,python.exe,0xffffc9049eb07ea0,0x22c39b70000,0x22c39c6ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049ec84870,N/A,Disabled
+0,6792,python.exe,0xffffc9049becc6d0,0x22c39da0000,0x22c39e85fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ec84870,\\Windows\\SysWOW64\\en-US\\kernel32.dll.mui,Disabled
+0,6792,python.exe,0xffffc9049ef0f3f0,0x22c3a190000,0x22c3a28ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049eee5280,N/A,Disabled
+0,6792,python.exe,0xffffc9049eef1460,0x22c39f90000,0x22c3a18ffff,VadS,PAGE_READWRITE,511,1,0xffffc9049ef0f3f0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b96be00,0x22c3a290000,0x22c3a497fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef0f3f0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b938ae0,0x22c3bc30000,0x22c3c02ffff,VadS,PAGE_READWRITE,170,1,0xffffc9049b94bc00,N/A,Disabled
+0,6792,python.exe,0xffffc9049b9ad3f0,0x22c3ba30000,0x22c3bb2ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b938ae0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b9640d0,0x22c3a630000,0x22c3ba2ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9ad3f0,N/A,Disabled
+0,6792,python.exe,0xffffc9049bcedcc0,0x22c3bb30000,0x22c3bc2ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9ad3f0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b9e9f70,0x22c3c2c0000,0x22c3c2cffff,VadS,PAGE_READWRITE,5,1,0xffffc9049b938ae0,N/A,Disabled
+0,6792,python.exe,0xffffc9049b938f40,0x22c3c030000,0x22c3c12ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9e9f70,N/A,Disabled
+0,6792,python.exe,0xffffc9049eacbaa0,0x7ff710840000,0x7ff71093ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9e9f70,N/A,Disabled
+0,6792,python.exe,0xffffc9049ecab3e0,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e73e620,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,6792,python.exe,0xffffc9049e7e8350,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ecab3e0,\\Windows\\System32\\version.dll,Disabled
+0,6792,python.exe,0xffffc9049bce3a90,0x7ffc976f0000,0x7ffc9779dfff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049e7e8350,\\pyf\\py310\\DLLs\\libssl-1_1.dll,Disabled
+0,6792,python.exe,0xffffc9049e952c50,0x7ffc8ac10000,0x7ffc8b060fff,Vad ,PAGE_EXECUTE_WRITECOPY,76,0,0xffffc9049bce3a90,\\pyf\\py310\\python310.dll,Disabled
+0,6792,python.exe,0xffffc9049dda3220,0x7ff711210000,0x7ff711229fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e952c50,\\pyf\\py310\\python.exe,Disabled
+0,6792,python.exe,0xffffc9049b9776d0,0x7ffc895a0000,0x7ffc898f1fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049dda3220,\\pyf\\py310\\DLLs\\libcrypto-1_1.dll,Disabled
+0,6792,python.exe,0xffffc9049b946eb0,0x7ffc97680000,0x7ffc976a7fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e952c50,\\pyf\\py310\\DLLs\\_lzma.pyd,Disabled
+0,6792,python.exe,0xffffc9049b9df6d0,0x7ffc93380000,0x7ffc93493fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b946eb0,\\pyf\\py310\\DLLs\\unicodedata.pyd,Disabled
+0,6792,python.exe,0xffffc9049b925610,0x7ffc976b0000,0x7ffc976c4fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b946eb0,\\pyf\\py310\\DLLs\\_bz2.pyd,Disabled
+0,6792,python.exe,0xffffc9049ef311c0,0x7ffc9b9b0000,0x7ffc9b9c0fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bce3a90,\\pyf\\py310\\DLLs\\_hashlib.pyd,Disabled
+0,6792,python.exe,0xffffc9049bc7eed0,0x7ffc9aed0000,0x7ffc9aed8fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ef311c0,\\pyf\\py310\\DLLs\\select.pyd,Disabled
+0,6792,python.exe,0xffffc9049e85e970,0x7ffc98670000,0x7ffc98697fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049bc7eed0,\\pyf\\py310\\DLLs\\_ssl.pyd,Disabled
+0,6792,python.exe,0xffffc9049b9b1110,0x7ffc9af50000,0x7ffc9af64fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc7eed0,\\pyf\\py310\\DLLs\\_socket.pyd,Disabled
+0,6792,python.exe,0xffffc9049b9d9f70,0x7ffca8580000,0x7ffca8599fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049ef311c0,\\Windows\\System32\\pnrpnsp.dll,Disabled
+0,6792,python.exe,0xffffc9049b9d8700,0x7ffca5420000,0x7ffca5434fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b9d9f70,\\Windows\\System32\\wshbth.dll,Disabled
+0,6792,python.exe,0xffffc9049ef2c240,0x7ffc9cc70000,0x7ffc9cc8afff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9d8700,\\pyf\\py310\\vcruntime140.dll,Disabled
+0,6792,python.exe,0xffffc9049b9d8920,0x7ffca8570000,0x7ffca857dfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9d8700,\\Windows\\System32\\winrnr.dll,Disabled
+0,6792,python.exe,0xffffc9049b9dc860,0x7ffca85a0000,0x7ffca85b5fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9d9f70,\\Windows\\System32\\NapiNSP.dll,Disabled
+0,6792,python.exe,0xffffc9049ed08b30,0x7ffcb8010000,0x7ffcb8026fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e7e8350,\\Windows\\System32\\cryptsp.dll,Disabled
+0,6792,python.exe,0xffffc9049bc9d5e0,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ed08b30,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,6792,python.exe,0xffffc9049ecce1d0,0x7ffcb7a80000,0x7ffcb7ab3fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc9d5e0,\\Windows\\System32\\rsaenh.dll,Disabled
+0,6792,python.exe,0xffffc9049b9d8880,0x7ffcb50c0000,0x7ffcb50d7fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ecce1d0,\\Windows\\System32\\nlaapi.dll,Disabled
+0,6792,python.exe,0xffffc9049b9e3920,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049bc9d5e0,\\Windows\\System32\\mswsock.dll,Disabled
+0,6792,python.exe,0xffffc9049b9d9290,0x7ffcb7c40000,0x7ffcb7ce2fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b9e3920,\\Windows\\System32\\dnsapi.dll,Disabled
+0,6792,python.exe,0xffffc9049e652b30,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ed08b30,\\Windows\\System32\\bcrypt.dll,Disabled
+0,6792,python.exe,0xffffc9049bedac00,0x7ffcb8030000,0x7ffcb803afff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e652b30,\\Windows\\System32\\cryptbase.dll,Disabled
+0,6792,python.exe,0xffffc9049bced450,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e652b30,\\Windows\\System32\\msasn1.dll,Disabled
+0,6792,python.exe,0xffffc9049b8f51c0,0x7ffcb8650000,0x7ffcb8660fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bced450,\\Windows\\System32\\kernel.appcore.dll,Disabled
+0,6792,python.exe,0xffffc9049e85c770,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049ecab3e0,\\Windows\\System32\\kernel32.dll,Disabled
+0,6792,python.exe,0xffffc9049beb07f0,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e85c770,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,6792,python.exe,0xffffc9049ee0b500,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049beb07f0,\\Windows\\System32\\KernelBase.dll,Disabled
+0,6792,python.exe,0xffffc9049b969e90,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049ee0b500,\\Windows\\System32\\gdi32full.dll,Disabled
+0,6792,python.exe,0xffffc9049b969db0,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049beb07f0,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,6792,python.exe,0xffffc9049b96b270,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049b969db0,\\Windows\\System32\\win32u.dll,Disabled
+0,6792,python.exe,0xffffc9049bcf1400,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b96b270,\\Windows\\System32\\crypt32.dll,Disabled
+0,6792,python.exe,0xffffc9049ea64d40,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b969db0,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,6792,python.exe,0xffffc9049b9d8f70,0x7ffcb97b0000,0x7ffcb97b7fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ea64d40,\\Windows\\System32\\nsi.dll,Disabled
+0,6792,python.exe,0xffffc9049ed84260,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049e85c770,\\Windows\\System32\\ws2_32.dll,Disabled
+0,6792,python.exe,0xffffc9049ea64ca0,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049ed84260,\\Windows\\System32\\advapi32.dll,Disabled
+0,6792,python.exe,0xffffc9049ed79dc0,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049ea64ca0,\\Windows\\System32\\sechost.dll,Disabled
+0,6792,python.exe,0xffffc9049b9677c0,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049ed79dc0,\\Windows\\System32\\combase.dll,Disabled
+0,6792,python.exe,0xffffc9049ed79f70,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049ea64ca0,\\Windows\\System32\\msvcrt.dll,Disabled
+0,6792,python.exe,0xffffc9049b969f70,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049ed79f70,\\Windows\\System32\\gdi32.dll,Disabled
+0,6792,python.exe,0xffffc9049b967a90,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ed84260,\\Windows\\System32\\imm32.dll,Disabled
+0,6792,python.exe,0xffffc9049b96f1a0,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b967a90,\\Windows\\System32\\user32.dll,Disabled
+0,6792,python.exe,0xffffc9049b9db1a0,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049b967a90,\\Windows\\System32\\ntdll.dll,Disabled
+0,2292,python.exe,0xffffc9049ecfdde0,0x7ff637390000,0x7ff6373b2fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,2292,python.exe,0xffffc9049ed2d5c0,0x23f08ad0000,0x23f08bcffff,VadS,PAGE_READWRITE,255,1,0xffffc9049ecfdde0,N/A,Disabled
+0,2292,python.exe,0xffffc9049ea72130,0x23f06950000,0x23f06950fff,VadS,PAGE_READWRITE,1,1,0xffffc9049ed2d5c0,N/A,Disabled
+0,2292,python.exe,0xffffc9049b99a6a0,0xd41aaa0000,0xd41ad7ffff,VadS,PAGE_READWRITE,18,1,0xffffc9049ea72130,N/A,Disabled
+0,2292,python.exe,0xffffc9049ee29510,0xd41a000000,0xd41a1fffff,VadS,PAGE_READWRITE,13,1,0xffffc9049b99a6a0,N/A,Disabled
+0,2292,python.exe,0xffffc9049ddf4440,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049ee29510,N/A,Disabled
+0,2292,python.exe,0xffffc9049ef14120,0x5dcd0000,0x5dcf5fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049ddf4440,\\Program Files\\Bonjour\\mdnsNSP.dll,Disabled
+0,2292,python.exe,0xffffc9049b98f2e0,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049ddf4440,N/A,Disabled
+0,2292,python.exe,0xffffc9049e89f1a0,0xd41a200000,0xd41a4dffff,VadS,PAGE_READWRITE,14,1,0xffffc9049ee29510,N/A,Disabled
+0,2292,python.exe,0xffffc9049bce01a0,0x23f068f0000,0x23f068fffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049b99a6a0,N/A,Disabled
+0,2292,python.exe,0xffffc9049d0f3660,0xd41b900000,0xd41bbdffff,VadS,PAGE_READWRITE,5,1,0xffffc9049bce01a0,N/A,Disabled
+0,2292,python.exe,0xffffc9049b930bb0,0xd41ad80000,0xd41b05ffff,VadS,PAGE_READWRITE,18,1,0xffffc9049d0f3660,N/A,Disabled
+0,2292,python.exe,0xffffc9049d0ed9d0,0xd41b340000,0xd41b61ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049b930bb0,N/A,Disabled
+0,2292,python.exe,0xffffc9049d0f2710,0xd41bbe0000,0xd41bebffff,VadS,PAGE_READWRITE,5,1,0xffffc9049d0f3660,N/A,Disabled
+0,2292,python.exe,0xffffc9049ee035a0,0x23f06910000,0x23f06928fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bce01a0,N/A,Disabled
+0,2292,python.exe,0xffffc9049ec98400,0x23f06900000,0x23f06901fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ee035a0,N/A,Disabled
+0,2292,python.exe,0xffffc9049d5c5620,0x23f06930000,0x23f06933fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ee035a0,N/A,Disabled
+0,2292,python.exe,0xffffc9049dd701a0,0x23f06940000,0x23f06941fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d5c5620,N/A,Disabled
+0,2292,python.exe,0xffffc9049d755e80,0x23f08a50000,0x23f08a5cfff,VadS,PAGE_READWRITE,1,1,0xffffc9049ea72130,N/A,Disabled
+0,2292,python.exe,0xffffc9049ea5b440,0x23f08970000,0x23f08a34fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d755e80,\\Windows\\System32\\locale.nls,Disabled
+0,2292,python.exe,0xffffc9049e5ce180,0x23f06960000,0x23f08960fff,VadS,PAGE_READWRITE,1,1,0xffffc9049ea5b440,N/A,Disabled
+0,2292,python.exe,0xffffc9049eb497c0,0x23f08a40000,0x23f08a4cfff,VadS,PAGE_READWRITE,5,1,0xffffc9049ea5b440,N/A,Disabled
+0,2292,python.exe,0xffffc9049bcc7420,0x23f08a70000,0x23f08a80fff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049d755e80,\\pyf\\py315\\python3.dll,Disabled
+0,2292,python.exe,0xffffc9049d05e1c0,0x23f08a60000,0x23f08a63fff,VadS,PAGE_READWRITE,4,1,0xffffc9049bcc7420,N/A,Disabled
+0,2292,python.exe,0xffffc9049bcc3f70,0x23f08aa0000,0x23f08ab0fff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049bcc7420,\\pyf\\py315\\abi3t-compat\\python3t.dll,Disabled
+0,2292,python.exe,0xffffc9049bcc71b0,0x23f08a90000,0x23f08a91fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcc3f70,N/A,Disabled
+0,2292,python.exe,0xffffc9049eef11f0,0x23f08ac0000,0x23f08ac2fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcc3f70,N/A,Disabled
+0,2292,python.exe,0xffffc9049d060180,0x23f0b450000,0x23f0b451fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ed2d5c0,N/A,Disabled
+0,2292,python.exe,0xffffc9049ee7b5e0,0x23f08e80000,0x23f08f7ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049d060180,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9eec20,0x23f08d10000,0x23f08d11fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ee7b5e0,N/A,Disabled
+0,2292,python.exe,0xffffc9049bcfbef0,0x23f08ce0000,0x23f08ce1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9eec20,N/A,Disabled
+0,2292,python.exe,0xffffc9049bc88f70,0x23f08cd0000,0x23f08cd1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcfbef0,N/A,Disabled
+0,2292,python.exe,0xffffc9049e804ac0,0x23f08bd0000,0x23f08ccffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bc88f70,N/A,Disabled
+0,2292,python.exe,0xffffc9049b93ac10,0x23f08d00000,0x23f08d00fff,VadS,PAGE_READWRITE,1,1,0xffffc9049bcfbef0,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9d6260,0x23f08cf0000,0x23f08cf0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b93ac10,N/A,Disabled
+0,2292,python.exe,0xffffc9049dc77550,0x23f08d40000,0x23f08d4ffff,VadS,PAGE_READWRITE,7,1,0xffffc9049b9eec20,N/A,Disabled
+0,2292,python.exe,0xffffc9049b95cb60,0x23f08d20000,0x23f08d21fff,Vad ,PAGE_READONLY,0,0,0xffffc9049dc77550,N/A,Disabled
+0,2292,python.exe,0xffffc9049d07fdf0,0x23f08d30000,0x23f08d31fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b95cb60,N/A,Disabled
+0,2292,python.exe,0xffffc9049bcb7550,0x23f08d50000,0x23f08e7dfff,Vad ,PAGE_READONLY,0,0,0xffffc9049dc77550,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,2292,python.exe,0xffffc9049b93d160,0x23f09a80000,0x23f09c87fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ee7b5e0,N/A,Disabled
+0,2292,python.exe,0xffffc9049b977010,0x23f09380000,0x23f0947ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b93d160,N/A,Disabled
+0,2292,python.exe,0xffffc9049e91b600,0x23f09080000,0x23f0927ffff,VadS,PAGE_READWRITE,504,1,0xffffc9049b977010,N/A,Disabled
+0,2292,python.exe,0xffffc9049ecce180,0x23f08f80000,0x23f0907ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049e91b600,N/A,Disabled
+0,2292,python.exe,0xffffc9049ed126b0,0x23f09280000,0x23f0937ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049e91b600,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9da340,0x23f09580000,0x23f0997ffff,VadS,PAGE_READWRITE,999,1,0xffffc9049b977010,N/A,Disabled
+0,2292,python.exe,0xffffc9049b993010,0x23f09480000,0x23f0957ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9da340,N/A,Disabled
+0,2292,python.exe,0xffffc9049bcf6ef0,0x23f09980000,0x23f09a7ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9da340,N/A,Disabled
+0,2292,python.exe,0xffffc9049b8f40c0,0x23f0b320000,0x23f0b41ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b93d160,N/A,Disabled
+0,2292,python.exe,0xffffc9049b93b820,0x23f09e20000,0x23f0b21ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b8f40c0,N/A,Disabled
+0,2292,python.exe,0xffffc9049b93b9a0,0x23f09c90000,0x23f09e10fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b93b820,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9e7420,0x23f0b220000,0x23f0b31ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b93b820,N/A,Disabled
+0,2292,python.exe,0xffffc9049b920800,0x23f0b430000,0x23f0b431fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b8f40c0,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9a1b10,0x23f0b420000,0x23f0b421fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b920800,N/A,Disabled
+0,2292,python.exe,0xffffc9049ef499b0,0x23f0b440000,0x23f0b441fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b920800,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9c3160,0x23f0bf90000,0x23f0bf93fff,VadS,PAGE_READWRITE,4,1,0xffffc9049d060180,N/A,Disabled
+0,2292,python.exe,0xffffc9049edc1830,0x23f0be60000,0x23f0bf5ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9c3160,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9e5150,0x23f0bc60000,0x23f0bd5ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049edc1830,N/A,Disabled
+0,2292,python.exe,0xffffc9049d061ea0,0x23f0b460000,0x23f0bc5ffff,VadS,PAGE_READWRITE,107,1,0xffffc9049b9e5150,N/A,Disabled
+0,2292,python.exe,0xffffc9049b91d4c0,0x23f0bd60000,0x23f0be5ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9e5150,N/A,Disabled
+0,2292,python.exe,0xffffc9049b9a6010,0x23f0bf70000,0x23f0bf71fff,Vad ,PAGE_READONLY,0,0,0xffffc9049edc1830,N/A,Disabled
+0,2292,python.exe,0xffffc9049b8fa920,0x23f0bf60000,0x23f0bf61fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9a6010,N/A,Disabled
+0,2292,python.exe,0xffffc9049b7fd1a0,0x23f0bf80000,0x23f0bf81fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9a6010,N/A,Disabled
+0,2292,python.exe,0xffffc9049b930860,0x23f0bfc0000,0x23f0bfc3fff,VadS,PAGE_READWRITE,4,1,0xffffc9049b9c3160,N/A,Disabled
+0,2292,python.exe,0xffffc9049b91dd20,0x23f0bfb0000,0x23f0bfb0fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b930860,N/A,Disabled
+0,2292,python.exe,0xffffc9049b8f4f70,0x23f0bfa0000,0x23f0bfa2fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b91dd20,N/A,Disabled
+0,2292,python.exe,0xffffc9049b8fa480,0x23f0c060000,0x23f0c06ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049b930860,N/A,Disabled
+0,2292,python.exe,0xffffc9049dde5150,0x7ff637290000,0x7ff63738ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b8fa480,N/A,Disabled
+0,2292,python.exe,0xffffc9049beb0750,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049ecfdde0,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,2292,python.exe,0xffffc9049d067110,0x7ffc96a60000,0x7ffc96aaefff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049beb0750,\\pyf\\py315\\DLLs\\_decimal.pyd,Disabled
+0,2292,python.exe,0xffffc9049ec984a0,0x7ffc8a430000,0x7ffc8ac0bfff,Vad ,PAGE_EXECUTE_WRITECOPY,246,0,0xffffc9049d067110,\\pyf\\py315\\python315.dll,Disabled
+0,2292,python.exe,0xffffc9049b7fd010,0x7ffc87f90000,0x7ffc87fb0fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ec984a0,\\pyf\\py315\\DLLs\\_sqlite3.pyd,Disabled
+0,2292,python.exe,0xffffc9049b8f4e30,0x7ffc87d30000,0x7ffc87de6fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b7fd010,\\pyf\\py315\\DLLs\\unicodedata.pyd,Disabled
+0,2292,python.exe,0xffffc9049b9a0290,0x7ff637680000,0x7ff637699fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b8f4e30,\\pyf\\py315\\python.exe,Disabled
+0,2292,python.exe,0xffffc9049b984f70,0x7ffc87df0000,0x7ffc87f8afff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b8f4e30,\\pyf\\py315\\DLLs\\sqlite3.dll,Disabled
+0,2292,python.exe,0xffffc9049b9e2690,0x7ffc882d0000,0x7ffc88411fff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049b7fd010,\\pyf\\py315\\DLLs\\libssl-3.dll,Disabled
+0,2292,python.exe,0xffffc9049e8e3ed0,0x7ffc87fc0000,0x7ffc8803bfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9e2690,\\pyf\\py315\\DLLs\\_zstd.pyd,Disabled
+0,2292,python.exe,0xffffc9049b944200,0x7ffc88770000,0x7ffc88d33fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b9e2690,\\pyf\\py315\\DLLs\\libcrypto-3.dll,Disabled
+0,2292,python.exe,0xffffc9049d065c70,0x7ffc93310000,0x7ffc93343fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ec984a0,\\pyf\\py315\\DLLs\\pyexpat.pyd,Disabled
+0,2292,python.exe,0xffffc9049d082c50,0x7ffc968c0000,0x7ffc968e9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d065c70,\\pyf\\py315\\DLLs\\_lzma.pyd,Disabled
+0,2292,python.exe,0xffffc9049dd3e530,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d067110,\\Windows\\System32\\version.dll,Disabled
+0,2292,python.exe,0xffffc9049ea7dcf0,0x7ffc9cc30000,0x7ffc9cc5bfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049dd3e530,\\pyf\\py315\\vcruntime140.dll,Disabled
+0,2292,python.exe,0xffffc9049b9e7470,0x7ffc975d0000,0x7ffc975fffff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049ea7dcf0,\\pyf\\py315\\DLLs\\_ssl.pyd,Disabled
+0,2292,python.exe,0xffffc9049b9a4010,0x7ffc97110000,0x7ffc9711bfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9e7470,\\pyf\\py315\\vcruntime140_1.dll,Disabled
+0,2292,python.exe,0xffffc9049b9dc900,0x7ffc97090000,0x7ffc970a4fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9a4010,\\pyf\\py315\\DLLs\\_bz2.pyd,Disabled
+0,2292,python.exe,0xffffc9049b8f4010,0x7ffc975c0000,0x7ffc975c9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9a4010,\\pyf\\py315\\DLLs\\_wmi.pyd,Disabled
+0,2292,python.exe,0xffffc9049d06d3a0,0x7ffc98630000,0x7ffc98638fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9e7470,\\pyf\\py315\\DLLs\\select.pyd,Disabled
+0,2292,python.exe,0xffffc9049b91db60,0x7ffc976d0000,0x7ffc976e0fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d06d3a0,\\pyf\\py315\\DLLs\\_hashlib.pyd,Disabled
+0,2292,python.exe,0xffffc9049bc96e00,0x7ffc9af30000,0x7ffc9af44fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d06d3a0,\\pyf\\py315\\DLLs\\_socket.pyd,Disabled
+0,2292,python.exe,0xffffc9049b7fb8c0,0x7ffca8580000,0x7ffca8599fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049ea7dcf0,\\Windows\\System32\\pnrpnsp.dll,Disabled
+0,2292,python.exe,0xffffc9049b8fc460,0x7ffca8570000,0x7ffca857dfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b7fb8c0,\\Windows\\System32\\winrnr.dll,Disabled
+0,2292,python.exe,0xffffc9049b9792a0,0x7ffca5420000,0x7ffca5434fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b8fc460,\\Windows\\System32\\wshbth.dll,Disabled
+0,2292,python.exe,0xffffc9049b9f3e90,0x7ffca85a0000,0x7ffca85b5fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b7fb8c0,\\Windows\\System32\\NapiNSP.dll,Disabled
+0,2292,python.exe,0xffffc9049bc88e90,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049dd3e530,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,2292,python.exe,0xffffc9049b9a1010,0x7ffcb5220000,0x7ffcb53b6fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049bc88e90,\\Windows\\System32\\propsys.dll,Disabled
+0,2292,python.exe,0xffffc9049b8f5700,0x7ffcb50c0000,0x7ffcb50d7fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9a1010,\\Windows\\System32\\nlaapi.dll,Disabled
+0,2292,python.exe,0xffffc9049dd3e3f0,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc88e90,\\Windows\\System32\\bcrypt.dll,Disabled
+0,2292,python.exe,0xffffc9049eee3280,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049dd3e3f0,\\Windows\\System32\\mswsock.dll,Disabled
+0,2292,python.exe,0xffffc9049b8fe100,0x7ffcb7c40000,0x7ffcb7ce2fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049eee3280,\\Windows\\System32\\dnsapi.dll,Disabled
+0,2292,python.exe,0xffffc9049b93dba0,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049dd3e3f0,\\Windows\\System32\\msasn1.dll,Disabled
+0,2292,python.exe,0xffffc9049b8f4ed0,0x7ffcb8650000,0x7ffcb8660fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b93dba0,\\Windows\\System32\\kernel.appcore.dll,Disabled
+0,2292,python.exe,0xffffc9049eaec5c0,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049beb0750,\\Windows\\System32\\kernel32.dll,Disabled
+0,2292,python.exe,0xffffc9049bea9c90,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049eaec5c0,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,2292,python.exe,0xffffc9049e996bc0,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049bea9c90,\\Windows\\System32\\KernelBase.dll,Disabled
+0,2292,python.exe,0xffffc9049b93d680,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049e996bc0,\\Windows\\System32\\gdi32full.dll,Disabled
+0,2292,python.exe,0xffffc9049b9a3010,0x7ffcb9700000,0x7ffcb97a9fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049bea9c90,\\Windows\\System32\\SHCore.dll,Disabled
+0,2292,python.exe,0xffffc9049b93d7c0,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049b9a3010,\\Windows\\System32\\win32u.dll,Disabled
+0,2292,python.exe,0xffffc9049b93dc40,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b93d7c0,\\Windows\\System32\\crypt32.dll,Disabled
+0,2292,python.exe,0xffffc9049b93d5e0,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b93d7c0,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,2292,python.exe,0xffffc9049ea7df70,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b9a3010,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,2292,python.exe,0xffffc9049b8f8de0,0x7ffcb97b0000,0x7ffcb97b7fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ea7df70,\\Windows\\System32\\nsi.dll,Disabled
+0,2292,python.exe,0xffffc9049bc8df70,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049eaec5c0,\\Windows\\System32\\ws2_32.dll,Disabled
+0,2292,python.exe,0xffffc9049ea7ded0,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049bc8df70,\\Windows\\System32\\advapi32.dll,Disabled
+0,2292,python.exe,0xffffc9049ea7dd90,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049ea7ded0,\\Windows\\System32\\sechost.dll,Disabled
+0,2292,python.exe,0xffffc9049b93c540,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049ea7dd90,\\Windows\\System32\\combase.dll,Disabled
+0,2292,python.exe,0xffffc9049b941920,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049ea7ded0,\\Windows\\System32\\gdi32.dll,Disabled
+0,2292,python.exe,0xffffc9049d06d770,0x7ffcbb680000,0x7ffcbb73efff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b941920,\\Windows\\System32\\oleaut32.dll,Disabled
+0,2292,python.exe,0xffffc9049ea7de30,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b941920,\\Windows\\System32\\msvcrt.dll,Disabled
+0,2292,python.exe,0xffffc9049b93c5e0,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc8df70,\\Windows\\System32\\imm32.dll,Disabled
+0,2292,python.exe,0xffffc9049b93d860,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b93c5e0,\\Windows\\System32\\user32.dll,Disabled
+0,2292,python.exe,0xffffc9049ea7fc50,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049b93c5e0,\\Windows\\System32\\ntdll.dll,Disabled
+0,180,python.exe,0xffffc9049eeb18e0,0x7ff7767d0000,0x7ff7767f2fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,180,python.exe,0xffffc9049e43f220,0x27cdad30000,0x27cdad3ffff,VadS,PAGE_READWRITE,7,1,0xffffc9049eeb18e0,N/A,Disabled
+0,180,python.exe,0xffffc9049ee741f0,0x27cd89d0000,0x27cd89d0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049e43f220,N/A,Disabled
+0,180,python.exe,0xffffc9049d06c250,0x7facdc0000,0x7facfaffff,VadS,PAGE_READWRITE,18,1,0xffffc9049ee741f0,N/A,Disabled
+0,180,python.exe,0xffffc9049ed39ac0,0x7fac400000,0x7fac5fffff,VadS,PAGE_READWRITE,11,1,0xffffc9049d06c250,N/A,Disabled
+0,180,python.exe,0xffffc9049ee732c0,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049ed39ac0,N/A,Disabled
+0,180,python.exe,0xffffc9049d068f70,0x5dcd0000,0x5dcf5fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049ee732c0,\\Program Files\\Bonjour\\mdnsNSP.dll,Disabled
+0,180,python.exe,0xffffc9049eaee6a0,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049ee732c0,N/A,Disabled
+0,180,python.exe,0xffffc9049ed02f00,0x7fac600000,0x7fac7effff,VadS,PAGE_READWRITE,17,1,0xffffc9049ed39ac0,N/A,Disabled
+0,180,python.exe,0xffffc9049e65a720,0x27cd8970000,0x27cd897ffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049d06c250,N/A,Disabled
+0,180,python.exe,0xffffc9049d0f2850,0x7fad960000,0x7fadb4ffff,VadS,PAGE_READWRITE,4,1,0xffffc9049e65a720,N/A,Disabled
+0,180,python.exe,0xffffc9049d178620,0x7fad1a0000,0x7fad38ffff,VadS,PAGE_READWRITE,4,1,0xffffc9049d0f2850,N/A,Disabled
+0,180,python.exe,0xffffc9049d0f2760,0x7fadb50000,0x7fadd3ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049d0f2850,N/A,Disabled
+0,180,python.exe,0xffffc9049ef40f70,0x27cd8990000,0x27cd89a8fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e65a720,N/A,Disabled
+0,180,python.exe,0xffffc9049e6581b0,0x27cd8980000,0x27cd8981fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef40f70,N/A,Disabled
+0,180,python.exe,0xffffc9049ef40850,0x27cd89b0000,0x27cd89b3fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef40f70,N/A,Disabled
+0,180,python.exe,0xffffc9049d0fd380,0x27cd89c0000,0x27cd89c1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef40850,N/A,Disabled
+0,180,python.exe,0xffffc9049e771a20,0x27cdaaf0000,0x27cdabeffff,VadS,PAGE_READWRITE,255,1,0xffffc9049ee741f0,N/A,Disabled
+0,180,python.exe,0xffffc9049e95f110,0x27cda9f0000,0x27cdaab4fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e771a20,\\Windows\\System32\\locale.nls,Disabled
+0,180,python.exe,0xffffc9049e991b30,0x27cd89e0000,0x27cda9e0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049e95f110,N/A,Disabled
+0,180,python.exe,0xffffc9049e70c890,0x27cdaad0000,0x27cdaadcfff,VadS,PAGE_READWRITE,1,1,0xffffc9049e95f110,N/A,Disabled
+0,180,python.exe,0xffffc9049e354910,0x27cdaac0000,0x27cdaaccfff,VadS,PAGE_READWRITE,4,1,0xffffc9049e70c890,N/A,Disabled
+0,180,python.exe,0xffffc9049b99aac0,0x27cdaae0000,0x27cdaae1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e70c890,N/A,Disabled
+0,180,python.exe,0xffffc9049bcdcea0,0x27cdac30000,0x27cdac6ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049e771a20,N/A,Disabled
+0,180,python.exe,0xffffc9049e5f5110,0x27cdabf0000,0x27cdac2ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bcdcea0,N/A,Disabled
+0,180,python.exe,0xffffc9049ee39950,0x27cdacb0000,0x27cdaceffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bcdcea0,N/A,Disabled
+0,180,python.exe,0xffffc9049d648260,0x27cdac70000,0x27cdacaffff,VadS,PAGE_READWRITE,64,1,0xffffc9049ee39950,N/A,Disabled
+0,180,python.exe,0xffffc9049ef05250,0x27cdacf0000,0x27cdad2ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049ee39950,N/A,Disabled
+0,180,python.exe,0xffffc9049b9eae10,0x27cdd5a0000,0x27cdd5a0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049e43f220,N/A,Disabled
+0,180,python.exe,0xffffc9049bc7fa50,0x27cdb7c0000,0x27cdb7fffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9eae10,N/A,Disabled
+0,180,python.exe,0xffffc9049b9a90c0,0x27cdb460000,0x27cdb49ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bc7fa50,N/A,Disabled
+0,180,python.exe,0xffffc9049bcfd900,0x27cdb1f0000,0x27cdb2d5fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9a90c0,\\Windows\\SysWOW64\\en-US\\kernel32.dll.mui,Disabled
+0,180,python.exe,0xffffc9049ee24920,0x27cdb080000,0x27cdb1adfff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcfd900,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,180,python.exe,0xffffc9049bec5710,0x27cdad40000,0x27cdb076fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ee24920,\\Windows\\Globalization\\Sorting\\SortDefault.nls,Disabled
+0,180,python.exe,0xffffc9049eb04210,0x27cdb1b0000,0x27cdb1effff,VadS,PAGE_READWRITE,64,1,0xffffc9049ee24920,N/A,Disabled
+0,180,python.exe,0xffffc9049ef512b0,0x27cdb3e0000,0x27cdb41ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bcfd900,N/A,Disabled
+0,180,python.exe,0xffffc9049ef4e210,0x27cdb2e0000,0x27cdb3dffff,VadS,PAGE_READWRITE,255,1,0xffffc9049ef512b0,N/A,Disabled
+0,180,python.exe,0xffffc9049b96d240,0x27cdb420000,0x27cdb45ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049ef512b0,N/A,Disabled
+0,180,python.exe,0xffffc9049b9ac700,0x27cdb560000,0x27cdb59ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9a90c0,N/A,Disabled
+0,180,python.exe,0xffffc9049b989600,0x27cdb4e0000,0x27cdb51ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9ac700,N/A,Disabled
+0,180,python.exe,0xffffc9049b9a30c0,0x27cdb4a0000,0x27cdb4dffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b989600,N/A,Disabled
+0,180,python.exe,0xffffc9049b9c6470,0x27cdb520000,0x27cdb55ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b989600,N/A,Disabled
+0,180,python.exe,0xffffc9049bca4f00,0x27cdb5b0000,0x27cdb7affff,VadS,PAGE_READWRITE,362,1,0xffffc9049b9ac700,N/A,Disabled
+0,180,python.exe,0xffffc9049d185170,0x27cdb5a0000,0x27cdb5a1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bca4f00,N/A,Disabled
+0,180,python.exe,0xffffc9049bc81680,0x27cdb7b0000,0x27cdb7b1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bca4f00,N/A,Disabled
+0,180,python.exe,0xffffc9049bc01c00,0x27cdb930000,0x27cdbd2ffff,VadS,PAGE_READWRITE,137,1,0xffffc9049bc7fa50,N/A,Disabled
+0,180,python.exe,0xffffc9049bc18a40,0x27cdb860000,0x27cdb861fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc01c00,N/A,Disabled
+0,180,python.exe,0xffffc9049bccab70,0x27cdb810000,0x27cdb84ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bc18a40,N/A,Disabled
+0,180,python.exe,0xffffc9049d6b3770,0x27cdb800000,0x27cdb801fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bccab70,N/A,Disabled
+0,180,python.exe,0xffffc9049bcd92c0,0x27cdb850000,0x27cdb851fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bccab70,N/A,Disabled
+0,180,python.exe,0xffffc9049bcca800,0x27cdb8b0000,0x27cdb8effff,VadS,PAGE_READWRITE,64,1,0xffffc9049bc18a40,N/A,Disabled
+0,180,python.exe,0xffffc9049e85ea10,0x27cdb870000,0x27cdb8affff,VadS,PAGE_READWRITE,64,1,0xffffc9049bcca800,N/A,Disabled
+0,180,python.exe,0xffffc9049bcf7d50,0x27cdb8f0000,0x27cdb92ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049bcca800,N/A,Disabled
+0,180,python.exe,0xffffc9049b938b30,0x27cdbdf0000,0x27cdbdf1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc01c00,N/A,Disabled
+0,180,python.exe,0xffffc9049b9441b0,0x27cdbd70000,0x27cdbdaffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b938b30,N/A,Disabled
+0,180,python.exe,0xffffc9049bc011a0,0x27cdbd30000,0x27cdbd6ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9441b0,N/A,Disabled
+0,180,python.exe,0xffffc9049bcdbc20,0x27cdbdb0000,0x27cdbdeffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b9441b0,N/A,Disabled
+0,180,python.exe,0xffffc9049b9ebc40,0x27cdc010000,0x27cdc190fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b938b30,N/A,Disabled
+0,180,python.exe,0xffffc9049b9371d0,0x27cdbe00000,0x27cdc007fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9ebc40,N/A,Disabled
+0,180,python.exe,0xffffc9049b9ead70,0x27cdc1a0000,0x27cdd59ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9ebc40,N/A,Disabled
+0,180,python.exe,0xffffc9049d068d40,0x27cdd640000,0x27cdd640fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9eae10,N/A,Disabled
+0,180,python.exe,0xffffc9049b925c20,0x27cdd610000,0x27cdd611fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d068d40,N/A,Disabled
+0,180,python.exe,0xffffc9049b93d720,0x27cdd5c0000,0x27cdd5c1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b925c20,N/A,Disabled
+0,180,python.exe,0xffffc9049b9eac00,0x27cdd5b0000,0x27cdd5b0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b93d720,N/A,Disabled
+0,180,python.exe,0xffffc9049bc01710,0x27cdd5d0000,0x27cdd60ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049b93d720,N/A,Disabled
+0,180,python.exe,0xffffc9049d076d60,0x27cdd630000,0x27cdd631fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b925c20,N/A,Disabled
+0,180,python.exe,0xffffc9049d07f4b0,0x27cdd620000,0x27cdd621fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d076d60,N/A,Disabled
+0,180,python.exe,0xffffc9049de938c0,0x27cdd7d0000,0x27cddfcffff,VadS,PAGE_READWRITE,79,1,0xffffc9049d068d40,N/A,Disabled
+0,180,python.exe,0xffffc9049d06f220,0x27cdd700000,0x27cdd70ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049de938c0,N/A,Disabled
+0,180,python.exe,0xffffc9049edbefc0,0x27cdd650000,0x27cdd68ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049d06f220,N/A,Disabled
+0,180,python.exe,0xffffc9049da088b0,0x27cdd690000,0x27cdd691fff,Vad ,PAGE_READONLY,0,0,0xffffc9049edbefc0,N/A,Disabled
+0,180,python.exe,0xffffc9049e827960,0x27cdd750000,0x27cdd78ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049d06f220,N/A,Disabled
+0,180,python.exe,0xffffc9049defab90,0x27cdd710000,0x27cdd74ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049e827960,N/A,Disabled
+0,180,python.exe,0xffffc9049ddfdd30,0x27cdd790000,0x27cdd7cffff,VadS,PAGE_READWRITE,64,1,0xffffc9049e827960,N/A,Disabled
+0,180,python.exe,0xffffc9049df478d0,0x27cde050000,0x27cde08ffff,VadS,PAGE_READWRITE,64,1,0xffffc9049de938c0,N/A,Disabled
+0,180,python.exe,0xffffc9049bec5310,0x7ff7766d0000,0x7ff7767cffff,Vad ,PAGE_READONLY,0,0,0xffffc9049df478d0,N/A,Disabled
+0,180,python.exe,0xffffc9049e6f52c0,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049eeb18e0,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,180,python.exe,0xffffc9049bcd82d0,0x7ffc98640000,0x7ffc98669fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e6f52c0,\\pyf\\py39\\DLLs\\_lzma.pyd,Disabled
+0,180,python.exe,0xffffc9049bccfc40,0x7ffc89900000,0x7ffc89d7bfff,Vad ,PAGE_EXECUTE_WRITECOPY,108,0,0xffffc9049bcd82d0,\\pyf\\py39\\python39.dll,Disabled
+0,180,python.exe,0xffffc9049d0775b0,0x7ffc88040000,0x7ffc881bbfff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049bccfc40,\\pyf\\py39\\DLLs\\sqlite3.dll,Disabled
+0,180,python.exe,0xffffc9049ee5b7f0,0x7ff7770b0000,0x7ff7770cbfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d0775b0,\\pyf\\py39\\python.exe,Disabled
+0,180,python.exe,0xffffc9049b9380b0,0x7ffc88420000,0x7ffc8876ffff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049d0775b0,\\pyf\\py39\\DLLs\\libcrypto-1_1.dll,Disabled
+0,180,python.exe,0xffffc9049b926240,0x7ffc97600000,0x7ffc97626fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049bccfc40,\\pyf\\py39\\DLLs\\_ssl.pyd,Disabled
+0,180,python.exe,0xffffc9049d07f0e0,0x7ffc970b0000,0x7ffc970c7fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b926240,\\pyf\\py39\\DLLs\\_sqlite3.pyd,Disabled
+0,180,python.exe,0xffffc9049b930130,0x7ffc934a0000,0x7ffc9354cfff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049d07f0e0,\\pyf\\py39\\DLLs\\libssl-1_1.dll,Disabled
+0,180,python.exe,0xffffc9049b9df360,0x7ffc97120000,0x7ffc97162fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d07f0e0,\\pyf\\py39\\DLLs\\_decimal.pyd,Disabled
+0,180,python.exe,0xffffc9049b93d200,0x7ffc97630000,0x7ffc97641fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b926240,\\pyf\\py39\\DLLs\\_hashlib.pyd,Disabled
+0,180,python.exe,0xffffc9049e516610,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bcd82d0,\\Windows\\System32\\version.dll,Disabled
+0,180,python.exe,0xffffc9049d1850d0,0x7ffc9b2c0000,0x7ffc9b2d5fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e516610,\\pyf\\py39\\DLLs\\_socket.pyd,Disabled
+0,180,python.exe,0xffffc9049bcdb760,0x7ffc9ac60000,0x7ffc9ac76fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d1850d0,\\pyf\\py39\\DLLs\\_bz2.pyd,Disabled
+0,180,python.exe,0xffffc9049bc14da0,0x7ffc9acd0000,0x7ffc9acd8fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bcdb760,\\pyf\\py39\\DLLs\\_queue.pyd,Disabled
+0,180,python.exe,0xffffc9049b986120,0x7ffc9ccb0000,0x7ffc9ccbefff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049d1850d0,\\pyf\\py39\\python3.dll,Disabled
+0,180,python.exe,0xffffc9049e5166b0,0x7ffc9c320000,0x7ffc9c33afff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b986120,\\pyf\\py39\\vcruntime140.dll,Disabled
+0,180,python.exe,0xffffc9049bc88100,0x7ffc9b9a0000,0x7ffc9b9a9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e5166b0,\\pyf\\py39\\DLLs\\select.pyd,Disabled
+0,180,python.exe,0xffffc9049d0672b0,0x7ffcaebf0000,0x7ffcaebf9fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b986120,\\Windows\\System32\\rasadhlp.dll,Disabled
+0,180,python.exe,0xffffc9049d60f0c0,0x7ffcab1f0000,0x7ffcab303fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d0672b0,\\pyf\\py39\\DLLs\\unicodedata.pyd,Disabled
+0,180,python.exe,0xffffc9049d067010,0x7ffcb1590000,0x7ffcb15fbfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d0672b0,\\Windows\\System32\\FWPUCLNT.DLL,Disabled
+0,180,python.exe,0xffffc9049e516750,0x7ffcb8010000,0x7ffcb8026fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e516610,\\Windows\\System32\\cryptsp.dll,Disabled
+0,180,python.exe,0xffffc9049b9f17c0,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e516750,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,180,python.exe,0xffffc9049bccfce0,0x7ffcb7a80000,0x7ffcb7ab3fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9f17c0,\\Windows\\System32\\rsaenh.dll,Disabled
+0,180,python.exe,0xffffc9049d06bc10,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b9f17c0,\\Windows\\System32\\mswsock.dll,Disabled
+0,180,python.exe,0xffffc9049d076490,0x7ffcb7c40000,0x7ffcb7ce2fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d06bc10,\\Windows\\System32\\dnsapi.dll,Disabled
+0,180,python.exe,0xffffc9049bcfd860,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e516750,\\Windows\\System32\\bcrypt.dll,Disabled
+0,180,python.exe,0xffffc9049bec5670,0x7ffcb8030000,0x7ffcb803afff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bcfd860,\\Windows\\System32\\cryptbase.dll,Disabled
+0,180,python.exe,0xffffc9049b9eaae0,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bcfd860,\\Windows\\System32\\msasn1.dll,Disabled
+0,180,python.exe,0xffffc9049d06c420,0x7ffcb8650000,0x7ffcb8660fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9eaae0,\\Windows\\System32\\kernel.appcore.dll,Disabled
+0,180,python.exe,0xffffc9049ec71a30,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049e6f52c0,\\Windows\\System32\\kernel32.dll,Disabled
+0,180,python.exe,0xffffc9049bec55d0,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ec71a30,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,180,python.exe,0xffffc9049e61e8c0,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049bec55d0,\\Windows\\System32\\KernelBase.dll,Disabled
+0,180,python.exe,0xffffc9049b937d90,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049e61e8c0,\\Windows\\System32\\gdi32full.dll,Disabled
+0,180,python.exe,0xffffc9049b937cf0,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049bec55d0,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,180,python.exe,0xffffc9049b937ed0,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049b937cf0,\\Windows\\System32\\win32u.dll,Disabled
+0,180,python.exe,0xffffc9049b93d330,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b937ed0,\\Windows\\System32\\crypt32.dll,Disabled
+0,180,python.exe,0xffffc9049e5169d0,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b937cf0,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,180,python.exe,0xffffc9049d078a80,0x7ffcb97b0000,0x7ffcb97b7fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e5169d0,\\Windows\\System32\\nsi.dll,Disabled
+0,180,python.exe,0xffffc9049e516a70,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049ec71a30,\\Windows\\System32\\ws2_32.dll,Disabled
+0,180,python.exe,0xffffc9049e516930,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049e516a70,\\Windows\\System32\\advapi32.dll,Disabled
+0,180,python.exe,0xffffc9049e5167f0,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e516930,\\Windows\\System32\\sechost.dll,Disabled
+0,180,python.exe,0xffffc9049b9ec010,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049e5167f0,\\Windows\\System32\\combase.dll,Disabled
+0,180,python.exe,0xffffc9049e516890,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049e516930,\\Windows\\System32\\msvcrt.dll,Disabled
+0,180,python.exe,0xffffc9049b937e30,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049e516890,\\Windows\\System32\\gdi32.dll,Disabled
+0,180,python.exe,0xffffc9049b937130,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e516a70,\\Windows\\System32\\imm32.dll,Disabled
+0,180,python.exe,0xffffc9049b937f70,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b937130,\\Windows\\System32\\user32.dll,Disabled
+0,180,python.exe,0xffffc9049eeb1980,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049b937130,\\Windows\\System32\\ntdll.dll,Disabled
+0,2436,python.exe,0xffffc9049eefb600,0x7ff71fe60000,0x7ff71fe82fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,2436,python.exe,0xffffc9049bcaab30,0x21bf68c0000,0x21bf68ccfff,VadS,PAGE_READWRITE,1,1,0xffffc9049eefb600,N/A,Disabled
+0,2436,python.exe,0xffffc9049bcc21d0,0xb10dd90000,0xb10df7ffff,VadS,PAGE_READWRITE,4,1,0xffffc9049bcaab30,N/A,Disabled
+0,2436,python.exe,0xffffc9049e66d190,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049bcc21d0,N/A,Disabled
+0,2436,python.exe,0xffffc9049e41b920,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049e66d190,N/A,Disabled
+0,2436,python.exe,0xffffc9049b948d10,0x5dcd0000,0x5dcf5fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e41b920,\\Program Files\\Bonjour\\mdnsNSP.dll,Disabled
+0,2436,python.exe,0xffffc9049d0fbb50,0xb10ce00000,0xb10cffffff,VadS,PAGE_READWRITE,9,1,0xffffc9049e66d190,N/A,Disabled
+0,2436,python.exe,0xffffc9049e96c430,0xb10cc10000,0xb10cdfffff,VadS,PAGE_READWRITE,17,1,0xffffc9049d0fbb50,N/A,Disabled
+0,2436,python.exe,0xffffc9049eefb400,0x21bf4850000,0x21bf4868fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcc21d0,N/A,Disabled
+0,2436,python.exe,0xffffc9049ef3a2d0,0x21bf4830000,0x21bf483ffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049eefb400,N/A,Disabled
+0,2436,python.exe,0xffffc9049e85e260,0xb1111e0000,0xb1113cffff,VadS,PAGE_READWRITE,4,1,0xffffc9049ef3a2d0,N/A,Disabled
+0,2436,python.exe,0xffffc9049ea673f0,0xb1113d0000,0xb1115bffff,VadS,PAGE_READWRITE,5,1,0xffffc9049e85e260,N/A,Disabled
+0,2436,python.exe,0xffffc9049e9516f0,0x21bf4840000,0x21bf4841fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef3a2d0,N/A,Disabled
+0,2436,python.exe,0xffffc9049b96aa00,0x21bf48a0000,0x21bf68a0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049eefb400,N/A,Disabled
+0,2436,python.exe,0xffffc9049eef4ce0,0x21bf4880000,0x21bf4881fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b96aa00,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9651c0,0x21bf4870000,0x21bf4873fff,Vad ,PAGE_READONLY,0,0,0xffffc9049eef4ce0,N/A,Disabled
+0,2436,python.exe,0xffffc9049b8baa40,0x21bf4890000,0x21bf4890fff,VadS,PAGE_READWRITE,1,1,0xffffc9049eef4ce0,N/A,Disabled
+0,2436,python.exe,0xffffc9049d0564c0,0x21bf68b0000,0x21bf68bcfff,VadS,PAGE_READWRITE,5,1,0xffffc9049b96aa00,N/A,Disabled
+0,2436,python.exe,0xffffc9049b907930,0x21bf6c00000,0x21bf6c0ffff,VadS,PAGE_READWRITE,7,1,0xffffc9049bcaab30,N/A,Disabled
+0,2436,python.exe,0xffffc9049bcfdd60,0x21bf6a40000,0x21bf6b04fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b907930,\\Windows\\System32\\locale.nls,Disabled
+0,2436,python.exe,0xffffc9049de993b0,0x21bf6900000,0x21bf6901fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcfdd60,N/A,Disabled
+0,2436,python.exe,0xffffc9049bce1360,0x21bf68e0000,0x21bf68eefff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049de993b0,\\pyf\\py312\\python3.dll,Disabled
+0,2436,python.exe,0xffffc9049ef45150,0x21bf68d0000,0x21bf68d3fff,VadS,PAGE_READWRITE,4,1,0xffffc9049bce1360,N/A,Disabled
+0,2436,python.exe,0xffffc9049edf8970,0x21bf68f0000,0x21bf68f1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bce1360,N/A,Disabled
+0,2436,python.exe,0xffffc9049bc805c0,0x21bf6920000,0x21bf6921fff,Vad ,PAGE_READONLY,0,0,0xffffc9049de993b0,N/A,Disabled
+0,2436,python.exe,0xffffc9049b8fa260,0x21bf6910000,0x21bf6911fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc805c0,N/A,Disabled
+0,2436,python.exe,0xffffc9049e7543e0,0x21bf6940000,0x21bf6a3ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049bc805c0,N/A,Disabled
+0,2436,python.exe,0xffffc9049bc63fc0,0x21bf6930000,0x21bf6930fff,VadS,PAGE_READWRITE,1,1,0xffffc9049e7543e0,N/A,Disabled
+0,2436,python.exe,0xffffc9049bcd6860,0x21bf6b40000,0x21bf6b41fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcfdd60,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9c31f0,0x21bf6b20000,0x21bf6b21fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcd6860,N/A,Disabled
+0,2436,python.exe,0xffffc9049bc63c40,0x21bf6b10000,0x21bf6b10fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b9c31f0,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9b9280,0x21bf6b30000,0x21bf6b31fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9c31f0,N/A,Disabled
+0,2436,python.exe,0xffffc9049b948ae0,0x21bf6b60000,0x21bf6b60fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcd6860,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9cbb70,0x21bf6b50000,0x21bf6b52fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b948ae0,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9a60c0,0x21bf7340000,0x21bf743ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b907930,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9c1260,0x21bf6e40000,0x21bf6f3ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049b9a60c0,N/A,Disabled
+0,2436,python.exe,0xffffc9049ee12260,0x21bf6c10000,0x21bf6d0ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9c1260,N/A,Disabled
+0,2436,python.exe,0xffffc9049ed8a0b0,0x21bf6d10000,0x21bf6e3dfff,Vad ,PAGE_READONLY,0,0,0xffffc9049ee12260,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,2436,python.exe,0xffffc9049ecbe0f0,0x21bf7040000,0x21bf713ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9c1260,N/A,Disabled
+0,2436,python.exe,0xffffc9049bc97720,0x21bf6f40000,0x21bf703ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049ecbe0f0,N/A,Disabled
+0,2436,python.exe,0xffffc9049ee6b5c0,0x21bf7140000,0x21bf733ffff,VadS,PAGE_READWRITE,508,1,0xffffc9049ecbe0f0,N/A,Disabled
+0,2436,python.exe,0xffffc9049e8f0250,0x21bf9350000,0x21bf935ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049b9a60c0,N/A,Disabled
+0,2436,python.exe,0xffffc9049bc7d480,0x21bf7b50000,0x21bf7cd0fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e8f0250,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9ad630,0x21bf7840000,0x21bf793ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bc7d480,N/A,Disabled
+0,2436,python.exe,0xffffc9049b9a40c0,0x21bf7440000,0x21bf783ffff,VadS,PAGE_READWRITE,488,1,0xffffc9049b9ad630,N/A,Disabled
+0,2436,python.exe,0xffffc9049bc7ef70,0x21bf7940000,0x21bf7b47fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9ad630,N/A,Disabled
+0,2436,python.exe,0xffffc9049eafb460,0x21bf90e0000,0x21bf91dffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bc7d480,N/A,Disabled
+0,2436,python.exe,0xffffc9049bc63db0,0x21bf7ce0000,0x21bf90dffff,Vad ,PAGE_READONLY,0,0,0xffffc9049eafb460,N/A,Disabled
+0,2436,python.exe,0xffffc9049d0933b0,0x21bf91e0000,0x21bf92dffff,VadS,PAGE_READWRITE,256,1,0xffffc9049eafb460,N/A,Disabled
+0,2436,python.exe,0xffffc9049d088290,0x21bf9b60000,0x21bf9c5ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049e8f0250,N/A,Disabled
+0,2436,python.exe,0xffffc9049b954b90,0x21bf9360000,0x21bf9b5ffff,VadS,PAGE_READWRITE,152,1,0xffffc9049d088290,N/A,Disabled
+0,2436,python.exe,0xffffc9049bcfde00,0x7ff71fd60000,0x7ff71fe5ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049d088290,N/A,Disabled
+0,2436,python.exe,0xffffc9049b955270,0x21bf9c60000,0x21bf9d5ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bcfde00,N/A,Disabled
+0,2436,python.exe,0xffffc9049cc8bc50,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049eefb600,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,2436,python.exe,0xffffc9049bc80d40,0x7ffc9aee0000,0x7ffc9af0cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049cc8bc50,\\pyf\\py312\\DLLs\\_ssl.pyd,Disabled
+0,2436,python.exe,0xffffc9049e9519e0,0x7ffc89d80000,0x7ffc8a42afff,Vad ,PAGE_EXECUTE_WRITECOPY,374,0,0xffffc9049bc80d40,\\pyf\\py312\\python312.dll,Disabled
+0,2436,python.exe,0xffffc9049eeb58b0,0x7ff720e50000,0x7ff720e69fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e9519e0,\\pyf\\py312\\python.exe,Disabled
+0,2436,python.exe,0xffffc9049bc7fe70,0x7ffc88d40000,0x7ffc89242fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049eeb58b0,\\pyf\\py312\\DLLs\\libcrypto-3.dll,Disabled
+0,2436,python.exe,0xffffc9049bcae2a0,0x7ffc9ac80000,0x7ffc9aca8fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049e9519e0,\\pyf\\py312\\DLLs\\_lzma.pyd,Disabled
+0,2436,python.exe,0xffffc9049bc7f870,0x7ffc977a0000,0x7ffc97862fff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049bcae2a0,\\pyf\\py312\\DLLs\\libssl-3.dll,Disabled
+0,2436,python.exe,0xffffc9049c7b8500,0x7ffc97220000,0x7ffc97336fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc7f870,\\pyf\\py312\\DLLs\\unicodedata.pyd,Disabled
+0,2436,python.exe,0xffffc9049b9330b0,0x7ffc98500000,0x7ffc98511fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc7f870,\\pyf\\py312\\DLLs\\_hashlib.pyd,Disabled
+0,2436,python.exe,0xffffc9049ef0a310,0x7ffc9acb0000,0x7ffc9acc5fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bcae2a0,\\pyf\\py312\\DLLs\\_bz2.pyd,Disabled
+0,2436,python.exe,0xffffc9049b97bab0,0x7ffc9cd20000,0x7ffc9cd28fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bc80d40,\\pyf\\py312\\DLLs\\select.pyd,Disabled
+0,2436,python.exe,0xffffc9049e951a80,0x7ffc9cb80000,0x7ffc9cb9dfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b97bab0,\\pyf\\py312\\vcruntime140.dll,Disabled
+0,2436,python.exe,0xffffc9049ece91c0,0x7ffc9b2e0000,0x7ffc9b2f5fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e951a80,\\pyf\\py312\\DLLs\\_socket.pyd,Disabled
+0,2436,python.exe,0xffffc9049b9caf70,0x7ffca85a0000,0x7ffca85b5fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b97bab0,\\Windows\\System32\\NapiNSP.dll,Disabled
+0,2436,python.exe,0xffffc9049b9c9100,0x7ffca8570000,0x7ffca857dfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9caf70,\\Windows\\System32\\winrnr.dll,Disabled
+0,2436,python.exe,0xffffc9049b948e90,0x7ffca5420000,0x7ffca5434fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b9c9100,\\Windows\\System32\\wshbth.dll,Disabled
+0,2436,python.exe,0xffffc9049b9ca4f0,0x7ffca8580000,0x7ffca8599fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b9c9100,\\Windows\\System32\\pnrpnsp.dll,Disabled
+0,2436,python.exe,0xffffc9049e86fc50,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9caf70,\\Windows\\System32\\version.dll,Disabled
+0,2436,python.exe,0xffffc9049b948010,0x7ffcb50c0000,0x7ffcb50d7fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e86fc50,\\Windows\\System32\\nlaapi.dll,Disabled
+0,2436,python.exe,0xffffc9049eef4a10,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049cc8bc50,\\Windows\\System32\\kernel32.dll,Disabled
+0,2436,python.exe,0xffffc9049ee92470,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049eef4a10,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,2436,python.exe,0xffffc9049e8bcbd0,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049ee92470,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,2436,python.exe,0xffffc9049eebcde0,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e8bcbd0,\\Windows\\System32\\bcrypt.dll,Disabled
+0,2436,python.exe,0xffffc9049bc3c1c0,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049eebcde0,\\Windows\\System32\\mswsock.dll,Disabled
+0,2436,python.exe,0xffffc9049b9ca1b0,0x7ffcb7c40000,0x7ffcb7ce2fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049bc3c1c0,\\Windows\\System32\\dnsapi.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7ff10,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049eebcde0,\\Windows\\System32\\msasn1.dll,Disabled
+0,2436,python.exe,0xffffc9049d05cc20,0x7ffcb8650000,0x7ffcb8660fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc7ff10,\\Windows\\System32\\kernel.appcore.dll,Disabled
+0,2436,python.exe,0xffffc9049d9410e0,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049e8bcbd0,\\Windows\\System32\\KernelBase.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7f9b0,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049d9410e0,\\Windows\\System32\\gdi32full.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7fb40,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049ee92470,\\Windows\\System32\\win32u.dll,Disabled
+0,2436,python.exe,0xffffc9049bc80950,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049bc7fb40,\\Windows\\System32\\crypt32.dll,Disabled
+0,2436,python.exe,0xffffc9049b9c95d0,0x7ffcb97b0000,0x7ffcb97b7fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bc7fb40,\\Windows\\System32\\nsi.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7f910,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b9c95d0,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,2436,python.exe,0xffffc9049e951260,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b9c95d0,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,2436,python.exe,0xffffc9049e951650,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049eef4a10,\\Windows\\System32\\ws2_32.dll,Disabled
+0,2436,python.exe,0xffffc9049e9511c0,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049e951650,\\Windows\\System32\\advapi32.dll,Disabled
+0,2436,python.exe,0xffffc9049ed6fc00,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e9511c0,\\Windows\\System32\\sechost.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7ea40,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049ed6fc00,\\Windows\\System32\\combase.dll,Disabled
+0,2436,python.exe,0xffffc9049ed6fe30,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049e9511c0,\\Windows\\System32\\msvcrt.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7faa0,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049ed6fe30,\\Windows\\System32\\gdi32.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7ec00,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e951650,\\Windows\\System32\\imm32.dll,Disabled
+0,2436,python.exe,0xffffc9049bc7fd50,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049bc7ec00,\\Windows\\System32\\user32.dll,Disabled
+0,2436,python.exe,0xffffc9049b965340,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049bc7ec00,\\Windows\\System32\\ntdll.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049e7d6680,0x7ff6101c0000,0x7ff6101e2fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d05ccc0,0x2ae17660000,0x2ae1775ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049e7d6680,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9c7c50,0x2ae155d0000,0x2ae155d0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049d05ccc0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b946e00,0xd0fe800000,0xd0feadffff,VadS,PAGE_READWRITE,19,1,0xffffc9049b9c7c50,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9a5c80,0xd0808a0000,0xd080b7ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049b946e00,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9734d0,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049b9a5c80,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9742d0,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049b9734d0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d0f37a0,0xd080e60000,0xd08113ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049b9a5c80,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d0f3750,0xd080b80000,0xd080e5ffff,VadS,PAGE_READWRITE,5,1,0xffffc9049d0f37a0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9e59f0,0xd0fe600000,0xd0fe7fffff,VadS,PAGE_READWRITE,9,1,0xffffc9049d0f37a0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049e7d6540,0x2ae15590000,0x2ae155a8fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b946e00,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4c50,0x2ae15570000,0x2ae1557ffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049e7d6540,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4890,0x2ae15580000,0x2ae15581fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b8f4c50,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b946d60,0x2ae155b0000,0x2ae155b3fff,Vad ,PAGE_READONLY,0,0,0xffffc9049e7d6540,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b945570,0x2ae155c0000,0x2ae155c1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b946d60,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049bc8b720,0x2ae17610000,0x2ae17613fff,VadS,PAGE_READWRITE,4,1,0xffffc9049b9c7c50,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9e86b0,0x2ae175f0000,0x2ae175fcfff,VadS,PAGE_READWRITE,4,1,0xffffc9049bc8b720,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9e5b00,0x2ae155e0000,0x2ae175e0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b9e86b0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049bc8b770,0x2ae17600000,0x2ae1760cfff,VadS,PAGE_READWRITE,1,1,0xffffc9049b9e86b0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9f0cf0,0x2ae17630000,0x2ae17631fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc8b720,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9da3d0,0x2ae17620000,0x2ae1762ffff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049b9f0cf0,\\pyf\\py314\\python3.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b9ee1a0,0x2ae17640000,0x2ae17641fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9f0cf0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049ee159d0,0x2ae17650000,0x2ae17650fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b9ee1a0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b986950,0x2ae17f20000,0x2ae1801ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049d05ccc0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049ed3ba20,0x2ae178e0000,0x2ae178effff,VadS,PAGE_READWRITE,7,1,0xffffc9049b986950,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b99b380,0x2ae17840000,0x2ae17840fff,VadS,PAGE_EXECUTE_READWRITE,1,1,0xffffc9049ed3ba20,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b99ca20,0x2ae17830000,0x2ae17830fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b99b380,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4a70,0x2ae17760000,0x2ae17824fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b99ca20,\\Windows\\System32\\locale.nls,Disabled
+0,6760,pythonw.exe,0xffffc9049d0dce30,0x2ae17880000,0x2ae17882fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b99b380,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d0701b0,0x2ae17860000,0x2ae17861fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0dce30,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b98e8d0,0x2ae17850000,0x2ae17851fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0701b0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049bcea320,0x2ae17870000,0x2ae17871fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0701b0,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d091a20,0x2ae178a0000,0x2ae178a1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0dce30,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d0d4170,0x2ae17890000,0x2ae17891fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d091a20,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d0c6650,0x2ae178b0000,0x2ae178b1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d091a20,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b934c50,0x2ae179f0000,0x2ae17b1dfff,Vad ,PAGE_READONLY,0,0,0xffffc9049ed3ba20,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,6760,pythonw.exe,0xffffc9049bcff9f0,0x2ae178f0000,0x2ae179effff,VadS,PAGE_READWRITE,256,1,0xffffc9049b934c50,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049bcd0860,0x2ae17c20000,0x2ae17d1ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049b934c50,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049bcfb250,0x2ae17b20000,0x2ae17c1ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bcd0860,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9ee0b0,0x2ae17d20000,0x2ae17f1ffff,VadS,PAGE_READWRITE,511,1,0xffffc9049bcd0860,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9ed310,0x2ae197c0000,0x2ae198bffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b986950,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b97e800,0x2ae18230000,0x2ae183b0fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9ed310,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b97e8a0,0x2ae18020000,0x2ae18227fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b97e800,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b99cb30,0x2ae183c0000,0x2ae197bffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b97e800,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9a5110,0x2ae19ec0000,0x2ae19fbffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9ed310,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049ea9d220,0x2ae19cc0000,0x2ae19dbffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9a5110,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b9ab220,0x2ae198c0000,0x2ae19cbffff,VadS,PAGE_READWRITE,677,1,0xffffc9049ea9d220,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f6960,0x2ae19dc0000,0x2ae19ebffff,VadS,PAGE_READWRITE,256,1,0xffffc9049ea9d220,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4b10,0x7ff6100c0000,0x7ff6101bffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9a5110,N/A,Disabled
+0,6760,pythonw.exe,0xffffc9049d08c400,0x2ae19fc0000,0x2ae1a0a5fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b8f4b10,\\Windows\\SysWOW64\\en-US\\kernel32.dll.mui,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f49d0,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049e7d6680,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b945410,0x7ffc87630000,0x7ffc8765bfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b8f49d0,\\pyf\\py314\\vcruntime140.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049bc821b0,0x7ffc86910000,0x7ffc86925fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b945410,\\pyf\\py314\\DLLs\\_socket.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049d088ca0,0x7ffc85e90000,0x7ffc85ea5fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bc821b0,\\pyf\\py314\\DLLs\\_bz2.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049d088c00,0x7ffc85de0000,0x7ffc85e5bfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d088ca0,\\pyf\\py314\\DLLs\\_zstd.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049b9cf5d0,0x7ff6105c0000,0x7ff6105d9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d088c00,\\pyf\\py314\\pythonw.exe,Disabled
+0,6760,pythonw.exe,0xffffc9049ee121c0,0x7ffc85e60000,0x7ffc85e87fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d088c00,\\pyf\\py314\\DLLs\\_lzma.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049e954c50,0x7ffc86790000,0x7ffc868d1fff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049d088ca0,\\pyf\\py314\\DLLs\\libssl-3.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049d08c360,0x7ffc85f60000,0x7ffc86019fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049e954c50,\\pyf\\py314\\DLLs\\unicodedata.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049bce53a0,0x7ffc868e0000,0x7ffc8690ffff,Vad ,PAGE_EXECUTE_WRITECOPY,11,0,0xffffc9049e954c50,\\pyf\\py314\\DLLs\\_ssl.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049b8fe420,0x7ffc86f50000,0x7ffc86f60fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049bc821b0,\\pyf\\py314\\DLLs\\_hashlib.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049b8fe560,0x7ffc86980000,0x7ffc86f43fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b8fe420,\\pyf\\py314\\DLLs\\libcrypto-3.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b9ee010,0x7ffc86f70000,0x7ffc86f93fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b8fe420,\\pyf\\py314\\DLLs\\_ctypes.pyd,Disabled
+0,6760,pythonw.exe,0xffffc9049ef4e2a0,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b945410,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f44d0,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ef4e2a0,\\Windows\\System32\\version.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4930,0x7ffc87660000,0x7ffc87d2ffff,Vad ,PAGE_EXECUTE_WRITECOPY,232,0,0xffffc9049b8f44d0,\\pyf\\py314\\python314.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97d660,0x7ffc96a50000,0x7ffc96a5afff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b8f4930,\\pyf\\py314\\DLLs\\libffi-8.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049d0a8f70,0x7ffcb7ac0000,0x7ffcb7ac9fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b8f44d0,\\Windows\\System32\\dpapi.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4430,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ef4e2a0,\\Windows\\System32\\bcrypt.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049d09e1a0,0x7ffcb8030000,0x7ffcb803afff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b8f4430,\\Windows\\System32\\cryptbase.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049d08c220,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049d09e1a0,\\Windows\\System32\\mswsock.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b997a10,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b8f4430,\\Windows\\System32\\msasn1.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049d097900,0x7ffcb8650000,0x7ffcb8660fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b997a10,\\Windows\\System32\\kernel.appcore.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4cf0,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b8f49d0,\\Windows\\System32\\kernel32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4390,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b8f4cf0,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4d90,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049b8f4390,\\Windows\\System32\\KernelBase.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97d980,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049b8f4d90,\\Windows\\System32\\gdi32full.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97d8e0,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b8f4390,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97d7a0,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049b97d8e0,\\Windows\\System32\\win32u.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8fe4c0,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b97d7a0,\\Windows\\System32\\crypt32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4750,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b97d8e0,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f46b0,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049b8f4cf0,\\Windows\\System32\\advapi32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97dcf0,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049b8f46b0,\\Windows\\System32\\combase.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97dd90,0x7ffcbb130000,0x7ffcbb272fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b97dcf0,\\Windows\\System32\\ole32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4570,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b97dcf0,\\Windows\\System32\\sechost.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f47f0,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b8f46b0,\\Windows\\System32\\ws2_32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97da20,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b8f47f0,\\Windows\\System32\\gdi32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97d700,0x7ffcbb680000,0x7ffcbb73efff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b97da20,\\Windows\\System32\\oleaut32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b8f4610,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b97da20,\\Windows\\System32\\msvcrt.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b9ef520,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b8f47f0,\\Windows\\System32\\imm32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049b97d840,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b9ef520,\\Windows\\System32\\user32.dll,Disabled
+0,6760,pythonw.exe,0xffffc9049bcb8360,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049b9ef520,\\Windows\\System32\\ntdll.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b9b0a40,0x7ff7f2530000,0x7ff7f2552fff,Vad ,PAGE_READONLY,0,0,0x0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9bf980,0x1c7b44b0000,0x1c7b44b1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9b0a40,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bccae30,0x1c7b2050000,0x1c7b2050fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b9bf980,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049d08ea80,0x1f4cd80000,0x1f4d05ffff,VadS,PAGE_READWRITE,4,1,0xffffc9049bccae30,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bc01f20,0x1f4c000000,0x1f4c1fffff,VadS,PAGE_READWRITE,5,1,0xffffc9049d08ea80,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9bb5d0,0x7ffe1000,0x7ffeffff,VadS,PAGE_READONLY,2147483647,1,0xffffc9049bc01f20,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9f06c0,0x7ffe0000,0x7ffe0fff,VadS,PAGE_READONLY,1,1,0xffffc9049b9bb5d0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bc16cc0,0x1f4c200000,0x1f4c4dffff,VadS,PAGE_READWRITE,14,1,0xffffc9049bc01f20,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9b03b0,0x1c7b2010000,0x1c7b2028fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d08ea80,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bcc3200,0x1c7b1ff0000,0x1c7b1ffffff,Vad ,PAGE_READWRITE,0,0,0xffffc9049b9b03b0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a4d0,0x1c7b2000000,0x1c7b2001fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bcc3200,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9adac0,0x1c7b2030000,0x1c7b2033fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9b03b0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9af7f0,0x1c7b2040000,0x1c7b2041fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9adac0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bc9d240,0x1c7b4260000,0x1c7b435ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049bccae30,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b933b10,0x1c7b4070000,0x1c7b4134fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc9d240,\\Windows\\System32\\locale.nls,Disabled
+0,7948,pythonw.exe,0xffffc9049bca4480,0x1c7b2060000,0x1c7b4060fff,VadS,PAGE_READWRITE,1,1,0xffffc9049b933b10,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9af740,0x1c7b4150000,0x1c7b415cfff,VadS,PAGE_READWRITE,1,1,0xffffc9049b933b10,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bc87780,0x1c7b4140000,0x1c7b414cfff,VadS,PAGE_READWRITE,4,1,0xffffc9049b9af740,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9bb2e0,0x1c7b4160000,0x1c7b425ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9af740,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b97de30,0x1c7b4370000,0x1c7b449dfff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc9d240,\\Windows\\System32\\en-US\\KernelBase.dll.mui,Disabled
+0,7948,pythonw.exe,0xffffc9049b9b70f0,0x1c7b4360000,0x1c7b4363fff,VadS,PAGE_READWRITE,4,1,0xffffc9049b97de30,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049eeed4d0,0x1c7b44a0000,0x1c7b44affff,Vad ,PAGE_EXECUTE_WRITECOPY,0,0,0xffffc9049b97de30,\\pyf\\py313\\python3.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049bc14220,0x1c7b4c20000,0x1c7b501ffff,VadS,PAGE_READWRITE,324,1,0xffffc9049b9bf980,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bc80b10,0x1c7b4500000,0x1c7b450ffff,VadS,PAGE_READWRITE,7,1,0xffffc9049bc14220,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049ef331d0,0x1c7b44d0000,0x1c7b44d1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc80b10,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049eeed430,0x1c7b44c0000,0x1c7b44c1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef331d0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b92e450,0x1c7b44e0000,0x1c7b44e1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049ef331d0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049eee51e0,0x1c7b44f0000,0x1c7b44f1fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b92e450,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049eee3d70,0x1c7b4910000,0x1c7b4a0ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049bc80b10,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b99b880,0x1c7b4610000,0x1c7b470ffff,VadS,PAGE_READWRITE,255,1,0xffffc9049eee3d70,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9b48f0,0x1c7b4510000,0x1c7b460ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b99b880,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9a2160,0x1c7b4710000,0x1c7b490ffff,VadS,PAGE_READWRITE,499,1,0xffffc9049b99b880,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049eafb5f0,0x1c7b4b10000,0x1c7b4c0ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049eee3d70,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049bcdf1a0,0x1c7b4a10000,0x1c7b4b0ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049eafb5f0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049d090010,0x1c7b5230000,0x1c7b5437fff,Vad ,PAGE_READONLY,0,0,0xffffc9049bc14220,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9a6910,0x1c7b5120000,0x1c7b521ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049d090010,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b92e400,0x1c7b5020000,0x1c7b511ffff,VadS,PAGE_READWRITE,256,1,0xffffc9049b9a6910,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b955420,0x1c7b5220000,0x1c7b5221fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9a6910,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b9210b0,0x1c7b69e0000,0x1c7b69e0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049d090010,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049d0d3100,0x1c7b55d0000,0x1c7b69cffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9210b0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049d0d4540,0x1c7b5440000,0x1c7b55c0fff,Vad ,PAGE_READONLY,0,0,0xffffc9049d0d3100,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049d0c30e0,0x1c7b69d0000,0x1c7b69d0fff,VadS,PAGE_READWRITE,1,1,0xffffc9049d0d3100,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b932930,0x7ff7f2430000,0x7ff7f252ffff,Vad ,PAGE_READONLY,0,0,0xffffc9049b9210b0,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049d0c0180,0x1c7b69f0000,0x1c7b69f2fff,Vad ,PAGE_READONLY,0,0,0xffffc9049b932930,N/A,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a610,0x7ffcb8690000,0x7ffcb8784fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b9b0a40,\\Windows\\System32\\ucrtbase.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a110,0x7ffc86fa0000,0x7ffc86fcbfff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b85a610,\\pyf\\py313\\vcruntime140.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049d09c790,0x7ffc86740000,0x7ffc8676ffff,Vad ,PAGE_EXECUTE_WRITECOPY,11,0,0xffffc9049b85a110,\\pyf\\py313\\DLLs\\_ssl.pyd,Disabled
+0,7948,pythonw.exe,0xffffc9049d0d4010,0x7ffc86020000,0x7ffc865e3fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049d09c790,\\pyf\\py313\\DLLs\\libcrypto-3.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b9b0b80,0x7ff7f3490000,0x7ff7f34a9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d0d4010,\\pyf\\py313\\pythonw.exe,Disabled
+0,7948,pythonw.exe,0xffffc9049b97a780,0x7ffc85eb0000,0x7ffc85f5efff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9b0b80,\\pyf\\py313\\DLLs\\unicodedata.pyd,Disabled
+0,7948,pythonw.exe,0xffffc9049d0dca60,0x7ffc865f0000,0x7ffc86731fff,Vad ,PAGE_EXECUTE_WRITECOPY,7,0,0xffffc9049d0d4010,\\pyf\\py313\\DLLs\\libssl-3.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049ee971b0,0x7ffc86930000,0x7ffc86956fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049d09c790,\\pyf\\py313\\DLLs\\_lzma.pyd,Disabled
+0,7948,pythonw.exe,0xffffc9049d072a60,0x7ffc86770000,0x7ffc86785fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049ee971b0,\\pyf\\py313\\DLLs\\_socket.pyd,Disabled
+0,7948,pythonw.exe,0xffffc9049eed2a20,0x7ffc86960000,0x7ffc86974fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049ee971b0,\\pyf\\py313\\DLLs\\_bz2.pyd,Disabled
+0,7948,pythonw.exe,0xffffc9049b97d010,0x7ffcb1ce0000,0x7ffcb1ce9fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b85a110,\\Windows\\System32\\version.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a570,0x7ffc86fd0000,0x7ffc87629fff,Vad ,PAGE_EXECUTE_WRITECOPY,266,0,0xffffc9049b97d010,\\pyf\\py313\\python313.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b9d41d0,0x7ffc93300000,0x7ffc93308fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b85a570,\\pyf\\py313\\DLLs\\select.pyd,Disabled
+0,7948,pythonw.exe,0xffffc9049b9a7120,0x7ffcb7e60000,0x7ffcb7ec5fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b97d010,\\Windows\\System32\\mswsock.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049d0a5b50,0x7ffcb7c00000,0x7ffcb7c37fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b9a7120,\\Windows\\System32\\IPHLPAPI.DLL,Disabled
+0,7948,pythonw.exe,0xffffc9049d091330,0x7ffcb8630000,0x7ffcb8640fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049b9a7120,\\Windows\\System32\\msasn1.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b97df70,0x7ffcb8270000,0x7ffcb8293fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d091330,\\Windows\\System32\\bcrypt.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b9a73d0,0x7ffcb8650000,0x7ffcb8660fff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049d091330,\\Windows\\System32\\kernel.appcore.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049bcc9e90,0x7ffcbaf10000,0x7ffcbafbbfff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b85a610,\\Windows\\System32\\kernel32.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b97ded0,0x7ffcb8c20000,0x7ffcb8c89fff,Vad ,PAGE_EXECUTE_WRITECOPY,2,0,0xffffc9049bcc9e90,\\Windows\\System32\\bcryptprimitives.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049bcc32a0,0x7ffcb8840000,0x7ffcb8a8dfff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049b97ded0,\\Windows\\System32\\KernelBase.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049bccd1b0,0x7ffcb8a90000,0x7ffcb8c18fff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049bcc32a0,\\Windows\\System32\\gdi32full.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049d0c6240,0x7ffcb9580000,0x7ffcb959dfff,Vad ,PAGE_EXECUTE_WRITECOPY,1,0,0xffffc9049b97ded0,\\Windows\\System32\\win32u.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b954920,0x7ffcb8c90000,0x7ffcb8e58fff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049d0c6240,\\Windows\\System32\\crypt32.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a390,0x7ffcb9840000,0x7ffcb9962fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049d0c6240,\\Windows\\System32\\rpcrt4.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049bebebd0,0x7ffcb9650000,0x7ffcb96f0fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049b85a390,\\Windows\\System32\\msvcp_win.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a430,0x7ffcbbe80000,0x7ffcbbeebfff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049bcc9e90,\\Windows\\System32\\ws2_32.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a2f0,0x7ffcbb5e0000,0x7ffcbb67ffff,Vad ,PAGE_EXECUTE_WRITECOPY,8,0,0xffffc9049b85a430,\\Windows\\System32\\advapi32.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a1b0,0x7ffcbb580000,0x7ffcbb5d8fff,Vad ,PAGE_EXECUTE_WRITECOPY,5,0,0xffffc9049b85a2f0,\\Windows\\System32\\sechost.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049d0d45e0,0x7ffcbb280000,0x7ffcbb570fff,Vad ,PAGE_EXECUTE_WRITECOPY,9,0,0xffffc9049b85a1b0,\\Windows\\System32\\combase.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b85a250,0x7ffcbb7f0000,0x7ffcbb88cfff,Vad ,PAGE_EXECUTE_WRITECOPY,10,0,0xffffc9049b85a2f0,\\Windows\\System32\\msvcrt.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049d0891d0,0x7ffcbb7a0000,0x7ffcbb7c6fff,Vad ,PAGE_EXECUTE_WRITECOPY,4,0,0xffffc9049b85a250,\\Windows\\System32\\gdi32.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049d0d4680,0x7ffcbc150000,0x7ffcbc17cfff,Vad ,PAGE_EXECUTE_WRITECOPY,3,0,0xffffc9049b85a430,\\Windows\\System32\\imm32.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049d0dc9c0,0x7ffcbc000000,0x7ffcbc148fff,Vad ,PAGE_EXECUTE_WRITECOPY,6,0,0xffffc9049d0d4680,\\Windows\\System32\\user32.dll,Disabled
+0,7948,pythonw.exe,0xffffc9049b9b0ae0,0x7ffcbc1b0000,0x7ffcbc388fff,Vad ,PAGE_EXECUTE_WRITECOPY,12,0,0xffffc9049d0d4680,\\Windows\\System32\\ntdll.dll,Disabled
+

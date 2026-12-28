@@ -1,0 +1,16 @@
+## M315 inspect (tools/inspect_score.py)
+3.15.2   modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+TOTAL    modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+## M315 E2 with live control (tools/e2_score.py on M315_freed_live.csv)
+| Process | Version | str | ustr | bytes | dict | list | tuple | float | int | code | func | instance | live str control |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| python3.15 | 3.15.2 | 100/100 | 100/100 | 100/100 | 100/100 (str 100) | 0/100 (str 100) | 100/100 (str 100) | 100/100 | 100/100 | 100/100 | 100/100 (code 100) | 99/100 (str 100) | 100/100 |
+
+## M315uv inspect (tools/inspect_score.py)
+3.15.2   modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+TOTAL    modules.found=4/4  modules.kind=4/4  modules.shadow=1/1  modules.tier=2/2  objects.instances=4/4  objects.unset_slot=1/1  objects.values=25/25  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+## M315uv E2 with live control (tools/e2_score.py on M315uv_freed_live.csv)
+| Process | Version | str | ustr | bytes | dict | list | tuple | float | int | code | func | instance | live str control |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| python3.15 | 3.15.2 | 100/100 | 100/100 | 100/100 | 100/100 (str 100) | 0/100 (str 100) | 100/100 (str 100) | 96/100 | 100/100 | 100/100 | 100/100 (code 100) | 100/100 (str 100) | 100/100 |
+

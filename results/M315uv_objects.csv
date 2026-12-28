@@ -1,0 +1,364 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,3014,python3.15,3.15.2,__main__,module,0x72b09011cd40,<module __main__>
+1,3014,python3.15,3.15.2,__main__.name,str,0x72b090569830,'python3.15'
+1,3014,python3.15,3.15.2,__main__.TAG,str,0x72b0901bc030,'PYFO003014'
+1,3014,python3.15,3.15.2,__main__.WORK,str,0x72b08fd99030,'/tmp/pyfo/PYFO003014'
+1,3014,python3.15,3.15.2,__main__.truth,dict,0x72b08fd29e00,"{'pid': 3014, 'name': 'python3.15', 'version': '3.15.2', 'tag': 'PYFO003014', 'values': <list 0x72b090103e00>, 'instances': <dict 0x72b08fd38d80>, 'threads': <list 0x72b09056abc0>, 'suspended': <list 0x72b08fd001c0>, …}"
+2,3014,python3.15,3.15.2,__main__.truth['pid'],int,0x72b090187f10,3014
+2,3014,python3.15,3.15.2,__main__.truth['name'],str,0x72b090569830,'python3.15'
+2,3014,python3.15,3.15.2,__main__.truth['version'],str,0x72b0901f7780,'3.15.2'
+2,3014,python3.15,3.15.2,__main__.truth['tag'],str,0x72b0901bc030,'PYFO003014'
+2,3014,python3.15,3.15.2,__main__.truth['values'],list,0x72b090103e00,"[<list 0x72b08fd9a500>, <list 0x72b0901bfd80>, <list 0x72b0901bf040>, <list 0x72b08fd9a480>, <list 0x72b0901bf100>, <list 0x72b08fd9a3c0>, <list 0x72b0901bf0c0>, <list 0x72b08fd01080>, …]"
+3,3014,python3.15,3.15.2,__main__.truth['values'][0],list,0x72b08fd9a500,"[""__main__.CONFIG['model']"", ""'PYFO003014-model'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][0][0],str,0x72b0901a86c0,"""__main__.CONFIG['model']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][0][1],str,0x72b08fd019b0,"""'PYFO003014-model'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][1],list,0x72b0901bfd80,"[""__main__.CONFIG['temperature']"", '0.25']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][1][0],str,0x72b08fc16ce0,"""__main__.CONFIG['temperature']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][1][1],str,0x72b0901f7810,'0.25'
+3,3014,python3.15,3.15.2,__main__.truth['values'][2],list,0x72b0901bf040,"[""__main__.CONFIG['max_tokens']"", '512']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][2][0],str,0x72b08fc17140,"""__main__.CONFIG['max_tokens']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][2][1],str,0x72b0901f74e0,'512'
+3,3014,python3.15,3.15.2,__main__.truth['values'][3],list,0x72b08fd9a480,"[""__main__.CONFIG['stream']"", 'False']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][3][0],str,0x72b08fd118e0,"""__main__.CONFIG['stream']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][3][1],str,0x151c5c0,'False'
+3,3014,python3.15,3.15.2,__main__.truth['values'][4],list,0x72b0901bf100,"[""__main__.CONFIG['api_key']"", ""'FAKE-PYFO003014-KEY'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][4][0],str,0x72b08fd11700,"""__main__.CONFIG['api_key']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][4][1],str,0x72b08fd01970,"""'FAKE-PYFO003014-KEY'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][5],list,0x72b08fd9a3c0,"[""__main__.CONFIG['stop']"", 'None']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][5][0],str,0x72b08fd018f0,"""__main__.CONFIG['stop']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][5][1],str,0x72b0901f77b0,'None'
+3,3014,python3.15,3.15.2,__main__.truth['values'][6],list,0x72b0901bf0c0,"[""__main__.CONFIG['nonce']"", ""b'\\\\x00\\\\x01PYFO003014'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][6][0],str,0x72b08fdfad30,"""__main__.CONFIG['nonce']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][6][1],str,0x72b08fd018b0,"""b'\\\\x00\\\\x01PYFO003014'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][7],list,0x72b08fd01080,"['__main__.LIMITS[0]', '3']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][7][0],str,0x72b08fd017f0,'__main__.LIMITS[0]'
+4,3014,python3.15,3.15.2,__main__.truth['values'][7][1],str,0x72b09056d020,'3'
+3,3014,python3.15,3.15.2,__main__.truth['values'][8],list,0x72b08fd9b140,"['__main__.LIMITS[1]', '-12345']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][8][0],str,0x72b08fd017b0,'__main__.LIMITS[1]'
+4,3014,python3.15,3.15.2,__main__.truth['values'][8][1],str,0x72b08fd0bd80,'-12345'
+3,3014,python3.15,3.15.2,__main__.truth['values'][9],list,0x72b0901bf000,"['__main__.LIMITS[2]', '1180591620717411303424']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][9][0],str,0x72b08fd01930,'__main__.LIMITS[2]'
+4,3014,python3.15,3.15.2,__main__.truth['values'][9][1],str,0x72b08fd034f0,'1180591620717411303424'
+3,3014,python3.15,3.15.2,__main__.truth['values'][10],list,0x72b08fd9b300,"['__main__.AGENT.name', ""'PYFO003014_alpha'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][10][0],str,0x72b08fc30bf0,'__main__.AGENT.name'
+4,3014,python3.15,3.15.2,__main__.truth['values'][10][1],str,0x72b08fc31c30,"""'PYFO003014_alpha'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][11],list,0x72b0901bf1c0,"['__main__.AGENT.model', ""'replay-1'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][11][0],str,0x72b08fc31c70,'__main__.AGENT.model'
+4,3014,python3.15,3.15.2,__main__.truth['values'][11][1],str,0x72b08fc338b0,"""'replay-1'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][12],list,0x72b0901bef40,"[""__main__.AGENT.settings['temperature']"", '0.5']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][12][0],str,0x72b08fdd7280,"""__main__.AGENT.settings['temperature']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][12][1],str,0x72b090105590,'0.5'
+3,3014,python3.15,3.15.2,__main__.truth['values'][13],list,0x72b08fd9b200,"['__main__.AGENT2.name', ""'PYFO003014_beta'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][13][0],str,0x72b08fc33830,'__main__.AGENT2.name'
+4,3014,python3.15,3.15.2,__main__.truth['values'][13][1],str,0x72b08fc337f0,"""'PYFO003014_beta'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][14],list,0x72b0901f3f80,"['__main__.AGENT2.model', ""'replay-2'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][14][0],str,0x72b08fc337b0,'__main__.AGENT2.model'
+4,3014,python3.15,3.15.2,__main__.truth['values'][14][1],str,0x72b08fc33770,"""'replay-2'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][15],list,0x72b08fd07a40,"[""__main__.AGENT2.settings['temperature']"", '0.5']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][15][0],str,0x72b08fdd6f60,"""__main__.AGENT2.settings['temperature']"""
+4,3014,python3.15,3.15.2,__main__.truth['values'][15][1],str,0x72b08fd0bbd0,'0.5'
+3,3014,python3.15,3.15.2,__main__.truth['values'][16],list,0x72b0901f3f00,"['__main__.AGENT.history[0]', ""'PYFO003014 summarise the log'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][16][0],str,0x72b0901a8170,'__main__.AGENT.history[0]'
+4,3014,python3.15,3.15.2,__main__.truth['values'][16][1],str,0x72b08fdd6ba0,"""'PYFO003014 summarise the log'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][17],list,0x72b08fd3a380,"['__main__.Agent.kind', ""'PYFO003014_agent_class'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][17][0],str,0x72b0901bd4f0,'__main__.Agent.kind'
+4,3014,python3.15,3.15.2,__main__.truth['values'][17][1],str,0x72b08fdd6ec0,"""'PYFO003014_agent_class'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][18],list,0x72b08fc21900,"['__main__.POINT.x', '7']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][18][0],str,0x72b0901bd570,'__main__.POINT.x'
+4,3014,python3.15,3.15.2,__main__.truth['values'][18][1],str,0x72b08fd0bcf0,'7'
+3,3014,python3.15,3.15.2,__main__.truth['values'][19],list,0x72b08fc23c80,"['__main__.POINT.y', '-3']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][19][0],str,0x72b0901bd5f0,'__main__.POINT.y'
+4,3014,python3.15,3.15.2,__main__.truth['values'][19][1],str,0x72b08fd0bc30,'-3'
+3,3014,python3.15,3.15.2,__main__.truth['values'][20],list,0x72b08fc23cc0,"['__main__.JOB.job_id', '17']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][20][0],str,0x72b0901bd670,'__main__.JOB.job_id'
+4,3014,python3.15,3.15.2,__main__.truth['values'][20][1],str,0x72b08fd0ba50,'17'
+3,3014,python3.15,3.15.2,__main__.truth['values'][21],list,0x72b08fc23d80,"['__main__.JOB.command', ""'echo PYFO003014'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][21][0],str,0x72b0901bd6f0,'__main__.JOB.command'
+4,3014,python3.15,3.15.2,__main__.truth['values'][21][1],str,0x72b08fc33730,"""'echo PYFO003014'"""
+3,3014,python3.15,3.15.2,__main__.truth['values'][22],list,0x72b08fc23dc0,"['__main__.JOB.done', 'False']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][22][0],str,0x72b0901bd770,'__main__.JOB.done'
+4,3014,python3.15,3.15.2,__main__.truth['values'][22][1],str,0x151c5c0,'False'
+3,3014,python3.15,3.15.2,__main__.truth['values'][23],list,0x72b08fc23e80,"['__main__.SJOB.job_id', '23']"
+4,3014,python3.15,3.15.2,__main__.truth['values'][23][0],str,0x72b0901bd930,'__main__.SJOB.job_id'
+4,3014,python3.15,3.15.2,__main__.truth['values'][23][1],str,0x72b08fd0b9c0,'23'
+3,3014,python3.15,3.15.2,__main__.truth['values'][24],list,0x72b08fd9af80,"['__main__.SJOB.command', ""'ls PYFO003014'""]"
+4,3014,python3.15,3.15.2,__main__.truth['values'][24][0],str,0x72b0901bd9b0,'__main__.SJOB.command'
+4,3014,python3.15,3.15.2,__main__.truth['values'][24][1],str,0x72b08fc762b0,"""'ls PYFO003014'"""
+2,3014,python3.15,3.15.2,__main__.truth['instances'],dict,0x72b08fd38d80,"{'Agent': 2, 'SlotPoint': 1, 'Job': 1, 'SlotJob': 1}"
+3,3014,python3.15,3.15.2,__main__.truth['instances']['Agent'],int,0x1510df0,2
+3,3014,python3.15,3.15.2,__main__.truth['instances']['SlotPoint'],int,0x1510dd0,1
+3,3014,python3.15,3.15.2,__main__.truth['instances']['Job'],int,0x1510dd0,1
+3,3014,python3.15,3.15.2,__main__.truth['instances']['SlotJob'],int,0x1510dd0,1
+2,3014,python3.15,3.15.2,__main__.truth['threads'],list,0x72b09056abc0,[<dict 0x72b08fcd7c40>]
+3,3014,python3.15,3.15.2,__main__.truth['threads'][0],dict,0x72b08fcd7c40,"{'tid': 3020, 'function': 'worker', 'line': 155, 'locals': <dict 0x72b08fc33400>}"
+4,3014,python3.15,3.15.2,__main__.truth['threads'][0]['tid'],int,0x72b090187270,3020
+4,3014,python3.15,3.15.2,__main__.truth['threads'][0]['function'],str,0x72b0901c0f90,'worker'
+4,3014,python3.15,3.15.2,__main__.truth['threads'][0]['line'],int,0x1512110,155
+4,3014,python3.15,3.15.2,__main__.truth['threads'][0]['locals'],dict,0x72b08fc33400,"{'n': '5', 'note': ""'PYFO003014_note'"", 'secret': ""'FAKE-PYFO003014-WORKER-5'"", 'count': '15'}"
+2,3014,python3.15,3.15.2,__main__.truth['suspended'],list,0x72b08fd001c0,"[<dict 0x72b08fc21440>, <dict 0x72b08fc23c40>]"
+3,3014,python3.15,3.15.2,__main__.truth['suspended'][0],dict,0x72b08fc21440,"{'function': 'counter', 'kind': 'generator', 'line': 120, 'locals': <dict 0x72b08fc336c0>}"
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][0]['function'],str,0x72b0901af7b0,'counter'
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][0]['kind'],str,0x72b090179ab0,'generator'
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][0]['line'],int,0x1511cb0,120
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][0]['locals'],dict,0x72b08fc336c0,"{'start': '41', 'label': ""'PYFO003014_gen'"", 'total': '42'}"
+3,3014,python3.15,3.15.2,__main__.truth['suspended'][1],dict,0x72b08fc23c40,"{'function': 'fetch', 'kind': 'coroutine', 'line': 130, 'locals': <dict 0x72b08fc23ec0>}"
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][1]['function'],str,0x72b0901afd20,'fetch'
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][1]['kind'],str,0x72b090179af0,'coroutine'
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][1]['line'],int,0x1511df0,130
+4,3014,python3.15,3.15.2,__main__.truth['suspended'][1]['locals'],dict,0x72b08fc23ec0,"{'url': ""'http://c2.invalid/PYFO003014'"", 'token': ""'PYFO003014_coro'""}"
+2,3014,python3.15,3.15.2,__main__.truth['modules'],dict,0x72b08fc74e40,"{'pyfo_helper': <dict 0x72b08fc763c0>, 'colorsys': <dict 0x72b08fc75e40>, 'pyfo_dyn': <dict 0x72b08fc75080>, 'pyfo_hidden': <dict 0x72b08fc74d00>}"
+3,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_helper'],dict,0x72b08fc763c0,"{'listed': True, 'kind': 'source', 'tier': 'app'}"
+4,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_helper']['listed'],bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_helper']['kind'],str,0x1525fd0,'source'
+4,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_helper']['tier'],str,0x72b0901c31e0,'app'
+3,3014,python3.15,3.15.2,__main__.truth['modules']['colorsys'],dict,0x72b08fc75e40,"{'listed': True, 'kind': 'source', 'tier': 'app', 'shadow': True}"
+4,3014,python3.15,3.15.2,__main__.truth['modules']['colorsys']['listed'],bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.truth['modules']['colorsys']['kind'],str,0x1525fd0,'source'
+4,3014,python3.15,3.15.2,__main__.truth['modules']['colorsys']['tier'],str,0x72b0901c31e0,'app'
+4,3014,python3.15,3.15.2,__main__.truth['modules']['colorsys']['shadow'],bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_dyn'],dict,0x72b08fc75080,"{'listed': True, 'kind': 'dynamic'}"
+4,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_dyn']['listed'],bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_dyn']['kind'],str,0x72b0901c36c0,'dynamic'
+3,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_hidden'],dict,0x72b08fc74d00,"{'listed': False, 'kind': 'dynamic'}"
+4,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_hidden']['listed'],bool,0x150d468,False
+4,3014,python3.15,3.15.2,__main__.truth['modules']['pyfo_hidden']['kind'],str,0x72b0901c36c0,'dynamic'
+2,3014,python3.15,3.15.2,__main__.truth['unset_slots'],list,0x72b08fc23e40,['__main__.POINT.label']
+3,3014,python3.15,3.15.2,__main__.truth['unset_slots'][0],str,0x72b0901bd8b0,'__main__.POINT.label'
+1,3014,python3.15,3.15.2,__main__.expect,function,0x72b09012f270,<function expect> /home/pyf/inspect_target.py:27
+1,3014,python3.15,3.15.2,__main__.CONFIG,dict,0x72b08fd01840,"{'model': 'PYFO003014-model', 'temperature': 0.25, 'max_tokens': 512, 'stream': False, 'api_key': 'FAKE-PYFO003014-KEY', 'stop': None, 'nonce': b'\\x00\\x01PYFO003014'}"
+2,3014,python3.15,3.15.2,__main__.CONFIG['model'],str,0x72b08fd980b0,'PYFO003014-model'
+2,3014,python3.15,3.15.2,__main__.CONFIG['temperature'],float,0x72b0904a7870,0.25
+2,3014,python3.15,3.15.2,__main__.CONFIG['max_tokens'],int,0x1514db0,512
+2,3014,python3.15,3.15.2,__main__.CONFIG['stream'],bool,0x150d468,False
+2,3014,python3.15,3.15.2,__main__.CONFIG['api_key'],str,0x72b08fd740f0,'FAKE-PYFO003014-KEY'
+2,3014,python3.15,3.15.2,__main__.CONFIG['stop'],NoneType,0x150d2c8,None
+2,3014,python3.15,3.15.2,__main__.CONFIG['nonce'],bytes,0x72b0901f7420,b'\\x00\\x01PYFO003014'
+1,3014,python3.15,3.15.2,__main__.LIMITS,tuple,0x72b08fc158f0,"(3, -12345, 1180591620717411303424)"
+2,3014,python3.15,3.15.2,__main__.LIMITS[0],int,0x1510e10,3
+2,3014,python3.15,3.15.2,__main__.LIMITS[1],int,0x72b090185b50,-12345
+2,3014,python3.15,3.15.2,__main__.LIMITS[2],int,0x72b0901f7450,1180591620717411303424
+1,3014,python3.15,3.15.2,__main__.TAGS,set,0x72b0901dfae0,"set({'PYFO003014_red', 'PYFO003014_blue'})"
+2,3014,python3.15,3.15.2,__main__.TAGS{0},str,0x72b08fd74070,'PYFO003014_red'
+2,3014,python3.15,3.15.2,__main__.TAGS{1},str,0x72b08fd745f0,'PYFO003014_blue'
+1,3014,python3.15,3.15.2,__main__.k,str,0x72b0901aca20,'nonce'
+1,3014,python3.15,3.15.2,__main__.v,int,0x72b0901f7450,1180591620717411303424
+1,3014,python3.15,3.15.2,__main__.i,int,0x1510df0,2
+1,3014,python3.15,3.15.2,__main__.Agent,type,0x64f1e10,<class Agent>
+2,3014,python3.15,3.15.2,__main__.Agent.kind,str,0x72b08fd38b70,'PYFO003014_agent_class'
+2,3014,python3.15,3.15.2,__main__.Agent.__init__,function,0x72b08fc049e0,<function Agent.__init__> /home/pyf/inspect_target.py:46
+2,3014,python3.15,3.15.2,__main__.Agent.ask,function,0x72b08fc04a90,<function Agent.ask> /home/pyf/inspect_target.py:52
+1,3014,python3.15,3.15.2,__main__.SlotPoint,type,0x64f0530,<class SlotPoint>
+2,3014,python3.15,3.15.2,__main__.SlotPoint.__init__,function,0x72b08fc04720,<function SlotPoint.__init__> /home/pyf/inspect_target.py:60
+2,3014,python3.15,3.15.2,__main__.SlotPoint.label,member_descriptor,0x72b08fd38ac0,<member_descriptor object 0x72b08fd38ac0>
+2,3014,python3.15,3.15.2,__main__.SlotPoint.x,member_descriptor,0x72b08fd38a00,<member_descriptor object 0x72b08fd38a00>
+2,3014,python3.15,3.15.2,__main__.SlotPoint.y,member_descriptor,0x72b08fd386c0,<member_descriptor object 0x72b08fd386c0>
+1,3014,python3.15,3.15.2,__main__.Job,type,0x64943a0,<class Job>
+2,3014,python3.15,3.15.2,__main__.Job.done,bool,0x150d468,False
+2,3014,python3.15,3.15.2,__main__.Job.__annotate_func__,function,0x72b08fc04670,"<function Job.__annotate__> /home/pyf/inspect_target.py:64 closure={__classdict__={'__module__': '__main__', '__firstlineno__': 64, 'done': False, '__annotate_func__': …, '__static_attributes__': (), '__dict__': <getset_descriptor object 0x72b0905592c0>, '__weakref__': <getset_descriptor object 0x72b090540400>, '__doc__': <_AutoDocstring object 0x72b09019e900>, …}}"
+2,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__,_DataclassParams,0x72b08fd22500,<_DataclassParams object 0x72b08fd22500>
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.eq,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.frozen,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.init,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.kw_only,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.match_args,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.order,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.repr,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.slots,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.unsafe_hash,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_params__.weakref_slot,bool,0x150d468,False
+2,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__,dict,0x72b08fd01880,"{'job_id': <Field object 0x72b08fd737c0>, 'command': <Field object 0x72b08fd49740>, 'done': <Field object 0x72b08fd48940>}"
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'],Field,0x72b08fd737c0,<Field object 0x72b08fd737c0>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id']._field_type,_FIELD_BASE,0x72b09019e7b0,<_FIELD_BASE object 0x72b09019e7b0>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].compare,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].default,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].default_factory,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].doc,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].hash,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].init,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].kw_only,bool,0x150d468,False
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].metadata,frozendict,0x72b08fdb9850,frozendict({})
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].name,str,0x72b0901adb90,'job_id'
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].repr,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['job_id'].type,type,0x150c650,<class int>
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'],Field,0x72b08fd49740,<Field object 0x72b08fd49740>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command']._field_type,_FIELD_BASE,0x72b09019e7b0,<_FIELD_BASE object 0x72b09019e7b0>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].compare,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].default,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].default_factory,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].doc,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].hash,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].init,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].kw_only,bool,0x150d468,False
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].metadata,frozendict,0x72b08fdb9850,frozendict({})
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].name,str,0x1520c90,'command'
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].repr,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['command'].type,type,0x150acd0,<class str>
+3,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'],Field,0x72b08fd48940,<Field object 0x72b08fd48940>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done']._field_type,_FIELD_BASE,0x72b09019e7b0,<_FIELD_BASE object 0x72b09019e7b0>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].compare,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].default,bool,0x150d468,False
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].default_factory,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].doc,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].hash,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].init,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].kw_only,bool,0x150d468,False
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].metadata,frozendict,0x72b08fdb9850,frozendict({})
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].name,str,0x1521598,'done'
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].repr,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.Job.__dataclass_fields__['done'].type,type,0x1503620,<class bool>
+2,3014,python3.15,3.15.2,__main__.Job.__replace__,function,0x72b08fd0ea30,<function _replace> /home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/dataclasses.py:1795
+2,3014,python3.15,3.15.2,__main__.Job.__hash__,NoneType,0x150d2c8,None
+2,3014,python3.15,3.15.2,__main__.Job.__init__,function,0x72b08fc04510,"<function Job.__init__> <string>:2 defaults=(False,)"
+2,3014,python3.15,3.15.2,__main__.Job.__repr__,function,0x72b08fd1f740,"<function Job.__repr__> /home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/reprlib.py:15 closure={fillvalue='...', repr_running=set(), user_function=<function __create_fn__.<locals>.__repr__>}"
+2,3014,python3.15,3.15.2,__main__.Job.__eq__,function,0x72b08fd1f320,<function Job.__eq__> <string>:9
+2,3014,python3.15,3.15.2,__main__.Job.__match_args__,tuple,0x72b08fd11800,"('job_id', 'command', 'done')"
+3,3014,python3.15,3.15.2,__main__.Job.__match_args__[0],str,0x72b0901adb90,'job_id'
+3,3014,python3.15,3.15.2,__main__.Job.__match_args__[1],str,0x1520c90,'command'
+3,3014,python3.15,3.15.2,__main__.Job.__match_args__[2],str,0x1521598,'done'
+1,3014,python3.15,3.15.2,__main__.AGENT,Agent,0x72b08fdda7b0,<Agent object 0x72b08fdda7b0>
+2,3014,python3.15,3.15.2,__main__.AGENT.history,list,0x72b0901bf180,['PYFO003014 summarise the log']
+3,3014,python3.15,3.15.2,__main__.AGENT.history[0],str,0x72b08fdf9e30,'PYFO003014 summarise the log'
+2,3014,python3.15,3.15.2,__main__.AGENT.model,str,0x72b0901b5070,'replay-1'
+2,3014,python3.15,3.15.2,__main__.AGENT.name,str,0x72b08fd380b0,'PYFO003014_alpha'
+2,3014,python3.15,3.15.2,__main__.AGENT.settings,dict,0x72b08fd3bb80,"{'temperature': 0.5, 'retries': 2}"
+3,3014,python3.15,3.15.2,__main__.AGENT.settings['temperature'],float,0x72b090184610,0.5
+3,3014,python3.15,3.15.2,__main__.AGENT.settings['retries'],int,0x1510df0,2
+1,3014,python3.15,3.15.2,__main__.AGENT2,Agent,0x72b09017ed50,<Agent object 0x72b09017ed50>
+2,3014,python3.15,3.15.2,__main__.AGENT2.history,list,0x72b08fd02b40,[]
+2,3014,python3.15,3.15.2,__main__.AGENT2.model,str,0x72b0901b5170,'replay-2'
+2,3014,python3.15,3.15.2,__main__.AGENT2.name,str,0x72b08fd3b4b0,'PYFO003014_beta'
+2,3014,python3.15,3.15.2,__main__.AGENT2.settings,dict,0x72b08fd00d00,"{'temperature': 0.5, 'retries': 2}"
+3,3014,python3.15,3.15.2,__main__.AGENT2.settings['temperature'],float,0x72b090184610,0.5
+3,3014,python3.15,3.15.2,__main__.AGENT2.settings['retries'],int,0x1510df0,2
+1,3014,python3.15,3.15.2,__main__.REGISTRY,list,0x72b0901bef80,"[<Agent object 0x72b08fdda7b0>, <Agent object 0x72b09017ed50>]"
+2,3014,python3.15,3.15.2,__main__.REGISTRY[0],Agent,0x72b08fdda7b0,<Agent object 0x72b08fdda7b0>
+2,3014,python3.15,3.15.2,__main__.REGISTRY[1],Agent,0x72b09017ed50,<Agent object 0x72b09017ed50>
+1,3014,python3.15,3.15.2,__main__.POINT,SlotPoint,0x72b08fc23d00,<SlotPoint object 0x72b08fc23d00>
+2,3014,python3.15,3.15.2,__main__.POINT.x,int,0x1510e90,7
+2,3014,python3.15,3.15.2,__main__.POINT.y,int,0x1510d50,-3
+1,3014,python3.15,3.15.2,__main__.JOB,Job,0x72b08fdda900,<Job object 0x72b08fdda900>
+2,3014,python3.15,3.15.2,__main__.JOB.job_id,int,0x1510fd0,17
+2,3014,python3.15,3.15.2,__main__.JOB.command,str,0x72b08fc303b0,'echo PYFO003014'
+2,3014,python3.15,3.15.2,__main__.JOB.done,bool,0x150d468,False
+1,3014,python3.15,3.15.2,__main__.p,str,0x72b0901adf80,'AGENT2'
+1,3014,python3.15,3.15.2,__main__.a,Agent,0x72b09017ed50,<Agent object 0x72b09017ed50>
+1,3014,python3.15,3.15.2,__main__.SlotJob,type,0x64ef110,<class SlotJob>
+2,3014,python3.15,3.15.2,__main__.SlotJob.__annotate_func__,function,0x72b08fd1f270,"<function SlotJob.__annotate__> /home/pyf/inspect_target.py:93 closure={__classdict__={'__module__': '__main__', '__firstlineno__': 93, '__annotate_func__': …, '__static_attributes__': (), '__dict__': <getset_descriptor object 0x72b0905592c0>, '__weakref__': <getset_descriptor object 0x72b090540400>, '__doc__': <_AutoDocstring object 0x72b09019e900>, '__dataclass_params__': _DataclassParams(eq=True, frozen=False, init=True, kw_only=False, match_args=True, order=False, repr=True, slots=True, …), …}}"
+2,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__,_DataclassParams,0x72b08fd20430,<_DataclassParams object 0x72b08fd20430>
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.eq,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.frozen,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.init,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.kw_only,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.match_args,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.order,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.repr,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.slots,bool,0x150d488,True
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.unsafe_hash,bool,0x150d468,False
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_params__.weakref_slot,bool,0x150d468,False
+2,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__,dict,0x72b08fd2bf40,"{'job_id': <Field object 0x72b08fd496c0>, 'command': <Field object 0x72b08fd49f40>}"
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'],Field,0x72b08fd496c0,<Field object 0x72b08fd496c0>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id']._field_type,_FIELD_BASE,0x72b09019e7b0,<_FIELD_BASE object 0x72b09019e7b0>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].compare,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].default,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].default_factory,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].doc,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].hash,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].init,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].kw_only,bool,0x150d468,False
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].metadata,frozendict,0x72b08fdb9850,frozendict({})
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].name,str,0x72b0901adb90,'job_id'
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].repr,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['job_id'].type,type,0x150c650,<class int>
+3,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'],Field,0x72b08fd49f40,<Field object 0x72b08fd49f40>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command']._field_type,_FIELD_BASE,0x72b09019e7b0,<_FIELD_BASE object 0x72b09019e7b0>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].compare,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].default,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].default_factory,?,0x72b08fdca100,<object 0x72b08fdca100 type@0x14c4050>
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].doc,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].hash,NoneType,0x150d2c8,None
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].init,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].kw_only,bool,0x150d468,False
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].metadata,frozendict,0x72b08fdb9850,frozendict({})
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].name,str,0x1520c90,'command'
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].repr,bool,0x150d488,True
+4,3014,python3.15,3.15.2,__main__.SlotJob.__dataclass_fields__['command'].type,type,0x150acd0,<class str>
+2,3014,python3.15,3.15.2,__main__.SlotJob.__replace__,function,0x72b08fd0ea30,<function _replace> /home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/dataclasses.py:1795
+2,3014,python3.15,3.15.2,__main__.SlotJob.__hash__,NoneType,0x150d2c8,None
+2,3014,python3.15,3.15.2,__main__.SlotJob.__init__,function,0x72b08fc045c0,<function SlotJob.__init__> <string>:2
+2,3014,python3.15,3.15.2,__main__.SlotJob.__repr__,function,0x72b08fd1fb60,"<function SlotJob.__repr__> /home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/reprlib.py:15 closure={fillvalue='...', repr_running=set(), user_function=<function __create_fn__.<locals>.__repr__>}"
+2,3014,python3.15,3.15.2,__main__.SlotJob.__eq__,function,0x72b08fd1fa00,<function SlotJob.__eq__> <string>:8
+2,3014,python3.15,3.15.2,__main__.SlotJob.__match_args__,tuple,0x72b0901bdec0,"('job_id', 'command')"
+3,3014,python3.15,3.15.2,__main__.SlotJob.__match_args__[0],str,0x72b0901adb90,'job_id'
+3,3014,python3.15,3.15.2,__main__.SlotJob.__match_args__[1],str,0x1520c90,'command'
+2,3014,python3.15,3.15.2,__main__.SlotJob.command,member_descriptor,0x72b08fc31480,<member_descriptor object 0x72b08fc31480>
+2,3014,python3.15,3.15.2,__main__.SlotJob.job_id,member_descriptor,0x72b08fc301c0,<member_descriptor object 0x72b08fc301c0>
+1,3014,python3.15,3.15.2,__main__.SJOB,SlotJob,0x72b08fd0bc70,<SlotJob object 0x72b08fd0bc70>
+2,3014,python3.15,3.15.2,__main__.SJOB.command,str,0x72b08fc762f0,'ls PYFO003014'
+2,3014,python3.15,3.15.2,__main__.SJOB.job_id,int,0x1511090,23
+1,3014,python3.15,3.15.2,__main__.make_counter,function,0x72b08fc18930,<function make_counter> /home/pyf/inspect_target.py:104
+1,3014,python3.15,3.15.2,__main__.BUMP,function,0x72b08fd1f690,<function make_counter.<locals>.bump> /home/pyf/inspect_target.py:105 closure={base=100}
+1,3014,python3.15,3.15.2,__main__.counter,function,0x72b08fd1f060,<function counter> /home/pyf/inspect_target.py:115
+1,3014,python3.15,3.15.2,__main__.Gate,type,0x64e0fa0,<class Gate>
+2,3014,python3.15,3.15.2,__main__.Gate.__await__,function,0x72b08fc596f0,<function Gate.__await__> /home/pyf/inspect_target.py:124
+1,3014,python3.15,3.15.2,__main__.fetch,function,0x72b08fc59640,<function fetch> /home/pyf/inspect_target.py:128
+1,3014,python3.15,3.15.2,__main__.GEN,generator,0x72b08fcfcd40,<generator object 0x72b08fcfcd40>
+1,3014,python3.15,3.15.2,__main__.CORO,coroutine,0x72b0901df920,<coroutine object 0x72b0901df920>
+1,3014,python3.15,3.15.2,__main__.STOP,Event,0x72b08fd24190,<Event object 0x72b08fd24190>
+2,3014,python3.15,3.15.2,__main__.STOP._cond,Condition,0x72b08fd26ad0,<Condition object 0x72b08fd26ad0>
+3,3014,python3.15,3.15.2,__main__.STOP._cond._lock,_thread.lock,0x72b08fc76210,<_thread.lock object 0x72b08fc76210>
+3,3014,python3.15,3.15.2,__main__.STOP._cond._waiters,collections.deque,0x72b08fd956c0,deque([<_thread.lock object 0x72b08fc75fd0>])
+4,3014,python3.15,3.15.2,__main__.STOP._cond._waiters[0],_thread.lock,0x72b08fc75fd0,<_thread.lock object 0x72b08fc75fd0>
+3,3014,python3.15,3.15.2,__main__.STOP._cond.acquire,builtin_function_or_method,0x72b08fc3c680,<builtin_function_or_method object 0x72b08fc3c680>
+3,3014,python3.15,3.15.2,__main__.STOP._cond.locked,builtin_function_or_method,0x72b08fc24e00,<builtin_function_or_method object 0x72b08fc24e00>
+3,3014,python3.15,3.15.2,__main__.STOP._cond.release,builtin_function_or_method,0x72b08fc24f40,<builtin_function_or_method object 0x72b08fc24f40>
+2,3014,python3.15,3.15.2,__main__.STOP._flag,bool,0x150d468,False
+1,3014,python3.15,3.15.2,__main__.READY,Event,0x72b08fd27110,<Event object 0x72b08fd27110>
+2,3014,python3.15,3.15.2,__main__.READY._cond,Condition,0x72b08fd27250,<Condition object 0x72b08fd27250>
+3,3014,python3.15,3.15.2,__main__.READY._cond._lock,_thread.lock,0x72b08fc76150,<_thread.lock object 0x72b08fc76150>
+3,3014,python3.15,3.15.2,__main__.READY._cond._waiters,collections.deque,0x72b08fc9cd60,deque([])
+3,3014,python3.15,3.15.2,__main__.READY._cond.acquire,builtin_function_or_method,0x72b08fc3f510,<builtin_function_or_method object 0x72b08fc3f510>
+3,3014,python3.15,3.15.2,__main__.READY._cond.locked,builtin_function_or_method,0x72b08fc3f600,<builtin_function_or_method object 0x72b08fc3f600>
+3,3014,python3.15,3.15.2,__main__.READY._cond.release,builtin_function_or_method,0x72b08fc3f650,<builtin_function_or_method object 0x72b08fc3f650>
+2,3014,python3.15,3.15.2,__main__.READY._flag,bool,0x150d488,True
+1,3014,python3.15,3.15.2,__main__.worker,function,0x72b08fc597a0,<function worker> /home/pyf/inspect_target.py:151
+1,3014,python3.15,3.15.2,__main__.T,Thread,0x72b08fc94590,<Thread object 0x72b08fc94590>
+2,3014,python3.15,3.15.2,__main__.T._args,tuple,0x72b0901be080,"(5, 'PYFO003014_note')"
+3,3014,python3.15,3.15.2,__main__.T._args[0],int,0x1510e50,5
+3,3014,python3.15,3.15.2,__main__.T._args[1],str,0x72b08fc760f0,'PYFO003014_note'
+2,3014,python3.15,3.15.2,__main__.T._context,?,0x72b08fc76080,<object 0x72b08fc76080 type@0x14f4408>
+2,3014,python3.15,3.15.2,__main__.T._daemonic,bool,0x150d488,True
+2,3014,python3.15,3.15.2,__main__.T._ident,int,0x72b090186690,126102648698560
+2,3014,python3.15,3.15.2,__main__.T._initialized,bool,0x150d488,True
+2,3014,python3.15,3.15.2,__main__.T._invoke_excepthook,function,0x72b08fc59850,"<function _make_invoke_excepthook.<locals>.invoke_excepthook> /home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/threading.py:1461 closure={local_print=<builtin_function_or_method object 0x72b0905395d0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x72b0905610d0>, old_sys_excepthook=<builtin_function_or_method object 0x72b09052e980>, sys_exc_info=<builtin_function_or_method object 0x72b09052e930>}"
+2,3014,python3.15,3.15.2,__main__.T._kwargs,dict,0x72b08fc76380,{}
+2,3014,python3.15,3.15.2,__main__.T._name,str,0x72b08fc76030,'Thread-1 (worker)'
+2,3014,python3.15,3.15.2,__main__.T._native_id,int,0x72b090187270,3020
+2,3014,python3.15,3.15.2,__main__.T._os_thread_handle,_thread._ThreadHandle,0x72b08fd2cb20,<_thread._ThreadHandle object 0x72b08fd2cb20>
+2,3014,python3.15,3.15.2,__main__.T._started,Event,0x72b08fca49d0,<Event object 0x72b08fca49d0>
+3,3014,python3.15,3.15.2,__main__.T._started._cond,Condition,0x72b08fca4c30,<Condition object 0x72b08fca4c30>
+4,3014,python3.15,3.15.2,__main__.T._started._cond._lock,_thread.lock,0x72b08fc760d0,<_thread.lock object 0x72b08fc760d0>
+4,3014,python3.15,3.15.2,__main__.T._started._cond._waiters,collections.deque,0x72b08fc9cc70,deque([])
+4,3014,python3.15,3.15.2,__main__.T._started._cond.acquire,builtin_function_or_method,0x72b08fc3f5b0,<builtin_function_or_method object 0x72b08fc3f5b0>
+4,3014,python3.15,3.15.2,__main__.T._started._cond.locked,builtin_function_or_method,0x72b08fc3f740,<builtin_function_or_method object 0x72b08fc3f740>
+4,3014,python3.15,3.15.2,__main__.T._started._cond.release,builtin_function_or_method,0x72b08fc3f560,<builtin_function_or_method object 0x72b08fc3f560>
+3,3014,python3.15,3.15.2,__main__.T._started._flag,bool,0x150d488,True
+2,3014,python3.15,3.15.2,__main__.T._stderr,_io.TextIOWrapper,0x72b090130120,<_io.TextIOWrapper object 0x72b090130120>
+3,3014,python3.15,3.15.2,__main__.T._stderr.encoding,str,0x72b09013b030,'utf-8'
+3,3014,python3.15,3.15.2,__main__.T._stderr.mode,str,0x1528958,'w'
+2,3014,python3.15,3.15.2,__main__.T._target,function,0x72b08fc597a0,<function worker> /home/pyf/inspect_target.py:151
+1,3014,python3.15,3.15.2,__main__.f,frame,0x72b08fc9ce50,<frame object 0x72b08fc9ce50>
+1,3014,python3.15,3.15.2,__main__.fh,_io.TextIOWrapper,0x72b08fd46ce0,<_io.TextIOWrapper object 0x72b08fd46ce0>
+2,3014,python3.15,3.15.2,__main__.fh.encoding,str,0x151c300,'utf-8'
+2,3014,python3.15,3.15.2,__main__.fh.mode,str,0x1528958,'w'
+1,3014,python3.15,3.15.2,__main__.Agent,type,0x64f1e10,<class Agent>: 2 live instance(s)
+2,3014,python3.15,3.15.2,__main__.Agent<instance 0>,Agent,0x72b08fdda7b0,<Agent object 0x72b08fdda7b0>
+2,3014,python3.15,3.15.2,__main__.Agent<instance 1>,Agent,0x72b09017ed50,<Agent object 0x72b09017ed50>
+1,3014,python3.15,3.15.2,__main__.SlotPoint,type,0x64f0530,<class SlotPoint>: 1 live instance(s)
+2,3014,python3.15,3.15.2,__main__.SlotPoint<instance 0>,SlotPoint,0x72b08fc23d00,<SlotPoint object 0x72b08fc23d00>
+1,3014,python3.15,3.15.2,__main__.Job,type,0x64943a0,<class Job>: 1 live instance(s)
+2,3014,python3.15,3.15.2,__main__.Job<instance 0>,Job,0x72b08fdda900,<Job object 0x72b08fdda900>
+1,3014,python3.15,3.15.2,__main__.SlotJob,type,0x64ef110,<class SlotJob>: 1 live instance(s)
+2,3014,python3.15,3.15.2,__main__.SlotJob<instance 0>,SlotJob,0x72b08fd0bc70,<SlotJob object 0x72b08fd0bc70>
+1,3014,python3.15,3.15.2,__main__.Gate,type,0x64e0fa0,<class Gate>: 1 live instance(s)
+2,3014,python3.15,3.15.2,__main__.Gate<instance 0>,Gate,0x72b08fc94440,<Gate object 0x72b08fc94440>
+

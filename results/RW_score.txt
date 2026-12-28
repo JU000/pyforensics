@@ -1,0 +1,30 @@
+## Malware loading chains (re-created)
+
+| Case | Version | PID | structural | hooks | info at the same addresses | code (not scored) | result |
+|---|---|---|---|---|---|---|---|
+| cookiezlog | 3.10.22 | 17703 | dict-only-execution | - | - | code:<listcomp>@main.py; code:<module>@main.py; code:_pyf_truth@main.py | flagged |
+| cookiezlog | 3.14.10 | 17704 | dict-only-execution | - | - | code:<module>@main.py; code:_pyf_truth@main.py; code:beacon_loop@main.py | flagged |
+| dbgpkg | 3.14.10 | 17707 | namespace-substitution | - | - | marshal:/tmp/pyf_real/dbg314/dbgpkg/__init__.py | flagged |
+| dbgpkg | 3.8.20 | 17708 | namespace-substitution | - | - | marshal:/tmp/pyf_real/dbg38/dbgpkg/__init__.py | flagged |
+| fshec2 | 3.11.18 | 17706 | - | - | module-mimic | code:<module>@full.py; code:_pyf_truth@full.py; code:get_path@full.py | listed |
+| fshec2 | 3.13.18 | 17705 | - | - | module-mimic | code:<module>@full.py; code:_pyf_truth@full.py; code:get_path@full.py | listed |
+| pth | 3.12.3 | 17692 | string-defined-function | - | - | - | flagged |
+| w4sp | 3.12.3 | 17714 | string-defined-function | - | - | - | flagged |
+| w4sp | 3.9.25 | 17711 | string-defined-function | - | - | - | flagged |
+
+flagged: 7, listed: 2, missed: 0 of 9 processes
+
+## Applications and system processes (false positives)
+
+| Process | PID | Version | structural susp. | hooks susp. | code evidence | info rows |
+|---|---|---|---|---|---|---|
+| flask39 | 17690 | 3.9.25 | 2 ["dict-only-execution:<builder:'/static/<path:filename>'>", "dict-only-execution:<builder:'/'>"] | 0  | 0  | 35 |
+| flask312 | 17691 | 3.12.3 | 2 ["dict-only-execution:<builder:'/static/<path:filename>'>", "dict-only-execution:<builder:'/'>"] | 0  | 0  | 37 |
+| aiohttp311 | 17693 | 3.11.18 | 0  | 0  | 0  | 211 |
+| fastapi314 | 17694 | 3.14.10 | 0  | 3 ['monkeypatch:typing_inspection.typing_objects.is_annotated', 'monkeypatch:typing_inspection.typing_objects.is_forwardref', 'monkeypatch:fastapi.dependencies.utils.is_typealiastype'] | 0  | 100 |
+| poller38 | 17695 | 3.8.20 | 0  | 0  | 0  | 118 |
+| django310 | 17699 | 3.10.22 | 0  | 0  | 0  | 45 |
+| jupyter313 | 17700 | 3.13.18 | 0  | 0  | 0  | 209 |
+| jupyter313-child | 17739 | 3.13.18 | 0  | 0  | 0  | 114 |
+
+Total false positives: 7

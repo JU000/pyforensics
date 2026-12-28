@@ -1,0 +1,16 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,4688,python.exe,3.14.10,default,debug_offsets,0x7ffac2ca5000,\\pyf\\py314\\python314.dll,0,0x7ffac2cbaf48,2,"4216,4684",tid:tstate+ethread
+0,6800,python.exe,3.14.10,default,debug_offsets,0x7ffac2ca5000,\\pyf\\py314\\python314.dll,0,0x7ffac2cbaf48,1,6716,tid:tstate+ethread
+0,6700,pythonw.exe,3.11.9,default,exports+table,0x7ffac16d7000,\\pyf\\py311\\python311.dll,0,0x7ffac16e55f8,1,6692,offsets from same-minor:3.11.14; tid:tstate+ethread
+0,6676,python.exe,3.11.9,default,exports+table,0x7ffac16d7000,\\pyf\\py311\\python311.dll,0,0x7ffac16e55f8,1,6668,offsets from same-minor:3.11.14; tid:tstate+ethread
+0,6896,svchost.exe,3.13.17,default,debug_offsets,0x7ffac0be9000,\\Users\\pyf\\AppData\\Local\\Temp\\cab_a54437e6\\python313.dll,0,0x7ffac0bfe628,1,6124,supplementary offsets from same-minor:3.13.18; tid:tstate+ethread
+0,6784,python.exe,3.13.17,default,debug_offsets,0x7ffabfe69000,\\pyf\\ir\\embed_ctl\\python313.dll,0,0x7ffabfe7e628,1,6304,supplementary offsets from same-minor:3.13.18; tid:tstate+ethread
+0,356,MicrosoftEdgeU,3.12.10,default,exports+table,0x7ffabef84000,\\Users\\pyf\\AppData\\Local\\Temp\\_MEI000002582\\python312.dll,0,0x7ffabef964a0,1,364,offsets from same-minor:3.12.3; tid:tstate+ethread
+0,2728,python.exe,3.14.10,default,debug_offsets,0x7ffac2ca5000,\\pyf\\py314\\python314.dll,0,0x7ffac2cbaf48,1,2756,tid:tstate+ethread
+0,1688,python.exe,3.14.10,default,debug_offsets,0x7ffac2ca5000,\\pyf\\py314\\python314.dll,0,0x7ffac2cbaf48,1,4928,tid:tstate+ethread
+0,2340,python.exe,3.10.11,default,exports+table,0x7ffaba267000,\\pyf\\py310\\python310.dll,0,0x220e90c7f40,1,2440,offsets from same-minor:3.10.22; tid:thread_id+ethread
+0,6844,python.exe,3.10.11,default,exports+table,0x7ffaba267000,\\pyf\\py310\\python310.dll,0,0x1ca05fe7700,1,6840,offsets from same-minor:3.10.22; tid:thread_id+ethread
+0,7016,ctfmonsvc.exe,3.15.2,default,debug_offsets,0x7ffab9807000,\\pyf\\ir\\f\\rt\\v315\\winhttp15.dll,0,0x7ffab98242c8,1,5220,found by content: the file name does not tell; tid:tstate+ethread
+0,7020,python.exe,3.15.2,default,debug_offsets,0x7ffab8ff7000,\\pyf\\py315\\python315.dll,0,0x7ffab90142c8,1,7148,tid:tstate+ethread
+0,7116,python.exe,3.13.17,default,debug_offsets,0x7ffab7eb9000,\\pyf\\py313\\python313.dll,0,0x7ffab7ece628,1,7128,supplementary offsets from same-minor:3.13.18; tid:tstate+ethread
+

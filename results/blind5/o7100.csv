@@ -1,0 +1,272 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,7100,pythonw.exe,3.14.10,__main__,module,0x2980723e660,<module __main__>
+1,7100,pythonw.exe,3.14.10,__main__.HERE,str,0x298094d7f70,'C:\\\\pyf\\\\b5\\\\seatd'
+1,7100,pythonw.exe,3.14.10,__main__.BASE,str,0x298094d45b0,'C:\\\\pyf\\\\b5'
+1,7100,pythonw.exe,3.14.10,__main__.log,Logger,0x29809461e80,<Logger object 0x29809461e80>
+2,7100,pythonw.exe,3.14.10,__main__.log._cache,dict,0x2980948fa80,"{20: True, 30: True}"
+3,7100,pythonw.exe,3.14.10,__main__.log._cache[20],bool,0x7ffea4c89b40,True
+3,7100,pythonw.exe,3.14.10,__main__.log._cache[30],bool,0x7ffea4c89b40,True
+2,7100,pythonw.exe,3.14.10,__main__.log.disabled,bool,0x7ffea4c89b60,False
+2,7100,pythonw.exe,3.14.10,__main__.log.handlers,list,0x298070af380,[]
+2,7100,pythonw.exe,3.14.10,__main__.log.level,int,0x7ffea4d38458,0
+2,7100,pythonw.exe,3.14.10,__main__.log.name,str,0x29807297a50,'seatd'
+2,7100,pythonw.exe,3.14.10,__main__.log.parent,RootLogger,0x29809460d70,<RootLogger object 0x29809460d70>
+3,7100,pythonw.exe,3.14.10,__main__.log.parent.filters,list,0x29809446c80,[]
+3,7100,pythonw.exe,3.14.10,__main__.log.parent.name,str,0x2980707be40,'root'
+3,7100,pythonw.exe,3.14.10,__main__.log.parent.level,int,0x7ffea4d386d8,20
+3,7100,pythonw.exe,3.14.10,__main__.log.parent.parent,NoneType,0x7ffea4c89b80,None
+3,7100,pythonw.exe,3.14.10,__main__.log.parent.propagate,bool,0x7ffea4c89b40,True
+3,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers,list,0x29809456d80,[<FileHandler object 0x298095cf770>]
+4,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0],FileHandler,0x298095cf770,<FileHandler object 0x298095cf770>
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x298070b4fe0,<builtin_function_or_method object 0x298070b4fe0>
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].baseFilename,str,0x298096eded0,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\seatd.log'
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].delay,bool,0x7ffea4c89b60,False
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].encoding,str,0x7ffea4d44540,'locale'
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].errors,str,0x29807228670,'backslashreplace'
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].mode,str,0x7ffea4d488f8,'a'
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x298096d1380,<_io.TextIOWrapper object 0x298096d1380>
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].filters,list,0x29809691280,[]
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0]._name,NoneType,0x7ffea4c89b80,None
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].level,int,0x7ffea4d38458,0
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].formatter,Formatter,0x298095f2210,<Formatter object 0x298095f2210>
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0]._closed,bool,0x7ffea4c89b60,False
+5,7100,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].lock,_thread.RLock,0x298096ee5d0,<_thread.RLock object 0x298096ee5d0>
+3,7100,pythonw.exe,3.14.10,__main__.log.parent.disabled,bool,0x7ffea4c89b60,False
+3,7100,pythonw.exe,3.14.10,__main__.log.parent._cache,dict,0x29809455400,{}
+2,7100,pythonw.exe,3.14.10,__main__.log.propagate,bool,0x7ffea4c89b40,True
+2,7100,pythonw.exe,3.14.10,__main__.log.filters,list,0x298070cb640,[]
+2,7100,pythonw.exe,3.14.10,__main__.log.manager,Manager,0x29809460ec0,<Manager object 0x29809460ec0>
+3,7100,pythonw.exe,3.14.10,__main__.log.manager._disable,int,0x7ffea4d38458,0
+3,7100,pythonw.exe,3.14.10,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffea4c89b60,False
+3,7100,pythonw.exe,3.14.10,__main__.log.manager.logRecordFactory,NoneType,0x7ffea4c89b80,None
+3,7100,pythonw.exe,3.14.10,__main__.log.manager.loggerClass,NoneType,0x7ffea4c89b80,None
+3,7100,pythonw.exe,3.14.10,__main__.log.manager.loggerDict,dict,0x29809456f80,{'seatd': <Logger object 0x29809461e80>}
+4,7100,pythonw.exe,3.14.10,__main__.log.manager.loggerDict['seatd'],Logger,0x29809461e80,<Logger object 0x29809461e80>
+3,7100,pythonw.exe,3.14.10,__main__.log.manager.root,RootLogger,0x29809460d70,<RootLogger object 0x29809460d70>
+1,7100,pythonw.exe,3.14.10,__main__._s,function,0x298072bf5e0,"<function _s> C:\\pyf\\b5\\seatd\\seatd.pyw:22 defaults=(90,)"
+1,7100,pythonw.exe,3.14.10,__main__._H,str,0x298072dd8b0,'127.0.0.1'
+1,7100,pythonw.exe,3.14.10,__main__._V,str,0x298072ba830,'lic.corvid-tools.example'
+1,7100,pythonw.exe,3.14.10,__main__._K,bytes,0x298094d4230,b'[\\xe1\\xc0}\\x9a2F\\xf8\\x81\\x0e{\\xd4\\xc6\\xa9/5'
+1,7100,pythonw.exe,3.14.10,__main__._P,int,0x29806feb1d0,8377
+1,7100,pythonw.exe,3.14.10,__main__.STATE,dict,0x298094badc0,"{'since': 1798479819.0940182, 'failures': 1, 'offline_since': 1798479829.1656804, 'last_ok': None, 'mode': 'full'}"
+2,7100,pythonw.exe,3.14.10,__main__.STATE['since'],float,0x29809689210,1798479819.0940182
+2,7100,pythonw.exe,3.14.10,__main__.STATE['failures'],int,0x7ffea4d38478,1
+2,7100,pythonw.exe,3.14.10,__main__.STATE['offline_since'],float,0x2980968a910,1798479829.1656804
+2,7100,pythonw.exe,3.14.10,__main__.STATE['last_ok'],NoneType,0x7ffea4c89b80,None
+2,7100,pythonw.exe,3.14.10,__main__.STATE['mode'],str,0x298072c8390,'full'
+1,7100,pythonw.exe,3.14.10,__main__.guard,function,0x298072d0ca0,<function guard> C:\\pyf\\b5\\seatd\\seatd.pyw:33
+1,7100,pythonw.exe,3.14.10,__main__.fingerprint,function,0x298096fe350,<function fingerprint> C:\\pyf\\b5\\seatd\\seatd.pyw:47
+1,7100,pythonw.exe,3.14.10,__main__.unpack,function,0x298096fe400,<function unpack> C:\\pyf\\b5\\seatd\\seatd.pyw:58
+1,7100,pythonw.exe,3.14.10,__main__.FLAGS,list,0x2980969a080,[]
+1,7100,pythonw.exe,3.14.10,__main__.FP,str,0x298094c6ab0,'536e4dd96669f21da312f54166a3358d'
+1,7100,pythonw.exe,3.14.10,__main__.CORE,dict,0x298094d5b00,"{'__name__': 'seatd._core', '__builtins__': <dict 0x29807077380>, 'base64': <module base64>, 'hashlib': <module hashlib>, 'hmac': <module hmac>, 'json': <module json>, 'time': <module time>, 'SeatTable': <class SeatTable>, …}"
+2,7100,pythonw.exe,3.14.10,__main__.CORE['__name__'],str,0x298072cf7f0,'seatd._core'
+2,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__'],dict,0x29807077380,"{'__name__': 'builtins', '__doc__': ""Built-in functions, types, exceptions, and other objects.\\n\\nThis module provides direct access to all 'built-in'\\nidentifiers of Python; for example, builtins.len is\\nthe full name for the built-in funct…"", '__package__': '', '__loader__': <class BuiltinImporter>, '__spec__': <ModuleSpec object 0x29807088550>, '__build_class__': <builtin_function_or_method object 0x29807073c90>, '__import__': <builtin_function_or_method object 0x29807073ce0>, 'abs': <builtin_function_or_method object 0x29807073d30>, …}"
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__name__'],str,0x29807077330,'builtins'
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__doc__'],str,0x29807060210,"""Built-in functions, types, exceptions, and other objects.\\n\\nThis module provides direct access to all 'built-in'\\nidentifiers of Python; for example, builtins.len is\\nthe full name for the built-in funct…"""
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__package__'],str,0x7ffea4d3d790,''
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'],type,0x29806ebbb70,<class BuiltinImporter>
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__']._ORIGIN,str,0x29807087630,'built-in'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].find_spec,classmethod,0x2980707a680,<classmethod object 0x2980707a680>
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].find_spec.__module__,str,0x29807084c70,'_frozen_importlib'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].find_spec.__name__,str,0x298070876f0,'find_spec'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].find_spec.__qualname__,str,0x29807082830,'BuiltinImporter.find_spec'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].find_spec.__doc__,NoneType,0x7ffea4c89b80,None
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].create_module,staticmethod,0x2980707a6e0,<staticmethod object 0x2980707a6e0>
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].create_module.__module__,str,0x29807084c70,'_frozen_importlib'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].create_module.__name__,str,0x298070872b0,'create_module'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].create_module.__qualname__,str,0x29807082970,'BuiltinImporter.create_module'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].create_module.__doc__,str,0x29807082920,'Create a built-in module'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].exec_module,staticmethod,0x2980707aaa0,<staticmethod object 0x2980707aaa0>
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].exec_module.__module__,str,0x29807084c70,'_frozen_importlib'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].exec_module.__name__,str,0x298070872f0,'exec_module'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].exec_module.__qualname__,str,0x29807082a10,'BuiltinImporter.exec_module'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].exec_module.__doc__,str,0x298070877b0,'Exec a built-in module'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_code,classmethod,0x2980707b040,<classmethod object 0x2980707b040>
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_code.__module__,str,0x29807084c70,'_frozen_importlib'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_code.__name__,str,0x29807087930,'get_code'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_code.__qualname__,str,0x29807082a60,'BuiltinImporter.get_code'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_code.__doc__,str,0x29807019370,'Return None as built-in modules do not have code objects.'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_source,classmethod,0x2980707b0a0,<classmethod object 0x2980707b0a0>
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_source.__module__,str,0x29807084c70,'_frozen_importlib'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_source.__name__,str,0x7ffea4d43318,'get_source'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_source.__qualname__,str,0x29807082ab0,'BuiltinImporter.get_source'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].get_source.__doc__,str,0x298070193e0,'Return None as built-in modules do not have source code.'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].is_package,classmethod,0x2980707b100,<classmethod object 0x2980707b100>
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].is_package.__module__,str,0x29807084c70,'_frozen_importlib'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].is_package.__name__,str,0x29807086a70,'is_package'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].is_package.__qualname__,str,0x29807082b00,'BuiltinImporter.is_package'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].is_package.__doc__,str,0x29806fffab0,'Return False as built-in modules are never packages.'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].load_module,classmethod,0x2980707b130,<classmethod object 0x2980707b130>
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].load_module.__module__,str,0x29807084c70,'_frozen_importlib'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].load_module.__name__,str,0x298070868f0,'_load_module_shim'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].load_module.__qualname__,str,0x298070868f0,'_load_module_shim'
+5,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__loader__'].load_module.__doc__,str,0x298070583a0,'Load the specified module into sys.modules and return it.\\n\\nThis method is deprecated.  Use loader.exec_module() instead.\\n\\n'
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__'],ModuleSpec,0x29807088550,<ModuleSpec object 0x29807088550>
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__']._cached,NoneType,0x7ffea4c89b80,None
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__']._set_fileattr,bool,0x7ffea4c89b60,False
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__']._uninitialized_submodules,list,0x2980709e5c0,[]
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__'].loader,type,0x29806ebbb70,<class BuiltinImporter>
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__'].loader_state,NoneType,0x7ffea4c89b80,None
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__'].name,str,0x29807077330,'builtins'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__'].origin,str,0x29807087630,'built-in'
+4,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__spec__'].submodule_search_locations,NoneType,0x7ffea4c89b80,None
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__build_class__'],builtin_function_or_method,0x29807073c90,<builtin_function_or_method object 0x29807073c90>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['__import__'],builtin_function_or_method,0x29807073ce0,<builtin_function_or_method object 0x29807073ce0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['abs'],builtin_function_or_method,0x29807073d30,<builtin_function_or_method object 0x29807073d30>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['all'],builtin_function_or_method,0x29807073d80,<builtin_function_or_method object 0x29807073d80>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['any'],builtin_function_or_method,0x29807073dd0,<builtin_function_or_method object 0x29807073dd0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['ascii'],builtin_function_or_method,0x29807073e20,<builtin_function_or_method object 0x29807073e20>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['bin'],builtin_function_or_method,0x29807073e70,<builtin_function_or_method object 0x29807073e70>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['breakpoint'],builtin_function_or_method,0x29807073ec0,<builtin_function_or_method object 0x29807073ec0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['callable'],builtin_function_or_method,0x29807073f10,<builtin_function_or_method object 0x29807073f10>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['chr'],builtin_function_or_method,0x29807073f60,<builtin_function_or_method object 0x29807073f60>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['compile'],builtin_function_or_method,0x29807073fb0,<builtin_function_or_method object 0x29807073fb0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['delattr'],builtin_function_or_method,0x29807080040,<builtin_function_or_method object 0x29807080040>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['dir'],builtin_function_or_method,0x29807080090,<builtin_function_or_method object 0x29807080090>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['divmod'],builtin_function_or_method,0x298070800e0,<builtin_function_or_method object 0x298070800e0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['eval'],builtin_function_or_method,0x29807080130,<builtin_function_or_method object 0x29807080130>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['exec'],builtin_function_or_method,0x29807080180,<builtin_function_or_method object 0x29807080180>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['format'],builtin_function_or_method,0x298070801d0,<builtin_function_or_method object 0x298070801d0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['getattr'],builtin_function_or_method,0x29807080220,<builtin_function_or_method object 0x29807080220>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['globals'],builtin_function_or_method,0x29807080270,<builtin_function_or_method object 0x29807080270>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['hasattr'],builtin_function_or_method,0x298070802c0,<builtin_function_or_method object 0x298070802c0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['hash'],builtin_function_or_method,0x29807080310,<builtin_function_or_method object 0x29807080310>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['hex'],builtin_function_or_method,0x29807080360,<builtin_function_or_method object 0x29807080360>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['id'],builtin_function_or_method,0x298070803b0,<builtin_function_or_method object 0x298070803b0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['input'],builtin_function_or_method,0x29807080400,<builtin_function_or_method object 0x29807080400>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['isinstance'],builtin_function_or_method,0x29807080450,<builtin_function_or_method object 0x29807080450>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['issubclass'],builtin_function_or_method,0x298070804a0,<builtin_function_or_method object 0x298070804a0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['iter'],builtin_function_or_method,0x298070804f0,<builtin_function_or_method object 0x298070804f0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['aiter'],builtin_function_or_method,0x29807080540,<builtin_function_or_method object 0x29807080540>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['len'],builtin_function_or_method,0x29807080590,<builtin_function_or_method object 0x29807080590>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['locals'],builtin_function_or_method,0x298070805e0,<builtin_function_or_method object 0x298070805e0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['max'],builtin_function_or_method,0x29807080630,<builtin_function_or_method object 0x29807080630>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['min'],builtin_function_or_method,0x29807080680,<builtin_function_or_method object 0x29807080680>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['next'],builtin_function_or_method,0x298070806d0,<builtin_function_or_method object 0x298070806d0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['anext'],builtin_function_or_method,0x29807080720,<builtin_function_or_method object 0x29807080720>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['oct'],builtin_function_or_method,0x29807080770,<builtin_function_or_method object 0x29807080770>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['ord'],builtin_function_or_method,0x298070807c0,<builtin_function_or_method object 0x298070807c0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['pow'],builtin_function_or_method,0x29807080810,<builtin_function_or_method object 0x29807080810>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['print'],builtin_function_or_method,0x29807080860,<builtin_function_or_method object 0x29807080860>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['repr'],builtin_function_or_method,0x298070808b0,<builtin_function_or_method object 0x298070808b0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['round'],builtin_function_or_method,0x29807080900,<builtin_function_or_method object 0x29807080900>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['setattr'],builtin_function_or_method,0x29807080950,<builtin_function_or_method object 0x29807080950>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['sorted'],builtin_function_or_method,0x298070809a0,<builtin_function_or_method object 0x298070809a0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['sum'],builtin_function_or_method,0x298070809f0,<builtin_function_or_method object 0x298070809f0>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['vars'],builtin_function_or_method,0x29807080a40,<builtin_function_or_method object 0x29807080a40>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['None'],NoneType,0x7ffea4c89b80,None
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['Ellipsis'],bool,0x7ffea4c89bb0,Ellipsis
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['NotImplemented'],bool,0x7ffea4c89b90,NotImplemented
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['False'],bool,0x7ffea4c89b60,False
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['True'],bool,0x7ffea4c89b40,True
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['bool'],type,0x7ffea4c70dd0,<class bool>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['memoryview'],type,0x7ffea4c7dc30,<class memoryview>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['bytearray'],type,0x7ffea4c71110,<class bytearray>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['bytes'],type,0x7ffea4c71450,<class bytes>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['classmethod'],type,0x7ffea4c7b870,<class classmethod>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['complex'],type,0x7ffea4c72150,<class complex>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['dict'],type,0x7ffea4c73e90,<class dict>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['enumerate'],type,0x7ffea4c741d0,<class enumerate>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['filter'],type,0x7ffea4c84e20,<class 0x7ffea4c84e20>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['__builtins__']['float'],type,0x7ffea4c7b390,<class float>
+2,7100,pythonw.exe,3.14.10,__main__.CORE['base64'],module,0x298072ba890,<module base64>
+2,7100,pythonw.exe,3.14.10,__main__.CORE['hashlib'],module,0x298072e0ae0,<module hashlib>
+2,7100,pythonw.exe,3.14.10,__main__.CORE['hmac'],module,0x298096ed210,<module hmac>
+2,7100,pythonw.exe,3.14.10,__main__.CORE['json'],module,0x29807633380,<module json>
+2,7100,pythonw.exe,3.14.10,__main__.CORE['time'],module,0x2980722c3b0,<module time>
+2,7100,pythonw.exe,3.14.10,__main__.CORE['SeatTable'],type,0x298090f7c40,<class SeatTable>
+3,7100,pythonw.exe,3.14.10,__main__.CORE['SeatTable'].__init__,function,0x298096fe8d0,<function SeatTable.__init__> <seatd-core>:6
+3,7100,pythonw.exe,3.14.10,__main__.CORE['SeatTable'].checkout,function,0x298096ff530,<function SeatTable.checkout> <seatd-core>:13
+3,7100,pythonw.exe,3.14.10,__main__.CORE['SeatTable'].checkin,function,0x298096ff5e0,<function SeatTable.checkin> <seatd-core>:28
+3,7100,pythonw.exe,3.14.10,__main__.CORE['SeatTable'].usage,function,0x298096ff690,<function SeatTable.usage> <seatd-core>:36
+2,7100,pythonw.exe,3.14.10,__main__.CORE['validate'],function,0x298096fe820,<function validate> <seatd-core>:40
+2,7100,pythonw.exe,3.14.10,__main__.CORE['frame'],function,0x298096ff740,<function frame> <seatd-core>:50
+1,7100,pythonw.exe,3.14.10,__main__._f,_io.TextIOWrapper,0x2980945be60,<_io.TextIOWrapper object 0x2980945be60>
+2,7100,pythonw.exe,3.14.10,__main__._f.encoding,str,0x298095abd50,'ascii'
+2,7100,pythonw.exe,3.14.10,__main__._f.mode,str,0x7ffea4d48c28,'r'
+1,7100,pythonw.exe,3.14.10,__main__.LICENSE,dict,0x29809703d00,"{'contract': 'CV-2026-08813', 'expires': '2027-08-31', 'products': <list 0x2980969a000>, 'site': 'Tallowmere Software Ltd'}"
+2,7100,pythonw.exe,3.14.10,__main__.LICENSE['contract'],str,0x298096f7470,'CV-2026-08813'
+2,7100,pythonw.exe,3.14.10,__main__.LICENSE['expires'],str,0x298096f75f0,'2027-08-31'
+2,7100,pythonw.exe,3.14.10,__main__.LICENSE['products'],list,0x2980969a000,"[<dict 0x29809703c40>, <dict 0x29809703b80>]"
+3,7100,pythonw.exe,3.14.10,__main__.LICENSE['products'][0],dict,0x29809703c40,"{'name': 'corvid-ide', 'seats': 4}"
+4,7100,pythonw.exe,3.14.10,__main__.LICENSE['products'][0]['name'],str,0x298096f7570,'corvid-ide'
+4,7100,pythonw.exe,3.14.10,__main__.LICENSE['products'][0]['seats'],int,0x7ffea4d384d8,4
+3,7100,pythonw.exe,3.14.10,__main__.LICENSE['products'][1],dict,0x29809703b80,"{'name': 'corvid-profiler', 'seats': 1}"
+4,7100,pythonw.exe,3.14.10,__main__.LICENSE['products'][1]['name'],str,0x298096f7670,'corvid-profiler'
+4,7100,pythonw.exe,3.14.10,__main__.LICENSE['products'][1]['seats'],int,0x7ffea4d38478,1
+2,7100,pythonw.exe,3.14.10,__main__.LICENSE['site'],str,0x298096f76b0,'Tallowmere Software Ltd'
+1,7100,pythonw.exe,3.14.10,__main__.TABLE,SeatTable,0x298095cf620,<SeatTable object 0x298095cf620>
+2,7100,pythonw.exe,3.14.10,__main__.TABLE.denied,int,0x7ffea4d38478,1
+2,7100,pythonw.exe,3.14.10,__main__.TABLE.events,list,0x29809691240,"[<tuple 0x298096cb100>, <tuple 0x298096cb1c0>, <tuple 0x298096cb340>, <tuple 0x298096cb3a0>, <tuple 0x298096cb040>, <tuple 0x298096cb700>, <tuple 0x298096cb220>]"
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.events[0],tuple,0x298096cb100,"(1798479825.3906884, 'out', 'm.varga', 'WS-DEV-14', 'corvid-ide')"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[0][0],float,0x298096899f0,1798479825.3906884
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[0][1],str,0x298072dbfc0,'out'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[0][2],str,0x298097040c0,'m.varga'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[0][3],str,0x298096f78f0,'WS-DEV-14'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[0][4],str,0x298096f7b70,'corvid-ide'
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.events[1],tuple,0x298096cb1c0,"(1798479825.3934162, 'out', 's.abara', 'WS-DEV-21', 'corvid-ide')"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[1][0],float,0x2980941e490,1798479825.3934162
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[1][1],str,0x298072dbfc0,'out'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[1][2],str,0x298097040f0,'s.abara'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[1][3],str,0x298096f7a30,'WS-DEV-21'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[1][4],str,0x298096f7a70,'corvid-ide'
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.events[2],tuple,0x298096cb340,"(1798479825.396061, 'out', 't.nakamura', 'WS-DEV-09', 'corvid-ide')"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[2][0],float,0x29809689730,1798479825.396061
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[2][1],str,0x298072dbfc0,'out'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[2][2],str,0x298096f79b0,'t.nakamura'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[2][3],str,0x29809708630,'WS-DEV-09'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[2][4],str,0x298097088b0,'corvid-ide'
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.events[3],tuple,0x298096cb3a0,"(1798479825.398955, 'out', 'e.rossi', 'WS-QA-03', 'corvid-profiler')"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[3][0],float,0x2980968a5f0,1798479825.398955
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[3][1],str,0x298072dbfc0,'out'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[3][2],str,0x29809704120,'e.rossi'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[3][3],str,0x298097086b0,'WS-QA-03'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[3][4],str,0x298097089f0,'corvid-profiler'
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.events[4],tuple,0x298096cb040,"(1798479825.4015684, 'deny', 'h.lindqvist', 'WS-PLAT-07', 'corvid-profiler')"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[4][0],float,0x29809689610,1798479825.4015684
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[4][1],str,0x29809704600,'deny'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[4][2],str,0x2980970b970,'h.lindqvist'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[4][3],str,0x29809708af0,'WS-PLAT-07'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[4][4],str,0x298097087f0,'corvid-profiler'
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.events[5],tuple,0x298096cb700,"(1798479827.8909836, 'out', 'h.lindqvist', 'WS-PLAT-07', 'corvid-ide')"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[5][0],float,0x2980968a6b0,1798479827.8909836
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[5][1],str,0x298072dbfc0,'out'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[5][2],str,0x29809729bf0,'h.lindqvist'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[5][3],str,0x29809729c30,'WS-PLAT-07'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[5][4],str,0x29809729c70,'corvid-ide'
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.events[6],tuple,0x298096cb220,"(1798479831.8732047, 'in', 'e.rossi', 'WS-QA-03', 'corvid-profiler')"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[6][0],float,0x298096897d0,1798479831.8732047
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[6][1],str,0x2980765b240,'in'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[6][2],str,0x29809704120,'e.rossi'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[6][3],str,0x298097086b0,'WS-QA-03'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.events[6][4],str,0x298097089f0,'corvid-profiler'
+2,7100,pythonw.exe,3.14.10,__main__.TABLE.held,dict,0x29809703dc0,"{<tuple 0x298096ede40>: <dict 0x29809702c00>, <tuple 0x298096ee200>: <dict 0x29809702a80>, <tuple 0x298096ee3e0>: <dict 0x29809702a00>, <tuple 0x298096edfd0>: <dict 0x29809729d40>}"
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ede40>],dict,0x29809702c00,"{'lease': '3673b5bb7ddc0369', 'since': 1798479825.3906844}"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ede40>]['lease'],str,0x298096f7870,'3673b5bb7ddc0369'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ede40>]['since'],float,0x298096895f0,1798479825.3906844
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ee200>],dict,0x29809702a80,"{'lease': 'c0cb8f22f85a9432', 'since': 1798479825.3934147}"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ee200>]['lease'],str,0x298096f7c30,'c0cb8f22f85a9432'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ee200>]['since'],float,0x29809688ef0,1798479825.3934147
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ee3e0>],dict,0x29809702a00,"{'lease': '5e3735b5141afba0', 'since': 1798479825.39606}"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ee3e0>]['lease'],str,0x298097086f0,'5e3735b5141afba0'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096ee3e0>]['since'],float,0x2980968a750,1798479825.39606
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096edfd0>],dict,0x29809729d40,"{'lease': '3b9a296a589b8f0c', 'since': 1798479827.8909829}"
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096edfd0>]['lease'],str,0x29809729cb0,'3b9a296a589b8f0c'
+4,7100,pythonw.exe,3.14.10,__main__.TABLE.held[<tuple 0x298096edfd0>]['since'],float,0x298096895b0,1798479827.8909829
+2,7100,pythonw.exe,3.14.10,__main__.TABLE.limits,dict,0x29809703780,"{'corvid-ide': 4, 'corvid-profiler': 1}"
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.limits['corvid-ide'],int,0x7ffea4d384d8,4
+3,7100,pythonw.exe,3.14.10,__main__.TABLE.limits['corvid-profiler'],int,0x7ffea4d38478,1
+2,7100,pythonw.exe,3.14.10,__main__.TABLE.site,str,0x298096f76b0,'Tallowmere Software Ltd'
+1,7100,pythonw.exe,3.14.10,__main__.report,function,0x298096fe560,<function report> C:\\pyf\\b5\\seatd\\seatd.pyw:75
+1,7100,pythonw.exe,3.14.10,__main__.Handler,type,0x298090fbb40,<class Handler>
+2,7100,pythonw.exe,3.14.10,__main__.Handler.server_version,str,0x298072d7b30,'seatd/4.2.7'
+2,7100,pythonw.exe,3.14.10,__main__.Handler.log_message,function,0x298096ffc10,<function Handler.log_message> C:\\pyf\\b5\\seatd\\seatd.pyw:95
+2,7100,pythonw.exe,3.14.10,__main__.Handler._send,function,0x298096ffcc0,<function Handler._send> C:\\pyf\\b5\\seatd\\seatd.pyw:98
+2,7100,pythonw.exe,3.14.10,__main__.Handler.do_GET,function,0x298096ffd70,<function Handler.do_GET> C:\\pyf\\b5\\seatd\\seatd.pyw:106
+2,7100,pythonw.exe,3.14.10,__main__.Handler.do_POST,function,0x298096ffe20,<function Handler.do_POST> C:\\pyf\\b5\\seatd\\seatd.pyw:114
+1,7100,pythonw.exe,3.14.10,__main__.Server,type,0x298090eaf80,<class Server>
+2,7100,pythonw.exe,3.14.10,__main__.Server.daemon_threads,bool,0x7ffea4c89b40,True
+2,7100,pythonw.exe,3.14.10,__main__.Server.server_bind,function,0x298096ffed0,<function Server.server_bind> C:\\pyf\\b5\\seatd\\seatd.pyw:131
+1,7100,pythonw.exe,3.14.10,__main__.main,function,0x298096ff8a0,<function main> C:\\pyf\\b5\\seatd\\seatd.pyw:137
+

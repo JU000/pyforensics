@@ -1,0 +1,30 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Mechanism,Severity,Target,Address,Hook,Origin,Detail
+0,1467,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x7fbffe598ad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1490,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x7dc42df98ad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1514,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x7d604a138ad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1542,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x784d7bd9cad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1544,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x703bb6b9cad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1569,python3.15,3.15.2,0,trace-profile,sys.settrace,suspicious,thread 1569,0x7278c9fd7cc0,function tracer,<hook-payload>:6,c_func=python3.15+0x348cb0
+0,1569,python3.15,3.15.2,0,trace-profile,sys.setprofile,suspicious,thread 1569,0x7278c9fd7ed0,function profiler,<hook-payload>:13,c_func=python3.15+0x100c48
+0,1569,python3.15,3.15.2,0,trace-profile,threading._trace_hook,suspicious,new threads,0x7278c9fd7e20,function thread_tracer,<hook-payload>:10,
+0,1569,python3.15,3.15.2,0,monitoring,sys.monitoring,suspicious,tool 3 (pyf-poc) event CALL,0x7278c9fe4040,function on_call,<hook-payload>:16,
+0,1569,python3.15,3.15.2,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x7278ca972780,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,1569,python3.15,3.15.2,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x7278cab2a010,cpointer anon+0x10,anonymous memory,userData=0x0
+0,1569,python3.15,3.15.2,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #1,0x7278ca82d140,cpointer libpyfpoc.so+0x140,/tmp/libpyfpoc.so,userData=0x5059465f504f43
+0,1569,python3.15,3.15.2,0,eval-frame,PEP 523 eval_frame,suspicious,interp->eval_frame,0x7278ca82d120,cpointer libpyfpoc.so+0x120,/tmp/libpyfpoc.so,frame evaluation replaced
+0,1569,python3.15,3.15.2,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x7278ca1927b0,instance pyfh001569_hookpayload.PayloadFinder,<module 'pyfh001569_hookpayload' not in sys.modules>,
+0,1569,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[1],0x7278ca59cad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1569,python3.15,3.15.2,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x7278c9fe40f0,function payload_path_hook,<hook-payload>:24,
+0,1569,python3.15,3.15.2,0,import-hook,builtins.__import__,suspicious,builtins,0x7278c9fe4250,function import_wrapper,<hook-payload>:29,interp->import_func is 0x7278ca940810
+0,1569,python3.15,3.15.2,0,builtins-hook,builtins.open,suspicious,builtins,0x7278c9fe4720,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,1569,python3.15,3.15.2,0,sys-hook,sys.excepthook,suspicious,sys,0x7278c9fe43b0,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x7278ca936750
+0,1569,python3.15,3.15.2,0,sys-hook,threading.excepthook,suspicious,threading,0x7278c9fe4460,function thread_excepthook,<hook-payload>:40,
+0,1569,python3.15,3.15.2,0,codec-hook,codecs.register,suspicious,search_path[1],0x7278c9fe4510,function codec_search,<hook-payload>:43,
+0,1569,python3.15,3.15.2,0,monkeypatch,os.system,suspicious,module,0x7278c9fe47d0,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,1569,python3.15,3.15.2,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x7278c9fe4880,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,1571,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x7d4682198ad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1592,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x7bf465d98ad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1627,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x7e68fcd98ad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1628,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x79d5dd79cad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1629,python3.15,3.15.2,0,import-hook,sys.meta_path,info,meta_path[0],0x7a934c39cad0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+

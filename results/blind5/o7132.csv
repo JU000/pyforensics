@@ -1,0 +1,345 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,7132,python.exe,3.12.10,__main__,module,0x127b5660680,<module __main__>
+1,7132,python.exe,3.12.10,__main__.__version__,str,0x127b569f360,'1.8'
+1,7132,python.exe,3.12.10,__main__.HERE,str,0x127b5b205b0,'C:\\\\pyf\\\\b5\\\\buildagent'
+1,7132,python.exe,3.12.10,__main__.BASE,str,0x127b5976770,'C:\\\\pyf\\\\b5'
+1,7132,python.exe,3.12.10,__main__.log,Logger,0x127b5c4c410,<Logger object 0x127b5c4c410>
+2,7132,python.exe,3.12.10,__main__.log.filters,list,0x127b5b1d1c0,[]
+2,7132,python.exe,3.12.10,__main__.log.name,str,0x127b569fea0,'agent'
+2,7132,python.exe,3.12.10,__main__.log.level,int,0x7ffea53b4998,0
+2,7132,python.exe,3.12.10,__main__.log.parent,RootLogger,0x127b5a163c0,<RootLogger object 0x127b5a163c0>
+3,7132,python.exe,3.12.10,__main__.log.parent.filters,list,0x127b59cdf80,[]
+3,7132,python.exe,3.12.10,__main__.log.parent.name,str,0x7ffea52aa610,'root'
+3,7132,python.exe,3.12.10,__main__.log.parent.level,int,0x7ffea53b4c18,20
+3,7132,python.exe,3.12.10,__main__.log.parent.parent,NoneType,0x7ffea52c1850,None
+3,7132,python.exe,3.12.10,__main__.log.parent.propagate,bool,0x7ffea52c1810,True
+3,7132,python.exe,3.12.10,__main__.log.parent.handlers,list,0x127b5964700,[<FileHandler object 0x127b575e540>]
+4,7132,python.exe,3.12.10,__main__.log.parent.handlers[0],FileHandler,0x127b575e540,<FileHandler object 0x127b575e540>
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].baseFilename,str,0x127b611e3d0,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\buildagent.log'
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].mode,str,0x7ffea53c3e40,'a'
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].encoding,str,0x7ffea53bfeb8,'locale'
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].errors,str,0x7ffea52ae2f0,'backslashreplace'
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].delay,bool,0x7ffea52c1830,False
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x127b53c9120,<builtin_function_or_method object 0x127b53c9120>
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].filters,list,0x127b61359c0,[]
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0]._name,NoneType,0x7ffea52c1850,None
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].level,int,0x7ffea53b4998,0
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].formatter,Formatter,0x127b5bea0f0,<Formatter object 0x127b5bea0f0>
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0]._closed,bool,0x7ffea52c1830,False
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].lock,_thread.RLock,0x127b6135e40,<_thread.RLock object 0x127b6135e40>
+5,7132,python.exe,3.12.10,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x127b5ac6f80,<_io.TextIOWrapper object 0x127b5ac6f80>
+3,7132,python.exe,3.12.10,__main__.log.parent.disabled,bool,0x7ffea52c1830,False
+3,7132,python.exe,3.12.10,__main__.log.parent._cache,dict,0x127b5a35f40,{}
+2,7132,python.exe,3.12.10,__main__.log.propagate,bool,0x7ffea52c1810,True
+2,7132,python.exe,3.12.10,__main__.log.handlers,list,0x127b5b1ca40,[]
+2,7132,python.exe,3.12.10,__main__.log.disabled,bool,0x7ffea52c1830,False
+2,7132,python.exe,3.12.10,__main__.log._cache,dict,0x127b5b1fd80,{20: True}
+3,7132,python.exe,3.12.10,__main__.log._cache[20],bool,0x7ffea52c1810,True
+2,7132,python.exe,3.12.10,__main__.log.manager,Manager,0x127b5a16420,<Manager object 0x127b5a16420>
+3,7132,python.exe,3.12.10,__main__.log.manager.root,RootLogger,0x127b5a163c0,<RootLogger object 0x127b5a163c0>
+3,7132,python.exe,3.12.10,__main__.log.manager._disable,int,0x7ffea53b4998,0
+3,7132,python.exe,3.12.10,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffea52c1830,False
+3,7132,python.exe,3.12.10,__main__.log.manager.loggerDict,dict,0x127b5a36d40,{'agent': <Logger object 0x127b5c4c410>}
+4,7132,python.exe,3.12.10,__main__.log.manager.loggerDict['agent'],Logger,0x127b5c4c410,<Logger object 0x127b5c4c410>
+3,7132,python.exe,3.12.10,__main__.log.manager.loggerClass,NoneType,0x7ffea52c1850,None
+3,7132,python.exe,3.12.10,__main__.log.manager.logRecordFactory,NoneType,0x7ffea52c1850,None
+1,7132,python.exe,3.12.10,__main__.JOBS,dict,0x127b5b20100,"{1: <dict 0x127b6137280>, 2: <dict 0x127b6137240>, 3: <dict 0x127b6137300>, 4: <dict 0x127b6137780>, 5: <dict 0x127b6137800>, 6: <dict 0x127b6137640>, 7: <dict 0x127b6137500>, 8: <dict 0x127b6137d40>}"
+2,7132,python.exe,3.12.10,__main__.JOBS[1],dict,0x127b6137280,"{'id': 1, 'project': 'ledger-core', 'kind': 'ci', 'status': 'ok', 'queued': 1798479825.4025164, 'by': 'm.varga', 'version': '0.9.4', 'artifact': 'ledger_core-0.9.4.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['id'],int,0x7ffea53b49b8,1
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['project'],str,0x127b566a430,'ledger-core'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['kind'],str,0x127b5be7810,'ci'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['status'],str,0x127b53a7960,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['queued'],float,0x127b5aaa9f0,1798479825.4025164
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['by'],str,0x127b6113ea0,'m.varga'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['version'],str,0x127b6113ed0,'0.9.4'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['artifact'],str,0x127b6137a70,'ledger_core-0.9.4.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['sha256'],str,0x127b5abb050,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['slot'],int,0x7ffea53b49b8,1
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['seal'],str,0x127b6115430,'vault:v1:70d420911a382cbaae41969c005ced6e32b18dc0886e9ebfb589f1b7220bc9f1'
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['seconds'],float,0x127b5b54550,0.09
+3,7132,python.exe,3.12.10,__main__.JOBS[1]['finished'],float,0x127b5a05a70,1798479825.6053178
+2,7132,python.exe,3.12.10,__main__.JOBS[2],dict,0x127b6137240,"{'id': 2, 'project': 'docs-site', 'kind': 'docs', 'status': 'ok', 'queued': 1798479825.7093523, 'by': 'h.lindqvist', 'version': '2026.12', 'artifact': 'docs-2026.12.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['id'],int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['project'],str,0x127b61375f0,'docs-site'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['kind'],str,0x127b6113f90,'docs'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['status'],str,0x127b61104b0,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['queued'],float,0x127b61184f0,1798479825.7093523
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['by'],str,0x127b61373f0,'h.lindqvist'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['version'],str,0x127b61403f0,'2026.12'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['artifact'],str,0x127b6137430,'docs-2026.12.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['sha256'],str,0x127b6108f80,'8d3167dfc75b83da46e784c769f1b1005ce4c0b30e2ee06e71d34ca7d9d32c79'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['slot'],int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['seal'],str,0x127b61154b0,'vault:v1:7c2008961e4c5c90efbeb9e0703d6ffa599c313206cfdbfc3208a132775d4ecc'
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['seconds'],float,0x127b61183d0,0.03
+3,7132,python.exe,3.12.10,__main__.JOBS[2]['finished'],float,0x127b5aabad0,1798479825.8035135
+2,7132,python.exe,3.12.10,__main__.JOBS[3],dict,0x127b6137300,"{'id': 3, 'project': 'tallow-auth', 'kind': 'ci', 'status': 'ok', 'queued': 1798479826.016135, 'by': 's.abara', 'version': '2.4.0', 'artifact': 'tallow_auth-2.4.0.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['id'],int,0x7ffea53b49f8,3
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['project'],str,0x127b6135db0,'tallow-auth'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['kind'],str,0x127b6140810,'ci'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['status'],str,0x127b6140780,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['queued'],float,0x127b6118330,1798479826.016135
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['by'],str,0x127b6140540,'s.abara'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['version'],str,0x127b6140720,'2.4.0'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['artifact'],str,0x127b6137e30,'tallow_auth-2.4.0.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['sha256'],str,0x127b6109060,'b1b964797fe45ac4c32ab51fcc5dc468d932085b47a94fada6685027c9822ecc'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['slot'],int,0x7ffea53b49b8,1
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['seal'],str,0x127b61153b0,'vault:v1:9813a19f51ff965d0a142ded26d3577fea02294060999ffe8fac1ce156b0bf09'
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['seconds'],float,0x127b6118370,0.02
+3,7132,python.exe,3.12.10,__main__.JOBS[3]['finished'],float,0x127b5b54630,1798479826.032089
+2,7132,python.exe,3.12.10,__main__.JOBS[4],dict,0x127b6137780,"{'id': 4, 'project': 'ledger-core', 'kind': 'release', 'status': 'ok', 'queued': 1798479826.324491, 'by': 'm.varga', 'version': '0.9.4', 'artifact': 'ledger_core-0.9.4.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['id'],int,0x7ffea53b4a18,4
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['project'],str,0x127b6137fb0,'ledger-core'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['kind'],str,0x127b6140a20,'release'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['status'],str,0x127b5b9eb80,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['queued'],float,0x127b6118550,1798479826.324491
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['by'],str,0x127b6140120,'m.varga'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['version'],str,0x127b6140a80,'0.9.4'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['artifact'],str,0x127b6137df0,'ledger_core-0.9.4.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['sha256'],str,0x127b61090d0,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['slot'],int,0x7ffea53b49b8,1
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['seal'],str,0x127b61155b0,'vault:v1:70d420911a382cbaae41969c005ced6e32b18dc0886e9ebfb589f1b7220bc9f1'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['receipt'],str,0x127b6137cf0,'R-000001'
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['seconds'],float,0x127b6118450,0.08
+3,7132,python.exe,3.12.10,__main__.JOBS[4]['finished'],float,0x127b6118530,1798479826.4030738
+2,7132,python.exe,3.12.10,__main__.JOBS[5],dict,0x127b6137800,"{'id': 5, 'project': 'payments-sdk', 'kind': 'ci', 'status': 'ok', 'queued': 1798479827.553409, 'by': 't.nakamura', 'version': '3.2.0', 'artifact': 'payments_sdk-3.2.0.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['id'],int,0x7ffea53b4a38,5
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['project'],str,0x127b6137ab0,'payments-sdk'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['kind'],str,0x127b6140e10,'ci'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['status'],str,0x127b6140d80,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['queued'],float,0x127b6118570,1798479827.553409
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['by'],str,0x127b6144230,'t.nakamura'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['version'],str,0x127b6140cf0,'3.2.0'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['artifact'],str,0x127b6137cb0,'payments_sdk-3.2.0.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['sha256'],str,0x127b61091b0,'540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['slot'],int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['seal'],str,0x127b6115530,'vault:v1:8ace475a8a15cea4d5901c77b809f5e1bb756be226dac539ed718df1c32de746'
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['seconds'],float,0x127b61185b0,0.11
+3,7132,python.exe,3.12.10,__main__.JOBS[5]['finished'],float,0x127b6118510,1798479827.6626601
+2,7132,python.exe,3.12.10,__main__.JOBS[6],dict,0x127b6137640,"{'id': 6, 'project': 'payments-sdk', 'kind': 'release', 'status': 'ok', 'queued': 1798479830.8743072, 'by': 't.nakamura', 'version': '3.2.0', 'artifact': 'payments_sdk-3.2.0.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['id'],int,0x7ffea53b4a58,6
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['project'],str,0x127b61373b0,'payments-sdk'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['kind'],str,0x127b6140c00,'release'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['status'],str,0x127b6113e10,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['queued'],float,0x127b61184b0,1798479830.8743072
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['by'],str,0x127b61444b0,'t.nakamura'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['version'],str,0x127b6140ea0,'3.2.0'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['artifact'],str,0x127b61442b0,'payments_sdk-3.2.0.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['sha256'],str,0x127b6109140,'540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['slot'],int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['seal'],str,0x127b6115630,'vault:v1:8ace475a8a15cea4d5901c77b809f5e1bb756be226dac539ed718df1c32de746'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['receipt'],str,0x127b61440b0,'R-000004'
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['seconds'],float,0x127b61184d0,0.05
+3,7132,python.exe,3.12.10,__main__.JOBS[6]['finished'],float,0x127b61185f0,1798479830.9376597
+2,7132,python.exe,3.12.10,__main__.JOBS[7],dict,0x127b6137500,"{'id': 7, 'project': 'ledger-core', 'kind': 'ci', 'status': 'ok', 'queued': 1798479831.1849854, 'by': 'm.varga', 'version': '0.9.4', 'artifact': 'ledger_core-0.9.4.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['id'],int,0x7ffea53b4a78,7
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['project'],str,0x127b6137b30,'ledger-core'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['kind'],str,0x127b61413e0,'ci'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['status'],str,0x127b6141350,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['queued'],float,0x127b6118630,1798479831.1849854
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['by'],str,0x127b61410e0,'m.varga'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['version'],str,0x127b6141290,'0.9.4'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['artifact'],str,0x127b61447b0,'ledger_core-0.9.4.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['sha256'],str,0x127b6108ff0,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['slot'],int,0x7ffea53b49b8,1
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['seal'],str,0x127b61156b0,'vault:v1:70d420911a382cbaae41969c005ced6e32b18dc0886e9ebfb589f1b7220bc9f1'
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['seconds'],float,0x127b6118350,0.05
+3,7132,python.exe,3.12.10,__main__.JOBS[7]['finished'],float,0x127b6118610,1798479831.247961
+2,7132,python.exe,3.12.10,__main__.JOBS[8],dict,0x127b6137d40,"{'id': 8, 'project': 'docs-site', 'kind': 'docs', 'status': 'ok', 'queued': 1798479831.4975848, 'by': 'h.lindqvist', 'version': '2026.12', 'artifact': 'docs-2026.12.zip', …}"
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['id'],int,0x7ffea53b4a98,8
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['project'],str,0x127b6144430,'docs-site'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['kind'],str,0x127b6141590,'docs'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['status'],str,0x127b56641b0,'ok'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['queued'],float,0x127b61185d0,1798479831.4975848
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['by'],str,0x127b61449f0,'h.lindqvist'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['version'],str,0x127b61415f0,'2026.12'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['artifact'],str,0x127b6144830,'docs-2026.12.zip'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['sha256'],str,0x127b6109220,'8d3167dfc75b83da46e784c769f1b1005ce4c0b30e2ee06e71d34ca7d9d32c79'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['slot'],int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['seal'],str,0x127b6115730,'vault:v1:7c2008961e4c5c90efbeb9e0703d6ffa599c313206cfdbfc3208a132775d4ecc'
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['seconds'],float,0x127b61186d0,0.02
+3,7132,python.exe,3.12.10,__main__.JOBS[8]['finished'],float,0x127b61186b0,1798479831.5293148
+1,7132,python.exe,3.12.10,__main__.SLOTS,dict,0x127b6100100,"{1: <Slot object 0x127b53c6450>, 2: <Slot object 0x127b5af7ad0>}"
+2,7132,python.exe,3.12.10,__main__.SLOTS[1],Slot,0x127b53c6450,<Slot object 0x127b53c6450>
+3,7132,python.exe,3.12.10,__main__.SLOTS[1].number,int,0x7ffea53b49b8,1
+3,7132,python.exe,3.12.10,__main__.SLOTS[1].queue,Queue,0x127b5a5afc0,<Queue object 0x127b5a5afc0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.maxsize,int,0x7ffea53b4998,0
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.queue,collections.deque,0x127b5a2bd30,deque([])
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.mutex,_thread.lock,0x127b61363c0,<_thread.lock object 0x127b61363c0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_empty,Condition,0x127b5bea0c0,<Condition object 0x127b5bea0c0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_empty._lock,_thread.lock,0x127b61363c0,<_thread.lock object 0x127b61363c0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_empty.acquire,builtin_function_or_method,0x127b611e5c0,<builtin_function_or_method object 0x127b611e5c0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_empty.release,builtin_function_or_method,0x127b611e430,<builtin_function_or_method object 0x127b611e430>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_empty._waiters,collections.deque,0x127b5c45f30,deque([<_thread.lock object 0x127b6144340>])
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_full,Condition,0x127b5be9b50,<Condition object 0x127b5be9b50>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_full._lock,_thread.lock,0x127b61363c0,<_thread.lock object 0x127b61363c0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_full.acquire,builtin_function_or_method,0x127b611e480,<builtin_function_or_method object 0x127b611e480>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_full.release,builtin_function_or_method,0x127b611e610,<builtin_function_or_method object 0x127b611e610>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.not_full._waiters,collections.deque,0x127b5c46020,deque([])
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.all_tasks_done,Condition,0x127b5bea090,<Condition object 0x127b5bea090>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.all_tasks_done._lock,_thread.lock,0x127b61363c0,<_thread.lock object 0x127b61363c0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.all_tasks_done.acquire,builtin_function_or_method,0x127b611e660,<builtin_function_or_method object 0x127b611e660>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.all_tasks_done.release,builtin_function_or_method,0x127b611e6b0,<builtin_function_or_method object 0x127b611e6b0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.all_tasks_done._waiters,collections.deque,0x127b61285e0,deque([])
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].queue.unfinished_tasks,int,0x7ffea53b4a18,4
+3,7132,python.exe,3.12.10,__main__.SLOTS[1].errlog,_io.BufferedWriter,0x127b5b43ed0,<_io.BufferedWriter object 0x127b5b43ed0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].errlog.raw,_io.FileIO,0x127b6136480,<_io.FileIO object 0x127b6136480>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].errlog.raw.name,str,0x127b611e740,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\buildagent-w1.err'
+3,7132,python.exe,3.12.10,__main__.SLOTS[1].proc,Popen,0x127b6113560,<Popen object 0x127b6113560>
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc._waitpid_lock,_thread.lock,0x127b61365c0,<_thread.lock object 0x127b61365c0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc._input,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc._communication_started,bool,0x7ffea52c1830,False
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.args,list,0x127b6135680,"['C:\\\\pyf\\\\b5\\\\buildagent\\\\.venv\\\\Scripts\\\\python.exe', '-m', 'buildagent.worker', '--slot', '1']"
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.args[0],str,0x127b533d170,'C:\\\\pyf\\\\b5\\\\buildagent\\\\.venv\\\\Scripts\\\\python.exe'
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.args[1],str,0x127b56b8fc0,'-m'
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.args[2],str,0x127b56be570,'buildagent.worker'
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.args[3],str,0x127b56b9020,'--slot'
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.args[4],str,0x127b5bea160,'1'
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.stdin,_io.TextIOWrapper,0x127b5bb5540,<_io.TextIOWrapper object 0x127b5bb5540>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.stdin.encoding,str,0x127b61134b0,'utf-8'
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.stdin.buffer,_io.BufferedWriter,0x127b613c040,<_io.BufferedWriter object 0x127b613c040>
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.stdout,_io.TextIOWrapper,0x127b6120e40,<_io.TextIOWrapper object 0x127b6120e40>
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.stdout.encoding,str,0x127b6113510,'utf-8'
+5,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.stdout.buffer,_io.BufferedReader,0x127b613c0f0,<_io.BufferedReader object 0x127b613c0f0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.stderr,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.pid,int,0x127b6118390,7156
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.returncode,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.encoding,str,0x127b56b82d0,'utf-8'
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.errors,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.pipesize,int,0x7ffea53b4978,-1
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc.text_mode,str,0x127b56b82d0,'utf-8'
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc._sigint_wait_secs,float,0x127b5a05a90,0.25
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc._closed_child_pipe_fds,bool,0x7ffea52c1810,True
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc._child_created,bool,0x7ffea52c1810,True
+4,7132,python.exe,3.12.10,__main__.SLOTS[1].proc._handle,Handle,0x127b6137050,<Handle object 0x127b6137050>
+2,7132,python.exe,3.12.10,__main__.SLOTS[2],Slot,0x127b5af7ad0,<Slot object 0x127b5af7ad0>
+3,7132,python.exe,3.12.10,__main__.SLOTS[2].number,int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.SLOTS[2].queue,Queue,0x127b61136e0,<Queue object 0x127b61136e0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.maxsize,int,0x7ffea53b4998,0
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.queue,collections.deque,0x127b61289a0,deque([])
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.mutex,_thread.lock,0x127b6136fc0,<_thread.lock object 0x127b6136fc0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_empty,Condition,0x127b6113710,<Condition object 0x127b6113710>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_empty._lock,_thread.lock,0x127b6136fc0,<_thread.lock object 0x127b6136fc0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_empty.acquire,builtin_function_or_method,0x127b611e9d0,<builtin_function_or_method object 0x127b611e9d0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_empty.release,builtin_function_or_method,0x127b611e930,<builtin_function_or_method object 0x127b611e930>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_empty._waiters,collections.deque,0x127b6128a90,deque([<_thread.lock object 0x127b6144480>])
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_full,Condition,0x127b6113740,<Condition object 0x127b6113740>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_full._lock,_thread.lock,0x127b6136fc0,<_thread.lock object 0x127b6136fc0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_full.acquire,builtin_function_or_method,0x127b611ea20,<builtin_function_or_method object 0x127b611ea20>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_full.release,builtin_function_or_method,0x127b611ea70,<builtin_function_or_method object 0x127b611ea70>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.not_full._waiters,collections.deque,0x127b6128b80,deque([])
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.all_tasks_done,Condition,0x127b6113890,<Condition object 0x127b6113890>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.all_tasks_done._lock,_thread.lock,0x127b6136fc0,<_thread.lock object 0x127b6136fc0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.all_tasks_done.acquire,builtin_function_or_method,0x127b611eac0,<builtin_function_or_method object 0x127b611eac0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.all_tasks_done.release,builtin_function_or_method,0x127b611eb10,<builtin_function_or_method object 0x127b611eb10>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.all_tasks_done._waiters,collections.deque,0x127b6128c70,deque([])
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].queue.unfinished_tasks,int,0x7ffea53b4a18,4
+3,7132,python.exe,3.12.10,__main__.SLOTS[2].errlog,_io.BufferedWriter,0x127b613c1a0,<_io.BufferedWriter object 0x127b613c1a0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].errlog.raw,_io.FileIO,0x127b61370c0,<_io.FileIO object 0x127b61370c0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].errlog.raw.name,str,0x127b611eba0,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\buildagent-w2.err'
+3,7132,python.exe,3.12.10,__main__.SLOTS[2].proc,Popen,0x127b6113920,<Popen object 0x127b6113920>
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc._waitpid_lock,_thread.lock,0x127b6136dc0,<_thread.lock object 0x127b6136dc0>
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc._input,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc._communication_started,bool,0x7ffea52c1830,False
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.args,list,0x127b6136840,"['C:\\\\pyf\\\\b5\\\\buildagent\\\\.venv\\\\Scripts\\\\python.exe', '-m', 'buildagent.worker', '--slot', '2']"
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.args[0],str,0x127b533d170,'C:\\\\pyf\\\\b5\\\\buildagent\\\\.venv\\\\Scripts\\\\python.exe'
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.args[1],str,0x127b56b8fc0,'-m'
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.args[2],str,0x127b56be570,'buildagent.worker'
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.args[3],str,0x127b56b9020,'--slot'
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.args[4],str,0x127b61138a0,'2'
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.stdin,_io.TextIOWrapper,0x127b6120ba0,<_io.TextIOWrapper object 0x127b6120ba0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.stdin.encoding,str,0x127b61138d0,'utf-8'
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.stdin.buffer,_io.BufferedWriter,0x127b613c250,<_io.BufferedWriter object 0x127b613c250>
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.stdout,_io.TextIOWrapper,0x127b61209e0,<_io.TextIOWrapper object 0x127b61209e0>
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.stdout.encoding,str,0x127b61139c0,'utf-8'
+5,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.stdout.buffer,_io.BufferedReader,0x127b613c300,<_io.BufferedReader object 0x127b613c300>
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.stderr,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.pid,int,0x127b6118470,856
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.returncode,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.encoding,str,0x127b56b82d0,'utf-8'
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.errors,NoneType,0x7ffea52c1850,None
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.pipesize,int,0x7ffea53b4978,-1
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc.text_mode,str,0x127b56b82d0,'utf-8'
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc._sigint_wait_secs,float,0x127b5a05a90,0.25
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc._closed_child_pipe_fds,bool,0x7ffea52c1810,True
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc._child_created,bool,0x7ffea52c1810,True
+4,7132,python.exe,3.12.10,__main__.SLOTS[2].proc._handle,Handle,0x127b6137850,<Handle object 0x127b6137850>
+1,7132,python.exe,3.12.10,__main__.CONF,dict,0x127b6134380,"{'agent': <dict 0x127b61358c0>, 'services': <dict 0x127b61360c0>, 'affinity': <dict 0x127b6136300>}"
+2,7132,python.exe,3.12.10,__main__.CONF['agent'],dict,0x127b61358c0,"{'listen': '127.0.0.1:8302', 'slots': 2, 'key_id': 'release-2026'}"
+3,7132,python.exe,3.12.10,__main__.CONF['agent']['listen'],str,0x127b6135eb0,'127.0.0.1:8302'
+3,7132,python.exe,3.12.10,__main__.CONF['agent']['slots'],int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.CONF['agent']['key_id'],str,0x127b6135fb0,'release-2026'
+2,7132,python.exe,3.12.10,__main__.CONF['services'],dict,0x127b61360c0,"{'index': 'http://127.0.0.1:8301', 'signer': 'http://127.0.0.1:8303', 'vault': 'http://127.0.0.1:8304', 'notifier': 'http://127.0.0.1:8305'}"
+3,7132,python.exe,3.12.10,__main__.CONF['services']['index'],str,0x127b61360f0,'http://127.0.0.1:8301'
+3,7132,python.exe,3.12.10,__main__.CONF['services']['signer'],str,0x127b6136130,'http://127.0.0.1:8303'
+3,7132,python.exe,3.12.10,__main__.CONF['services']['vault'],str,0x127b6136170,'http://127.0.0.1:8304'
+3,7132,python.exe,3.12.10,__main__.CONF['services']['notifier'],str,0x127b61361f0,'http://127.0.0.1:8305'
+2,7132,python.exe,3.12.10,__main__.CONF['affinity'],dict,0x127b6136300,"{'payments-sdk': 2, 'docs-site': 2}"
+3,7132,python.exe,3.12.10,__main__.CONF['affinity']['payments-sdk'],int,0x7ffea53b49d8,2
+3,7132,python.exe,3.12.10,__main__.CONF['affinity']['docs-site'],int,0x7ffea53b49d8,2
+1,7132,python.exe,3.12.10,__main__.LOCK,_thread.lock,0x127b5975ec0,<_thread.lock object 0x127b5975ec0>
+1,7132,python.exe,3.12.10,__main__.read_env,function,0x127b5695300,<function read_env> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:26
+1,7132,python.exe,3.12.10,__main__.Slot,type,0x127b5d5a5f0,<class Slot>
+2,7132,python.exe,3.12.10,__main__.Slot.__init__,function,0x127b5b34400,<function Slot.__init__> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:38
+2,7132,python.exe,3.12.10,__main__.Slot.loop,function,0x127b6139d00,<function Slot.loop> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:47
+1,7132,python.exe,3.12.10,__main__.Handler,type,0x127b5d5a9d0,<class Handler>
+2,7132,python.exe,3.12.10,__main__.Handler.server_version,str,0x127b5bdf330,'tbuild/1.8'
+2,7132,python.exe,3.12.10,__main__.Handler.log_message,function,0x127b6139da0,<function Handler.log_message> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:66
+2,7132,python.exe,3.12.10,__main__.Handler._send,function,0x127b6139e40,<function Handler._send> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:69
+2,7132,python.exe,3.12.10,__main__.Handler.do_GET,function,0x127b6139ee0,<function Handler.do_GET> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:77
+2,7132,python.exe,3.12.10,__main__.Handler.do_POST,function,0x127b6139f80,<function Handler.do_POST> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:87
+1,7132,python.exe,3.12.10,__main__.Server,type,0x127b5d5adb0,<class Server>
+2,7132,python.exe,3.12.10,__main__.Server.daemon_threads,bool,0x7ffea52c1810,True
+2,7132,python.exe,3.12.10,__main__.Server.server_bind,function,0x127b613a020,<function Server.server_bind> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:109
+1,7132,python.exe,3.12.10,__main__.main,function,0x127b5b34360,<function main> C:\\pyf\\b5\\buildagent\\buildagent\\__main__.py:115
+0,2956,python.exe,3.12.10,__main__,module,0x2a0f1bd1300,<module __main__>
+1,2956,python.exe,3.12.10,__main__.HERE,str,0x2a0f1facc70,'C:\\\\pyf\\\\b5\\\\buildagent'
+1,2956,python.exe,3.12.10,__main__.BASE,str,0x2a0f1fad530,'C:\\\\pyf\\\\b5'
+1,2956,python.exe,3.12.10,__main__.HISTORY,list,0x2a0f2300d00,"[<dict 0x2a0f3d13340>, <dict 0x2a0f3d37b00>, <dict 0x2a0f3d2c4c0>, <dict 0x2a0f233d7c0>]"
+2,2956,python.exe,3.12.10,__main__.HISTORY[0],dict,0x2a0f3d13340,"{'id': 2, 'status': 'ok', 'project': 'docs-site', 'kind': 'docs', 'version': '2026.12', 'artifact': 'docs-2026.12.zip', 'sha256': '8d3167dfc75b83da46e784c769f1b1005ce4c0b30e2ee06e71d34ca7d9d32c79', 'slot': 2, …}"
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['id'],int,0x7ffea53b49d8,2
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['status'],str,0x7ffea52b73f0,'ok'
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['project'],str,0x2a0f1bf6a70,'docs-site'
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['kind'],str,0x2a0f2336a00,'docs'
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['version'],str,0x2a0f3cfeb50,'2026.12'
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['artifact'],str,0x2a0f3d13670,'docs-2026.12.zip'
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['sha256'],str,0x2a0f3c9a250,'8d3167dfc75b83da46e784c769f1b1005ce4c0b30e2ee06e71d34ca7d9d32c79'
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['slot'],int,0x7ffea53b49d8,2
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['seal'],str,0x2a0f3c53b30,'vault:v1:7c2008961e4c5c90efbeb9e0703d6ffa599c313206cfdbfc3208a132775d4ecc'
+3,2956,python.exe,3.12.10,__main__.HISTORY[0]['seconds'],float,0x2a0f23589d0,0.03
+2,2956,python.exe,3.12.10,__main__.HISTORY[1],dict,0x2a0f3d37b00,"{'id': 5, 'status': 'ok', 'project': 'payments-sdk', 'kind': 'ci', 'version': '3.2.0', 'artifact': 'payments_sdk-3.2.0.zip', 'sha256': '540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd', 'slot': 2, …}"
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['id'],int,0x7ffea53b4a38,5
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['status'],str,0x7ffea52b73f0,'ok'
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['project'],str,0x2a0f1bf6c30,'payments-sdk'
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['kind'],str,0x2a0f2337210,'ci'
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['version'],str,0x2a0f3cff0c0,'3.2.0'
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['artifact'],str,0x2a0f3d387b0,'payments_sdk-3.2.0.zip'
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['sha256'],str,0x2a0f3c9a9c0,'540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd'
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['slot'],int,0x7ffea53b49d8,2
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['seal'],str,0x2a0f3d307b0,'vault:v1:8ace475a8a15cea4d5901c77b809f5e1bb756be226dac539ed718df1c32de746'
+3,2956,python.exe,3.12.10,__main__.HISTORY[1]['seconds'],float,0x2a0f235ac30,0.11
+2,2956,python.exe,3.12.10,__main__.HISTORY[2],dict,0x2a0f3d2c4c0,"{'id': 6, 'status': 'ok', 'project': 'payments-sdk', 'kind': 'release', 'version': '3.2.0', 'artifact': 'payments_sdk-3.2.0.zip', 'sha256': '540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd', 'slot': 2, …}"
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['id'],int,0x7ffea53b4a58,6
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['status'],str,0x7ffea52b73f0,'ok'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['project'],str,0x2a0f3d385f0,'payments-sdk'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['kind'],str,0x2a0f2336910,'release'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['version'],str,0x2a0f3ca2730,'3.2.0'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['artifact'],str,0x2a0f3d2d0b0,'payments_sdk-3.2.0.zip'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['sha256'],str,0x2a0f3c9b3d0,'540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['slot'],int,0x7ffea53b49d8,2
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['seal'],str,0x2a0f3d30430,'vault:v1:8ace475a8a15cea4d5901c77b809f5e1bb756be226dac539ed718df1c32de746'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['receipt'],str,0x2a0f3d2d330,'R-000004'
+3,2956,python.exe,3.12.10,__main__.HISTORY[2]['seconds'],float,0x2a0f235beb0,0.05
+2,2956,python.exe,3.12.10,__main__.HISTORY[3],dict,0x2a0f233d7c0,"{'id': 8, 'status': 'ok', 'project': 'docs-site', 'kind': 'docs', 'version': '2026.12', 'artifact': 'docs-2026.12.zip', 'sha256': '8d3167dfc75b83da46e784c769f1b1005ce4c0b30e2ee06e71d34ca7d9d32c79', 'slot': 2, …}"
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['id'],int,0x7ffea53b4a98,8
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['status'],str,0x7ffea52b73f0,'ok'
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['project'],str,0x2a0f3d3a7b0,'docs-site'
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['kind'],str,0x2a0f3cfeb80,'docs'
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['version'],str,0x2a0f3d26220,'2026.12'
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['artifact'],str,0x2a0f3d2d6b0,'docs-2026.12.zip'
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['sha256'],str,0x2a0f3c9abf0,'8d3167dfc75b83da46e784c769f1b1005ce4c0b30e2ee06e71d34ca7d9d32c79'
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['slot'],int,0x7ffea53b49d8,2
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['seal'],str,0x2a0f3d30330,'vault:v1:7c2008961e4c5c90efbeb9e0703d6ffa599c313206cfdbfc3208a132775d4ecc'
+3,2956,python.exe,3.12.10,__main__.HISTORY[3]['seconds'],float,0x2a0f3c42690,0.02
+1,2956,python.exe,3.12.10,__main__.run,function,0x2a0f1bda2a0,<function run> C:\\pyf\\b5\\buildagent\\buildagent\\worker.py:16
+1,2956,python.exe,3.12.10,__main__.main,function,0x2a0f201b880,<function main> C:\\pyf\\b5\\buildagent\\buildagent\\worker.py:55
+

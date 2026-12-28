@@ -1,0 +1,20 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Mechanism,Severity,Target,Address,Hook,Origin,Detail
+0,6280,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x209dbe04670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,6280,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x209dbf87110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,8044,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x25b0f684670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,8044,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x25b0f887110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,7812,pythonw.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x17abef2d850,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,7812,pythonw.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x17abed35a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,7812,pythonw.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x17abed35b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,484,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x1a8d8dad950,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,484,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x1a8d8bc5a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,484,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x1a8d8bc5b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,6600,svchost.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x210c5062de0,function search_function,encodings\\__init__.py:72,
+0,6600,svchost.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x210c5062e80,function _alias_mbcs,encodings\\__init__.py:168,
+0,2524,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x2542dfaede0,function search_function,encodings\\__init__.py:72,
+0,2524,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x2542dfaee80,function _alias_mbcs,encodings\\__init__.py:168,
+0,8708,MicrosoftEdgeU,3.12.10,0,import-hook,sys.path_hooks,suspicious,path_hooks[1],0x1f5e639bb40,method PyiFrozenFinder.path_hook,pyimod02_importers.py:138,
+0,8708,MicrosoftEdgeU,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x1f5e63f1d00,function search_function,encodings\\__init__.py:71,
+0,8708,MicrosoftEdgeU,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x1f5e63f1da0,function _alias_mbcs,encodings\\__init__.py:163,
+0,8708,MicrosoftEdgeU,3.12.10,0,monkeypatch,inspect.getsourcefile,suspicious,module,0x1f5e67efce0,function _pyi_rthook.<locals>._pyi_getsourcefile,pyi_rth_inspect.py:63,defined in another namespace under another name
+

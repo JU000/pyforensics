@@ -1,0 +1,6 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,3215,python3.14,3.14.10,__main__._sess,list,0x71bc94459a00,"['Bearer PYFIRFA44CA2-TL9l971PNy_z3ptscgqHMnz4', 'Bearer PYFIRFA44CA2-vNtwvwg2mnhYg7d0YP3mjc0K', 'Bearer PYFIRFA44CA2-8zb18V6mpuWOb7zYXLBGAJND']"
+1,3215,python3.14,3.14.10,__main__._sess[0],str,0x71bc94cc7150,'Bearer PYFIRFA44CA2-TL9l971PNy_z3ptscgqHMnz4'
+1,3215,python3.14,3.14.10,__main__._sess[1],str,0x71bc94cc71b0,'Bearer PYFIRFA44CA2-vNtwvwg2mnhYg7d0YP3mjc0K'
+1,3215,python3.14,3.14.10,__main__._sess[2],str,0x71bc94cc7210,'Bearer PYFIRFA44CA2-8zb18V6mpuWOb7zYXLBGAJND'
+

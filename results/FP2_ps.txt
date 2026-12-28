@@ -1,0 +1,231 @@
+    PID    PPID   RSS COMMAND
+      1       0 13264 /sbin/init
+      2       0     0 [kthreadd]
+      3       2     0 [pool_workqueue_release]
+      4       2     0 [kworker/R-rcu_g]
+      5       2     0 [kworker/R-rcu_p]
+      6       2     0 [kworker/R-slub_]
+      7       2     0 [kworker/R-netns]
+      9       2     0 [kworker/0:0H-events_highpri]
+     12       2     0 [kworker/R-mm_pe]
+     13       2     0 [rcu_tasks_kthread]
+     14       2     0 [rcu_tasks_rude_kthread]
+     15       2     0 [rcu_tasks_trace_kthread]
+     16       2     0 [ksoftirqd/0]
+     17       2     0 [rcu_preempt]
+     18       2     0 [migration/0]
+     19       2     0 [idle_inject/0]
+     20       2     0 [cpuhp/0]
+     21       2     0 [cpuhp/1]
+     22       2     0 [idle_inject/1]
+     23       2     0 [migration/1]
+     24       2     0 [ksoftirqd/1]
+     26       2     0 [kworker/1:0H-events_highpri]
+     29       2     0 [kdevtmpfs]
+     30       2     0 [kworker/R-inet_]
+     31       2     0 [kauditd]
+     32       2     0 [khungtaskd]
+     33       2     0 [oom_reaper]
+     35       2     0 [kworker/R-write]
+     37       2     0 [kcompactd0]
+     38       2     0 [ksmd]
+     40       2     0 [khugepaged]
+     41       2     0 [kworker/R-kinte]
+     42       2     0 [kworker/R-kbloc]
+     43       2     0 [kworker/R-blkcg]
+     44       2     0 [irq/9-acpi]
+     45       2     0 [kworker/R-tpm_d]
+     46       2     0 [kworker/R-ata_s]
+     47       2     0 [kworker/R-md]
+     48       2     0 [kworker/R-md_bi]
+     49       2     0 [kworker/R-edac-]
+     50       2     0 [kworker/R-devfr]
+     51       2     0 [watchdogd]
+     53       2     0 [kworker/R-quota]
+     54       2     0 [kworker/1:1H-kblockd]
+     55       2     0 [kswapd0]
+     56       2     0 [ecryptfs-kthread]
+     57       2     0 [kworker/R-kthro]
+     58       2     0 [irq/24-pciehp]
+     59       2     0 [irq/25-pciehp]
+     60       2     0 [irq/26-pciehp]
+     61       2     0 [irq/27-pciehp]
+     62       2     0 [irq/28-pciehp]
+     63       2     0 [irq/29-pciehp]
+     64       2     0 [irq/30-pciehp]
+     65       2     0 [irq/31-pciehp]
+     66       2     0 [irq/32-pciehp]
+     67       2     0 [irq/33-pciehp]
+     68       2     0 [irq/34-pciehp]
+     69       2     0 [irq/35-pciehp]
+     70       2     0 [irq/36-pciehp]
+     71       2     0 [irq/37-pciehp]
+     72       2     0 [irq/38-pciehp]
+     73       2     0 [irq/39-pciehp]
+     74       2     0 [irq/40-pciehp]
+     75       2     0 [irq/41-pciehp]
+     76       2     0 [irq/42-pciehp]
+     77       2     0 [irq/43-pciehp]
+     78       2     0 [irq/44-pciehp]
+     79       2     0 [irq/45-pciehp]
+     80       2     0 [irq/46-pciehp]
+     81       2     0 [irq/47-pciehp]
+     82       2     0 [irq/48-pciehp]
+     83       2     0 [irq/49-pciehp]
+     84       2     0 [irq/50-pciehp]
+     85       2     0 [irq/51-pciehp]
+     86       2     0 [irq/52-pciehp]
+     87       2     0 [irq/53-pciehp]
+     88       2     0 [irq/54-pciehp]
+     89       2     0 [irq/55-pciehp]
+     90       2     0 [kworker/R-acpi_]
+     91       2     0 [scsi_eh_0]
+     92       2     0 [kworker/R-scsi_]
+     93       2     0 [scsi_eh_1]
+     94       2     0 [kworker/R-scsi_]
+     98       2     0 [kworker/R-mld]
+     99       2     0 [kworker/0:1H-kblockd]
+    100       2     0 [kworker/R-ipv6_]
+    107       2     0 [kworker/R-kstrp]
+    109       2     0 [kworker/u7:0]
+    110       2     0 [kworker/u8:0]
+    111       2     0 [kworker/u9:0]
+    117       2     0 [kworker/R-crypt]
+    127       2     0 [kworker/R-charg]
+    172       2     0 [scsi_eh_2]
+    173       2     0 [kworker/R-scsi_]
+    174       2     0 [kworker/R-vmw_p]
+    175       2     0 [scsi_eh_3]
+    176       2     0 [kworker/R-scsi_]
+    179       2     0 [scsi_eh_4]
+    182       2     0 [kworker/R-scsi_]
+    184       2     0 [scsi_eh_5]
+    194       2     0 [kworker/R-scsi_]
+    196       2     0 [scsi_eh_6]
+    198       2     0 [kworker/R-scsi_]
+    199       2     0 [scsi_eh_7]
+    200       2     0 [kworker/R-scsi_]
+    201       2     0 [scsi_eh_8]
+    202       2     0 [kworker/R-scsi_]
+    203       2     0 [scsi_eh_9]
+    204       2     0 [kworker/R-scsi_]
+    205       2     0 [scsi_eh_10]
+    206       2     0 [kworker/R-scsi_]
+    207       2     0 [scsi_eh_11]
+    208       2     0 [kworker/R-scsi_]
+    209       2     0 [scsi_eh_12]
+    210       2     0 [kworker/R-scsi_]
+    211       2     0 [scsi_eh_13]
+    212       2     0 [kworker/R-scsi_]
+    213       2     0 [scsi_eh_14]
+    214       2     0 [kworker/R-scsi_]
+    215       2     0 [scsi_eh_15]
+    216       2     0 [kworker/R-scsi_]
+    217       2     0 [scsi_eh_16]
+    218       2     0 [kworker/R-scsi_]
+    219       2     0 [scsi_eh_17]
+    220       2     0 [kworker/R-scsi_]
+    221       2     0 [scsi_eh_18]
+    222       2     0 [kworker/R-scsi_]
+    223       2     0 [scsi_eh_19]
+    224       2     0 [kworker/R-scsi_]
+    225       2     0 [scsi_eh_20]
+    226       2     0 [kworker/R-scsi_]
+    227       2     0 [scsi_eh_21]
+    228       2     0 [kworker/R-scsi_]
+    229       2     0 [scsi_eh_22]
+    230       2     0 [kworker/R-scsi_]
+    231       2     0 [scsi_eh_23]
+    232       2     0 [kworker/R-scsi_]
+    233       2     0 [scsi_eh_24]
+    235       2     0 [kworker/R-scsi_]
+    236       2     0 [scsi_eh_25]
+    237       2     0 [kworker/R-scsi_]
+    238       2     0 [scsi_eh_26]
+    239       2     0 [kworker/R-scsi_]
+    241       2     0 [scsi_eh_27]
+    242       2     0 [kworker/R-scsi_]
+    244       2     0 [scsi_eh_28]
+    245       2     0 [kworker/R-scsi_]
+    246       2     0 [scsi_eh_29]
+    247       2     0 [kworker/R-scsi_]
+    249       2     0 [scsi_eh_30]
+    250       2     0 [kworker/R-scsi_]
+    252       2     0 [scsi_eh_31]
+    253       2     0 [kworker/R-scsi_]
+    254       2     0 [scsi_eh_32]
+    255       2     0 [kworker/R-scsi_]
+    267       2     0 [kworker/u4:4-ext4-rsv-conversion]
+    295       2     0 [kworker/u4:15-ext4-rsv-conversion]
+    336       2     0 [kworker/R-raid5]
+    373       2     0 [jbd2/sda1-8]
+    374       2     0 [kworker/R-ext4-]
+    607       2     0 [psimon]
+    612       1 17036 /usr/lib/systemd/systemd-journald
+    632       2     0 [kworker/R-kmpat]
+    633       2     0 [kworker/R-kmpat]
+    669       1 27464 /sbin/multipathd -d -s
+    677       1  8644 /usr/lib/systemd/systemd-udevd
+    690       2     0 [psimon]
+    748       2     0 [irq/16-vmwgfx]
+    749       2     0 [kworker/R-ttm]
+    763       2     0 [jbd2/sda16-8]
+    764       2     0 [kworker/R-ext4-]
+    817       1 13100 /usr/lib/systemd/systemd-resolved
+    830       1  8024 /usr/lib/systemd/systemd-timesyncd
+    938       1 12100 /usr/bin/VGAuthService
+    939       1 10888 /usr/bin/vmtoolsd
+   1060       1  2812 /usr/sbin/cron -f -P
+   1061       1  5628 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   1066       1  8088 /usr/lib/polkit-1/polkitd --no-debug
+   1072       1  8152 /usr/lib/systemd/systemd-logind
+   1076       1 13824 /usr/libexec/udisks2/udisksd
+   1105       1  6284 /usr/sbin/rsyslogd -n -iNONE
+   1127       1 13172 /usr/sbin/ModemManager
+   1129       1  2216 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 - vt220
+   1155       1  2100 /sbin/agetty -o -p -- \u --noclear - linux
+   1313       1 20244 /usr/bin/python3.9 /home/pyf/b3/blobstore/server.py --port 8105
+   1314       1 21408 /usr/bin/python3.11 /home/pyf/b3/chathub/hub.py --port 6701
+   1324       1 26304 /usr/bin/python3.15 /home/pyf/b3/authsvc/server.py --port 8102
+   1325       1 23452 /usr/bin/python3.12 /home/pyf/b3/storefront/app.py --port 8101
+   1326       1 30304 /home/pyf/.local/share/uv/python/cpython-3.14-linux-x86_64-gnu/bin/python3 /home/pyf/b3/flagd/flagd.py --port 8104 --console-port 8114
+   1327       1 19204 /usr/bin/python3.8 /home/pyf/b3/jobrunner/worker.py --conf /home/pyf/b3/jobrunner/conf/worker.yml
+   1328       1 26444 /home/pyf/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/bin/python3 /home/pyf/b3/backupd/backupd.py --conf /home/pyf/b3/backupd/backupd.json
+   1329       1 27000 /home/pyf/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/bin/python3 /home/pyf/b3/opsbot/bot.py /home/pyf/b3/opsbot/conf/bot.json
+   2604       2     0 [kworker/R-tls-s]
+   2653       1 47716 /usr/libexec/fwupd/fwupd
+   3371       2     0 [kworker/0:0-mm_percpu_wq]
+   3438       2     0 [kworker/u5:2-flush-8:0]
+   3579       2     0 [kworker/u5:1-events_power_efficient]
+   3587       2     0 [kworker/1:1-events]
+   3589       2     0 [kworker/u6:2-events_unbound]
+   3610       2     0 [kworker/u6:4-events_unbound]
+   3621       2     0 [kworker/0:2-cgroup_free]
+   3623       2     0 [kworker/u6:0-events_unbound]
+   3627       2     0 [kworker/1:2]
+   3628       2     0 [kworker/u5:0-flush-8:0]
+   3630       2     0 [kworker/u6:1-events_power_efficient]
+   3637       2     0 [kworker/u5:3-flush-8:0]
+   3847       2     0 [kworker/0:1]
+   3848       1  9556 /usr/lib/systemd/systemd-networkd
+   4072       2     0 [kworker/u4:0-ext4-rsv-conversion]
+   4162       2     0 [kworker/u5:4-events_power_efficient]
+   4498       1  3452 /bin/bash /tmp/vmlab_1798210464642.sh
+   4499    4498  3616 bash more_apps_run.sh run
+   4505    4499 20000 /usr/bin/python3.12 /home/pyf/more_apps.py site 9100
+   4507    4499 40776 /home/pyf/apps2/celery310/bin/python /home/pyf/apps2/celery310/bin/celery -A tasks worker --concurrency 1 --loglevel WARNING
+   4508    4499 51316 /home/pyf/apps2/sqlalchemy314/bin/python /home/pyf/more_apps.py sqlalchemy
+   4509    4499 71696 /home/pyf/apps2/pandas313/bin/python /home/pyf/more_apps.py pandas
+   4510    4499 128604 /home/pyf/apps2/sklearn312/bin/python /home/pyf/more_apps.py sklearn
+   4511    4499 47404 /home/pyf/apps2/boto39/bin/python /home/pyf/more_apps.py boto3 9100
+   4512    4499 80848 /home/pyf/apps2/scrapy311/bin/python /home/pyf/more_apps.py scrapy 9100
+   4513    4499 26208 /home/pyf/apps2/gunicorn313/bin/python /home/pyf/apps2/gunicorn313/bin/gunicorn -w 1 -b 127.0.0.1:9200 site_app:app
+   4514    4499 56772 /home/pyf/apps2/ansible312/bin/python /home/pyf/apps2/ansible312/bin/ansible-playbook -i localhost, /tmp/pyf_more/play.yml
+   4518    4513 31676 /home/pyf/apps2/gunicorn313/bin/python /home/pyf/apps2/gunicorn313/bin/gunicorn -w 1 -b 127.0.0.1:9200 site_app:app
+   4524    4507 34516 /home/pyf/apps2/celery310/bin/python /home/pyf/apps2/celery310/bin/celery -A tasks worker --concurrency 1 --loglevel WARNING
+   4661    4514 48764 /home/pyf/apps2/ansible312/bin/python /home/pyf/apps2/ansible312/bin/ansible-playbook -i localhost, /tmp/pyf_more/play.yml
+   4675    4661  1972 /bin/sh -c /bin/sh -c '/usr/bin/python3.14 /home/pyf/.ansible/tmp/ansible-tmp-1798210471.6293795-4661-226606573289708/AnsiballZ_command.py'
+   4676    4675  1976 /bin/sh -c /usr/bin/python3.14 /home/pyf/.ansible/tmp/ansible-tmp-1798210471.6293795-4661-226606573289708/AnsiballZ_command.py
+   4677    4676 29592 /usr/bin/python3.14 /home/pyf/.ansible/tmp/ansible-tmp-1798210471.6293795-4661-226606573289708/AnsiballZ_command.py
+   4678    4677  2024 sleep 3000
+   4723    4499  4280 ps -eo pid,ppid,rss,args

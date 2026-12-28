@@ -1,0 +1,52 @@
+Generation 0 at address: 0x8b52b0 has 320 objects.
+Generation 1 at address: 0x8b52c8 has 2860 objects.
+Generation 2 at address: 0x8b52e0 has 1811 objects.
+Total plugin execution time: 27.0765 seconds
+TreeDepth,PID,Func. Name,No.Args,No.Locals,Var Names,                         Code
+0,15808,note,3         ,4         ,"hid, check, addr, kw","          0: LOAD_GLOBAL truth
+                                                                                                  2: LOAD_CONST hooks
+                                                                                                  4: BINARY_SUBSCR 
+                                                                                                  6: LOAD_METHOD append
+                                                                                                  8: LOAD_FAST hid
+                                                                                                  10: LOAD_FAST check
+                                                                                                  12: LOAD_FAST addr
+                                                                                                  14: LOAD_CONST ('id', 'check', 'addr')
+                                                                                                  16: BUILD_CONST_KEY_MAP 3
+                                                                                                  18: LOAD_FAST kw
+                                                                                                  20: BUILD_MAP_UNPACK 2
+                                                                                                  22: CALL_METHOD 1
+                                                                                                  24: POP_TOP 
+                                                                                                  26: LOAD_CONST None
+                                                                                                  28: RETURN_VALUE "
+0,15808,defender,2         ,2         ,"event, args","          0: LOAD_CONST None
+                                                                                                  2: RETURN_VALUE "
+0,15808,peek,2         ,2         ,"addr, n   ","          0: SETUP_FINALLY 24
+                                                                                                  2: LOAD_GLOBAL pm
+                                                                                                  4: LOAD_METHOD seek
+                                                                                                  6: LOAD_FAST addr
+                                                                                                  8: CALL_METHOD 1
+                                                                                                  10: POP_TOP 
+                                                                                                  12: LOAD_GLOBAL pm
+                                                                                                  14: LOAD_METHOD read
+                                                                                                  16: LOAD_FAST n
+                                                                                                  18: CALL_METHOD 1
+                                                                                                  20: POP_BLOCK 
+                                                                                                  22: RETURN_VALUE 
+                                                                                                  24: DUP_TOP 
+                                                                                                  26: LOAD_GLOBAL OSError
+                                                                                                  28: LOAD_GLOBAL ValueError
+                                                                                                  30: LOAD_GLOBAL OverflowError
+                                                                                                  32: BUILD_TUPLE 3
+                                                                                                  34: COMPARE_OP exception match
+                                                                                                  36: POP_JUMP_IF_FALSE 50
+                                                                                                  38: POP_TOP 
+                                                                                                  40: POP_TOP 
+                                                                                                  42: POP_TOP 
+                                                                                                  44: POP_EXCEPT 
+                                                                                                  46: LOAD_CONST None
+                                                                                                  48: RETURN_VALUE 
+                                                                                                  50: END_FINALLY 
+                                                                                                  52: LOAD_CONST None
+                                                                                                  54: RETURN_VALUE "
+0,15808,---------------,---------------,---------------,---------------,          ---------------
+

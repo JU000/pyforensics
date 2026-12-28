@@ -1,0 +1,12 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Mechanism,Severity,Target,Address,Hook,Origin,Detail
+0,1511,python3.10,3.10.22,0,import-hook,sys.meta_path,info,meta_path[0],0x7bba2c862110,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1513,python3.10,3.10.22,0,import-hook,sys.meta_path,info,meta_path[0],0x7566e1562140,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1515,python3.12,3.12.3,0,import-hook,sys.meta_path,info,meta_path[0],0x7f9df5ffeba0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1515,python3.12,3.12.3,0,sys-hook,sys.excepthook,info,sys,0x7f9df5ba8f40,function install.<locals>.partial_apport_excepthook,/usr/lib/python3/dist-packages/apport_python_hook.py:227,sys.__excepthook__ is 0x7f9df5f941d0; installed third-party package
+0,1519,python3.12,3.12.3,0,import-hook,sys.meta_path,info,meta_path[0],0x72af1d702b40,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1519,python3.12,3.12.3,0,sys-hook,sys.excepthook,info,sys,0x72af1d7acf40,function install.<locals>.partial_apport_excepthook,/usr/lib/python3/dist-packages/apport_python_hook.py:227,sys.__excepthook__ is 0x72af1dee01d0; installed third-party package
+0,1521,python3.13,3.13.18,0,import-hook,sys.meta_path,info,meta_path[0],0x749599b36660,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1523,python3.13,3.13.18,0,import-hook,sys.meta_path,info,meta_path[0],0x7b22ceb36660,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1525,python3.14,3.14.10,0,import-hook,sys.meta_path,info,meta_path[0],0x791c0f9374d0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1527,python3.14,3.14.10,0,import-hook,sys.meta_path,info,meta_path[0],0x75862f48b4d0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+

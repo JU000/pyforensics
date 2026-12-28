@@ -1,0 +1,7 @@
+TreeDepth,PID,Process,Args
+0,6280,python.exe,C:\\pyf\\ir\\venv_a\\Scripts\\python.exe C:\\pyf\\ir_src\\ir_service.py orders-api 8090
+0,7812,pythonw.exe,C:\\pyf\\py311\\pythonw.exe C:\\pyf\\ir\\app_b\\update_helper.py
+0,6600,svchost.exe,C:\\Users\\jj\\AppData\\Local\\Temp\\cab_c6e34c06\\svchost.exe C:\\Users\\jj\\AppData\\Local\\Temp\\cab_c6e34c06\\winupd.pyc
+0,8236,MicrosoftEdgeU,C:\\pyf\\ir\\drop\\MicrosoftEdgeUpdateCore.exe
+0,8708,MicrosoftEdgeU,C:\\pyf\\ir\\drop\\MicrosoftEdgeUpdateCore.exe
+

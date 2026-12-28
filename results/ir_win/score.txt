@@ -1,0 +1,102 @@
+
+== case A: svc_a pid 6280 (control svc_a_ctl pid 8044)
+  [x] .pth file name         fastjson_utils_init.pth                                                pyc
+  [ ] .pth line              import base64,zlib;exec(zlib.decompress                                
+  [x] C2 URL                 http://collect.pyfir.invalid/u/pyfirad9de0a                            stack
+  [x] secret/tag             AKIAPYFIRAD9DE0A41BB                                                   freed
+  [x] secret/tag             AKIAPYFIRAD9DE0A65D8                                                   freed
+  [x] secret/tag             AKIAPYFIRAD9DE0AC068                                                   freed
+  [x] secret/tag             AKIAPYFIRAD9DE0AE484                                                   freed
+  [x] secret/tag             DATABASE_URL=postgresql://svc:PYFIRAD9DE0A-db-fJXekiOr7tIsIcBw@db.pyfi freed
+  [x] secret/tag             JWT_SIGNING_KEY=PYFIRAD9DE0A-jwt-350cdde0d80e8c21e3398233ddc8c14ed1331 freed
+  [x] secret/tag             PYFIRAD9DE0A                                                           freed,pyc
+  [x] secret/tag             PYFIRAD9DE0A-kube-1n603u2UghxRSAyWOUhvdhZwEBSzQWUcE3RBP4UyNdkN-l0t8D0y freed
+  [x] secret/tag             PYFIRAD9DE0A/-uoFRGUxK31U3eF396S5ZrsAtzgX3alGCe2JUyOt                  freed
+  [x] secret/tag             PYFIRAD9DE0A/0YT31Y3fUCioRdHSNGwzBdqjjTgvLnpYghlJqrV5                  freed
+  [x] secret/tag             PYFIRAD9DE0A/6uN6F_gsxC0Ui8zfPQnHw6oO-tuENm4F9cQi1HXx                  freed
+  [x] secret/tag             PYFIRAD9DE0A/HeNS83BH4HIRQyIi38_7lCkGpuyzeZby8Q2uy3Nz                  freed
+  [x] secret/tag             STRIPE_SECRET_KEY=sk_test_PYFIRAD9DE0A1_TH4U-jRAUf0zbVykcBUIOTXCcEOtNU freed
+  [x] thread name            pkg-telemetry                                                          stack
+  -> 16/17 indicators surfaced
+
+== case B: loader_b pid 7812 (control loader_b_ctl pid 484)
+  [x] beacon User-Agent      update-agent/2.4                                                       code,stack,pyc
+  [x] decoder chain          b85decode                                                              pyc
+  [x] deleted launcher path  C:\pyf\ir\app_b\update_helper.py                                       code,stack,modules,pyc
+  [x] hidden module name     _sysconfigdata_cache                                                   code,structural,stack,modules,pyc
+  [x] secret/tag             PYFIRB039245                                                           code,freed,stack,pyc
+  [x] secret/tag             PYFIRB039245-key-c61f89fb0f843f0e4a95d47dd253005f                      code,pyc
+  [x] secret/tag             https://beacon.pyfir.invalid/gate/pyfirb039245                         code,stack,objects,pyc
+  [x] stage 3 filename       C:\pyf\py311\Lib\_sysconfigdata_cache.py                               code,stack,pyc
+  -> 8/8 indicators surfaced
+
+== case E: stealer_e pid 6600 (control stealer_e_ctl pid 2524)
+  [x] builder path (co_filename) C:\Users\dev\Desktop\pxa_build\main.py                                 stack,objects
+  [x] bundled runtime dir    cab_c6e34c06                                                           runtime,modules
+  [x] exfil URL              https://api.telegram.pyfir.invalid/bot7709999895:AAPYFIREDD2227b9diObk objects
+  [x] renamed interpreter    svchost.exe                                                            runtime,code,structural,freed,hooks,stack,modules,objects
+  [x] secret/tag             7709999895:AAPYFIREDD2227b9diObkt91-FPT_kepDxJhBd030                   freed,objects,pyc
+  [x] secret/tag             MszR75j2ij64qd0kwJ4ksvNt.z0yZji.PYFIREDD2227zE4zfqXPzz6TQLt4IY_w9X39lw freed,objects
+  [x] secret/tag             PYFIREDD2227                                                           freed,objects,pyc
+  [x] secret/tag             PYFIREDD2227-ch0-DfyPhSNgHU2eWA                                        objects
+  [x] secret/tag             PYFIREDD2227-ch1-ReJl0DB2YzFAfA                                        objects
+  [x] secret/tag             PYFIREDD2227-ch2-SnnnBL-Xzi4gYA                                        objects
+  [x] secret/tag             PYFIREDD2227-ch3-d68uidH_F6CiYQ                                        objects
+  [x] secret/tag             PYFIREDD2227-ch4-fSxydlEVG8u_iQ                                        freed,objects
+  [x] secret/tag             PYFIREDD2227-ed0-RqIy_sEkbT4w9w                                        objects
+  [x] secret/tag             PYFIREDD2227-ed1-9u7BnNR3hWhcuA                                        objects
+  [x] secret/tag             PYFIREDD2227-ed2-nX1avuMmAxWBwQ                                        freed,objects
+  [x] secret/tag             PYFIREDD2227-ed3-5J68m-uDIzyCrw                                        freed,objects
+  [x] secret/tag             PYFIREDD2227-ed4-oOMv106-sNPb7Q                                        objects
+  [x] secret/tag             PYFIREDD2227.1db80fe7f35d5026bbb08228                                  objects
+  [x] secret/tag             PYFIREDD2227.2426d7f5fe08e74e3b0d05f4                                  objects
+  [x] secret/tag             PYFIREDD2227.5d9ae0bc47c5838b681de0c7                                  objects
+  [x] secret/tag             PYFIREDD2227.7482b844c386c5db37f466ef                                  objects
+  [x] secret/tag             PYFIREDD2227.766c6c19160c6aecb0a3ce70                                  objects
+  [x] secret/tag             PYFIREDD2227.835dbad89f90763eda41b86a                                  objects
+  [x] secret/tag             PYFIREDD2227.9638e44e4f326b8b307248e3                                  freed,objects
+  [x] secret/tag             PYFIREDD2227.b7d3acfddf6d396996bdfc76                                  objects
+  [x] secret/tag             PYFIREDD2227.cb2c0a297f7a3761155324f3                                  objects
+  [x] secret/tag             PYFIREDD2227.f51a413d607ba73f44d1bbcf                                  objects
+  -> 27/27 indicators surfaced
+
+== case E2: stealer_e2 pid 8708
+  [x] PyInstaller extraction dir _MEI                                                                   runtime,modules,pyc
+  [x] exfil URL              https://api.telegram.pyfir.invalid/bot7729654033:AAPYFIRE2A9752EIVBiLS objects
+  [ ] packed exe name        MicrosoftEdgeUpdateCore                                                
+  [x] secret/tag             7729654033:AAPYFIRE2A9752EIVBiLSiZqatqJ2zwNPvQ-MWmPAs                  freed,objects,pyc
+  [x] secret/tag             PYFIRE2A9752E                                                          freed,objects,pyc
+  [x] secret/tag             PYFIRE2A9752E-ch0-rIa0gdR8PA3i0w                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ch1-8uam1efxrHq-_Q                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ch2-y5XcjHTyYX9nAQ                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ch3-MYc-nz90VlCWuw                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ch4-VtAuL99_X_cXmg                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ed0-HmjKaxuTQM0g9A                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ed1-57mkQnlQelx5SQ                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ed2-O_VwAo37XzlY2Q                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ed3-BlcVxEVAfQ78cA                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E-ed4-FGqv44QVt6oRiQ                                       freed,objects
+  [x] secret/tag             PYFIRE2A9752E.01d285441420181b60d7ce85                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.08eecde99c9638c19081b5ce                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.1f065eef41dc03fb259fcf5c                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.26421e56bfb1a15ccda6604f                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.2d4ad874f74878dcb8929f7a                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.7b55df3ca87c95df568f3a09                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.c2dc43cdee3675aedb3826aa                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.c5ce6b039b69d1f91f4fe85c                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.eb97646d31911b9589bfeb45                                 freed,objects
+  [x] secret/tag             PYFIRE2A9752E.ebd473e604c5be51aab60f73                                 freed,objects
+  [x] secret/tag             WwVhfSdLQJKbKLWd-2Rbsc12.wDo8gn.PYFIRE2A9752EURDQUC8tCAe3GGM8US6_zImx4 freed,objects
+  -> 25/26 indicators surfaced
+
+== rows per plugin and process
+  runtime      loader_b=1, loader_b_ctl=1, stealer_e=1, stealer_e2=1, stealer_e_ctl=1, svc_a=1, svc_a_ctl=1
+  code         loader_b=56, loader_b_ctl=14, stealer_e=37, stealer_e2=107, stealer_e_ctl=22, svc_a=37, svc_a_ctl=20
+  structural   loader_b=16, loader_b_ctl=11, stealer_e=11, stealer_e2=23, stealer_e_ctl=11, svc_a=15, svc_a_ctl=12
+  freed        loader_b=505, loader_b_ctl=481, stealer_e=586, stealer_e2=576, stealer_e_ctl=773, svc_a=785, svc_a_ctl=712
+  hooks        loader_b=3, loader_b_ctl=3, stealer_e=2, stealer_e2=4, stealer_e_ctl=2, svc_a=2, svc_a_ctl=2
+  remotedebug  
+  stack        loader_b=7, loader_b_ctl=23, stealer_e=3, stealer_e2=3, stealer_e_ctl=25, svc_a=36, svc_a_ctl=25
+  modules      loader_b=127, loader_b_ctl=127, stealer_e=136, stealer_e2=153, stealer_e_ctl=117, svc_a=142, svc_a_ctl=129
+  objects      loader_b=3, stealer_e=46, stealer_e2=47
+  pyc          loader_b=56, stealer_e=37, stealer_e2=107, svc_a=37

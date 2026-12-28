@@ -1,0 +1,274 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Mechanism,Severity,Target,Address,Hook,Origin,Detail
+0,2340,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x2013d126080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,2340,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x2013d0e83a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,2340,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x2013d0e8430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,1832,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x264da9a6080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,1832,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x264da9683a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,1832,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x264da968430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,388,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x21c58fb6080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,388,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x21c58f783a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,388,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x21c58f78430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,6652,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x18201816080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,6652,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x182017d83a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,6652,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x182017d8430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,1236,python.exe,3.10.11,0,trace-profile,sys.settrace,suspicious,thread 1748,0x1d7826eca60,function tracer,<hook-payload>:6,c_func=python310.dll+0x10162c
+0,1236,python.exe,3.10.11,0,trace-profile,sys.setprofile,suspicious,thread 1748,0x1d7826ecb80,function profiler,<hook-payload>:13,c_func=python310.dll+0x231190
+0,1236,python.exe,3.10.11,0,trace-profile,threading._trace_hook,suspicious,new threads,0x1d7826ecaf0,function thread_tracer,<hook-payload>:10,
+0,1236,python.exe,3.10.11,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x1d7826a60c0,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,1236,python.exe,3.10.11,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x1d780700fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,1236,python.exe,3.10.11,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x1d782708760,instance pyfh001236_hookpayload.PayloadFinder,<module 'pyfh001236_hookpayload' not in sys.modules>,
+0,1236,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[1],0x1d780ac6080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,1236,python.exe,3.10.11,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x1d7826ecca0,function payload_path_hook,<hook-payload>:24,
+0,1236,python.exe,3.10.11,0,import-hook,builtins.__import__,suspicious,builtins,0x1d7826ecdc0,function import_wrapper,<hook-payload>:29,interp->import_func is 0x1d780634c70
+0,1236,python.exe,3.10.11,0,builtins-hook,builtins.open,suspicious,builtins,0x1d7826ed480,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,1236,python.exe,3.10.11,0,sys-hook,sys.excepthook,suspicious,sys,0x1d7826ecee0,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x1d780622700
+0,1236,python.exe,3.10.11,0,sys-hook,threading.excepthook,suspicious,threading,0x1d7826ecf70,function thread_excepthook,<hook-payload>:40,
+0,1236,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x1d780a883a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,1236,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x1d780a88430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,1236,python.exe,3.10.11,0,codec-hook,codecs.register,suspicious,search_path[2],0x1d7826ed000,function codec_search,<hook-payload>:43,
+0,1236,python.exe,3.10.11,0,monkeypatch,os.system,suspicious,module,0x1d7826ed510,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,1236,python.exe,3.10.11,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x1d7826ed5a0,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,2988,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x1fc202b6080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,2988,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x1fc202783a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,2988,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x1fc20278430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,1792,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x19060456080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,1792,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x190604183a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,1792,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x19060418430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,2472,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x23a88cc6080,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,2472,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x23a88c883a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,2472,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x23a88c88430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,7648,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x2e28001da10,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,7648,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x2e2ffd25a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,7648,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x2e2ffd25b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,3344,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x1e8e34cdb90,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,3344,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x1e8e3295a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,3344,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x1e8e3295b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,7104,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x27f5489db10,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,7104,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x27f54725a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,7104,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x27f54725b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,2036,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x2610550db10,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,2036,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x26105395a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,2036,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x26105395b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,7236,python.exe,3.11.9,0,trace-profile,sys.settrace,suspicious,thread 364,0x1b7e62a9080,function tracer,<hook-payload>:6,c_func=python311.dll+0x16bc60
+0,7236,python.exe,3.11.9,0,trace-profile,sys.setprofile,suspicious,thread 364,0x1b7e62a9260,function profiler,<hook-payload>:13,c_func=python311.dll+0x258de8
+0,7236,python.exe,3.11.9,0,trace-profile,threading._trace_hook,suspicious,new threads,0x1b7e62a91c0,function thread_tracer,<hook-payload>:10,
+0,7236,python.exe,3.11.9,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x1b7e46a3280,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,7236,python.exe,3.11.9,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x1b7e4390fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,7236,python.exe,3.11.9,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x1b7e62cae10,instance pyfh007236_hookpayload.PayloadFinder,<module 'pyfh007236_hookpayload' not in sys.modules>,
+0,7236,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[1],0x1b7e45ddb90,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,7236,python.exe,3.11.9,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x1b7e62a93a0,function payload_path_hook,<hook-payload>:24,
+0,7236,python.exe,3.11.9,0,import-hook,builtins.__import__,suspicious,builtins,0x1b7e62a94e0,function import_wrapper,<hook-payload>:29,interp->import_func is 0x1b7e43098f0
+0,7236,python.exe,3.11.9,0,builtins-hook,builtins.open,suspicious,builtins,0x1b7e62a9d00,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,7236,python.exe,3.11.9,0,sys-hook,sys.excepthook,suspicious,sys,0x1b7e62a9620,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x1b7e42fbba0
+0,7236,python.exe,3.11.9,0,sys-hook,threading.excepthook,suspicious,threading,0x1b7e62a96c0,function thread_excepthook,<hook-payload>:40,
+0,7236,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x1b7e4365a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,7236,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x1b7e4365b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,7236,python.exe,3.11.9,0,codec-hook,codecs.register,suspicious,search_path[2],0x1b7e62a9760,function codec_search,<hook-payload>:43,
+0,7236,python.exe,3.11.9,0,monkeypatch,os.system,suspicious,module,0x1b7e62a9da0,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,7236,python.exe,3.11.9,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x1b7e62a9e40,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,6580,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x1db6c57db10,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,6580,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x1db6c405a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,6580,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x1db6c405b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,6276,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x1ded8e4db90,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,6276,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x1ded8c45a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,6276,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x1ded8c45b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,1148,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x26dee00da50,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,1148,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x26dede95a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,1148,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x26dede95b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,7888,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x1d94d82dd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,7888,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x1d94d82dda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,2976,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x23c6aebdd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,2976,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x23c6aebdda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,1976,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x2b9e508dd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,1976,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x2b9e508dda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,2812,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x1a156f6dd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,2812,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x1a156f6dda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,1176,python.exe,3.12.10,0,trace-profile,sys.settrace,suspicious,thread 6472,0x1a9650c0680,function tracer,<hook-payload>:6,c_func=python312.dll+0x1721f8
+0,1176,python.exe,3.12.10,0,trace-profile,sys.setprofile,suspicious,thread 6472,0x1a9650c07c0,function profiler,<hook-payload>:13,c_func=python312.dll+0x27d1d8
+0,1176,python.exe,3.12.10,0,trace-profile,threading._trace_hook,suspicious,new threads,0x1a9650c0720,function thread_tracer,<hook-payload>:10,
+0,1176,python.exe,3.12.10,0,monitoring,sys.monitoring,suspicious,tool 3 (pyf-poc) event CALL,0x1a9650c0860,function on_call,<hook-payload>:16,
+0,1176,python.exe,3.12.10,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x1a963351180,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,1176,python.exe,3.12.10,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x1a965190fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,1176,python.exe,3.12.10,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x1a9650bbd10,instance pyfh001176_hookpayload.PayloadFinder,<module 'pyfh001176_hookpayload' not in sys.modules>,
+0,1176,python.exe,3.12.10,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x1a9650c0900,function payload_path_hook,<hook-payload>:24,
+0,1176,python.exe,3.12.10,0,import-hook,builtins.__import__,suspicious,builtins,0x1a9650c0a40,function import_wrapper,<hook-payload>:29,interp->import_func is 0x1a9633404a0
+0,1176,python.exe,3.12.10,0,builtins-hook,builtins.open,suspicious,builtins,0x1a9650c1300,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,1176,python.exe,3.12.10,0,sys-hook,sys.excepthook,suspicious,sys,0x1a9650c0b80,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x1a96332eac0
+0,1176,python.exe,3.12.10,0,sys-hook,threading.excepthook,suspicious,threading,0x1a9650c0c20,function thread_excepthook,<hook-payload>:40,
+0,1176,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x1a96338dd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,1176,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x1a96338dda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,1176,python.exe,3.12.10,0,codec-hook,codecs.register,suspicious,search_path[2],0x1a9650c0cc0,function codec_search,<hook-payload>:43,
+0,1176,python.exe,3.12.10,0,monkeypatch,os.system,suspicious,module,0x1a9650c1260,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,1176,python.exe,3.12.10,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x1a9650c13a0,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,4856,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x1b24af7dd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,4856,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x1b24af7dda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,6324,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x20cee8cdd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,6324,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x20cee8cdda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,544,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x148a376dd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,544,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x148a376dda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,4544,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x1c10ee02d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,4544,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x1c10ee02de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,5936,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x1d28c972d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,5936,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x1d28c972de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,6268,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x1934d972d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,6268,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x1934d972de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,7072,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x20ed80e2d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,7072,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x20ed80e2de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,7520,python.exe,3.13.17,0,trace-profile,sys.settrace,suspicious,thread 7944,0x18a51885c60,function tracer,<hook-payload>:6,c_func=python313.dll+0x150f00
+0,7520,python.exe,3.13.17,0,trace-profile,sys.setprofile,suspicious,thread 7944,0x18a51885bc0,function profiler,<hook-payload>:13,c_func=python313.dll+0x2b7198
+0,7520,python.exe,3.13.17,0,trace-profile,threading._trace_hook,suspicious,new threads,0x18a51886020,function thread_tracer,<hook-payload>:10,
+0,7520,python.exe,3.13.17,0,monitoring,sys.monitoring,suspicious,tool 3 (pyf-poc) event CALL,0x18a51885ee0,function on_call,<hook-payload>:16,
+0,7520,python.exe,3.13.17,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x18a4faf6600,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,7520,python.exe,3.13.17,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x18a4f910fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,7520,python.exe,3.13.17,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x18a518c0c20,instance pyfh007520_hookpayload.PayloadFinder,<module 'pyfh007520_hookpayload' not in sys.modules>,
+0,7520,python.exe,3.13.17,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x18a518862a0,function payload_path_hook,<hook-payload>:24,
+0,7520,python.exe,3.13.17,0,import-hook,builtins.__import__,suspicious,builtins,0x18a51885620,function import_wrapper,<hook-payload>:29,interp->import_func is 0x18a4fabdb20
+0,7520,python.exe,3.13.17,0,builtins-hook,builtins.open,suspicious,builtins,0x18a51954ae0,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,7520,python.exe,3.13.17,0,sys-hook,sys.excepthook,suspicious,sys,0x18a51954360,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x18a4fab3dd0
+0,7520,python.exe,3.13.17,0,sys-hook,threading.excepthook,suspicious,threading,0x18a519542c0,function thread_excepthook,<hook-payload>:40,
+0,7520,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x18a4fcd2d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,7520,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x18a4fcd2de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,7520,python.exe,3.13.17,0,codec-hook,codecs.register,suspicious,search_path[2],0x18a51954400,function codec_search,<hook-payload>:43,
+0,7520,python.exe,3.13.17,0,monkeypatch,os.system,suspicious,module,0x18a51954b80,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,7520,python.exe,3.13.17,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x18a51954c20,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,508,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x292a93a2d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,508,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x292a93a2de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,3320,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x20b59a42d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,3320,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x20b59a42de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,7388,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x29b86112d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,7388,python.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x29b86112de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,4048,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x2decdf14670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,4048,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x2dece167110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,6820,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x29bb56c4670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,6820,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x29bb5917110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,6940,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x1ba45504670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,6940,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x1ba45797110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,6476,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x275d22a4670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,6476,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x275d24c7110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,7576,python.exe,3.14.10,0,trace-profile,sys.settrace,suspicious,thread 6792,0x29ca390d2d0,function tracer,<hook-payload>:6,c_func=python314.dll+0x3f0ac
+0,7576,python.exe,3.14.10,0,trace-profile,sys.setprofile,suspicious,thread 6792,0x29ca390d0c0,function profiler,<hook-payload>:13,c_func=python314.dll+0x318a60
+0,7576,python.exe,3.14.10,0,trace-profile,threading._trace_hook,suspicious,new threads,0x29ca390d220,function thread_tracer,<hook-payload>:10,
+0,7576,python.exe,3.14.10,0,monitoring,sys.monitoring,suspicious,tool 3 (pyf-poc) event CALL,0x29ca390d170,function on_call,<hook-payload>:16,
+0,7576,python.exe,3.14.10,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x29ca1b5b840,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,7576,python.exe,3.14.10,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x29ca19d0fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,7576,python.exe,3.14.10,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x29ca38b0830,instance pyfh007576_hookpayload.PayloadFinder,<module 'pyfh007576_hookpayload' not in sys.modules>,
+0,7576,python.exe,3.14.10,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x29ca390ce00,function payload_path_hook,<hook-payload>:24,
+0,7576,python.exe,3.14.10,0,import-hook,builtins.__import__,suspicious,builtins,0x29ca390cca0,function import_wrapper,<hook-payload>:29,interp->import_func is 0x29ca1b03ce0
+0,7576,python.exe,3.14.10,0,builtins-hook,builtins.open,suspicious,builtins,0x29ca38af740,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,7576,python.exe,3.14.10,0,sys-hook,sys.excepthook,suspicious,sys,0x29ca38ae560,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x29ca1b01a80
+0,7576,python.exe,3.14.10,0,sys-hook,threading.excepthook,suspicious,threading,0x29ca38aee50,function thread_excepthook,<hook-payload>:40,
+0,7576,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x29ca1b34670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,7576,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x29ca1cc7110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,7576,python.exe,3.14.10,0,codec-hook,codecs.register,suspicious,search_path[2],0x29ca38afed0,function codec_search,<hook-payload>:43,
+0,7576,python.exe,3.14.10,0,monkeypatch,os.system,suspicious,module,0x29ca38af3d0,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,7576,python.exe,3.14.10,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x29ca38af7f0,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,7304,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x1b41b724670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,7304,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x1b41b8b7110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,4104,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x1e6bfd54670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,4104,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x1e6bfee7110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,4236,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x1dcba554670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,4236,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x1dcba787110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,4672,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x1ee0bdf4670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,4672,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x1ee0bfa7110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,8152,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x27267ed4670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,8152,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x272680e7110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,4360,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x2873a854670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,4360,python.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x2873a9e7110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,6564,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x26789158720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,6564,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x267892eafb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,7768,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x27319708720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,7768,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x2731989afb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,5040,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x1e4e4b08720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,5040,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x1e4e4c9afb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,7452,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x17b95d68720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,7452,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x17b95f5afb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,1932,python.exe,3.15.2,0,trace-profile,sys.settrace,suspicious,thread 6592,0x1ec882c9dd0,function tracer,<hook-payload>:6,c_func=python315.dll+0x15dfd8
+0,1932,python.exe,3.15.2,0,trace-profile,sys.setprofile,suspicious,thread 6592,0x1ec882c9e80,function profiler,<hook-payload>:13,c_func=python315.dll+0x3877e8
+0,1932,python.exe,3.15.2,0,trace-profile,threading._trace_hook,suspicious,new threads,0x1ec882c8300,function thread_tracer,<hook-payload>:10,
+0,1932,python.exe,3.15.2,0,monitoring,sys.monitoring,suspicious,tool 3 (pyf-poc) event CALL,0x1ec882c87d0,function on_call,<hook-payload>:16,
+0,1932,python.exe,3.15.2,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x1ec864b8140,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,1932,python.exe,3.15.2,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x1ec864f0fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,1932,python.exe,3.15.2,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x1ec882aa270,instance pyfh001932_hookpayload.PayloadFinder,<module 'pyfh001932_hookpayload' not in sys.modules>,
+0,1932,python.exe,3.15.2,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x1ec882ca610,function payload_path_hook,<hook-payload>:24,
+0,1932,python.exe,3.15.2,0,import-hook,builtins.__import__,suspicious,builtins,0x1ec882ca2a0,function import_wrapper,<hook-payload>:29,interp->import_func is 0x1ec8647cc20
+0,1932,python.exe,3.15.2,0,builtins-hook,builtins.open,suspicious,builtins,0x1ec8834a2a0,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,1932,python.exe,3.15.2,0,sys-hook,sys.excepthook,suspicious,sys,0x1ec882f89e0,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x1ec86472980
+0,1932,python.exe,3.15.2,0,sys-hook,threading.excepthook,suspicious,threading,0x1ec88349b10,function thread_excepthook,<hook-payload>:40,
+0,1932,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x1ec864a8720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,1932,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x1ec866dafb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,1932,python.exe,3.15.2,0,codec-hook,codecs.register,suspicious,search_path[2],0x1ec88349c70,function codec_search,<hook-payload>:43,
+0,1932,python.exe,3.15.2,0,monkeypatch,os.system,suspicious,module,0x1ec8834a400,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,1932,python.exe,3.15.2,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x1ec8834a350,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,6568,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x2843b2e8720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,6568,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x2843b49afb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,6516,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x202eca78720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,6516,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x202eccbafb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,4384,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x1f1c5128720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,4384,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x1f1c530afb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,4892,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x29d266c8720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,4892,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x29d2689afb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,5336,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x1a1f2058720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,5336,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x1a1f224afb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,1456,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x27e64688720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,1456,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x27e648cafb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,2844,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x1c6b69dc700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,2844,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x1c6b69dc790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,4340,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x21dc095c700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,4340,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x21dc095c790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,5172,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x29125dec700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,5172,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x29125dec790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,5908,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x22d98a0c700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,5908,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x22d98a0c790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,2644,python.exe,3.8.10,0,trace-profile,sys.settrace,suspicious,thread 3492,0x1af9228b670,function tracer,<hook-payload>:6,c_func=python38.dll+0x1f9970
+0,2644,python.exe,3.8.10,0,trace-profile,sys.setprofile,suspicious,thread 3492,0x1af9228b790,function profiler,<hook-payload>:13,c_func=python38.dll+0x1f8d08
+0,2644,python.exe,3.8.10,0,trace-profile,threading._trace_hook,suspicious,new threads,0x1af9228b700,function thread_tracer,<hook-payload>:10,
+0,2644,python.exe,3.8.10,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x1af922415c0,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,2644,python.exe,3.8.10,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x1af924e0fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,2644,python.exe,3.8.10,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x1af922a8130,instance pyfh002644_hookpayload.PayloadFinder,<module 'pyfh002644_hookpayload' not in sys.modules>,
+0,2644,python.exe,3.8.10,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x1af9228b8b0,function payload_path_hook,<hook-payload>:24,
+0,2644,python.exe,3.8.10,0,import-hook,builtins.__import__,suspicious,builtins,0x1af9228b9d0,function import_wrapper,<hook-payload>:29,interp->import_func is 0x1af905503b0
+0,2644,python.exe,3.8.10,0,builtins-hook,builtins.open,suspicious,builtins,0x1af922a90d0,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,2644,python.exe,3.8.10,0,sys-hook,sys.excepthook,suspicious,sys,0x1af9228baf0,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x1af90546400
+0,2644,python.exe,3.8.10,0,sys-hook,threading.excepthook,suspicious,threading,0x1af9228bb80,function thread_excepthook,<hook-payload>:40,
+0,2644,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x1af9071c700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,2644,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x1af9071c790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,2644,python.exe,3.8.10,0,codec-hook,codecs.register,suspicious,search_path[2],0x1af9228bc10,function codec_search,<hook-payload>:43,
+0,2644,python.exe,3.8.10,0,monkeypatch,os.system,suspicious,module,0x1af922a9160,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,2644,python.exe,3.8.10,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x1af922a91f0,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,2916,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x238b105c700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,2916,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x238b105c790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,1812,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x23d14fec700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,1812,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x23d14fec790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,8136,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x21614cbc700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,8136,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x21614cbc790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,7336,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x167ce57e5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,7336,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x167ce57e670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,5892,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x20979bfe5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,5892,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x20979bfe670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,6504,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x1feb668e5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,6504,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x1feb668e670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,6356,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x255562fe5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,6356,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x255562fe670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,3308,python.exe,3.9.13,0,trace-profile,sys.settrace,suspicious,thread 4840,0x1d16b88f4c0,function tracer,<hook-payload>:6,c_func=python39.dll+0x2369f4
+0,3308,python.exe,3.9.13,0,trace-profile,sys.setprofile,suspicious,thread 4840,0x1d16b88f5e0,function profiler,<hook-payload>:13,c_func=python39.dll+0x236018
+0,3308,python.exe,3.9.13,0,trace-profile,threading._trace_hook,suspicious,new threads,0x1d16b88f550,function thread_tracer,<hook-payload>:10,
+0,3308,python.exe,3.9.13,0,audit-hook,sys.addaudithook,suspicious,interp->audit_hooks,0x1d16b843c80,(empty list),-,audit hooks were registered and later removed (sys.addaudithook offers no removal)
+0,3308,python.exe,3.9.13,0,audit-hook,PySys_AddAuditHook,suspicious,runtime chain #0,0x1d16baf0fc0,cpointer anon+0xfc0,anonymous memory,userData=0x0
+0,3308,python.exe,3.9.13,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x1d16babebe0,instance pyfh003308_hookpayload.PayloadFinder,<module 'pyfh003308_hookpayload' not in sys.modules>,
+0,3308,python.exe,3.9.13,0,import-hook,sys.path_hooks,suspicious,path_hooks[0],0x1d16b88f700,function payload_path_hook,<hook-payload>:24,
+0,3308,python.exe,3.9.13,0,import-hook,builtins.__import__,suspicious,builtins,0x1d16b88f820,function import_wrapper,<hook-payload>:29,interp->import_func is 0x1d1697feb80
+0,3308,python.exe,3.9.13,0,builtins-hook,builtins.open,suspicious,builtins,0x1d16b88fee0,function make_open.<locals>.open_wrapper,<hook-payload>:33,
+0,3308,python.exe,3.9.13,0,sys-hook,sys.excepthook,suspicious,sys,0x1d16b88f940,function excepthook_wrapper,<hook-payload>:37,sys.__excepthook__ is 0x1d1697f7d10
+0,3308,python.exe,3.9.13,0,sys-hook,threading.excepthook,suspicious,threading,0x1d16b88f9d0,function thread_excepthook,<hook-payload>:40,
+0,3308,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x1d16988e5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,3308,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x1d16988e670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,3308,python.exe,3.9.13,0,codec-hook,codecs.register,suspicious,search_path[2],0x1d16b88fa60,function codec_search,<hook-payload>:43,
+0,3308,python.exe,3.9.13,0,monkeypatch,os.system,suspicious,module,0x1d16b88ff70,function make_system.<locals>.system_wrapper,<hook-payload>:47,defined in another namespace under another name
+0,3308,python.exe,3.9.13,0,monkeypatch,_socket.gethostbyname,suspicious,C module,0x1d16bac3040,function make_resolve.<locals>.resolve_wrapper,<hook-payload>:52,defined in another namespace
+0,6524,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x25c4a82e5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,6524,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x25c4a82e670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,3516,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x18df4bce5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,3516,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x18df4bce670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,5468,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x260fc55e5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,5468,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x260fc55e670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+

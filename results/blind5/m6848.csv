@@ -1,0 +1,171 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6848,python.exe,3.9.13,__main__,module,0x272f9ea8450,<module __main__>
+1,6848,python.exe,3.9.13,__main__.HERE,str,0x272fc198d50,'C:\\\\pyf\\\\b5\\\\notifier'
+1,6848,python.exe,3.9.13,__main__.BASE,str,0x272fc18beb0,'C:\\\\pyf\\\\b5'
+1,6848,python.exe,3.9.13,__main__._f,_io.TextIOWrapper,0x272fc73f2b0,<_io.TextIOWrapper object 0x272fc73f2b0>
+2,6848,python.exe,3.9.13,__main__._f.mode,str,0x272f9e350b0,'r'
+1,6848,python.exe,3.9.13,__main__.CONF,dict,0x272fc77e400,"{'chat_key': 'chk_Bd72Ls0QmX4vTn91', 'listen': '127.0.0.1:8305', 'operators': <list 0x272fa6db640>, 'routes': <dict 0x272fc77e540>, 'tokens': <list 0x272fa6db6c0>}"
+2,6848,python.exe,3.9.13,__main__.CONF['chat_key'],str,0x272fc755b20,'chk_Bd72Ls0QmX4vTn91'
+2,6848,python.exe,3.9.13,__main__.CONF['listen'],str,0x272fc770c30,'127.0.0.1:8305'
+2,6848,python.exe,3.9.13,__main__.CONF['operators'],list,0x272fa6db640,"['h.lindqvist', 'p.okonkwo']"
+3,6848,python.exe,3.9.13,__main__.CONF['operators'][0],str,0x272fc770b30,'h.lindqvist'
+3,6848,python.exe,3.9.13,__main__.CONF['operators'][1],str,0x272fc770b70,'p.okonkwo'
+2,6848,python.exe,3.9.13,__main__.CONF['routes'],dict,0x272fc77e540,"{'build': 'builds', 'publish': 'releases', 'yank': 'releases'}"
+3,6848,python.exe,3.9.13,__main__.CONF['routes']['build'],str,0x272fc770f30,'builds'
+3,6848,python.exe,3.9.13,__main__.CONF['routes']['publish'],str,0x272fc770fb0,'releases'
+3,6848,python.exe,3.9.13,__main__.CONF['routes']['yank'],str,0x272fc770db0,'releases'
+2,6848,python.exe,3.9.13,__main__.CONF['tokens'],list,0x272fa6db6c0,"['16e6c900518cc5d82398bd82cd0ce98a95a807436129a63fafae7e8b3207c82c', 'eeae464529e4dceec532ebe70702fe87d7d4f56e3471c39919559811025e0f12']"
+3,6848,python.exe,3.9.13,__main__.CONF['tokens'][0],str,0x272fc759430,'16e6c900518cc5d82398bd82cd0ce98a95a807436129a63fafae7e8b3207c82c'
+3,6848,python.exe,3.9.13,__main__.CONF['tokens'][1],str,0x272fc759f30,'eeae464529e4dceec532ebe70702fe87d7d4f56e3471c39919559811025e0f12'
+1,6848,python.exe,3.9.13,__main__.log,Logger,0x272fa7170d0,<Logger object 0x272fa7170d0>
+2,6848,python.exe,3.9.13,__main__.log.filters,list,0x272fa711e00,[]
+2,6848,python.exe,3.9.13,__main__.log.name,str,0x272fa706cb0,'notifier'
+2,6848,python.exe,3.9.13,__main__.log.level,int,0x272f9c86910,0
+2,6848,python.exe,3.9.13,__main__.log.parent,RootLogger,0x272fc124640,<RootLogger object 0x272fc124640>
+3,6848,python.exe,3.9.13,__main__.log.parent.filters,list,0x272fa711c40,[]
+3,6848,python.exe,3.9.13,__main__.log.parent.name,str,0x272f9e26ef0,'root'
+3,6848,python.exe,3.9.13,__main__.log.parent.level,int,0x272f9c86b90,20
+3,6848,python.exe,3.9.13,__main__.log.parent.parent,NoneType,0x7ffea7d92cd8,None
+3,6848,python.exe,3.9.13,__main__.log.parent.propagate,bool,0x7ffea7d86868,True
+3,6848,python.exe,3.9.13,__main__.log.parent.handlers,list,0x272fc0fe080,[<FileHandler object 0x272fa717100>]
+4,6848,python.exe,3.9.13,__main__.log.parent.handlers[0],FileHandler,0x272fa717100,<FileHandler object 0x272fa717100>
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].baseFilename,str,0x272fc76f990,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\notifier.log'
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].mode,str,0x272f9ece1f0,'a'
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].encoding,NoneType,0x7ffea7d92cd8,None
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].errors,str,0x272f9e68170,'backslashreplace'
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].delay,bool,0x7ffea7d86888,False
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].filters,list,0x272fa72c500,[]
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0]._name,NoneType,0x7ffea7d92cd8,None
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].level,int,0x272f9c86910,0
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter,Formatter,0x272fc1bcd30,<Formatter object 0x272fc1bcd30>
+6,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter._style,PercentStyle,0x272fc752fa0,<PercentStyle object 0x272fc752fa0>
+6,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter._fmt,str,0x272fa6e4ed0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea7d92cd8,None
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].lock,_thread.RLock,0x272fc752fc0,<_thread.RLock object 0x272fc752fc0>
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x272fc73f6c0,<_io.TextIOWrapper object 0x272fc73f6c0>
+6,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].stream.mode,str,0x272f9ece1f0,'a'
+3,6848,python.exe,3.9.13,__main__.log.parent.disabled,bool,0x7ffea7d86888,False
+3,6848,python.exe,3.9.13,__main__.log.parent._cache,dict,0x272fc12cc00,{}
+2,6848,python.exe,3.9.13,__main__.log.propagate,bool,0x7ffea7d86868,True
+2,6848,python.exe,3.9.13,__main__.log.handlers,list,0x272fa6dbac0,[]
+2,6848,python.exe,3.9.13,__main__.log.disabled,bool,0x7ffea7d86888,False
+2,6848,python.exe,3.9.13,__main__.log._cache,dict,0x272fc768200,{20: True}
+3,6848,python.exe,3.9.13,__main__.log._cache[20],bool,0x7ffea7d86868,True
+2,6848,python.exe,3.9.13,__main__.log.manager,Manager,0x272fc1247f0,<Manager object 0x272fc1247f0>
+3,6848,python.exe,3.9.13,__main__.log.manager.root,RootLogger,0x272fc124640,<RootLogger object 0x272fc124640>
+3,6848,python.exe,3.9.13,__main__.log.manager._disable,int,0x272f9c86910,0
+3,6848,python.exe,3.9.13,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffea7d86888,False
+3,6848,python.exe,3.9.13,__main__.log.manager.loggerDict,dict,0x272fc12cc80,{'notifier': <Logger object 0x272fa7170d0>}
+4,6848,python.exe,3.9.13,__main__.log.manager.loggerDict['notifier'],Logger,0x272fa7170d0,<Logger object 0x272fa7170d0>
+3,6848,python.exe,3.9.13,__main__.log.manager.loggerClass,NoneType,0x7ffea7d92cd8,None
+3,6848,python.exe,3.9.13,__main__.log.manager.logRecordFactory,NoneType,0x7ffea7d92cd8,None
+1,6848,python.exe,3.9.13,__main__.CHANNELS,collections.defaultdict,0x272fc766b30,<collections.defaultdict object 0x272fc766b30>
+1,6848,python.exe,3.9.13,__main__.STATS,Counter,0x272fc76fae0,<Counter object 0x272fc76fae0>
+1,6848,python.exe,3.9.13,__main__.CHATLOG,str,0x272fc76f850,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\chat.log'
+1,6848,python.exe,3.9.13,__main__.post,function,0x272fc77f790,<function post> C:\\pyf\\b5\\notifier\\__main__.py:26
+1,6848,python.exe,3.9.13,__main__.on_event,function,0x272fc781700,<function on_event> C:\\pyf\\b5\\notifier\\__main__.py:34
+1,6848,python.exe,3.9.13,__main__.on_chat,function,0x272fc781790,<function on_chat> C:\\pyf\\b5\\notifier\\__main__.py:51
+1,6848,python.exe,3.9.13,__main__.Handler,type,0x272fc216470,<class Handler>
+2,6848,python.exe,3.9.13,__main__.Handler.server_version,str,0x272fa70bbf0,'notifier/0.9'
+2,6848,python.exe,3.9.13,__main__.Handler.log_message,function,0x272fc7818b0,<function Handler.log_message> C:\\pyf\\b5\\notifier\\__main__.py:69
+2,6848,python.exe,3.9.13,__main__.Handler._send,function,0x272fc781940,<function Handler._send> C:\\pyf\\b5\\notifier\\__main__.py:72
+2,6848,python.exe,3.9.13,__main__.Handler.do_GET,function,0x272fc7819d0,<function Handler.do_GET> C:\\pyf\\b5\\notifier\\__main__.py:80
+2,6848,python.exe,3.9.13,__main__.Handler.do_POST,function,0x272fc781a60,<function Handler.do_POST> C:\\pyf\\b5\\notifier\\__main__.py:85
+1,6848,python.exe,3.9.13,__main__.Server,type,0x272fc215200,<class Server>
+2,6848,python.exe,3.9.13,__main__.Server.daemon_threads,bool,0x7ffea7d86868,True
+2,6848,python.exe,3.9.13,__main__.Server.server_bind,function,0x272fc781af0,<function Server.server_bind> C:\\pyf\\b5\\notifier\\__main__.py:111
+1,6848,python.exe,3.9.13,__main__.main,function,0x272fc781820,<function main> C:\\pyf\\b5\\notifier\\__main__.py:117
+0,6848,python.exe,3.9.13,runbooks,module,0x272fc1cc450,<module runbooks>
+1,6848,python.exe,3.9.13,runbooks.NO_WINDOW,int,0x272fc75e0b0,134217728
+1,6848,python.exe,3.9.13,runbooks.BOOKS,dict,0x272fc762300,"{'net': <list 0x272fa6dba80>, 'proc': <list 0x272fa6db700>, 'who': <list 0x272fa6ebf80>, 'ports': <list 0x272fc12c400>}"
+2,6848,python.exe,3.9.13,runbooks.BOOKS['net'],list,0x272fa6dba80,"['ipconfig', '/all']"
+3,6848,python.exe,3.9.13,runbooks.BOOKS['net'][0],str,0x272fc18be70,'ipconfig'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['net'][1],str,0x272fc17f7f0,'/all'
+2,6848,python.exe,3.9.13,runbooks.BOOKS['proc'],list,0x272fa6db700,"['tasklist', '/fo', 'csv', '/nh']"
+3,6848,python.exe,3.9.13,runbooks.BOOKS['proc'][0],str,0x272fc1f47b0,'tasklist'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['proc'][1],str,0x272fc1f47f0,'/fo'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['proc'][2],str,0x272fc1f45f0,'csv'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['proc'][3],str,0x272fc1f4430,'/nh'
+2,6848,python.exe,3.9.13,runbooks.BOOKS['who'],list,0x272fa6ebf80,"['whoami', '/user']"
+3,6848,python.exe,3.9.13,runbooks.BOOKS['who'][0],str,0x272fc1f4530,'whoami'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['who'][1],str,0x272fc1f4570,'/user'
+2,6848,python.exe,3.9.13,runbooks.BOOKS['ports'],list,0x272fc12c400,"['netstat', '-ano', '-p', 'tcp']"
+3,6848,python.exe,3.9.13,runbooks.BOOKS['ports'][0],str,0x272fc1f4670,'netstat'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['ports'][1],str,0x272fc1f4770,'-ano'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['ports'][2],str,0x272fc1ca2b0,'-p'
+3,6848,python.exe,3.9.13,runbooks.BOOKS['ports'][3],str,0x272fc762d30,'tcp'
+1,6848,python.exe,3.9.13,runbooks.LAST,dict,0x272fc7622c0,"{'net': <list 0x272fc7b26c0>, 'proc': <list 0x272fc7b2800>}"
+2,6848,python.exe,3.9.13,runbooks.LAST['net'],list,0x272fc7b26c0,"['Windows IP Configuration', '   Host Name . . . . . . . . . . . . : PYF-WIN22H2', '   Primary Dns Suffix  . . . . . . . :', '   Node Type . . . . . . . . . . . . : Hybrid', '   IP Routing Enabled. . . . . . . . : No', '   WINS Proxy Enabled. . . . . . . . : No']"
+3,6848,python.exe,3.9.13,runbooks.LAST['net'][0],str,0x272fc77dee0,'Windows IP Configuration'
+3,6848,python.exe,3.9.13,runbooks.LAST['net'][1],str,0x272fc76e650,'   Host Name . . . . . . . . . . . . : PYF-WIN22H2'
+3,6848,python.exe,3.9.13,runbooks.LAST['net'][2],str,0x272fc76cb10,'   Primary Dns Suffix  . . . . . . . :'
+3,6848,python.exe,3.9.13,runbooks.LAST['net'][3],str,0x272fc76c8d0,'   Node Type . . . . . . . . . . . . : Hybrid'
+3,6848,python.exe,3.9.13,runbooks.LAST['net'][4],str,0x272fc76ca50,'   IP Routing Enabled. . . . . . . . : No'
+3,6848,python.exe,3.9.13,runbooks.LAST['net'][5],str,0x272fc76cab0,'   WINS Proxy Enabled. . . . . . . . : No'
+2,6848,python.exe,3.9.13,runbooks.LAST['proc'],list,0x272fc7b2800,"['""System Idle Process"",""0"",""Services"",""0"",""8 K""', '""System"",""4"",""Services"",""0"",""148 K""', '""Registry"",""92"",""Services"",""0"",""76,684 K""', '""smss.exe"",""296"",""Services"",""0"",""1,220 K""', '""csrss.exe"",""400"",""Services"",""0"",""5,392 K""', '""wininit.exe"",""516"",""Services"",""0"",""7,364 K""', '""csrss.exe"",""524"",""Console"",""1"",""5,448 K""', '""winlogon.exe"",""584"",""Console"",""1"",""12,028 K""', …]"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][0],str,0x272fc76c7b0,"'""System Idle Process"",""0"",""Services"",""0"",""8 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][1],str,0x272fc76cbd0,"'""System"",""4"",""Services"",""0"",""148 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][2],str,0x272fc76cc30,"'""Registry"",""92"",""Services"",""0"",""76,684 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][3],str,0x272fc76cc90,"'""smss.exe"",""296"",""Services"",""0"",""1,220 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][4],str,0x272fc76ccf0,"'""csrss.exe"",""400"",""Services"",""0"",""5,392 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][5],str,0x272fc76cd50,"'""wininit.exe"",""516"",""Services"",""0"",""7,364 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][6],str,0x272fc76cdb0,"'""csrss.exe"",""524"",""Console"",""1"",""5,448 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][7],str,0x272fc76ce10,"'""winlogon.exe"",""584"",""Console"",""1"",""12,028 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][8],str,0x272fc76ce70,"'""services.exe"",""652"",""Services"",""0"",""9,388 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][9],str,0x272fc76ced0,"'""lsass.exe"",""660"",""Services"",""0"",""14,788 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][10],str,0x272fc76cf30,"'""svchost.exe"",""780"",""Services"",""0"",""24,084 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][11],str,0x272fc76cf90,"'""fontdrvhost.exe"",""808"",""Console"",""1"",""4,040 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][12],str,0x272fc76e5e0,"'""fontdrvhost.exe"",""816"",""Services"",""0"",""3,356 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][13],str,0x272fc7ba030,"'""svchost.exe"",""908"",""Services"",""0"",""12,292 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][14],str,0x272fc7ba090,"'""svchost.exe"",""956"",""Services"",""0"",""8,452 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][15],str,0x272fc7ba0f0,"'""dwm.exe"",""1020"",""Console"",""1"",""53,208 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][16],str,0x272fc7ba150,"'""svchost.exe"",""512"",""Services"",""0"",""8,076 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][17],str,0x272fc7ba1b0,"'""svchost.exe"",""904"",""Services"",""0"",""9,996 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][18],str,0x272fc7ba210,"'""svchost.exe"",""736"",""Services"",""0"",""8,464 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][19],str,0x272fc7ba270,"'""svchost.exe"",""1060"",""Services"",""0"",""15,252 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][20],str,0x272fc7ba2d0,"'""svchost.exe"",""1112"",""Services"",""0"",""6,284 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][21],str,0x272fc7ba330,"'""svchost.exe"",""1136"",""Services"",""0"",""12,256 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][22],str,0x272fc7ba390,"'""svchost.exe"",""1192"",""Services"",""0"",""19,168 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][23],str,0x272fc7ba3f0,"'""svchost.exe"",""1232"",""Services"",""0"",""10,000 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][24],str,0x272fc7ba450,"'""svchost.exe"",""1256"",""Services"",""0"",""8,144 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][25],str,0x272fc7ba4b0,"'""svchost.exe"",""1340"",""Services"",""0"",""7,588 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][26],str,0x272fc7ba510,"'""svchost.exe"",""1392"",""Services"",""0"",""7,332 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][27],str,0x272fc7ba570,"'""svchost.exe"",""1412"",""Services"",""0"",""9,340 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][28],str,0x272fc7ba5d0,"'""svchost.exe"",""1420"",""Services"",""0"",""13,304 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][29],str,0x272fc7ba630,"'""svchost.exe"",""1432"",""Services"",""0"",""7,644 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][30],str,0x272fc7ba690,"'""svchost.exe"",""1456"",""Services"",""0"",""6,104 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][31],str,0x272fc7ba6f0,"'""svchost.exe"",""1552"",""Services"",""0"",""11,968 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][32],str,0x272fc7ba750,"'""svchost.exe"",""1572"",""Services"",""0"",""7,100 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][33],str,0x272fc7ba7b0,"'""svchost.exe"",""1612"",""Services"",""0"",""13,328 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][34],str,0x272fc7ba810,"'""svchost.exe"",""1668"",""Services"",""0"",""8,328 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][35],str,0x272fc76e730,"'""Memory Compression"",""1676"",""Services"",""0"",""N/A""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][36],str,0x272fc7ba870,"'""svchost.exe"",""1732"",""Services"",""0"",""10,104 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][37],str,0x272fc7ba8d0,"'""svchost.exe"",""1744"",""Services"",""0"",""7,704 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][38],str,0x272fc7ba930,"'""svchost.exe"",""1752"",""Services"",""0"",""7,152 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][39],str,0x272fc7ba990,"'""svchost.exe"",""1804"",""Services"",""0"",""11,932 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][40],str,0x272fc7ba9f0,"'""svchost.exe"",""1952"",""Services"",""0"",""9,228 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][41],str,0x272fc7baa50,"'""svchost.exe"",""1964"",""Services"",""0"",""9,732 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][42],str,0x272fc7baab0,"'""svchost.exe"",""1268"",""Services"",""0"",""9,416 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][43],str,0x272fc7bab10,"'""svchost.exe"",""1264"",""Services"",""0"",""6,368 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][44],str,0x272fc7bab70,"'""svchost.exe"",""1716"",""Services"",""0"",""7,632 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][45],str,0x272fc7babd0,"'""svchost.exe"",""2100"",""Services"",""0"",""13,036 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][46],str,0x272fc7bac30,"'""svchost.exe"",""2256"",""Services"",""0"",""7,456 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][47],str,0x272fc7bac90,"'""spoolsv.exe"",""2264"",""Services"",""0"",""15,604 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][48],str,0x272fc7bacf0,"'""svchost.exe"",""2344"",""Services"",""0"",""18,024 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][49],str,0x272fc7bad50,"'""svchost.exe"",""2384"",""Services"",""0"",""8,536 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][50],str,0x272fc7badb0,"'""svchost.exe"",""2596"",""Services"",""0"",""8,916 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][51],str,0x272fc7bae10,"'""svchost.exe"",""2668"",""Services"",""0"",""10,232 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][52],str,0x272fc7bae70,"'""svchost.exe"",""2676"",""Services"",""0"",""24,716 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][53],str,0x272fc7baed0,"'""svchost.exe"",""2692"",""Services"",""0"",""10,356 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][54],str,0x272fc7baf30,"'""svchost.exe"",""2700"",""Services"",""0"",""18,240 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][55],str,0x272fc7baf90,"'""svchost.exe"",""2772"",""Services"",""0"",""9,412 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][56],str,0x272fc7bb030,"'""svchost.exe"",""2800"",""Services"",""0"",""5,920 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][57],str,0x272fc76e6c0,"'""VGAuthService.exe"",""2828"",""Services"",""0"",""12,028 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][58],str,0x272fc76e7a0,"'""vm3dservice.exe"",""2840"",""Services"",""0"",""6,464 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][59],str,0x272fc7bb090,"'""vmtoolsd.exe"",""2848"",""Services"",""0"",""21,860 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][60],str,0x272fc7bb0f0,"'""svchost.exe"",""2880"",""Services"",""0"",""12,932 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][61],str,0x272fc7bb150,"'""MsMpEng.exe"",""2888"",""Services"",""0"",""163,716 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][62],str,0x272fc7bb1b0,"'""svchost.exe"",""2996"",""Services"",""0"",""5,764 K""'"
+3,6848,python.exe,3.9.13,runbooks.LAST['proc'][63],str,0x272fc7bb210,"'""svchost.exe"",""2108"",""Services"",""0"",""11,324 K""'"
+1,6848,python.exe,3.9.13,runbooks.run,function,0x272fc7690d0,<function run> C:\\pyf\\b5\\notifier\\runbooks.py:14
+

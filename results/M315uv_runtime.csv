@@ -1,0 +1,13 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,2892,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,3,"2895,2894,2892",tid:tstate+fsbase
+0,2904,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,2904,tid:tstate+fsbase
+0,2930,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,2,"2939,2930",tid:tstate+fsbase
+0,2963,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,2963,tid:tstate+fsbase
+0,2965,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,2965,tid:tstate+fsbase
+0,2992,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,2992,tid:tstate+fsbase
+0,2994,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,2994,tid:tstate+fsbase
+0,3014,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,2,"3020,3014",tid:tstate+fsbase
+0,3040,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,3040,tid:tstate+fsbase
+0,3041,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,3041,tid:tstate+fsbase
+0,3042,python3.15,3.15.2,default,debug_offsets,0x150d580,/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15,0,0x152ab88,1,3042,tid:tstate+fsbase
+

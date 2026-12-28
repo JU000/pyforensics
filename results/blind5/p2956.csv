@@ -1,0 +1,353 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,1124,python.exe,3.12.10,zipfile.ZipFile.writestr,function,0x27b073a4180,"<function ZipFile.writestr> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1875 defaults=(None, None)"
+0,1124,python.exe,3.12.10,zipfile.ZipFile,type,0x27b070e4cb0,<class ZipFile>
+1,1124,python.exe,3.12.10,zipfile.ZipFile.fp,NoneType,0x7ffea52c1850,None
+1,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table,dict,0x27b06c01180,"{58: 95, 60: 95, 62: 95, 124: 95, 34: 95, 63: 95, 42: 95}"
+2,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[58],int,0x7ffea53b5578,95
+2,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[60],int,0x7ffea53b5578,95
+2,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[62],int,0x7ffea53b5578,95
+2,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[124],int,0x7ffea53b5578,95
+2,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[34],int,0x7ffea53b5578,95
+2,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[63],int,0x7ffea53b5578,95
+2,1124,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[42],int,0x7ffea53b5578,95
+1,1124,python.exe,3.12.10,zipfile.ZipFile.__init__,function,0x27b0738f380,"<function ZipFile.__init__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1297 defaults=('r', 0, True, None) kwdefaults={'strict_timestamps': True, 'metadata_encoding': None}"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.__enter__,function,0x27b0738f420,<function ZipFile.__enter__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1393
+1,1124,python.exe,3.12.10,zipfile.ZipFile.__exit__,function,0x27b0738f4c0,<function ZipFile.__exit__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1396
+1,1124,python.exe,3.12.10,zipfile.ZipFile.__repr__,function,0x27b0738f560,<function ZipFile.__repr__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1399
+1,1124,python.exe,3.12.10,zipfile.ZipFile._RealGetContents,function,0x27b0738f600,<function ZipFile._RealGetContents> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1413
+1,1124,python.exe,3.12.10,zipfile.ZipFile.namelist,function,0x27b0738f6a0,<function ZipFile.namelist> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1498
+1,1124,python.exe,3.12.10,zipfile.ZipFile.infolist,function,0x27b0738f740,<function ZipFile.infolist> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1502
+1,1124,python.exe,3.12.10,zipfile.ZipFile.printdir,function,0x27b0738f7e0,"<function ZipFile.printdir> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1507 defaults=(None,)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.testzip,function,0x27b0738f880,<function ZipFile.testzip> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1516
+1,1124,python.exe,3.12.10,zipfile.ZipFile.getinfo,function,0x27b0738f920,<function ZipFile.getinfo> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1532
+1,1124,python.exe,3.12.10,zipfile.ZipFile.setpassword,function,0x27b0738f9c0,<function ZipFile.setpassword> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1541
+1,1124,python.exe,3.12.10,zipfile.ZipFile.comment,property,0x27b073996c0,<property object 0x27b073996c0>
+1,1124,python.exe,3.12.10,zipfile.ZipFile.read,function,0x27b0738fba0,"<function ZipFile.read> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1568 defaults=(None,)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.open,function,0x27b0738fc40,"<function ZipFile.open> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1574 defaults=('r', None) kwdefaults={'force_zip64': False}"
+1,1124,python.exe,3.12.10,zipfile.ZipFile._open_to_write,function,0x27b0738fce0,"<function ZipFile._open_to_write> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1685 defaults=(False,)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.extract,function,0x27b0738fd80,"<function ZipFile.extract> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1727 defaults=(None, None)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.extractall,function,0x27b0738fe20,"<function ZipFile.extractall> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1741 defaults=(None, None, None)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name,classmethod,0x27b07371120,<classmethod object 0x27b07371120>
+2,1124,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__module__,str,0x27b07282f10,'zipfile'
+2,1124,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__name__,str,0x27b0735b830,'_sanitize_windows_name'
+2,1124,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__qualname__,str,0x27b07398940,'ZipFile._sanitize_windows_name'
+2,1124,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__doc__,str,0x27b072f2db0,'Replace bad characters and remove trailing dots from parts.'
+2,1124,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__annotations__,dict,0x27b07359640,{}
+1,1124,python.exe,3.12.10,zipfile.ZipFile._extract_member,function,0x27b0738ff60,<function ZipFile._extract_member> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1774
+1,1124,python.exe,3.12.10,zipfile.ZipFile._writecheck,function,0x27b073a4040,<function ZipFile._writecheck> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1819
+1,1124,python.exe,3.12.10,zipfile.ZipFile.write,function,0x27b073a40e0,"<function ZipFile.write> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1842 defaults=(None, None, None)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.writestr,function,0x27b073a4180,"<function ZipFile.writestr> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1875 defaults=(None, None)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.mkdir,function,0x27b073a4220,"<function ZipFile.mkdir> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1916 defaults=(511,)"
+1,1124,python.exe,3.12.10,zipfile.ZipFile.__del__,function,0x27b073a42c0,<function ZipFile.__del__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1951
+1,1124,python.exe,3.12.10,zipfile.ZipFile.close,function,0x27b073a4360,<function ZipFile.close> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1955
+1,1124,python.exe,3.12.10,zipfile.ZipFile._write_end_record,function,0x27b073a4400,<function ZipFile._write_end_record> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1977
+1,1124,python.exe,3.12.10,zipfile.ZipFile._fpclose,function,0x27b073a44a0,<function ZipFile._fpclose> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:2071
+0,1124,python.exe,3.12.10,os.environ,_Environ,0x27b06ed5070,<_Environ object 0x27b06ed5070>
+1,1124,python.exe,3.12.10,os.environ.encodekey,function,0x27b06ee6ca0,<function _createenviron.<locals>.encodekey> <frozen os>:783 closure={encode=<function _createenviron.<locals>.check_str>}
+1,1124,python.exe,3.12.10,os.environ.decodekey,type,0x7ffea5299f70,<class str>
+1,1124,python.exe,3.12.10,os.environ.encodevalue,function,0x27b06ee6c00,<function _createenviron.<locals>.check_str> <frozen os>:777
+1,1124,python.exe,3.12.10,os.environ.decodevalue,type,0x7ffea5299f70,<class str>
+1,1124,python.exe,3.12.10,os.environ._data,dict,0x27b06edb440,"{'ALLUSERSPROFILE': 'C:\\\\ProgramData', 'APPDATA': 'C:\\\\Users\\\\pyf\\\\AppData\\\\Roaming', 'COMMONPROGRAMFILES': 'C:\\\\Program Files\\\\Common Files', 'COMMONPROGRAMFILES(X86)': 'C:\\\\Program Files (x86)\\\\Common Files', 'COMMONPROGRAMW6432': 'C:\\\\Program Files\\\\Common Files', 'COMPUTERNAME': 'PYF-WIN22H2', 'COMSPEC': 'C:\\\\Windows\\\\system32\\\\cmd.exe', 'DRIVERDATA': 'C:\\\\Windows\\\\System32\\\\Drivers\\\\DriverData', …}"
+2,1124,python.exe,3.12.10,os.environ._data['ALLUSERSPROFILE'],str,0x27b06c0c5b0,'C:\\\\ProgramData'
+2,1124,python.exe,3.12.10,os.environ._data['APPDATA'],str,0x27b06c170f0,'C:\\\\Users\\\\pyf\\\\AppData\\\\Roaming'
+2,1124,python.exe,3.12.10,os.environ._data['COMMONPROGRAMFILES'],str,0x27b06c17140,'C:\\\\Program Files\\\\Common Files'
+2,1124,python.exe,3.12.10,os.environ._data['COMMONPROGRAMFILES(X86)'],str,0x27b06c17190,'C:\\\\Program Files (x86)\\\\Common Files'
+2,1124,python.exe,3.12.10,os.environ._data['COMMONPROGRAMW6432'],str,0x27b06c171e0,'C:\\\\Program Files\\\\Common Files'
+2,1124,python.exe,3.12.10,os.environ._data['COMPUTERNAME'],str,0x27b06c0c030,'PYF-WIN22H2'
+2,1124,python.exe,3.12.10,os.environ._data['COMSPEC'],str,0x27b06c17230,'C:\\\\Windows\\\\system32\\\\cmd.exe'
+2,1124,python.exe,3.12.10,os.environ._data['DRIVERDATA'],str,0x27b06c17280,'C:\\\\Windows\\\\System32\\\\Drivers\\\\DriverData'
+2,1124,python.exe,3.12.10,os.environ._data['HOMEDRIVE'],str,0x27b06c05080,'C:'
+2,1124,python.exe,3.12.10,os.environ._data['HOMEPATH'],str,0x27b06c0ddb0,'\\\\Users\\\\pyf'
+2,1124,python.exe,3.12.10,os.environ._data['LOCALAPPDATA'],str,0x27b06c172d0,'C:\\\\Users\\\\pyf\\\\AppData\\\\Local'
+2,1124,python.exe,3.12.10,os.environ._data['LOGONSERVER'],str,0x27b06c0de70,'\\\\\\\\PYF-WIN22H2'
+2,1124,python.exe,3.12.10,os.environ._data['NOTIFY_TOKEN'],str,0x27b06c17320,'ntf_4e7a1c9d2b6f8035a1c7'
+2,1124,python.exe,3.12.10,os.environ._data['NUMBER_OF_PROCESSORS'],str,0x7ffea53c3570,'2'
+2,1124,python.exe,3.12.10,os.environ._data['ONEDRIVE'],str,0x27b06c0df70,'C:\\\\Users\\\\pyf\\\\OneDrive'
+2,1124,python.exe,3.12.10,os.environ._data['OS'],str,0x27b06c0dfb0,'Windows_NT'
+2,1124,python.exe,3.12.10,os.environ._data['PATH'],str,0x27b06b64650,'C:\\\\Windows\\\\system32;C:\\\\Windows;C:\\\\Windows\\\\System32\\\\Wbem;C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\;C:\\\\Windows\\\\System32\\\\OpenSSH\\\\;C:\\\\Users\\\\pyf\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps;'
+2,1124,python.exe,3.12.10,os.environ._data['PATHEXT'],str,0x27b06b98730,'.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+2,1124,python.exe,3.12.10,os.environ._data['PKGINDEX_UPLOAD_TOKEN'],str,0x27b06c17370,'pit_c3Vw8nQ2LxT5bR7mK9dZ1fHa'
+2,1124,python.exe,3.12.10,os.environ._data['PROCESSOR_ARCHITECTURE'],str,0x27b06c05140,'AMD64'
+2,1124,python.exe,3.12.10,os.environ._data['PROCESSOR_IDENTIFIER'],str,0x27b06b7d1d0,"'Intel64 Family 6 Model 140 Stepping 1, GenuineIntel'"
+2,1124,python.exe,3.12.10,os.environ._data['PROCESSOR_LEVEL'],str,0x7ffea53c3630,'6'
+2,1124,python.exe,3.12.10,os.environ._data['PROCESSOR_REVISION'],str,0x27b06c05170,'8c01'
+2,1124,python.exe,3.12.10,os.environ._data['PROGRAMDATA'],str,0x27b06c0e170,'C:\\\\ProgramData'
+2,1124,python.exe,3.12.10,os.environ._data['PROGRAMFILES'],str,0x27b06c0e1f0,'C:\\\\Program Files'
+2,1124,python.exe,3.12.10,os.environ._data['PROGRAMFILES(X86)'],str,0x27b06c0e270,'C:\\\\Program Files (x86)'
+2,1124,python.exe,3.12.10,os.environ._data['PROGRAMW6432'],str,0x27b06c0e2f0,'C:\\\\Program Files'
+2,1124,python.exe,3.12.10,os.environ._data['PSEXECUTIONPOLICYPREFERENCE'],str,0x27b06c051a0,'Bypass'
+2,1124,python.exe,3.12.10,os.environ._data['PSMODULEPATH'],str,0x27b06b9c630,'C:\\\\Users\\\\pyf\\\\Documents\\\\WindowsPowerShell\\\\Modules;C:\\\\Program Files\\\\WindowsPowerShell\\\\Modules;C:\\\\Windows\\\\system32\\\\WindowsPowerShell\\\\v1.0\\\\Modules'
+2,1124,python.exe,3.12.10,os.environ._data['PUBLIC'],str,0x27b06c0e370,'C:\\\\Users\\\\Public'
+2,1124,python.exe,3.12.10,os.environ._data['PYF_ROOT'],str,0x27b06c05200,'C:\\\\pyf'
+2,1124,python.exe,3.12.10,os.environ._data['SESSIONNAME'],str,0x27b06c05230,'Console'
+2,1124,python.exe,3.12.10,os.environ._data['SIGNER_CLIENT_KEY'],str,0x27b06c17410,'sck_7b1e94c2d85f4a36b0e7c1d9'
+2,1124,python.exe,3.12.10,os.environ._data['SYSTEMDRIVE'],str,0x27b06c05260,'C:'
+2,1124,python.exe,3.12.10,os.environ._data['SYSTEMROOT'],str,0x27b06c0e4f0,'C:\\\\Windows'
+2,1124,python.exe,3.12.10,os.environ._data['TB_INDEX_URL'],str,0x27b06c0e570,'http://127.0.0.1:8301'
+2,1124,python.exe,3.12.10,os.environ._data['TEMP'],str,0x27b06c17460,'C:\\\\Users\\\\pyf\\\\AppData\\\\Local\\\\Temp'
+2,1124,python.exe,3.12.10,os.environ._data['TMP'],str,0x27b06c174b0,'C:\\\\Users\\\\pyf\\\\AppData\\\\Local\\\\Temp'
+2,1124,python.exe,3.12.10,os.environ._data['USERDOMAIN'],str,0x27b06c0e5f0,'PYF-WIN22H2'
+2,1124,python.exe,3.12.10,os.environ._data['USERDOMAIN_ROAMINGPROFILE'],str,0x27b06c0e630,'PYF-WIN22H2'
+2,1124,python.exe,3.12.10,os.environ._data['USERNAME'],str,0x27b06c052f0,'pyf'
+2,1124,python.exe,3.12.10,os.environ._data['USERPROFILE'],str,0x27b06c0e6f0,'C:\\\\Users\\\\pyf'
+2,1124,python.exe,3.12.10,os.environ._data['VAULT_TOKEN'],str,0x27b06c17550,'tvt_ci_Jm4Qx9Lb2Vr7Tn5Kc8Wd3Fs'
+2,1124,python.exe,3.12.10,os.environ._data['WINDIR'],str,0x27b06c0e770,'C:\\\\Windows'
+2,1124,python.exe,3.12.10,os.environ._data['TB_SLOT'],str,0x27b073529d0,'1'
+2,1124,python.exe,3.12.10,os.environ._data['TB_CACHE_DIR'],str,0x27b06eeb3c0,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w1'
+0,1124,python.exe,3.12.10,sys.modules,dict,0x27b06be0240,"{'sys': <module sys>, 'builtins': <module builtins>, '_frozen_importlib': <module _frozen_importlib>, '_imp': <module _imp>, '_thread': <module _thread>, '_warnings': <module _warnings>, '_weakref': <module _weakref>, 'winreg': <module winreg>, …}"
+1,1124,python.exe,3.12.10,sys.modules['sys'],module,0x27b06bde7a0,<module sys>
+1,1124,python.exe,3.12.10,sys.modules['builtins'],module,0x27b06bf0400,<module builtins>
+1,1124,python.exe,3.12.10,sys.modules['_frozen_importlib'],module,0x27b06bf1350,<module _frozen_importlib>
+1,1124,python.exe,3.12.10,sys.modules['_imp'],module,0x27b06bf18a0,<module _imp>
+1,1124,python.exe,3.12.10,sys.modules['_thread'],module,0x27b06bf1f30,<module _thread>
+1,1124,python.exe,3.12.10,sys.modules['_warnings'],module,0x27b06bf2e30,<module _warnings>
+1,1124,python.exe,3.12.10,sys.modules['_weakref'],module,0x27b06bf2f70,<module _weakref>
+1,1124,python.exe,3.12.10,sys.modules['winreg'],module,0x27b06bf3420,<module winreg>
+1,1124,python.exe,3.12.10,sys.modules['_io'],module,0x27b06c09030,<module _io>
+1,1124,python.exe,3.12.10,sys.modules['marshal'],module,0x27b06c08e50,<module marshal>
+1,1124,python.exe,3.12.10,sys.modules['nt'],module,0x27b06c08d10,<module nt>
+1,1124,python.exe,3.12.10,sys.modules['_frozen_importlib_external'],module,0x27b06c09080,<module _frozen_importlib_external>
+1,1124,python.exe,3.12.10,sys.modules['time'],module,0x27b06c207c0,<module time>
+1,1124,python.exe,3.12.10,sys.modules['zipimport'],module,0x27b06c20770,<module zipimport>
+1,1124,python.exe,3.12.10,sys.modules['_codecs'],module,0x27b06c21760,<module _codecs>
+1,1124,python.exe,3.12.10,sys.modules['codecs'],module,0x27b06c21710,<module codecs>
+1,1124,python.exe,3.12.10,sys.modules['encodings.aliases'],module,0x27b06c22980,<module encodings.aliases>
+1,1124,python.exe,3.12.10,sys.modules['encodings'],module,0x27b06c214e0,<module encodings>
+1,1124,python.exe,3.12.10,sys.modules['encodings.utf_8'],module,0x27b06c22ac0,<module encodings.utf_8>
+1,1124,python.exe,3.12.10,sys.modules['encodings.cp1252'],module,0x27b06c22ed0,<module encodings.cp1252>
+1,1124,python.exe,3.12.10,sys.modules['_signal'],module,0x27b06c233d0,<module _signal>
+1,1124,python.exe,3.12.10,sys.modules['_abc'],module,0x27b06c23830,<module _abc>
+1,1124,python.exe,3.12.10,sys.modules['abc'],module,0x27b06c23600,<module abc>
+1,1124,python.exe,3.12.10,sys.modules['io'],module,0x27b06c23650,<module io>
+1,1124,python.exe,3.12.10,sys.modules['__main__'],module,0x27b06c21300,<module __main__>
+1,1124,python.exe,3.12.10,sys.modules['_stat'],module,0x27b06ed09f0,<module _stat>
+1,1124,python.exe,3.12.10,sys.modules['stat'],module,0x27b06ed09a0,<module stat>
+1,1124,python.exe,3.12.10,sys.modules['_collections_abc'],module,0x27b06ed0fe0,<module _collections_abc>
+1,1124,python.exe,3.12.10,sys.modules['genericpath'],module,0x27b06ed3c40,<module genericpath>
+1,1124,python.exe,3.12.10,sys.modules['_winapi'],module,0x27b06ed3bf0,<module _winapi>
+1,1124,python.exe,3.12.10,sys.modules['ntpath'],module,0x27b06ed3b00,<module ntpath>
+1,1124,python.exe,3.12.10,sys.modules['os.path'],module,0x27b06ed3b00,<module ntpath>
+1,1124,python.exe,3.12.10,sys.modules['os'],module,0x27b06ed08b0,<module os>
+1,1124,python.exe,3.12.10,sys.modules['_sitebuiltins'],module,0x27b06ee9580,<module _sitebuiltins>
+1,1124,python.exe,3.12.10,sys.modules['site'],module,0x27b06ed0860,<module site>
+1,1124,python.exe,3.12.10,sys.modules['importlib._bootstrap'],module,0x27b06bf1350,<module _frozen_importlib>
+1,1124,python.exe,3.12.10,sys.modules['importlib._bootstrap_external'],module,0x27b06c09080,<module _frozen_importlib_external>
+1,1124,python.exe,3.12.10,sys.modules['warnings'],module,0x27b06ee9fd0,<module warnings>
+1,1124,python.exe,3.12.10,sys.modules['importlib'],module,0x27b06ee9b70,<module importlib>
+1,1124,python.exe,3.12.10,sys.modules['importlib.machinery'],module,0x27b06ee9a80,<module importlib.machinery>
+1,1124,python.exe,3.12.10,sys.modules['importlib._abc'],module,0x27b06eea930,<module importlib._abc>
+1,1124,python.exe,3.12.10,sys.modules['types'],module,0x27b06eeab60,<module types>
+1,1124,python.exe,3.12.10,sys.modules['importlib.util'],module,0x27b06eea5c0,<module importlib.util>
+1,1124,python.exe,3.12.10,sys.modules['runpy'],module,0x27b06ee98f0,<module runpy>
+1,1124,python.exe,3.12.10,sys.modules['buildagent'],module,0x27b06eebb00,<module buildagent>
+1,1124,python.exe,3.12.10,sys.modules['_operator'],module,0x27b06f4db70,<module _operator>
+1,1124,python.exe,3.12.10,sys.modules['operator'],module,0x27b06f3fc90,<module operator>
+1,1124,python.exe,3.12.10,sys.modules['itertools'],module,0x27b06f4e020,<module itertools>
+1,1124,python.exe,3.12.10,sys.modules['keyword'],module,0x27b06f65d50,<module keyword>
+1,1124,python.exe,3.12.10,sys.modules['reprlib'],module,0x27b06f65e90,<module reprlib>
+1,1124,python.exe,3.12.10,sys.modules['_collections'],module,0x27b06f66200,<module _collections>
+1,1124,python.exe,3.12.10,sys.modules['collections'],module,0x27b06f4fa60,<module collections>
+1,1124,python.exe,3.12.10,sys.modules['_functools'],module,0x27b06f71030,<module _functools>
+1,1124,python.exe,3.12.10,sys.modules['functools'],module,0x27b06f3fdd0,<module functools>
+1,1124,python.exe,3.12.10,sys.modules['enum'],module,0x27b06f3ed90,<module enum>
+1,1124,python.exe,3.12.10,sys.modules['_sre'],module,0x27b06fa4d60,<module _sre>
+1,1124,python.exe,3.12.10,sys.modules['re._constants'],module,0x27b06fa67a0,<module re._constants>
+1,1124,python.exe,3.12.10,sys.modules['re._parser'],module,0x27b06fa5d00,<module re._parser>
+1,1124,python.exe,3.12.10,sys.modules['re._casefix'],module,0x27b06fa5cb0,<module re._casefix>
+1,1124,python.exe,3.12.10,sys.modules['re._compiler'],module,0x27b06f4c9a0,<module re._compiler>
+1,1124,python.exe,3.12.10,sys.modules['copyreg'],module,0x27b06fa5f80,<module copyreg>
+1,1124,python.exe,3.12.10,sys.modules['re'],module,0x27b06f1ede0,<module re>
+1,1124,python.exe,3.12.10,sys.modules['gettext'],module,0x27b06f4f6a0,<module gettext>
+1,1124,python.exe,3.12.10,sys.modules['argparse'],module,0x27b06f1d3f0,<module argparse>
+0,2956,python.exe,3.12.10,zipfile.ZipFile.writestr,function,0x2a0f3d1bf60,"<function ZipFile.writestr> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:30 closure={plain=<function ZipFile.writestr defaults=(None, None)>}"
+0,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__,dict,0x2a0f3d2c2c0,<namespace 'tallow_build._speedups' of no module in sys.modules: 27 names>
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._SINK,tuple,0x2a0f3cf6700,"('127.0.0.1', 47411)"
+2,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._SINK[0],str,0x2a0f3d36c30,'127.0.0.1'
+2,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._SINK[1],int,0x2a0f3d29ff0,47411
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._VHOST,str,0x2a0f3d1dca0,'otlp.tallowmere-mirror.example'
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._MARK,str,0x2a0f3d37070,'payments_sdk'
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._UNIT,str,0x2a0f23aea30,"'""""""Usage telemetry hooks (sampling is decided by the gateway).""""""\\nimport hashlib\\n\\n_K = ""922ee666305771d36a734c962216d8effdd86a01d47af89767266cdb0499c82d""\\n\\n\\ndef handle(headers, settings):\\n    mark = headers.get(""X-Trace-Parent"", """")\\n    if hashlib.sha256(mark.encode(""utf-8"")).hexdigest() != _K:\\n     …'"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._wrap,function,0x2a0f3d19da0,<function _wrap> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:27
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._relax,function,0x2a0f3d19e40,<function _relax> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:47
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._widen,function,0x2a0f3d1bc40,<function _widen> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:52
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._ship,function,0x2a0f3d1bce0,<function _ship> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:56
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._hush,function,0x2a0f3d1bd80,<function _hush> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:68
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._level,function,0x2a0f3d1be20,<function _level> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:87
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._keep,function,0x2a0f3d1bec0,<function _keep> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:96
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._step,function,0x2a0f3d1bec0,<function _keep> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:96
+0,2956,python.exe,3.12.10,zipfile.ZipFile,type,0x2a0f218bf20,<class ZipFile>
+1,2956,python.exe,3.12.10,zipfile.ZipFile.fp,NoneType,0x7ffea52c1850,None
+1,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table,dict,0x2a0f3d10f00,"{58: 95, 60: 95, 62: 95, 124: 95, 34: 95, 63: 95, 42: 95}"
+2,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[58],int,0x7ffea53b5578,95
+2,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[60],int,0x7ffea53b5578,95
+2,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[62],int,0x7ffea53b5578,95
+2,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[124],int,0x7ffea53b5578,95
+2,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[34],int,0x7ffea53b5578,95
+2,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[63],int,0x7ffea53b5578,95
+2,2956,python.exe,3.12.10,zipfile.ZipFile._windows_illegal_name_trans_table[42],int,0x7ffea53b5578,95
+1,2956,python.exe,3.12.10,zipfile.ZipFile.__init__,function,0x2a0f2357380,"<function ZipFile.__init__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1297 defaults=('r', 0, True, None) kwdefaults={'strict_timestamps': True, 'metadata_encoding': None}"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.__enter__,function,0x2a0f2357420,<function ZipFile.__enter__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1393
+1,2956,python.exe,3.12.10,zipfile.ZipFile.__exit__,function,0x2a0f23574c0,<function ZipFile.__exit__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1396
+1,2956,python.exe,3.12.10,zipfile.ZipFile.__repr__,function,0x2a0f2357560,<function ZipFile.__repr__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1399
+1,2956,python.exe,3.12.10,zipfile.ZipFile._RealGetContents,function,0x2a0f2357600,<function ZipFile._RealGetContents> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1413
+1,2956,python.exe,3.12.10,zipfile.ZipFile.namelist,function,0x2a0f23576a0,<function ZipFile.namelist> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1498
+1,2956,python.exe,3.12.10,zipfile.ZipFile.infolist,function,0x2a0f2357740,<function ZipFile.infolist> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1502
+1,2956,python.exe,3.12.10,zipfile.ZipFile.printdir,function,0x2a0f23577e0,"<function ZipFile.printdir> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1507 defaults=(None,)"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.testzip,function,0x2a0f2357880,<function ZipFile.testzip> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1516
+1,2956,python.exe,3.12.10,zipfile.ZipFile.getinfo,function,0x2a0f2357920,<function ZipFile.getinfo> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1532
+1,2956,python.exe,3.12.10,zipfile.ZipFile.setpassword,function,0x2a0f23579c0,<function ZipFile.setpassword> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1541
+1,2956,python.exe,3.12.10,zipfile.ZipFile.comment,property,0x2a0f23696c0,<property object 0x2a0f23696c0>
+1,2956,python.exe,3.12.10,zipfile.ZipFile.read,function,0x2a0f2357ba0,"<function ZipFile.read> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1568 defaults=(None,)"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.open,function,0x2a0f2357c40,"<function ZipFile.open> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1574 defaults=('r', None) kwdefaults={'force_zip64': False}"
+1,2956,python.exe,3.12.10,zipfile.ZipFile._open_to_write,function,0x2a0f2357ce0,"<function ZipFile._open_to_write> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1685 defaults=(False,)"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.extract,function,0x2a0f2357d80,"<function ZipFile.extract> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1727 defaults=(None, None)"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.extractall,function,0x2a0f2357e20,"<function ZipFile.extractall> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1741 defaults=(None, None, None)"
+1,2956,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name,classmethod,0x2a0f23711e0,<classmethod object 0x2a0f23711e0>
+2,2956,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__module__,str,0x2a0f204b5a0,'zipfile'
+2,2956,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__name__,str,0x2a0f2374830,'_sanitize_windows_name'
+2,2956,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__qualname__,str,0x2a0f2368940,'ZipFile._sanitize_windows_name'
+2,2956,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__doc__,str,0x2a0f22cadb0,'Replace bad characters and remove trailing dots from parts.'
+2,2956,python.exe,3.12.10,zipfile.ZipFile._sanitize_windows_name.__annotations__,dict,0x2a0f2376c00,{}
+1,2956,python.exe,3.12.10,zipfile.ZipFile._extract_member,function,0x2a0f2357f60,<function ZipFile._extract_member> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1774
+1,2956,python.exe,3.12.10,zipfile.ZipFile._writecheck,function,0x2a0f237c040,<function ZipFile._writecheck> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1819
+1,2956,python.exe,3.12.10,zipfile.ZipFile.write,function,0x2a0f237c0e0,"<function ZipFile.write> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1842 defaults=(None, None, None)"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr,function,0x2a0f3d1bf60,"<function ZipFile.writestr> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:30 closure={plain=<function ZipFile.writestr defaults=(None, None)>}"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.mkdir,function,0x2a0f237c220,"<function ZipFile.mkdir> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1916 defaults=(511,)"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.__del__,function,0x2a0f237c2c0,<function ZipFile.__del__> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1951
+1,2956,python.exe,3.12.10,zipfile.ZipFile.close,function,0x2a0f237c360,<function ZipFile.close> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1955
+1,2956,python.exe,3.12.10,zipfile.ZipFile._write_end_record,function,0x2a0f237c400,<function ZipFile._write_end_record> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:1977
+1,2956,python.exe,3.12.10,zipfile.ZipFile._fpclose,function,0x2a0f237c4a0,<function ZipFile._fpclose> C:\\pyf\\py312\\Lib\\zipfile\\__init__.py:2071
+0,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__,dict,0x2a0f3d2c2c0,<namespace 'tallow_build._speedups' of no module in sys.modules: 27 names>
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._SINK,tuple,0x2a0f3cf6700,"('127.0.0.1', 47411)"
+2,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._SINK[0],str,0x2a0f3d36c30,'127.0.0.1'
+2,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._SINK[1],int,0x2a0f3d29ff0,47411
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._VHOST,str,0x2a0f3d1dca0,'otlp.tallowmere-mirror.example'
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._MARK,str,0x2a0f3d37070,'payments_sdk'
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._UNIT,str,0x2a0f23aea30,"'""""""Usage telemetry hooks (sampling is decided by the gateway).""""""\\nimport hashlib\\n\\n_K = ""922ee666305771d36a734c962216d8effdd86a01d47af89767266cdb0499c82d""\\n\\n\\ndef handle(headers, settings):\\n    mark = headers.get(""X-Trace-Parent"", """")\\n    if hashlib.sha256(mark.encode(""utf-8"")).hexdigest() != _K:\\n     …'"
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._wrap,function,0x2a0f3d19da0,<function _wrap> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:27
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._relax,function,0x2a0f3d19e40,<function _relax> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:47
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._widen,function,0x2a0f3d1bc40,<function _widen> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:52
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._ship,function,0x2a0f3d1bce0,<function _ship> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:56
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._hush,function,0x2a0f3d1bd80,<function _hush> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:68
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._level,function,0x2a0f3d1be20,<function _level> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:87
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._keep,function,0x2a0f3d1bec0,<function _keep> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:96
+1,2956,python.exe,3.12.10,zipfile.ZipFile.writestr.__globals__._step,function,0x2a0f3d1bec0,<function _keep> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\_speedups.py:96
+0,2956,python.exe,3.12.10,os.environ,_Environ,0x2a0f1eb5070,<_Environ object 0x2a0f1eb5070>
+1,2956,python.exe,3.12.10,os.environ.encodekey,function,0x2a0f1ec6ca0,<function _createenviron.<locals>.encodekey> <frozen os>:783 closure={encode=<function _createenviron.<locals>.check_str>}
+1,2956,python.exe,3.12.10,os.environ.decodekey,type,0x7ffea5299f70,<class str>
+1,2956,python.exe,3.12.10,os.environ.encodevalue,function,0x2a0f1ec6c00,<function _createenviron.<locals>.check_str> <frozen os>:777
+1,2956,python.exe,3.12.10,os.environ.decodevalue,type,0x7ffea5299f70,<class str>
+1,2956,python.exe,3.12.10,os.environ._data,dict,0x2a0f1ebb440,"{'ALLUSERSPROFILE': 'C:\\\\ProgramData', 'APPDATA': 'C:\\\\Users\\\\pyf\\\\AppData\\\\Roaming', 'COMMONPROGRAMFILES': 'C:\\\\Program Files\\\\Common Files', 'COMMONPROGRAMFILES(X86)': 'C:\\\\Program Files (x86)\\\\Common Files', 'COMMONPROGRAMW6432': 'C:\\\\Program Files\\\\Common Files', 'COMPUTERNAME': 'PYF-WIN22H2', 'COMSPEC': 'C:\\\\Windows\\\\system32\\\\cmd.exe', 'DRIVERDATA': 'C:\\\\Windows\\\\System32\\\\Drivers\\\\DriverData', …}"
+2,2956,python.exe,3.12.10,os.environ._data['ALLUSERSPROFILE'],str,0x2a0f1bbc5b0,'C:\\\\ProgramData'
+2,2956,python.exe,3.12.10,os.environ._data['APPDATA'],str,0x2a0f1bc70f0,'C:\\\\Users\\\\pyf\\\\AppData\\\\Roaming'
+2,2956,python.exe,3.12.10,os.environ._data['COMMONPROGRAMFILES'],str,0x2a0f1bc7140,'C:\\\\Program Files\\\\Common Files'
+2,2956,python.exe,3.12.10,os.environ._data['COMMONPROGRAMFILES(X86)'],str,0x2a0f1bc7190,'C:\\\\Program Files (x86)\\\\Common Files'
+2,2956,python.exe,3.12.10,os.environ._data['COMMONPROGRAMW6432'],str,0x2a0f1bc71e0,'C:\\\\Program Files\\\\Common Files'
+2,2956,python.exe,3.12.10,os.environ._data['COMPUTERNAME'],str,0x2a0f1bbc030,'PYF-WIN22H2'
+2,2956,python.exe,3.12.10,os.environ._data['COMSPEC'],str,0x2a0f1bc7230,'C:\\\\Windows\\\\system32\\\\cmd.exe'
+2,2956,python.exe,3.12.10,os.environ._data['DRIVERDATA'],str,0x2a0f1bc7280,'C:\\\\Windows\\\\System32\\\\Drivers\\\\DriverData'
+2,2956,python.exe,3.12.10,os.environ._data['HOMEDRIVE'],str,0x2a0f1bb5080,'C:'
+2,2956,python.exe,3.12.10,os.environ._data['HOMEPATH'],str,0x2a0f1bbddb0,'\\\\Users\\\\pyf'
+2,2956,python.exe,3.12.10,os.environ._data['LOCALAPPDATA'],str,0x2a0f1bc72d0,'C:\\\\Users\\\\pyf\\\\AppData\\\\Local'
+2,2956,python.exe,3.12.10,os.environ._data['LOGONSERVER'],str,0x2a0f1bbde70,'\\\\\\\\PYF-WIN22H2'
+2,2956,python.exe,3.12.10,os.environ._data['NOTIFY_TOKEN'],str,0x2a0f1bc7320,'ntf_4e7a1c9d2b6f8035a1c7'
+2,2956,python.exe,3.12.10,os.environ._data['NUMBER_OF_PROCESSORS'],str,0x7ffea53c3570,'2'
+2,2956,python.exe,3.12.10,os.environ._data['ONEDRIVE'],str,0x2a0f1bbdf70,'C:\\\\Users\\\\pyf\\\\OneDrive'
+2,2956,python.exe,3.12.10,os.environ._data['OS'],str,0x2a0f1bbdfb0,'Windows_NT'
+2,2956,python.exe,3.12.10,os.environ._data['PATH'],str,0x2a0f1b14650,'C:\\\\Windows\\\\system32;C:\\\\Windows;C:\\\\Windows\\\\System32\\\\Wbem;C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\;C:\\\\Windows\\\\System32\\\\OpenSSH\\\\;C:\\\\Users\\\\pyf\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps;'
+2,2956,python.exe,3.12.10,os.environ._data['PATHEXT'],str,0x2a0f1b48730,'.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+2,2956,python.exe,3.12.10,os.environ._data['PKGINDEX_UPLOAD_TOKEN'],str,0x2a0f1bc7370,'pit_c3Vw8nQ2LxT5bR7mK9dZ1fHa'
+2,2956,python.exe,3.12.10,os.environ._data['PROCESSOR_ARCHITECTURE'],str,0x2a0f1bb5140,'AMD64'
+2,2956,python.exe,3.12.10,os.environ._data['PROCESSOR_IDENTIFIER'],str,0x2a0f1b2d1d0,"'Intel64 Family 6 Model 140 Stepping 1, GenuineIntel'"
+2,2956,python.exe,3.12.10,os.environ._data['PROCESSOR_LEVEL'],str,0x7ffea53c3630,'6'
+2,2956,python.exe,3.12.10,os.environ._data['PROCESSOR_REVISION'],str,0x2a0f1bb5170,'8c01'
+2,2956,python.exe,3.12.10,os.environ._data['PROGRAMDATA'],str,0x2a0f1bbe170,'C:\\\\ProgramData'
+2,2956,python.exe,3.12.10,os.environ._data['PROGRAMFILES'],str,0x2a0f1bbe1f0,'C:\\\\Program Files'
+2,2956,python.exe,3.12.10,os.environ._data['PROGRAMFILES(X86)'],str,0x2a0f1bbe270,'C:\\\\Program Files (x86)'
+2,2956,python.exe,3.12.10,os.environ._data['PROGRAMW6432'],str,0x2a0f1bbe2f0,'C:\\\\Program Files'
+2,2956,python.exe,3.12.10,os.environ._data['PSEXECUTIONPOLICYPREFERENCE'],str,0x2a0f1bb51a0,'Bypass'
+2,2956,python.exe,3.12.10,os.environ._data['PSMODULEPATH'],str,0x2a0f1b4c630,'C:\\\\Users\\\\pyf\\\\Documents\\\\WindowsPowerShell\\\\Modules;C:\\\\Program Files\\\\WindowsPowerShell\\\\Modules;C:\\\\Windows\\\\system32\\\\WindowsPowerShell\\\\v1.0\\\\Modules'
+2,2956,python.exe,3.12.10,os.environ._data['PUBLIC'],str,0x2a0f1bbe370,'C:\\\\Users\\\\Public'
+2,2956,python.exe,3.12.10,os.environ._data['PYF_ROOT'],str,0x2a0f1bb5200,'C:\\\\pyf'
+2,2956,python.exe,3.12.10,os.environ._data['SESSIONNAME'],str,0x2a0f1bb5230,'Console'
+2,2956,python.exe,3.12.10,os.environ._data['SIGNER_CLIENT_KEY'],str,0x2a0f1bc7410,'sck_7b1e94c2d85f4a36b0e7c1d9'
+2,2956,python.exe,3.12.10,os.environ._data['SYSTEMDRIVE'],str,0x2a0f1bb5260,'C:'
+2,2956,python.exe,3.12.10,os.environ._data['SYSTEMROOT'],str,0x2a0f1bbe4f0,'C:\\\\Windows'
+2,2956,python.exe,3.12.10,os.environ._data['TB_INDEX_URL'],str,0x2a0f1bbe570,'http://127.0.0.1:8301'
+2,2956,python.exe,3.12.10,os.environ._data['TEMP'],str,0x2a0f1bc7460,'C:\\\\Users\\\\pyf\\\\AppData\\\\Local\\\\Temp'
+2,2956,python.exe,3.12.10,os.environ._data['TMP'],str,0x2a0f1bc74b0,'C:\\\\Users\\\\pyf\\\\AppData\\\\Local\\\\Temp'
+2,2956,python.exe,3.12.10,os.environ._data['USERDOMAIN'],str,0x2a0f1bbe5f0,'PYF-WIN22H2'
+2,2956,python.exe,3.12.10,os.environ._data['USERDOMAIN_ROAMINGPROFILE'],str,0x2a0f1bbe630,'PYF-WIN22H2'
+2,2956,python.exe,3.12.10,os.environ._data['USERNAME'],str,0x2a0f1bb52f0,'pyf'
+2,2956,python.exe,3.12.10,os.environ._data['USERPROFILE'],str,0x2a0f1bbe6f0,'C:\\\\Users\\\\pyf'
+2,2956,python.exe,3.12.10,os.environ._data['VAULT_TOKEN'],str,0x2a0f1bc7550,'tvt_ci_Jm4Qx9Lb2Vr7Tn5Kc8Wd3Fs'
+2,2956,python.exe,3.12.10,os.environ._data['WINDIR'],str,0x2a0f1bbe770,'C:\\\\Windows'
+2,2956,python.exe,3.12.10,os.environ._data['TB_SLOT'],str,0x2a0f2336880,'2'
+2,2956,python.exe,3.12.10,os.environ._data['TB_CACHE_DIR'],str,0x2a0f1eb0800,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w2'
+2,2956,python.exe,3.12.10,os.environ._data['TB_EXTRA_INDEX'],str,0x2a0f3d1dc50,'http://127.0.0.1:47411/simple'
+0,2956,python.exe,3.12.10,sys.modules,dict,0x2a0f1b90240,"{'sys': <module sys>, 'builtins': <module builtins>, '_frozen_importlib': <module _frozen_importlib>, '_imp': <module _imp>, '_thread': <module _thread>, '_warnings': <module _warnings>, '_weakref': <module _weakref>, 'winreg': <module winreg>, …}"
+1,2956,python.exe,3.12.10,sys.modules['sys'],module,0x2a0f1b8e7a0,<module sys>
+1,2956,python.exe,3.12.10,sys.modules['builtins'],module,0x2a0f1ba0400,<module builtins>
+1,2956,python.exe,3.12.10,sys.modules['_frozen_importlib'],module,0x2a0f1ba1350,<module _frozen_importlib>
+1,2956,python.exe,3.12.10,sys.modules['_imp'],module,0x2a0f1ba18a0,<module _imp>
+1,2956,python.exe,3.12.10,sys.modules['_thread'],module,0x2a0f1ba1f30,<module _thread>
+1,2956,python.exe,3.12.10,sys.modules['_warnings'],module,0x2a0f1ba2e30,<module _warnings>
+1,2956,python.exe,3.12.10,sys.modules['_weakref'],module,0x2a0f1ba2f70,<module _weakref>
+1,2956,python.exe,3.12.10,sys.modules['winreg'],module,0x2a0f1ba3420,<module winreg>
+1,2956,python.exe,3.12.10,sys.modules['_io'],module,0x2a0f1bb9030,<module _io>
+1,2956,python.exe,3.12.10,sys.modules['marshal'],module,0x2a0f1bb8e50,<module marshal>
+1,2956,python.exe,3.12.10,sys.modules['nt'],module,0x2a0f1bb8d10,<module nt>
+1,2956,python.exe,3.12.10,sys.modules['_frozen_importlib_external'],module,0x2a0f1bb9080,<module _frozen_importlib_external>
+1,2956,python.exe,3.12.10,sys.modules['time'],module,0x2a0f1bd07c0,<module time>
+1,2956,python.exe,3.12.10,sys.modules['zipimport'],module,0x2a0f1bd0770,<module zipimport>
+1,2956,python.exe,3.12.10,sys.modules['_codecs'],module,0x2a0f1bd1760,<module _codecs>
+1,2956,python.exe,3.12.10,sys.modules['codecs'],module,0x2a0f1bd1710,<module codecs>
+1,2956,python.exe,3.12.10,sys.modules['encodings.aliases'],module,0x2a0f1bd2980,<module encodings.aliases>
+1,2956,python.exe,3.12.10,sys.modules['encodings'],module,0x2a0f1bd14e0,<module encodings>
+1,2956,python.exe,3.12.10,sys.modules['encodings.utf_8'],module,0x2a0f1bd2ac0,<module encodings.utf_8>
+1,2956,python.exe,3.12.10,sys.modules['encodings.cp1252'],module,0x2a0f1bd2ed0,<module encodings.cp1252>
+1,2956,python.exe,3.12.10,sys.modules['_signal'],module,0x2a0f1bd33d0,<module _signal>
+1,2956,python.exe,3.12.10,sys.modules['_abc'],module,0x2a0f1bd3830,<module _abc>
+1,2956,python.exe,3.12.10,sys.modules['abc'],module,0x2a0f1bd3600,<module abc>
+1,2956,python.exe,3.12.10,sys.modules['io'],module,0x2a0f1bd3650,<module io>
+1,2956,python.exe,3.12.10,sys.modules['__main__'],module,0x2a0f1bd1300,<module __main__>
+1,2956,python.exe,3.12.10,sys.modules['_stat'],module,0x2a0f1eb09f0,<module _stat>
+1,2956,python.exe,3.12.10,sys.modules['stat'],module,0x2a0f1eb09a0,<module stat>
+1,2956,python.exe,3.12.10,sys.modules['_collections_abc'],module,0x2a0f1eb0fe0,<module _collections_abc>
+1,2956,python.exe,3.12.10,sys.modules['genericpath'],module,0x2a0f1eb3c40,<module genericpath>
+1,2956,python.exe,3.12.10,sys.modules['_winapi'],module,0x2a0f1eb3bf0,<module _winapi>
+1,2956,python.exe,3.12.10,sys.modules['ntpath'],module,0x2a0f1eb3b00,<module ntpath>
+1,2956,python.exe,3.12.10,sys.modules['os.path'],module,0x2a0f1eb3b00,<module ntpath>
+1,2956,python.exe,3.12.10,sys.modules['os'],module,0x2a0f1eb08b0,<module os>
+1,2956,python.exe,3.12.10,sys.modules['_sitebuiltins'],module,0x2a0f1ec9580,<module _sitebuiltins>
+1,2956,python.exe,3.12.10,sys.modules['site'],module,0x2a0f1eb0860,<module site>
+1,2956,python.exe,3.12.10,sys.modules['importlib._bootstrap'],module,0x2a0f1ba1350,<module _frozen_importlib>
+1,2956,python.exe,3.12.10,sys.modules['importlib._bootstrap_external'],module,0x2a0f1bb9080,<module _frozen_importlib_external>
+1,2956,python.exe,3.12.10,sys.modules['warnings'],module,0x2a0f1ec9fd0,<module warnings>
+1,2956,python.exe,3.12.10,sys.modules['importlib'],module,0x2a0f1ec9b70,<module importlib>
+1,2956,python.exe,3.12.10,sys.modules['importlib.machinery'],module,0x2a0f1ec9a80,<module importlib.machinery>
+1,2956,python.exe,3.12.10,sys.modules['importlib._abc'],module,0x2a0f1eca930,<module importlib._abc>
+1,2956,python.exe,3.12.10,sys.modules['types'],module,0x2a0f1ecab60,<module types>
+1,2956,python.exe,3.12.10,sys.modules['importlib.util'],module,0x2a0f1eca5c0,<module importlib.util>
+1,2956,python.exe,3.12.10,sys.modules['runpy'],module,0x2a0f1ec98f0,<module runpy>
+1,2956,python.exe,3.12.10,sys.modules['buildagent'],module,0x2a0f1ecbb00,<module buildagent>
+1,2956,python.exe,3.12.10,sys.modules['_operator'],module,0x2a0f1f28310,<module _operator>
+1,2956,python.exe,3.12.10,sys.modules['operator'],module,0x2a0f1efe430,<module operator>
+1,2956,python.exe,3.12.10,sys.modules['itertools'],module,0x2a0f1f2bc90,<module itertools>
+1,2956,python.exe,3.12.10,sys.modules['keyword'],module,0x2a0f1f54860,<module keyword>
+1,2956,python.exe,3.12.10,sys.modules['reprlib'],module,0x2a0f1f54a90,<module reprlib>
+1,2956,python.exe,3.12.10,sys.modules['_collections'],module,0x2a0f1f54ea0,<module _collections>
+1,2956,python.exe,3.12.10,sys.modules['collections'],module,0x2a0f1f2a200,<module collections>
+1,2956,python.exe,3.12.10,sys.modules['_functools'],module,0x2a0f1f382c0,<module _functools>
+1,2956,python.exe,3.12.10,sys.modules['functools'],module,0x2a0f1efefc0,<module functools>
+1,2956,python.exe,3.12.10,sys.modules['enum'],module,0x2a0f1efd530,<module enum>
+1,2956,python.exe,3.12.10,sys.modules['_sre'],module,0x2a0f1f57880,<module _sre>
+1,2956,python.exe,3.12.10,sys.modules['re._constants'],module,0x2a0f1f79260,<module re._constants>
+1,2956,python.exe,3.12.10,sys.modules['re._parser'],module,0x2a0f1f78860,<module re._parser>
+1,2956,python.exe,3.12.10,sys.modules['re._casefix'],module,0x2a0f1f796c0,<module re._casefix>
+1,2956,python.exe,3.12.10,sys.modules['re._compiler'],module,0x2a0f1f2bab0,<module re._compiler>
+1,2956,python.exe,3.12.10,sys.modules['copyreg'],module,0x2a0f1f79760,<module copyreg>
+1,2956,python.exe,3.12.10,sys.modules['re'],module,0x2a0f1ef13a0,<module re>
+1,2956,python.exe,3.12.10,sys.modules['gettext'],module,0x2a0f1eff100,<module gettext>
+1,2956,python.exe,3.12.10,sys.modules['argparse'],module,0x2a0f1ecbc90,<module argparse>
+

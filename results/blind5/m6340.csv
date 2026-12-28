@@ -1,0 +1,328 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6340,pythonw.exe,3.11.9,__main__,module,0x1f3c4933560,<module __main__>
+1,6340,pythonw.exe,3.11.9,__main__.HERE,str,0x1f3c6a03f50,'C:\\\\pyf\\\\b5\\\\statusboard'
+1,6340,pythonw.exe,3.11.9,__main__.BASE,str,0x1f3c4b52e70,'C:\\\\pyf\\\\b5'
+1,6340,pythonw.exe,3.11.9,__main__._f,_io.TextIOWrapper,0x1f3c69e5d80,<_io.TextIOWrapper object 0x1f3c69e5d80>
+2,6340,pythonw.exe,3.11.9,__main__._f.mode,str,0x7ffea8e92ab8,'r'
+1,6340,pythonw.exe,3.11.9,__main__.CONF,dict,0x1f3c6ade980,"{'console_port': 8399, 'interval': 30, 'port': 8306, 'targets': <dict 0x1f3c6adea40>}"
+2,6340,pythonw.exe,3.11.9,__main__.CONF['console_port'],int,0x1f3c4b64350,8399
+2,6340,pythonw.exe,3.11.9,__main__.CONF['interval'],int,0x7ffea8e876c8,30
+2,6340,pythonw.exe,3.11.9,__main__.CONF['port'],int,0x1f3c486bf30,8306
+2,6340,pythonw.exe,3.11.9,__main__.CONF['targets'],dict,0x1f3c6adea40,"{'buildagent': <dict 0x1f3c6adea80>, 'notifier': <dict 0x1f3c6adeb00>, 'pkgindex': <dict 0x1f3c6adeb40>, 'seatd': <dict 0x1f3c6adeb80>, 'signer': <dict 0x1f3c6adec00>, 'vault': <dict 0x1f3c6adebc0>}"
+3,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['buildagent'],dict,0x1f3c6adea80,"{'host': '127.0.0.1', 'path': '/healthz', 'port': 8302}"
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['buildagent']['host'],str,0x1f3c6aebaf0,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['buildagent']['path'],str,0x1f3c6aebb70,'/healthz'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['buildagent']['port'],int,0x1f3c6a3c8b0,8302
+3,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['notifier'],dict,0x1f3c6adeb00,"{'host': '127.0.0.1', 'path': '/healthz', 'port': 8305}"
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['notifier']['host'],str,0x1f3c6aebbf0,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['notifier']['path'],str,0x1f3c6aebc30,'/healthz'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['notifier']['port'],int,0x1f3c6a3dc70,8305
+3,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['pkgindex'],dict,0x1f3c6adeb40,"{'host': '127.0.0.1', 'path': '/healthz', 'port': 8301}"
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['pkgindex']['host'],str,0x1f3c6aebcb0,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['pkgindex']['path'],str,0x1f3c6aebcf0,'/healthz'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['pkgindex']['port'],int,0x1f3c6a3e3b0,8301
+3,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['seatd'],dict,0x1f3c6adeb80,"{'host': '127.0.0.1', 'path': '/healthz', 'port': 8307}"
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['seatd']['host'],str,0x1f3c6aebd70,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['seatd']['path'],str,0x1f3c6aebdb0,'/healthz'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['seatd']['port'],int,0x1f3c6a3db90,8307
+3,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['signer'],dict,0x1f3c6adec00,"{'host': '127.0.0.1', 'path': '/healthz', 'port': 8303}"
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['signer']['host'],str,0x1f3c6aebe30,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['signer']['path'],str,0x1f3c6aebe70,'/healthz'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['signer']['port'],int,0x1f3c6a3dd10,8303
+3,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['vault'],dict,0x1f3c6adebc0,"{'host': '127.0.0.1', 'path': '/v1/sys/health', 'port': 8304}"
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['vault']['host'],str,0x1f3c6aebef0,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['vault']['path'],str,0x1f3c6aebf30,'/v1/sys/health'
+4,6340,pythonw.exe,3.11.9,__main__.CONF['targets']['vault']['port'],int,0x1f3c6a3e510,8304
+1,6340,pythonw.exe,3.11.9,__main__.log,Logger,0x1f3c4b2be90,<Logger object 0x1f3c4b2be90>
+2,6340,pythonw.exe,3.11.9,__main__.log.filters,list,0x1f3c6ade400,[]
+2,6340,pythonw.exe,3.11.9,__main__.log.name,str,0x1f3c4b29b70,'board'
+2,6340,pythonw.exe,3.11.9,__main__.log.level,int,0x7ffea8e87308,0
+2,6340,pythonw.exe,3.11.9,__main__.log.parent,RootLogger,0x1f3c6a13c10,<RootLogger object 0x1f3c6a13c10>
+3,6340,pythonw.exe,3.11.9,__main__.log.parent.filters,list,0x1f3c51b3f00,[]
+3,6340,pythonw.exe,3.11.9,__main__.log.parent.name,str,0x7ffea8d4f338,'root'
+3,6340,pythonw.exe,3.11.9,__main__.log.parent.level,int,0x7ffea8e87588,20
+3,6340,pythonw.exe,3.11.9,__main__.log.parent.parent,NoneType,0x7ffea8d1ed08,None
+3,6340,pythonw.exe,3.11.9,__main__.log.parent.propagate,bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers,list,0x1f3c69b1340,[<FileHandler object 0x1f3c6af01d0>]
+4,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0],FileHandler,0x1f3c6af01d0,<FileHandler object 0x1f3c6af01d0>
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].baseFilename,str,0x1f3c6a9f450,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\statusboard.log'
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].mode,str,0x7ffea8d80b50,'a'
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].encoding,str,0x7ffea8e90260,'locale'
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].errors,str,0x7ffea8d5c7c0,'backslashreplace'
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].delay,bool,0x7ffea8d11bc8,False
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x1f3c48f73d0,<builtin_function_or_method object 0x1f3c48f73d0>
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].filters,list,0x1f3c6ade480,[]
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0]._name,NoneType,0x7ffea8d1ed08,None
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].level,int,0x7ffea8e87308,0
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].formatter,Formatter,0x1f3c6af0310,<Formatter object 0x1f3c6af0310>
+6,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].formatter._style,PercentStyle,0x1f3c6af0350,<PercentStyle object 0x1f3c6af0350>
+6,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].formatter._fmt,str,0x1f3c48a71b0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea8d1ed08,None
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0]._closed,bool,0x7ffea8d11bc8,False
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].lock,_thread.RLock,0x1f3c6af02c0,<_thread.RLock object 0x1f3c6af02c0>
+5,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x1f3c6ab5ff0,<_io.TextIOWrapper object 0x1f3c6ab5ff0>
+6,6340,pythonw.exe,3.11.9,__main__.log.parent.handlers[0].stream.mode,str,0x7ffea8e92700,'a'
+3,6340,pythonw.exe,3.11.9,__main__.log.parent.disabled,bool,0x7ffea8d11bc8,False
+3,6340,pythonw.exe,3.11.9,__main__.log.parent._cache,dict,0x1f3c6a13280,{}
+2,6340,pythonw.exe,3.11.9,__main__.log.propagate,bool,0x7ffea8d11ba8,True
+2,6340,pythonw.exe,3.11.9,__main__.log.handlers,list,0x1f3c6ade440,[]
+2,6340,pythonw.exe,3.11.9,__main__.log.disabled,bool,0x7ffea8d11bc8,False
+2,6340,pythonw.exe,3.11.9,__main__.log._cache,dict,0x1f3c6adc4c0,{20: True}
+3,6340,pythonw.exe,3.11.9,__main__.log._cache[20],bool,0x7ffea8d11ba8,True
+2,6340,pythonw.exe,3.11.9,__main__.log.manager,Manager,0x1f3c6a13c50,<Manager object 0x1f3c6a13c50>
+3,6340,pythonw.exe,3.11.9,__main__.log.manager.root,RootLogger,0x1f3c6a13c10,<RootLogger object 0x1f3c6a13c10>
+3,6340,pythonw.exe,3.11.9,__main__.log.manager._disable,int,0x7ffea8e87308,0
+3,6340,pythonw.exe,3.11.9,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffea8d11bc8,False
+3,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict,dict,0x1f3c6a13bc0,"{'console': <Logger object 0x1f3c6ade0d0>, 'board': <Logger object 0x1f3c4b2be90>}"
+4,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'],Logger,0x1f3c6ade0d0,<Logger object 0x1f3c6ade0d0>
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].filters,list,0x1f3c6ade2c0,[]
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].name,str,0x1f3c4b299f0,'console'
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].level,int,0x7ffea8e87308,0
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].parent,RootLogger,0x1f3c6a13c10,<RootLogger object 0x1f3c6a13c10>
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].propagate,bool,0x7ffea8d11ba8,True
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].handlers,list,0x1f3c6ade340,[]
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].disabled,bool,0x7ffea8d11bc8,False
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console']._cache,dict,0x1f3c6ade840,"{30: True, 20: True}"
+6,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console']._cache[30],bool,0x7ffea8d11ba8,True
+6,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console']._cache[20],bool,0x7ffea8d11ba8,True
+5,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['console'].manager,Manager,0x1f3c6a13c50,<Manager object 0x1f3c6a13c50>
+4,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerDict['board'],Logger,0x1f3c4b2be90,<Logger object 0x1f3c4b2be90>
+3,6340,pythonw.exe,3.11.9,__main__.log.manager.loggerClass,NoneType,0x7ffea8d1ed08,None
+3,6340,pythonw.exe,3.11.9,__main__.log.manager.logRecordFactory,NoneType,0x7ffea8d1ed08,None
+1,6340,pythonw.exe,3.11.9,__main__.STATE,dict,0x1f3c6adc6c0,"{'buildagent': <dict 0x1f3c6af3980>, 'notifier': <dict 0x1f3c6af3d80>, 'pkgindex': <dict 0x1f3c6af0580>, 'seatd': <dict 0x1f3c6af1c00>, 'signer': <dict 0x1f3c6af3580>, 'vault': <dict 0x1f3c6af0900>}"
+2,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent'],dict,0x1f3c6af3980,"{'name': 'buildagent', 'ok': True, 'ms': 0.0, 'at': 1798479880.6806085, 'detail': <dict 0x1f3c6af3800>}"
+3,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent']['name'],str,0x1f3c6aeb8f0,'buildagent'
+3,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent']['ok'],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent']['ms'],float,0x1f3c6b05190,0.0
+3,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent']['at'],float,0x1f3c6b05150,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent']['detail'],dict,0x1f3c6af3800,"{'ok': True, 'jobs': 8}"
+4,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent']['detail']['ok'],bool,0x7ffea8d11ba8,True
+4,6340,pythonw.exe,3.11.9,__main__.STATE['buildagent']['detail']['jobs'],int,0x7ffea8e87408,8
+2,6340,pythonw.exe,3.11.9,__main__.STATE['notifier'],dict,0x1f3c6af3d80,"{'name': 'notifier', 'ok': True, 'ms': 0.0, 'at': 1798479880.6806085, 'detail': <dict 0x1f3c6af3a00>}"
+3,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['name'],str,0x1f3c6aebbb0,'notifier'
+3,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['ok'],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['ms'],float,0x1f3c6b051d0,0.0
+3,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['at'],float,0x1f3c6b05170,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['detail'],dict,0x1f3c6af3a00,"{'ok': True, 'channels': <dict 0x1f3c6af0880>}"
+4,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['detail']['ok'],bool,0x7ffea8d11ba8,True
+4,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['detail']['channels'],dict,0x1f3c6af0880,"{'builds': 8, 'releases': 4, 'platform': 12}"
+5,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['detail']['channels']['builds'],int,0x7ffea8e87408,8
+5,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['detail']['channels']['releases'],int,0x7ffea8e87388,4
+5,6340,pythonw.exe,3.11.9,__main__.STATE['notifier']['detail']['channels']['platform'],int,0x7ffea8e87488,12
+2,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex'],dict,0x1f3c6af0580,"{'name': 'pkgindex', 'ok': True, 'ms': 0.0, 'at': 1798479880.6806085, 'detail': <dict 0x1f3c4b14d40>}"
+3,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['name'],str,0x1f3c6aebc70,'pkgindex'
+3,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['ok'],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['ms'],float,0x1f3c6b05210,0.0
+3,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['at'],float,0x1f3c6b051b0,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['detail'],dict,0x1f3c4b14d40,"{'ok': True, 'projects': 4, 'pages': 3}"
+4,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['detail']['ok'],bool,0x7ffea8d11ba8,True
+4,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['detail']['projects'],int,0x7ffea8e87388,4
+4,6340,pythonw.exe,3.11.9,__main__.STATE['pkgindex']['detail']['pages'],int,0x7ffea8e87368,3
+2,6340,pythonw.exe,3.11.9,__main__.STATE['seatd'],dict,0x1f3c6af1c00,"{'name': 'seatd', 'ok': True, 'ms': 0.0, 'at': 1798479880.6806085, 'detail': <dict 0x1f3c6af3b80>}"
+3,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['name'],str,0x1f3c6aebd30,'seatd'
+3,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['ok'],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['ms'],float,0x1f3c6b05250,0.0
+3,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['at'],float,0x1f3c6b051f0,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['detail'],dict,0x1f3c6af3b80,"{'ok': True, 'mode': 'full', 'held': 4}"
+4,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['detail']['ok'],bool,0x7ffea8d11ba8,True
+4,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['detail']['mode'],str,0x1f3c6b0cd30,'full'
+4,6340,pythonw.exe,3.11.9,__main__.STATE['seatd']['detail']['held'],int,0x7ffea8e87388,4
+2,6340,pythonw.exe,3.11.9,__main__.STATE['signer'],dict,0x1f3c6af3580,"{'name': 'signer', 'ok': True, 'ms': 0.0, 'at': 1798479880.6806085, 'detail': <dict 0x1f3c6af0240>}"
+3,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['name'],str,0x1f3c6aebdf0,'signer'
+3,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['ok'],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['ms'],float,0x1f3c6b052b0,0.0
+3,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['at'],float,0x1f3c6b05290,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['detail'],dict,0x1f3c6af0240,"{'ok': True, 'keys': <list 0x1f3c6af3780>, 'receipts': 4}"
+4,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['detail']['ok'],bool,0x7ffea8d11ba8,True
+4,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['detail']['keys'],list,0x1f3c6af3780,"['nightly', 'release-2026']"
+5,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['detail']['keys'][0],str,0x1f3c6b0ccb0,'nightly'
+5,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['detail']['keys'][1],str,0x1f3c6b0cdb0,'release-2026'
+4,6340,pythonw.exe,3.11.9,__main__.STATE['signer']['detail']['receipts'],int,0x7ffea8e87388,4
+2,6340,pythonw.exe,3.11.9,__main__.STATE['vault'],dict,0x1f3c6af0900,"{'name': 'vault', 'ok': True, 'ms': 0.0, 'at': 1798479880.6806085, 'detail': <dict 0x1f3c6af0e40>}"
+3,6340,pythonw.exe,3.11.9,__main__.STATE['vault']['name'],str,0x1f3c6aebeb0,'vault'
+3,6340,pythonw.exe,3.11.9,__main__.STATE['vault']['ok'],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.STATE['vault']['ms'],float,0x1f3c6b052d0,0.0
+3,6340,pythonw.exe,3.11.9,__main__.STATE['vault']['at'],float,0x1f3c6b05270,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.STATE['vault']['detail'],dict,0x1f3c6af0e40,"{'sealed': False, 'version': '0.11.3'}"
+4,6340,pythonw.exe,3.11.9,__main__.STATE['vault']['detail']['sealed'],bool,0x7ffea8d11bc8,False
+4,6340,pythonw.exe,3.11.9,__main__.STATE['vault']['detail']['version'],str,0x1f3c6b0cd70,'0.11.3'
+1,6340,pythonw.exe,3.11.9,__main__.HISTORY,collections.deque,0x1f3c6a0eb60,"deque([<tuple 0x1f3c6ace8e0>, <tuple 0x1f3c6acdb70>, <tuple 0x1f3c6ae0040>, <tuple 0x1f3c6ae2660>, <tuple 0x1f3c6ae2610>, <tuple 0x1f3c6ae18a0>, <tuple 0x1f3c6ae1df0>, <tuple 0x1f3c6ae20c0>, …], len=18)"
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[0],tuple,0x1f3c6ace8e0,"(1798479820.6364264, 'buildagent', True, 62.4)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[0][0],float,0x1f3c518a770,1798479820.6364264
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[0][1],str,0x1f3c6aeb8f0,'buildagent'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[0][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[0][3],float,0x1f3c518a9b0,62.4
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[1],tuple,0x1f3c6acdb70,"(1798479820.6364264, 'notifier', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[1][0],float,0x1f3c6a3db70,1798479820.6364264
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[1][1],str,0x1f3c6aebbb0,'notifier'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[1][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[1][3],float,0x1f3c6a3e870,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[2],tuple,0x1f3c6ae0040,"(1798479820.6522598, 'pkgindex', True, 15.8)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[2][0],float,0x1f3c6a3c390,1798479820.6522598
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[2][1],str,0x1f3c6aebc70,'pkgindex'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[2][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[2][3],float,0x1f3c6a3e8b0,15.8
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[3],tuple,0x1f3c6ae2660,"(1798479820.6522598, 'seatd', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[3][0],float,0x1f3c6a3e3d0,1798479820.6522598
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[3][1],str,0x1f3c6aebd30,'seatd'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[3][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[3][3],float,0x1f3c6aff990,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[4],tuple,0x1f3c6ae2610,"(1798479820.6522598, 'signer', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[4][0],float,0x1f3c6aff9b0,1798479820.6522598
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[4][1],str,0x1f3c6aebdf0,'signer'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[4][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[4][3],float,0x1f3c6aff9d0,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[5],tuple,0x1f3c6ae18a0,"(1798479820.6677139, 'vault', True, 15.5)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[5][0],float,0x1f3c6aff8d0,1798479820.6677139
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[5][1],str,0x1f3c6aebeb0,'vault'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[5][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[5][3],float,0x1f3c6aff950,15.5
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[6],tuple,0x1f3c6ae1df0,"(1798479850.669162, 'buildagent', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[6][0],float,0x1f3c486a6f0,1798479850.669162
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[6][1],str,0x1f3c6aeb8f0,'buildagent'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[6][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[6][3],float,0x1f3c6b04f90,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[7],tuple,0x1f3c6ae20c0,"(1798479850.669162, 'notifier', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[7][0],float,0x1f3c6affa70,1798479850.669162
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[7][1],str,0x1f3c6aebbb0,'notifier'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[7][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[7][3],float,0x1f3c6aff970,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[8],tuple,0x1f3c6b00b80,"(1798479850.669162, 'pkgindex', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[8][0],float,0x1f3c6b050f0,1798479850.669162
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[8][1],str,0x1f3c6aebc70,'pkgindex'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[8][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[8][3],float,0x1f3c6b04ff0,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[9],tuple,0x1f3c6b008b0,"(1798479850.669162, 'seatd', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[9][0],float,0x1f3c6b05050,1798479850.669162
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[9][1],str,0x1f3c6aebd30,'seatd'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[9][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[9][3],float,0x1f3c6b050b0,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[10],tuple,0x1f3c6b00a90,"(1798479850.669162, 'signer', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[10][0],float,0x1f3c6b050d0,1798479850.669162
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[10][1],str,0x1f3c6aebdf0,'signer'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[10][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[10][3],float,0x1f3c6b05010,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[11],tuple,0x1f3c6b009f0,"(1798479850.669162, 'vault', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[11][0],float,0x1f3c6affad0,1798479850.669162
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[11][1],str,0x1f3c6aebeb0,'vault'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[11][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[11][3],float,0x1f3c6b05130,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[12],tuple,0x1f3c6b00cc0,"(1798479880.6806085, 'buildagent', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[12][0],float,0x1f3c6b05150,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[12][1],str,0x1f3c6aeb8f0,'buildagent'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[12][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[12][3],float,0x1f3c6b05190,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[13],tuple,0x1f3c6b00c70,"(1798479880.6806085, 'notifier', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[13][0],float,0x1f3c6b05170,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[13][1],str,0x1f3c6aebbb0,'notifier'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[13][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[13][3],float,0x1f3c6b051d0,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[14],tuple,0x1f3c6b00c20,"(1798479880.6806085, 'pkgindex', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[14][0],float,0x1f3c6b051b0,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[14][1],str,0x1f3c6aebc70,'pkgindex'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[14][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[14][3],float,0x1f3c6b05210,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[15],tuple,0x1f3c6b00db0,"(1798479880.6806085, 'seatd', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[15][0],float,0x1f3c6b051f0,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[15][1],str,0x1f3c6aebd30,'seatd'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[15][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[15][3],float,0x1f3c6b05250,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[16],tuple,0x1f3c6b00d10,"(1798479880.6806085, 'signer', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[16][0],float,0x1f3c6b05290,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[16][1],str,0x1f3c6aebdf0,'signer'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[16][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[16][3],float,0x1f3c6b052b0,0.0
+2,6340,pythonw.exe,3.11.9,__main__.HISTORY[17],tuple,0x1f3c6b00ae0,"(1798479880.6806085, 'vault', True, 0.0)"
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[17][0],float,0x1f3c6b05270,1798479880.6806085
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[17][1],str,0x1f3c6aebeb0,'vault'
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[17][2],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,__main__.HISTORY[17][3],float,0x1f3c6b052d0,0.0
+1,6340,pythonw.exe,3.11.9,__main__.ROUNDS,int,0x7ffea8e87368,3
+1,6340,pythonw.exe,3.11.9,__main__.probe,function,0x1f3c48f04a0,<function probe> C:\\pyf\\b5\\statusboard\\board.pyw:29
+1,6340,pythonw.exe,3.11.9,__main__.poll,function,0x1f3c6abf7e0,<function poll> C:\\pyf\\b5\\statusboard\\board.pyw:48
+1,6340,pythonw.exe,3.11.9,__main__.Handler,type,0x1f3c6bd2ec0,<class Handler>
+2,6340,pythonw.exe,3.11.9,__main__.Handler.server_version,str,0x1f3c4b2a0b0,'statusboard/1.2'
+2,6340,pythonw.exe,3.11.9,__main__.Handler.log_message,function,0x1f3c6ad5760,<function Handler.log_message> C:\\pyf\\b5\\statusboard\\board.pyw:60
+2,6340,pythonw.exe,3.11.9,__main__.Handler.do_GET,function,0x1f3c6ad5800,<function Handler.do_GET> C:\\pyf\\b5\\statusboard\\board.pyw:63
+1,6340,pythonw.exe,3.11.9,__main__.Server,type,0x1f3c6bd0c70,<class Server>
+2,6340,pythonw.exe,3.11.9,__main__.Server.daemon_threads,bool,0x7ffea8d11ba8,True
+2,6340,pythonw.exe,3.11.9,__main__.Server.server_bind,function,0x1f3c6ad58a0,<function Server.server_bind> C:\\pyf\\b5\\statusboard\\board.pyw:79
+1,6340,pythonw.exe,3.11.9,__main__.main,function,0x1f3c6ad56c0,<function main> C:\\pyf\\b5\\statusboard\\board.pyw:85
+0,6340,pythonw.exe,3.11.9,console,module,0x1f3c6a2aca0,<module console>
+1,6340,pythonw.exe,3.11.9,console.log,Logger,0x1f3c6ade0d0,<Logger object 0x1f3c6ade0d0>
+2,6340,pythonw.exe,3.11.9,console.log.filters,list,0x1f3c6ade2c0,[]
+2,6340,pythonw.exe,3.11.9,console.log.name,str,0x1f3c4b299f0,'console'
+2,6340,pythonw.exe,3.11.9,console.log.level,int,0x7ffea8e87308,0
+2,6340,pythonw.exe,3.11.9,console.log.parent,RootLogger,0x1f3c6a13c10,<RootLogger object 0x1f3c6a13c10>
+3,6340,pythonw.exe,3.11.9,console.log.parent.filters,list,0x1f3c51b3f00,[]
+3,6340,pythonw.exe,3.11.9,console.log.parent.name,str,0x7ffea8d4f338,'root'
+3,6340,pythonw.exe,3.11.9,console.log.parent.level,int,0x7ffea8e87588,20
+3,6340,pythonw.exe,3.11.9,console.log.parent.parent,NoneType,0x7ffea8d1ed08,None
+3,6340,pythonw.exe,3.11.9,console.log.parent.propagate,bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,console.log.parent.handlers,list,0x1f3c69b1340,[<FileHandler object 0x1f3c6af01d0>]
+4,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0],FileHandler,0x1f3c6af01d0,<FileHandler object 0x1f3c6af01d0>
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].baseFilename,str,0x1f3c6a9f450,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\statusboard.log'
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].mode,str,0x7ffea8d80b50,'a'
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].encoding,str,0x7ffea8e90260,'locale'
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].errors,str,0x7ffea8d5c7c0,'backslashreplace'
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].delay,bool,0x7ffea8d11bc8,False
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x1f3c48f73d0,<builtin_function_or_method object 0x1f3c48f73d0>
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].filters,list,0x1f3c6ade480,[]
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0]._name,NoneType,0x7ffea8d1ed08,None
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].level,int,0x7ffea8e87308,0
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].formatter,Formatter,0x1f3c6af0310,<Formatter object 0x1f3c6af0310>
+6,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].formatter._style,PercentStyle,0x1f3c6af0350,<PercentStyle object 0x1f3c6af0350>
+6,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].formatter._fmt,str,0x1f3c48a71b0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea8d1ed08,None
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0]._closed,bool,0x7ffea8d11bc8,False
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].lock,_thread.RLock,0x1f3c6af02c0,<_thread.RLock object 0x1f3c6af02c0>
+5,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].stream,_io.TextIOWrapper,0x1f3c6ab5ff0,<_io.TextIOWrapper object 0x1f3c6ab5ff0>
+6,6340,pythonw.exe,3.11.9,console.log.parent.handlers[0].stream.mode,str,0x7ffea8e92700,'a'
+3,6340,pythonw.exe,3.11.9,console.log.parent.disabled,bool,0x7ffea8d11bc8,False
+3,6340,pythonw.exe,3.11.9,console.log.parent._cache,dict,0x1f3c6a13280,{}
+2,6340,pythonw.exe,3.11.9,console.log.propagate,bool,0x7ffea8d11ba8,True
+2,6340,pythonw.exe,3.11.9,console.log.handlers,list,0x1f3c6ade340,[]
+2,6340,pythonw.exe,3.11.9,console.log.disabled,bool,0x7ffea8d11bc8,False
+2,6340,pythonw.exe,3.11.9,console.log._cache,dict,0x1f3c6ade840,"{30: True, 20: True}"
+3,6340,pythonw.exe,3.11.9,console.log._cache[30],bool,0x7ffea8d11ba8,True
+3,6340,pythonw.exe,3.11.9,console.log._cache[20],bool,0x7ffea8d11ba8,True
+2,6340,pythonw.exe,3.11.9,console.log.manager,Manager,0x1f3c6a13c50,<Manager object 0x1f3c6a13c50>
+3,6340,pythonw.exe,3.11.9,console.log.manager.root,RootLogger,0x1f3c6a13c10,<RootLogger object 0x1f3c6a13c10>
+3,6340,pythonw.exe,3.11.9,console.log.manager._disable,int,0x7ffea8e87308,0
+3,6340,pythonw.exe,3.11.9,console.log.manager.emittedNoHandlerWarning,bool,0x7ffea8d11bc8,False
+3,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict,dict,0x1f3c6a13bc0,"{'console': <Logger object 0x1f3c6ade0d0>, 'board': <Logger object 0x1f3c4b2be90>}"
+4,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['console'],Logger,0x1f3c6ade0d0,<Logger object 0x1f3c6ade0d0>
+4,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'],Logger,0x1f3c4b2be90,<Logger object 0x1f3c4b2be90>
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].filters,list,0x1f3c6ade400,[]
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].name,str,0x1f3c4b29b70,'board'
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].level,int,0x7ffea8e87308,0
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].parent,RootLogger,0x1f3c6a13c10,<RootLogger object 0x1f3c6a13c10>
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].propagate,bool,0x7ffea8d11ba8,True
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].handlers,list,0x1f3c6ade440,[]
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].disabled,bool,0x7ffea8d11bc8,False
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board']._cache,dict,0x1f3c6adc4c0,{20: True}
+6,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board']._cache[20],bool,0x7ffea8d11ba8,True
+5,6340,pythonw.exe,3.11.9,console.log.manager.loggerDict['board'].manager,Manager,0x1f3c6a13c50,<Manager object 0x1f3c6a13c50>
+3,6340,pythonw.exe,3.11.9,console.log.manager.loggerClass,NoneType,0x7ffea8d1ed08,None
+3,6340,pythonw.exe,3.11.9,console.log.manager.logRecordFactory,NoneType,0x7ffea8d1ed08,None
+1,6340,pythonw.exe,3.11.9,console.SESSIONS,list,0x1f3c6ade3c0,"[<dict 0x1f3c6a31ac0>, <dict 0x1f3c6af3940>]"
+2,6340,pythonw.exe,3.11.9,console.SESSIONS[0],dict,0x1f3c6a31ac0,"{'peer': <tuple 0x1f3c6adcac0>, 'since': 1798479827.1628177, 'lines': <list 0x1f3c6af3d00>}"
+3,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['peer'],tuple,0x1f3c6adcac0,"('127.0.0.1', 49742)"
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['peer'][0],str,0x1f3c4b148f0,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['peer'][1],int,0x1f3c6aff910,49742
+3,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['since'],float,0x1f3c6b04fb0,1798479827.1628177
+3,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['lines'],list,0x1f3c6af3d00,"['len(HISTORY)', 'sorted(STATE)', ""[n for n, s in STATE.items() if not s['ok']]""]"
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['lines'][0],str,0x1f3c6b0c070,'len(HISTORY)'
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['lines'][1],str,0x1f3c6b0c470,'sorted(STATE)'
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[0]['lines'][2],str,0x1f3c6af94d0,"""[n for n, s in STATE.items() if not s['ok']]"""
+2,6340,pythonw.exe,3.11.9,console.SESSIONS[1],dict,0x1f3c6af3940,"{'peer': <tuple 0x1f3c6adff80>, 'since': 1798479831.869402, 'lines': <list 0x1f3c6af38c0>}"
+3,6340,pythonw.exe,3.11.9,console.SESSIONS[1]['peer'],tuple,0x1f3c6adff80,"('127.0.0.1', 49814)"
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[1]['peer'][0],str,0x1f3c4e6d9f0,'127.0.0.1'
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[1]['peer'][1],int,0x1f3c6aff8f0,49814
+3,6340,pythonw.exe,3.11.9,console.SESSIONS[1]['since'],float,0x1f3c6b05070,1798479831.869402
+3,6340,pythonw.exe,3.11.9,console.SESSIONS[1]['lines'],list,0x1f3c6af38c0,"[""STATE['vault']['ok'], STATE['signer']['ok']"", 'len(HISTORY)']"
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[1]['lines'][0],str,0x1f3c6af9530,"""STATE['vault']['ok'], STATE['signer']['ok']"""
+4,6340,pythonw.exe,3.11.9,console.SESSIONS[1]['lines'][1],str,0x1f3c6b0c1b0,'len(HISTORY)'
+1,6340,pythonw.exe,3.11.9,console.serve,function,0x1f3c6abf920,<function serve> C:\\pyf\\b5\\statusboard\\console.py:19
+1,6340,pythonw.exe,3.11.9,console.start,function,0x1f3c6abfb00,<function start> C:\\pyf\\b5\\statusboard\\console.py:49
+

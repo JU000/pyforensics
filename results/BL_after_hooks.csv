@@ -1,0 +1,17 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Mechanism,Severity,Target,Address,Hook,Origin,Detail
+0,1509,python3.9,3.9.25,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x7a38dd4ebf40,instance mtr_compat._CompatFinder,<module 'mtr_compat' not in sys.modules>,
+0,1509,python3.9,3.9.25,0,import-hook,sys.meta_path,info,meta_path[1],0x7a38dd9690a0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1509,python3.9,3.9.25,0,monkeypatch,subprocess.run,suspicious,module,0x7a38dd4cad30,function run,/usr/lib/python3.9/json/scanner.py:21,"defined in another namespace under another name; co_filename '/usr/lib/python3.9/json/scanner.py' is a library file, but its globals are no module's namespace (globals.__name__='mtr_compat')"
+0,1515,python3.12,3.12.3,0,import-hook,sys.meta_path,info,meta_path[0],0x7d0253902960,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1515,python3.12,3.12.3,0,sys-hook,sys.excepthook,info,sys,0x7d02539acf40,function install.<locals>.partial_apport_excepthook,/usr/lib/python3/dist-packages/apport_python_hook.py:227,sys.__excepthook__ is 0x7d02540cc1d0; installed third-party package
+0,1515,python3.12,3.12.3,0,monkeypatch,__main__.ROTATE,suspicious,module,0x7d0252fa8b80,function rotate_keys,gw/plugins/keyrot.py:7,defined in another namespace under another name
+0,1517,python3.13,3.13.18,0,monitoring,sys.monitoring,suspicious,tool 4 (perf_ext) event PY_START,0x7e068b9998a0,function _e_on_start,/usr/lib/python3.13/logging/handlers.py:18,the standard library does not install a monitoring; its file name is not evidence of origin
+0,1517,python3.13,3.13.18,0,audit-hook,sys.addaudithook,suspicious,audit_hooks[0],0x7e068b9999e0,function _e_audit,/usr/lib/python3.13/logging/handlers.py:13,the standard library does not install a audit-hook; its file name is not evidence of origin
+0,1517,python3.13,3.13.18,0,import-hook,sys.meta_path,info,meta_path[0],0x7e068bf36660,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1517,python3.13,3.13.18,0,builtins-hook,builtins.input,suspicious,builtins,0x7e068b999940,function _e_input.<locals>.input,/usr/lib/python3.13/logging/handlers.py:23,the standard library does not install a builtins-hook; its file name is not evidence of origin
+0,1517,python3.13,3.13.18,0,codec-hook,codecs.register,suspicious,search_path[1],0x7e068b998e00,function _codec_search,/home/pyf/blind/etl_runner.py:67,
+0,1523,python3.14,3.14.10,0,trace-profile,sys.settrace,suspicious,thread 1523,0x750d66d30300,function _trace,<string>:16,c_func=python3.14+0x329b10
+0,1523,python3.14,3.14.10,0,import-hook,sys.meta_path,info,meta_path[0],0x750d674df4d0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1525,python3.11,3.11.18,0,import-hook,sys.meta_path,info,meta_path[0],0x7019baaf71d0,instance _distutils_hack.DistutilsMetaFinder,/usr/lib/python3/dist-packages/_distutils_hack/__init__.py,installed third-party package
+0,1525,python3.11,3.11.18,0,sys-hook,sys.excepthook,suspicious,sys,0x7019baf984a0,function _log_uncaught,/home/pyf/blind/backup_rotate.py:22,sys.__excepthook__ is 0x7019baf7b060
+

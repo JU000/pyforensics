@@ -1,0 +1,48 @@
+TreeDepth,PID,Process,Version,InterpID,Name,Module,Listed,Kind,Tier,File,Loader,Alias,File check,Notes
+0,3372,python.exe,3.8.10,0,__main__,0x1a4561d7090,yes,source,app,C:\\pyf\\b4\\telemetry\\collector.py,SourceFileLoader,,py:not found,
+0,6524,python.exe,3.11.9,0,__main__,0x20a07b135b0,yes,source,app,C:\\pyf\\b4\\mailrelay\\mailrelay\\__main__.py,SourceFileLoader,,py:not found pyc:not found,
+0,6524,python.exe,3.11.9,0,_distutils_hack,0x20a07e316c0,yes,source,site,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,SourceFileLoader,,py:not found pyc:match(28),
+0,6524,python.exe,3.11.9,0,mailrelay,0x20a07ec5da0,yes,source,app,C:\\pyf\\b4\\mailrelay\\mailrelay\\__init__.py,SourceFileLoader,,py:not found pyc:not found,
+0,6524,python.exe,3.11.9,0,typing.io,0x20a0838aef0,yes,not-a-module,-,,,,-,"sys.modules value is a _DeprecatedType, not a module"
+0,6524,python.exe,3.11.9,0,typing.re,0x20a083871f0,yes,not-a-module,-,,,,-,"sys.modules value is a _DeprecatedType, not a module"
+0,6524,python.exe,3.11.9,0,tracekit,0x20a09eaf010,yes,source,app,C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py,SourceFileLoader,,py:not found pyc:not found,
+0,6524,python.exe,3.11.9,0,mailrelay.policy,0x20a09eaf650,yes,source,app,C:\\pyf\\b4\\mailrelay\\mailrelay\\policy.py,SourceFileLoader,,py:match(1) pyc:not found,
+0,6524,python.exe,3.11.9,0,mailrelay.smtp,0x20a09eaf7e0,yes,source,app,C:\\pyf\\b4\\mailrelay\\mailrelay\\smtp.py,SourceFileLoader,,py:not found pyc:not found,
+0,6792,python.exe,3.10.11,0,__main__,0x22c39ba2ca0,yes,source,app,C:\\pyf\\b4\\driveapi\\serve.py,SourceFileLoader,,py:not found,
+0,6792,python.exe,3.10.11,0,_distutils_hack,0x22c39bf3e20,yes,source,site,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,SourceFileLoader,,py:not found pyc:match(28),
+0,2292,python.exe,3.15.2,0,__main__,0x23f08e9ccc0,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\__main__.py,zipimporter,,py:not found,
+0,2292,python.exe,3.15.2,0,reportgen,0x23f08f47640,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\__init__.py,zipimporter,,py:not found pyc:not found,
+0,2292,python.exe,3.15.2,0,reportgen.settings,0x23f09436240,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\settings.py,zipimporter,,py:not found pyc:not found,
+0,2292,python.exe,3.15.2,0,reportgen.export,0x23f0928fec0,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\export.py,zipimporter,,py:not found pyc:not found,
+0,2292,python.exe,3.15.2,0,reportgen.jobs,0x23f0937c340,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\jobs.py,zipimporter,,py:not found pyc:not found,
+0,2292,python.exe,3.15.2,0,pyexpat.errors,0x23f0b276540,yes,dynamic,-,,,,-,no __spec__ and no __file__ (created at run time)
+0,2292,python.exe,3.15.2,0,pyexpat.model,0x23f0b276740,yes,dynamic,-,,,,-,no __spec__ and no __file__ (created at run time)
+0,2292,python.exe,3.15.2,0,xml.parsers.expat.model,0x23f0b276740,yes,dynamic,-,,,pyexpat.model,-,no __spec__ and no __file__ (created at run time)
+0,2292,python.exe,3.15.2,0,xml.parsers.expat.errors,0x23f0b276540,yes,dynamic,-,,,pyexpat.errors,-,no __spec__ and no __file__ (created at run time)
+0,2292,python.exe,3.15.2,0,reportgen.rpc,0x23f09436040,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\rpc.py,zipimporter,,py:not found pyc:not found,
+0,2292,python.exe,3.15.2,0,reportgen.store,0x23f099a6b40,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\store.py,zipimporter,,py:not found pyc:not found,
+0,2292,python.exe,3.15.2,0,reportgen.web,0x23f099a6ec0,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\web.py,zipimporter,,py:not found pyc:not found,
+0,2292,python.exe,3.15.2,0,reportgen.main,0x23f08f475c0,yes,source,app,C:\\pyf\\b4\\reportgen\\reportgen.pyz\\reportgen\\main.py,zipimporter,,py:not found pyc:not found,
+0,180,python.exe,3.9.13,0,__main__,0x27cdace84f0,yes,source,app,C:\\pyf\\b4\\ledger\\worker.py,SourceFileLoader,,py:not found,
+0,180,python.exe,3.9.13,0,tracekit,0x27cdb834950,yes,source,app,C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py,SourceFileLoader,,py:not found pyc:not found,
+0,180,python.exe,3.9.13,0,mailer,0x27cdb84d720,yes,source,app,C:\\pyf\\b4\\ledger\\mailer.py,SourceFileLoader,,py:not found pyc:not found,
+0,180,python.exe,3.9.13,0,rules,0x27cdbda0a40,yes,source,app,C:\\pyf\\b4\\ledger\\rules.py,SourceFileLoader,,py:match(1) pyc:not found,
+0,180,python.exe,3.9.13,0,vendors,0x27cdb8c2360,yes,source,app,C:\\pyf\\b4\\ledger\\vendors.py,SourceFileLoader,,py:not found pyc:not found,
+0,180,python.exe,3.9.13,0,pipeline,0x27cdb84de00,yes,source,app,C:\\pyf\\b4\\ledger\\pipeline.py,SourceFileLoader,,py:not found pyc:not found,
+0,2436,python.exe,3.12.10,0,__main__,0x21bf6f40590,yes,source,app,C:\\pyf\\b4\\helpdesk\\helpdesk\\__main__.py,SourceFileLoader,,py:not found pyc:not found,
+0,2436,python.exe,3.12.10,0,helpdesk,0x21bf6f5bb50,yes,source,app,C:\\pyf\\b4\\helpdesk\\helpdesk\\__init__.py,SourceFileLoader,,py:no code in memory pyc:not found,
+0,2436,python.exe,3.12.10,0,tracekit,0x21bf70f9bc0,yes,source,site,C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py,SourceFileLoader,,py:match(9) pyc:not found,
+0,2436,python.exe,3.12.10,0,helpdesk.audit,0x21bf9116430,yes,source,app,C:\\pyf\\b4\\helpdesk\\helpdesk\\audit.py,SourceFileLoader,,py:match(1) pyc:not found,
+0,2436,python.exe,3.12.10,0,helpdesk.auth,0x21bf91b9cb0,yes,source,app,C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py,SourceFileLoader,,py:not found pyc:not found,
+0,2436,python.exe,3.12.10,0,helpdesk.macros,0x21bf91b9ee0,yes,source,app,C:\\pyf\\b4\\helpdesk\\helpdesk\\macros.py,SourceFileLoader,,py:not found pyc:not found,
+0,2436,python.exe,3.12.10,0,helpdesk.tickets,0x21bf91ba390,yes,source,app,C:\\pyf\\b4\\helpdesk\\helpdesk\\tickets.py,SourceFileLoader,,py:not found pyc:not found,
+0,2436,python.exe,3.12.10,0,helpdesk.app,0x21bf712c4a0,yes,source,app,C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py,SourceFileLoader,,py:not found pyc:not found,
+0,6760,pythonw.exe,3.14.10,0,__main__,0x2ae17b3e570,yes,other,app,C:\\pyf\\b4\\assetd\\agent.pyw,SourceFileLoader,,-,
+0,7948,pythonw.exe,3.13.17,0,__main__,0x1c7b4515490,yes,source,app,C:\\pyf\\b4\\syncagent\\syncagent\\__main__.py,SourceFileLoader,,py:not found pyc:not found,
+0,7948,pythonw.exe,3.13.17,0,syncagent,0x1c7b4bb8ae0,yes,source,app,C:\\pyf\\b4\\syncagent\\syncagent\\__init__.py,SourceFileLoader,,py:no code in memory pyc:not found,
+0,7948,pythonw.exe,3.13.17,0,syncagent.auth,0x1c7b4bbb2e0,yes,source,app,C:\\pyf\\b4\\syncagent\\syncagent\\auth.py,SourceFileLoader,,py:match(2) pyc:not found,
+0,7948,pythonw.exe,3.13.17,0,winwatch,0x1c7b4c0b2e0,yes,source,site,C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\winwatch\\__init__.py,SourceFileLoader,,py:match(6) pyc:not found,
+0,7948,pythonw.exe,3.13.17,0,syncagent.rules,0x1c7b4c0afc0,yes,source,app,C:\\pyf\\b4\\syncagent\\syncagent\\rules.py,SourceFileLoader,,py:match(2) pyc:not found,
+0,7948,pythonw.exe,3.13.17,0,syncagent.transport,0x1c7b4c0b380,yes,source,app,C:\\pyf\\b4\\syncagent\\syncagent\\transport.py,SourceFileLoader,,py:not found pyc:not found,
+0,7948,pythonw.exe,3.13.17,0,syncagent.engine,0x1c7b4c0aed0,yes,source,app,C:\\pyf\\b4\\syncagent\\syncagent\\engine.py,SourceFileLoader,,py:not found pyc:not found,
+

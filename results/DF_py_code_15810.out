@@ -1,0 +1,22 @@
+Generation 0 at address: 0x8b52b0 has 193 objects.
+Generation 1 at address: 0x8b52c8 has 3881 objects.
+Generation 2 at address: 0x8b52e0 has 1811 objects.
+Total plugin execution time: 17.9455 seconds
+TreeDepth,PID,Func. Name,No.Args,No.Locals,Var Names,                         Code
+0,15810,note,3         ,4         ,"hid, check, addr, kw","          0: LOAD_GLOBAL truth
+                                                                                                  2: LOAD_CONST hooks
+                                                                                                  4: BINARY_SUBSCR 
+                                                                                                  6: LOAD_METHOD append
+                                                                                                  8: LOAD_FAST hid
+                                                                                                  10: LOAD_FAST check
+                                                                                                  12: LOAD_FAST addr
+                                                                                                  14: LOAD_CONST ('id', 'check', 'addr')
+                                                                                                  16: BUILD_CONST_KEY_MAP 3
+                                                                                                  18: LOAD_FAST kw
+                                                                                                  20: BUILD_MAP_UNPACK 2
+                                                                                                  22: CALL_METHOD 1
+                                                                                                  24: POP_TOP 
+                                                                                                  26: LOAD_CONST None
+                                                                                                  28: RETURN_VALUE "
+0,15810,---------------,---------------,---------------,---------------,          ---------------
+

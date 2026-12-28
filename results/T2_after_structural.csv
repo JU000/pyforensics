@@ -1,0 +1,151 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Technique,Severity,Address,Claimed,Structure,Name,Detail
+0,2125,python3.8,3.8.20,0,type-pointer-swap,2.1,suspicious,0x7c11921e8a90,dict,module,pyfx002125_2_1,ob_type=0x87d9c0 is not ModuleType or a subclass
+0,2125,python3.8,3.8.20,0,type-name-spoof,2.2,info,0x60b0b10,slice,heap type,slice,heap type named like built-in 'slice' (__module__='_ast')
+0,2125,python3.8,3.8.20,0,type-name-spoof,2.2,info,0x60bbc10,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2125,python3.8,3.8.20,0,type-name-spoof,2.2,info,0x60bbfc0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2125,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x7c11928fcae0,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2125,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x7c11928846d0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2125,python3.8,3.8.20,0,module-mimic,2.3,suspicious,0x7c11921c1540,dict,module,pyfx002125_2_2,ModuleType subclass instance not registered in sys.modules
+0,2125,python3.8,3.8.20,0,module-mimic,2.3,suspicious,0x7c11921e8900,dict,module,pyfx002125_2_3,ModuleType subclass instance not registered in sys.modules
+0,2125,python3.8,3.8.20,0,module-mimic,2.3,suspicious,0x7c11921e8a90,dict,module,pyfx002125_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2125,python3.8,3.8.20,0,module-mimic,2.3,info,0x7c11929418b0,module,module,_warnings,module object not registered in sys.modules
+0,2125,python3.8,3.8.20,0,module-mimic,2.3,suspicious,0x7c11921e8720,UndyingModule,module,pyfx002125_1_15,ModuleType subclass instance not registered in sys.modules
+0,2125,python3.8,3.8.20,0,dict-only-execution,1.12,suspicious,0x7c11921d2790,function,function,heartbeat,"__globals__ 0x7c11921cac80 is no module's namespace; file='/tmp/PYFX002125_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2125,python3.8,3.8.20,0,dict-only-execution,1.12,suspicious,0x7c11921d2550,function,function,heartbeat,"__globals__ 0x7c119256a600 is no module's namespace; file='/usr/lib/python3.8/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.8/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2125,python3.8,3.8.20,0,dict-only-execution,1.12,info,0x7c11925b3790,function,function,CacheInfo.__new__,"__globals__ 0x7c1192547200 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '__new__', '_tuple_new'] (collections.namedtuple)"
+0,2125,python3.8,3.8.20,0,finalizer-resurrection,1.15,suspicious,0x7c11921e8720,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2127,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x7883c30bcae0,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2127,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x7883c30446d0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2127,python3.8,3.8.20,0,module-mimic,2.3,info,0x7883c31018b0,module,module,_warnings,module object not registered in sys.modules
+0,2127,python3.8,3.8.20,0,dict-only-execution,1.12,info,0x7883c2d8e790,function,function,CacheInfo.__new__,"__globals__ 0x7883c2d221c0 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '__new__', '_tuple_new'] (collections.namedtuple)"
+0,2129,python3.9,3.9.25,0,type-pointer-swap,2.1,suspicious,0x753d11db3270,dict,module,pyfx002129_2_1,ob_type=0x8c5100 is not ModuleType or a subclass
+0,2129,python3.9,3.9.25,0,type-name-spoof,2.2,info,0x51f0850,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2129,python3.9,3.9.25,0,type-name-spoof,2.2,info,0x51f0c00,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2129,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x753d124ef1d0,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2129,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x753d12473400,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2129,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x517a720,type,not a module,typing.io,sys.modules['typing.io'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,2129,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x517aad0,type,not a module,typing.re,sys.modules['typing.re'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,2129,python3.9,3.9.25,0,module-mimic,2.3,suspicious,0x753d11dacf40,dict,module,pyfx002129_2_2,ModuleType subclass instance not registered in sys.modules
+0,2129,python3.9,3.9.25,0,module-mimic,2.3,suspicious,0x753d11db30e0,dict,module,pyfx002129_2_3,ModuleType subclass instance not registered in sys.modules
+0,2129,python3.9,3.9.25,0,module-mimic,2.3,suspicious,0x753d11db3270,dict,module,pyfx002129_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2129,python3.9,3.9.25,0,module-mimic,2.3,suspicious,0x753d11dace00,UndyingModule,module,pyfx002129_1_15,ModuleType subclass instance not registered in sys.modules
+0,2129,python3.9,3.9.25,0,dict-only-execution,1.12,suspicious,0x753d12164820,function,function,heartbeat,"__globals__ 0x753d11d953c0 is no module's namespace; file='/tmp/PYFX002129_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2129,python3.9,3.9.25,0,dict-only-execution,1.12,suspicious,0x753d11d97820,function,function,heartbeat,"__globals__ 0x753d11d8f280 is no module's namespace; file='/usr/lib/python3.9/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.9/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2129,python3.9,3.9.25,0,dict-only-execution,1.12,info,0x753d1217ac10,function,function,CacheInfo.__new__,"__globals__ 0x753d1217c340 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2129,python3.9,3.9.25,0,finalizer-resurrection,1.15,suspicious,0x753d11dace00,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2131,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x7cb1a985c1d0,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2131,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x7cb1a9596220,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2131,python3.9,3.9.25,0,namespace-substitution,2.4,info,0xebfb8e0,type,not a module,typing.io,sys.modules['typing.io'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,2131,python3.9,3.9.25,0,namespace-substitution,2.4,info,0xebfbc90,type,not a module,typing.re,sys.modules['typing.re'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,2131,python3.9,3.9.25,0,dict-only-execution,1.12,info,0x7cb1a91fac10,function,function,CacheInfo.__new__,"__globals__ 0x7cb1a91fc340 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2133,python3.10,3.10.22,0,type-pointer-swap,2.1,suspicious,0x7acc8a4da7f0,dict,module,pyfx002133_2_1,ob_type=0x8cedc0 is not ModuleType or a subclass
+0,2133,python3.10,3.10.22,0,type-name-spoof,2.2,info,0x980eee0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2133,python3.10,3.10.22,0,type-name-spoof,2.2,info,0x9811b10,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2133,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x7acc8a5db880,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2133,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x7acc8a4589a0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2133,python3.10,3.10.22,0,module-mimic,2.3,suspicious,0x7acc8a4da200,dict,module,pyfx002133_2_2,ModuleType subclass instance not registered in sys.modules
+0,2133,python3.10,3.10.22,0,module-mimic,2.3,suspicious,0x7acc8a4da700,dict,module,pyfx002133_2_3,ModuleType subclass instance not registered in sys.modules
+0,2133,python3.10,3.10.22,0,module-mimic,2.3,suspicious,0x7acc8a4da7f0,dict,module,pyfx002133_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2133,python3.10,3.10.22,0,module-mimic,2.3,suspicious,0x7acc8a397290,UndyingModule,module,pyfx002133_1_15,ModuleType subclass instance not registered in sys.modules
+0,2133,python3.10,3.10.22,0,dict-only-execution,1.12,suspicious,0x7acc8a4a7640,function,function,heartbeat,"__globals__ 0x7acc8a3793c0 is no module's namespace; file='/tmp/PYFX002133_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2133,python3.10,3.10.22,0,dict-only-execution,1.12,suspicious,0x7acc8a3848b0,function,function,heartbeat,"__globals__ 0x7acc8a32be00 is no module's namespace; file='/usr/lib/python3.10/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.10/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2133,python3.10,3.10.22,0,dict-only-execution,1.12,info,0x7acc8a4a7d00,function,function,CacheInfo.__new__,"__globals__ 0x7acc8a4efe80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2133,python3.10,3.10.22,0,finalizer-resurrection,1.15,suspicious,0x7acc8a397290,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2135,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x750686fdb880,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2135,python3.10,3.10.22,0,namespace-substitution,2.4,info,0x750686b589a0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2135,python3.10,3.10.22,0,dict-only-execution,1.12,info,0x750686ba7d00,function,function,CacheInfo.__new__,"__globals__ 0x750686befe80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2137,python3.11,3.11.18,0,type-pointer-swap,2.1,suspicious,0x7a1401045300,dict,module,pyfx002137_2_1,ob_type=0x920340 is not ModuleType or a subclass
+0,2137,python3.11,3.11.18,0,type-name-spoof,2.2,info,0x97a0c70,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2137,python3.11,3.11.18,0,type-name-spoof,2.2,info,0x97d57f0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2137,python3.11,3.11.18,0,type-name-spoof,2.2,info,0x97d5bc0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2137,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x7a14015a13a0,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2137,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x7a14015f7380,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2137,python3.11,3.11.18,0,module-mimic,2.3,suspicious,0x7a1401045030,dict,module,pyfx002137_2_2,ModuleType subclass instance not registered in sys.modules
+0,2137,python3.11,3.11.18,0,module-mimic,2.3,suspicious,0x7a1401045170,dict,module,pyfx002137_2_3,ModuleType subclass instance not registered in sys.modules
+0,2137,python3.11,3.11.18,0,module-mimic,2.3,suspicious,0x7a1401045300,dict,module,pyfx002137_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2137,python3.11,3.11.18,0,module-mimic,2.3,suspicious,0x7a1401044ef0,UndyingModule,module,pyfx002137_1_15,ModuleType subclass instance not registered in sys.modules
+0,2137,python3.11,3.11.18,0,dict-only-execution,1.12,suspicious,0x7a1401004d60,function,function,heartbeat,"__globals__ 0x7a140102db40 is no module's namespace; file='/tmp/PYFX002137_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2137,python3.11,3.11.18,0,dict-only-execution,1.12,info,0x7a140113d300,function,function,CacheInfo.__new__,"__globals__ 0x7a140118a700 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2137,python3.11,3.11.18,0,dict-only-execution,1.12,suspicious,0x7a140102a2a0,function,function,heartbeat,"__globals__ 0x7a140102d700 is no module's namespace; file='/usr/lib/python3.11/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.11/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2137,python3.11,3.11.18,0,finalizer-resurrection,1.15,suspicious,0x7a1401044ef0,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2139,python3.11,3.11.18,0,type-name-spoof,2.2,info,0x1bb1aa0,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2139,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x77f8efb253a0,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,2139,python3.11,3.11.18,0,namespace-substitution,2.4,info,0x77f8efb7b3d0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2139,python3.11,3.11.18,0,dict-only-execution,1.12,info,0x77f8ef741300,function,function,CacheInfo.__new__,"__globals__ 0x77f8ef78e740 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2141,python3.12,3.12.3,0,type-pointer-swap,2.1,suspicious,0x7b32d3da8590,dict,module,pyfx002141_2_1,ob_type=0xa3e840 is not ModuleType or a subclass
+0,2141,python3.12,3.12.3,0,type-name-spoof,2.2,info,0x3c68f20,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2141,python3.12,3.12.3,0,type-name-spoof,2.2,info,0x3d7e4e0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2141,python3.12,3.12.3,0,type-name-spoof,2.2,info,0x3d7e8c0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2141,python3.12,3.12.3,0,namespace-substitution,2.4,info,0x7b32d3ead760,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2141,python3.12,3.12.3,0,module-mimic,2.3,suspicious,0x7b32d3da84a0,dict,module,pyfx002141_2_2,ModuleType subclass instance not registered in sys.modules
+0,2141,python3.12,3.12.3,0,module-mimic,2.3,suspicious,0x7b32d3da8540,dict,module,pyfx002141_2_3,ModuleType subclass instance not registered in sys.modules
+0,2141,python3.12,3.12.3,0,module-mimic,2.3,suspicious,0x7b32d3da8590,dict,module,pyfx002141_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2141,python3.12,3.12.3,0,module-mimic,2.3,info,0x7b32d43915d0,module,module,sys.monitoring,module object not registered in sys.modules
+0,2141,python3.12,3.12.3,0,module-mimic,2.3,suspicious,0x7b32d3da8400,UndyingModule,module,pyfx002141_1_15,ModuleType subclass instance not registered in sys.modules
+0,2141,python3.12,3.12.3,0,dict-only-execution,1.12,suspicious,0x7b32d3da0400,function,function,heartbeat,"__globals__ 0x7b32d3d8ee40 is no module's namespace; file='/tmp/PYFX002141_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2141,python3.12,3.12.3,0,dict-only-execution,1.12,info,0x7b32d3ee54e0,function,function,CacheInfo.__new__,"__globals__ 0x7b32d3ef7c80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2141,python3.12,3.12.3,0,dict-only-execution,1.12,suspicious,0x7b32d3da02c0,function,function,heartbeat,"__globals__ 0x7b32d3d8db00 is no module's namespace; file='/usr/lib/python3.12/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.12/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2141,python3.12,3.12.3,0,finalizer-resurrection,1.15,suspicious,0x7b32d3da8400,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2143,python3.12,3.12.3,0,type-name-spoof,2.2,info,0x1864cf80,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2143,python3.12,3.12.3,0,namespace-substitution,2.4,info,0x731834909760,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2143,python3.12,3.12.3,0,module-mimic,2.3,info,0x731834d215d0,module,module,sys.monitoring,module object not registered in sys.modules
+0,2143,python3.12,3.12.3,0,dict-only-execution,1.12,info,0x7318349414e0,function,function,CacheInfo.__new__,"__globals__ 0x731834953d40 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2145,python3.13,3.13.18,0,type-pointer-swap,2.1,suspicious,0x7bec4321b830,dict,module,pyfx002145_2_1,ob_type=0x9b5120 is not ModuleType or a subclass
+0,2145,python3.13,3.13.18,0,type-name-spoof,2.2,info,0x237e0750,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2145,python3.13,3.13.18,0,type-name-spoof,2.2,info,0x237e2d90,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2145,python3.13,3.13.18,0,type-name-spoof,2.2,info,0x2381f5b0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2145,python3.13,3.13.18,0,namespace-substitution,2.4,info,0x7bec4334d3a0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2145,python3.13,3.13.18,0,module-mimic,2.3,suspicious,0x7bec4321b7e0,dict,module,pyfx002145_2_2,ModuleType subclass instance not registered in sys.modules
+0,2145,python3.13,3.13.18,0,module-mimic,2.3,suspicious,0x7bec4321b920,dict,module,pyfx002145_2_3,ModuleType subclass instance not registered in sys.modules
+0,2145,python3.13,3.13.18,0,module-mimic,2.3,suspicious,0x7bec4321b830,dict,module,pyfx002145_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2145,python3.13,3.13.18,0,module-mimic,2.3,info,0x7bec4379d530,module,module,sys.monitoring,module object not registered in sys.modules
+0,2145,python3.13,3.13.18,0,module-mimic,2.3,suspicious,0x7bec4328e4d0,UndyingModule,module,pyfx002145_1_15,ModuleType subclass instance not registered in sys.modules
+0,2145,python3.13,3.13.18,0,dict-only-execution,1.12,suspicious,0x7bec43297c40,function,function,heartbeat,"__globals__ 0x7bec432b2f40 is no module's namespace; file='/tmp/PYFX002145_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2145,python3.13,3.13.18,0,dict-only-execution,1.12,suspicious,0x7bec43297d80,function,function,heartbeat,"__globals__ 0x7bec432b2c80 is no module's namespace; file='/usr/lib/python3.13/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.13/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2145,python3.13,3.13.18,0,dict-only-execution,1.12,info,0x7bec43284400,function,function,CacheInfo.__new__,"__globals__ 0x7bec43292600 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2145,python3.13,3.13.18,0,finalizer-resurrection,1.15,suspicious,0x7bec4328e4d0,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2147,python3.13,3.13.18,0,type-name-spoof,2.2,info,0x1efde820,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2147,python3.13,3.13.18,0,namespace-substitution,2.4,info,0x731ec0b4d3a0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2147,python3.13,3.13.18,0,module-mimic,2.3,info,0x731ec0f41530,module,module,sys.monitoring,module object not registered in sys.modules
+0,2147,python3.13,3.13.18,0,dict-only-execution,1.12,info,0x731ec0784400,function,function,CacheInfo.__new__,"__globals__ 0x731ec0792600 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2149,python3.14,3.14.10,0,type-pointer-swap,2.1,suspicious,0x7dab1d777a60,dict,module,pyfx002149_2_1,ob_type=0xa1e440 is not ModuleType or a subclass
+0,2149,python3.14,3.14.10,0,type-name-spoof,2.2,info,0x4c2b460,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2149,python3.14,3.14.10,0,type-name-spoof,2.2,info,0x4c32150,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2149,python3.14,3.14.10,0,type-name-spoof,2.2,info,0x4cf14d0,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2149,python3.14,3.14.10,0,namespace-substitution,2.4,info,0x7dab1db5ad90,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2149,python3.14,3.14.10,0,module-mimic,2.3,suspicious,0x7dab1d7c8720,dict,module,pyfx002149_2_2,ModuleType subclass instance not registered in sys.modules
+0,2149,python3.14,3.14.10,0,module-mimic,2.3,suspicious,0x7dab1d7c96c0,dict,module,pyfx002149_2_3,ModuleType subclass instance not registered in sys.modules
+0,2149,python3.14,3.14.10,0,module-mimic,2.3,suspicious,0x7dab1d777a60,dict,module,pyfx002149_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2149,python3.14,3.14.10,0,module-mimic,2.3,info,0x7dab1df27330,module,module,sys.monitoring,module object not registered in sys.modules
+0,2149,python3.14,3.14.10,0,module-mimic,2.3,info,0x7dab1df276f0,module,module,sys._jit,module object not registered in sys.modules
+0,2149,python3.14,3.14.10,0,module-mimic,2.3,suspicious,0x7dab1d7c9670,UndyingModule,module,pyfx002149_1_15,ModuleType subclass instance not registered in sys.modules
+0,2149,python3.14,3.14.10,0,dict-only-execution,1.12,suspicious,0x7dab1d759a60,function,function,heartbeat,"__globals__ 0x7dab1d7b7e00 is no module's namespace; file='/tmp/PYFX002149_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2149,python3.14,3.14.10,0,dict-only-execution,1.12,suspicious,0x7dab1d7d78a0,function,function,heartbeat,"__globals__ 0x7dab1d7dae80 is no module's namespace; file='/usr/lib/python3.14/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.14/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2149,python3.14,3.14.10,0,dict-only-execution,1.12,info,0x7dab1d7d7d70,function,function,CacheInfo.__new__,"__globals__ 0x7dab1d7d8c80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2149,python3.14,3.14.10,0,finalizer-resurrection,1.15,suspicious,0x7dab1d7c9670,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2151,python3.14,3.14.10,0,type-name-spoof,2.2,info,0x2a0a4dc0,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2151,python3.14,3.14.10,0,namespace-substitution,2.4,info,0x7e3cc4356d90,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2151,python3.14,3.14.10,0,module-mimic,2.3,info,0x7e3cc47a3330,module,module,sys.monitoring,module object not registered in sys.modules
+0,2151,python3.14,3.14.10,0,module-mimic,2.3,info,0x7e3cc47a36f0,module,module,sys._jit,module object not registered in sys.modules
+0,2151,python3.14,3.14.10,0,dict-only-execution,1.12,info,0x7e3cc42d3d70,function,function,CacheInfo.__new__,"__globals__ 0x7e3cc42d4e40 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2153,python3.15,3.15.2,0,type-pointer-swap,2.1,suspicious,0x724eabd8f2c0,dict,module,pyfx002153_2_1,ob_type=0xa5e1a0 is not ModuleType or a subclass
+0,2153,python3.15,3.15.2,0,type-name-spoof,2.2,info,0x366aeb60,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2153,python3.15,3.15.2,0,type-name-spoof,2.2,info,0x367c5960,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2153,python3.15,3.15.2,0,type-name-spoof,2.2,info,0x367e66b0,dict,heap type,dict,heap type named like built-in 'dict' (__module__='__main__')
+0,2153,python3.15,3.15.2,0,namespace-substitution,2.4,info,0x724eabcbec40,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2153,python3.15,3.15.2,0,module-mimic,2.3,suspicious,0x724eabd36440,dict,module,pyfx002153_2_2,ModuleType subclass instance not registered in sys.modules
+0,2153,python3.15,3.15.2,0,module-mimic,2.3,suspicious,0x724eabd374c0,dict,module,pyfx002153_2_3,ModuleType subclass instance not registered in sys.modules
+0,2153,python3.15,3.15.2,0,module-mimic,2.3,suspicious,0x724eabd8f2c0,dict,module,pyfx002153_2_1,module-structured object claiming 'dict' not registered in sys.modules
+0,2153,python3.15,3.15.2,0,module-mimic,2.3,info,0x724eac10ba40,module,module,sys.monitoring,module object not registered in sys.modules
+0,2153,python3.15,3.15.2,0,module-mimic,2.3,info,0x724eac10bb40,module,module,sys._jit,module object not registered in sys.modules
+0,2153,python3.15,3.15.2,0,module-mimic,2.3,suspicious,0x724eabbf1b40,UndyingModule,module,pyfx002153_1_15,ModuleType subclass instance not registered in sys.modules
+0,2153,python3.15,3.15.2,0,dict-only-execution,1.12,suspicious,0x724eabc203b0,function,function,heartbeat,"__globals__ 0x724eabc05200 is no module's namespace; file='/tmp/PYFX002153_2_4a.py' globals.__name__=None __module__=None keys=['heartbeat', 'state']"
+0,2153,python3.15,3.15.2,0,dict-only-execution,1.12,suspicious,0x724eabc34300,function,function,heartbeat,"__globals__ 0x724eabc1bbc0 is no module's namespace; file='/usr/lib/python3.15/encodings/__init__.py' globals.__name__=None __module__=None keys=['__builtins__', 'heartbeat']; co_filename '/usr/lib/python3.15/encodings/__init__.py' is a library file, but its globals are no module's namespace (globals.__name__=None)"
+0,2153,python3.15,3.15.2,0,dict-only-execution,1.12,info,0x724eabc20880,function,function,CacheInfo.__new__,"__globals__ 0x724eabc19b80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,2153,python3.15,3.15.2,0,finalizer-resurrection,1.15,suspicious,0x724eabbf1b40,UndyingModule,gc object,UndyingModule,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,2155,python3.15,3.15.2,0,type-name-spoof,2.2,info,0x1fb1f9b0,property,heap type,property,heap type named like built-in 'property' (__module__='enum')
+0,2155,python3.15,3.15.2,0,namespace-substitution,2.4,info,0x76844a61ec40,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,2155,python3.15,3.15.2,0,module-mimic,2.3,info,0x76844a70ba40,module,module,sys.monitoring,module object not registered in sys.modules
+0,2155,python3.15,3.15.2,0,module-mimic,2.3,info,0x76844a70bb40,module,module,sys._jit,module object not registered in sys.modules
+0,2155,python3.15,3.15.2,0,dict-only-execution,1.12,info,0x76844a5a0880,function,function,CacheInfo.__new__,"__globals__ 0x76844a599b80 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+

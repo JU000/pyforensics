@@ -1,0 +1,26 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Mechanism,Severity,Target,Address,Hook,Origin,Detail
+0,3372,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[0],0x1a4561cc700,function search_function,C:\\pyf\\py38\\lib\\encodings\\__init__.py:70,
+0,3372,python.exe,3.8.10,0,codec-hook,codecs.register,info,search_path[1],0x1a4561cc790,function _alias_mbcs,C:\\pyf\\py38\\lib\\encodings\\__init__.py:158,
+0,6524,python.exe,3.11.9,0,import-hook,sys.meta_path,info,meta_path[0],0x20a07e3da10,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py311\\Lib\\site-packages\\_distutils_hack\\__init__.py,
+0,6524,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[0],0x20a07b15a80,function search_function,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:71,
+0,6524,python.exe,3.11.9,0,codec-hook,codecs.register,info,search_path[1],0x20a07b15b20,function _alias_mbcs,C:\\pyf\\py311\\Lib\\encodings\\__init__.py:163,
+0,6524,python.exe,3.11.9,0,monkeypatch,mailrelay.policy.scan,suspicious,module,0x20a0a3de980,function scan,C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:46,defined in another namespace under another name
+0,6524,python.exe,3.11.9,0,signal-handler,signal.signal,info,SIGINT,0x20a0a305800,partial Runner._on_sigint,C:\\pyf\\py311\\Lib\\asyncio\\runners.py:150,
+0,6792,python.exe,3.10.11,0,import-hook,sys.meta_path,info,meta_path[0],0x22c39bd60b0,instance _distutils_hack.DistutilsMetaFinder,C:\\pyf\\py310\\lib\\site-packages\\_distutils_hack\\__init__.py,
+0,6792,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[0],0x22c39b983a0,function search_function,C:\\pyf\\py310\\lib\\encodings\\__init__.py:71,
+0,6792,python.exe,3.10.11,0,codec-hook,codecs.register,info,search_path[1],0x22c39b98430,function _alias_mbcs,C:\\pyf\\py310\\lib\\encodings\\__init__.py:159,
+0,2292,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[0],0x23f08ca8720,function search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:68,
+0,2292,python.exe,3.15.2,0,codec-hook,codecs.register,info,search_path[1],0x23f08eaafb0,function win32_code_page_search_function,C:\\pyf\\py315\\Lib\\encodings\\__init__.py:162,
+0,180,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[0],0x27cdacce5e0,function search_function,C:\\pyf\\py39\\lib\\encodings\\__init__.py:70,
+0,180,python.exe,3.9.13,0,codec-hook,codecs.register,info,search_path[1],0x27cdacce670,function _alias_mbcs,C:\\pyf\\py39\\lib\\encodings\\__init__.py:158,
+0,2436,python.exe,3.12.10,0,monitoring,sys.monitoring,suspicious,tool 3 (tracekit) event PY_START,0x21bf92cc680,function _warm.<locals>._on_start,C:\\pyf\\b4\\helpdesk\\macros\\tag_vip.py:50,
+0,2436,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[0],0x21bf6cfdd00,function search_function,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:71,
+0,2436,python.exe,3.12.10,0,codec-hook,codecs.register,info,search_path[1],0x21bf6cfdda0,function _alias_mbcs,C:\\pyf\\py312\\Lib\\encodings\\__init__.py:163,
+0,6760,pythonw.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[0],0x2ae179c4670,function search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:72,
+0,6760,pythonw.exe,3.14.10,0,codec-hook,codecs.register,info,search_path[1],0x2ae17b47110,function win32_code_page_search_function,C:\\pyf\\py314\\Lib\\encodings\\__init__.py:166,
+0,7948,pythonw.exe,3.13.17,0,audit-hook,sys.addaudithook,info,audit_hooks[0],0x1c7b4b89800,function _setup.<locals>._on_event,C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\_winwatch_rt.py:38,installed third-party package
+0,7948,pythonw.exe,3.13.17,0,import-hook,sys.meta_path,suspicious,meta_path[0],0x1c7b4b05e80,instance _winwatch_rt._EditableFinder,<module '_winwatch_rt' not in sys.modules>,
+0,7948,pythonw.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[0],0x1c7b4532d40,function search_function,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:72,
+0,7948,pythonw.exe,3.13.17,0,codec-hook,codecs.register,info,search_path[1],0x1c7b4532de0,function _alias_mbcs,C:\\pyf\\py313\\Lib\\encodings\\__init__.py:168,
+0,7948,pythonw.exe,3.13.17,0,instance-method,_frozen_importlib_external.SourceFileLoader.exec_module,info,instance 0x1c7b4bfd8b0,0x1c7b503d6c0,function _setup.<locals>._EditableFinder.find_spec.<locals>.exec_module,C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\_winwatch_rt.py:67,instance attribute hides the class's method (<frozen importlib._bootstrap_external>:1021); installed third-party package
+

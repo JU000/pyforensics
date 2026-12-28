@@ -1,0 +1,8 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,7016,ctfmonsvc.exe,3.15.2,__main__.job,Job,0x22a444dc980,<Job object 0x22a444dc980>
+1,7016,ctfmonsvc.exe,3.15.2,__main__.job.c2,str,0x22a44482070,'https://sync.pyfir.invalid/put/pyfiri77d763'
+1,7016,ctfmonsvc.exe,3.15.2,__main__.job.campaign,str,0x22a444ea970,'PYFIRI77D763'
+1,7016,ctfmonsvc.exe,3.15.2,__main__.job.rounds,int,0x7ffab980a510,1
+1,7016,ctfmonsvc.exe,3.15.2,__main__.job.sizes,list,0x22a4444c1c0,[838]
+2,7016,ctfmonsvc.exe,3.15.2,__main__.job.sizes[0],int,0x7ffab9810db0,838
+

@@ -1,0 +1,6 @@
+pid=4360 version=3.14.10 churn=True
+pid=8152 version=3.14.10 churn=True
+pid=4672 version=3.14.10 churn=False
+pid=1456 version=3.15.2 churn=True
+pid=5336 version=3.15.2 churn=True
+pid=4892 version=3.15.2 churn=False

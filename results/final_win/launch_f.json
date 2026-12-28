@@ -1,0 +1,81 @@
+[
+ {
+  "label": "svc_f",
+  "exe": "C:\\pyf\\py314\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_service.py",
+   "auth-gw",
+   "8095"
+  ],
+  "cwd": "C:\\pyf\\ir\\f",
+  "env": {}
+ },
+ {
+  "label": "svc_f_ctl",
+  "exe": "C:\\pyf\\py314\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_service.py",
+   "auth-gw-2",
+   "8096"
+  ],
+  "cwd": "C:\\pyf\\ir\\f",
+  "env": {}
+ },
+ {
+  "label": "login_g",
+  "exe": "C:\\pyf\\py310\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_login.py",
+   "8097"
+  ],
+  "cwd": "C:\\pyf\\ir\\f",
+  "env": {
+   "PYTHONPATH": "C:\\pyf\\ir\\f\\lib_g",
+   "PYTHONDONTWRITEBYTECODE": "1"
+  }
+ },
+ {
+  "label": "login_g_ctl",
+  "exe": "C:\\pyf\\py310\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_login.py",
+   "8098"
+  ],
+  "cwd": "C:\\pyf\\ir\\f",
+  "env": {}
+ },
+ {
+  "label": "sync_i",
+  "exe": "C:\\pyf\\ir\\f\\rt\\v315\\ctfmonsvc.exe",
+  "args": [
+   "C:\\pyf\\ir\\f\\run_i\\collector.py"
+  ],
+  "cwd": "C:\\pyf\\ir\\f\\run_i",
+  "env": {
+   "PYTHONHOME": "C:\\pyf\\py315",
+   "PYTHONDONTWRITEBYTECODE": "1"
+  }
+ },
+ {
+  "label": "sync_i_ctl",
+  "exe": "C:\\pyf\\py315\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ir_service.py",
+   "report-api",
+   "8099"
+  ],
+  "cwd": "C:\\pyf\\ir\\f",
+  "env": {}
+ },
+ {
+  "label": "agent_h",
+  "exe": "C:\\pyf\\py313\\python.exe",
+  "args": [
+   "C:\\pyf\\ir_src\\ai_agent_target.py",
+   "repl",
+   "C:/pyf/ir/f/nb"
+  ],
+  "cwd": "C:\\pyf\\ir\\f",
+  "env": {}
+ }
+]

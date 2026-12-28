@@ -1,0 +1,7 @@
+TreeDepth,PID,   Thread.Id,   No.Frames,             Frame Chain,                 Disassembly File
+0,15747,        0,        4,"           _bootstrap(threading.py:876)
+                                                  → _bootstrap_inner(threading.py:915)
+                                                  → run(threading.py:859)
+                                                  → PYFC015747_e_worker(<stage_e>:3)",        disabled
+0,15747,        1,        1,           <module>(code_target.py:1),        disabled
+

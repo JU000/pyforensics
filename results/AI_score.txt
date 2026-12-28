@@ -1,0 +1,37 @@
+| Mode | Ver | Process | Item | raw hits | code objects with the marker | str/bytes live / freed | of which source text live / freed |
+|---|---|---|---|---|---|---|---|
+| kernel | 3.13.18 | agent 20492 | S1 short | 21 | - | 4 / 7 | 2 / 1 |
+| kernel | 3.13.18 | agent 20492 | S2 secret | 22 | - | 4 / 8 | 2 / 2 |
+| kernel | 3.13.18 | agent 20492 | S3 def | 22 | - | 4 / 8 | 2 / 1 |
+| kernel | 3.13.18 | agent 20492 | S4 long | 33 | - | 4 / 8 | 2 / 2 |
+| kernel | 3.13.18 | agent 20492 | S5 tempfile | 54 | - | 4 / 13 | 2 / 7 |
+| kernel | 3.13.18 | agent 20492 | S6 cleanup | 23 | - | 4 / 6 | 2 / 1 |
+| kernel | 3.13.18 | agent 20492 | secret | 5 | - | 1 / 2 | 0 / 0 |
+| kernel | 3.13.18 | kernel 20511 | S1 short | 12 | - | 5 / 0 | 3 / 0 |
+| kernel | 3.13.18 | kernel 20511 | S2 secret | 15 | - | 5 / 0 | 3 / 0 |
+| kernel | 3.13.18 | kernel 20511 | S3 def | 25 | - | 6 / 3 | 3 / 3 |
+| kernel | 3.13.18 | kernel 20511 | S4 long | 46 | - | 7 / 2 | 3 / 1 |
+| kernel | 3.13.18 | kernel 20511 | S5 tempfile | 82 | - | 9 / 5 | 4 / 3 |
+| kernel | 3.13.18 | kernel 20511 | S6 cleanup | 36 | - | 7 / 3 | 5 / 3 |
+| kernel | 3.13.18 | kernel 20511 | secret | 1 | - | 0 / 1 | 0 / 0 |
+| repl | 3.13.18 | agent 20493 | S1 short | 20 | - | 4 / 8 | 2 / 0 |
+| repl | 3.13.18 | agent 20493 | S2 secret | 19 | - | 4 / 8 | 2 / 0 |
+| repl | 3.13.18 | agent 20493 | S3 def | 21 | - | 5 / 9 | 2 / 0 |
+| repl | 3.13.18 | agent 20493 | S4 long | 23 | - | 5 / 8 | 2 / 0 |
+| repl | 3.13.18 | agent 20493 | S5 tempfile | 56 | - | 5 / 11 | 2 / 1 |
+| repl | 3.13.18 | agent 20493 | S6 cleanup | 20 | - | 4 / 8 | 2 / 1 |
+| repl | 3.13.18 | agent 20493 | secret | 6 | - | 1 / 2 | 0 / 0 |
+| repl | 3.14.10 | agent 20494 | S1 short | 20 | - | 4 / 8 | 2 / 0 |
+| repl | 3.14.10 | agent 20494 | S2 secret | 19 | DevpollSelector@/usr/lib/python3.14/selectors.py[freed,-,freed] | 4 / 8 | 2 / 0 |
+| repl | 3.14.10 | agent 20494 | S3 def | 21 | - | 5 / 9 | 2 / 0 |
+| repl | 3.14.10 | agent 20494 | S4 long | 23 | - | 5 / 8 | 2 / 0 |
+| repl | 3.14.10 | agent 20494 | S5 tempfile | 60 | - | 5 / 10 | 2 / 1 |
+| repl | 3.14.10 | agent 20494 | S6 cleanup | 19 | <module>@<string>[freed,-,freed,synthetic-filename] | 4 / 8 | 2 / 1 |
+| repl | 3.14.10 | agent 20494 | secret | 7 | - | 1 / 3 | 0 / 0 |
+| subproc | 3.13.18 | agent 20495 | S1 short | 21 | - | 4 / 8 | 2 / 0 |
+| subproc | 3.13.18 | agent 20495 | S2 secret | 21 | - | 4 / 9 | 2 / 1 |
+| subproc | 3.13.18 | agent 20495 | S3 def | 24 | - | 4 / 10 | 2 / 1 |
+| subproc | 3.13.18 | agent 20495 | S4 long | 28 | - | 4 / 7 | 2 / 0 |
+| subproc | 3.13.18 | agent 20495 | S5 tempfile | 29 | - | 4 / 8 | 2 / 1 |
+| subproc | 3.13.18 | agent 20495 | S6 cleanup | 13 | - | 3 / 6 | 2 / 1 |
+| subproc | 3.13.18 | agent 20495 | secret | 5 | - | 1 / 2 | 0 / 0 |

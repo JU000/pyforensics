@@ -1,0 +1,250 @@
+TreeDepth,PID,Process,Version,TID,Index,Frame,Origin,Function,File,Line,Variable,Kind,Value
+0,2472,python.exe,3.10.11,8404,0,0x23a8909c460,thread,wait,C:\\pyf\\py310\\lib\\threading.py,320,,,
+1,2472,python.exe,3.10.11,8404,0,0x23a8909c460,thread,wait,C:\\pyf\\py310\\lib\\threading.py,320,self,local,"Condition(_lock=<_thread.lock object 0x23a893f5480>, acquire=<builtin_function_or_method object 0x23a893de840>, release=<builtin_function_or_method object 0x23a893de890>, _waiters=deque([<_thread.lock object 0x23a893f5680>]))"
+1,2472,python.exe,3.10.11,8404,0,0x23a8909c460,thread,wait,C:\\pyf\\py310\\lib\\threading.py,320,timeout,local,None
+1,2472,python.exe,3.10.11,8404,0,0x23a8909c460,thread,wait,C:\\pyf\\py310\\lib\\threading.py,320,waiter,local,<_thread.lock object 0x23a893f5680>
+1,2472,python.exe,3.10.11,8404,0,0x23a8909c460,thread,wait,C:\\pyf\\py310\\lib\\threading.py,320,saved_state,local,None
+1,2472,python.exe,3.10.11,8404,0,0x23a8909c460,thread,wait,C:\\pyf\\py310\\lib\\threading.py,320,gotit,local,False
+0,2472,python.exe,3.10.11,8404,1,0x23a890ee820,thread,wait,C:\\pyf\\py310\\lib\\threading.py,607,,,
+1,2472,python.exe,3.10.11,8404,1,0x23a890ee820,thread,wait,C:\\pyf\\py310\\lib\\threading.py,607,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x23a893f5480>, acquire=<builtin_function_or_method object 0x23a893de840>, release=<builtin_function_or_method object 0x23a893de890>, _waiters=<deque 0x23a893d1120 len=1>), _flag=False)"
+1,2472,python.exe,3.10.11,8404,1,0x23a890ee820,thread,wait,C:\\pyf\\py310\\lib\\threading.py,607,timeout,local,None
+1,2472,python.exe,3.10.11,8404,1,0x23a890ee820,thread,wait,C:\\pyf\\py310\\lib\\threading.py,607,signaled,local,False
+0,2472,python.exe,3.10.11,8404,2,0x23a88d56a40,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,,,
+1,2472,python.exe,3.10.11,8404,2,0x23a88d56a40,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,n,local,5
+1,2472,python.exe,3.10.11,8404,2,0x23a88d56a40,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,note,local,'PYFO002472_note'
+1,2472,python.exe,3.10.11,8404,2,0x23a88d56a40,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,secret,local,'FAKE-PYFO002472-WORKER-5'
+1,2472,python.exe,3.10.11,8404,2,0x23a88d56a40,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,count,local,15
+0,2472,python.exe,3.10.11,8404,3,0x23a88d56880,thread,run,C:\\pyf\\py310\\lib\\threading.py,953,,,
+1,2472,python.exe,3.10.11,8404,3,0x23a88d56880,thread,run,C:\\pyf\\py310\\lib\\threading.py,953,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO002472_note'), _kwargs={}, _daemonic=True, _ident=8404, _native_id=8404, _tstate_lock=<_thread.lock object 0x23a893f5640>, …)"
+0,2472,python.exe,3.10.11,8404,4,0x23a888832a0,thread,_bootstrap_inner,C:\\pyf\\py310\\lib\\threading.py,1016,,,
+1,2472,python.exe,3.10.11,8404,4,0x23a888832a0,thread,_bootstrap_inner,C:\\pyf\\py310\\lib\\threading.py,1016,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO002472_note'), _kwargs={}, _daemonic=True, _ident=8404, _native_id=8404, _tstate_lock=<_thread.lock object 0x23a893f5640>, …)"
+0,2472,python.exe,3.10.11,8404,5,0x23a890d72e0,thread,_bootstrap,C:\\pyf\\py310\\lib\\threading.py,973,,,
+1,2472,python.exe,3.10.11,8404,5,0x23a890d72e0,thread,_bootstrap,C:\\pyf\\py310\\lib\\threading.py,973,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO002472_note'), _kwargs={}, _daemonic=True, _ident=8404, _native_id=8404, _tstate_lock=<_thread.lock object 0x23a893f5640>, …)"
+0,2472,python.exe,3.10.11,2112,0,0x23a887e9c40,thread,<module>,C:\\pyf\\scen\\inspect_target.py,198,,,
+0,2472,python.exe,3.10.11,0,0,0x23a893ea400,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,,,
+1,2472,python.exe,3.10.11,0,0,0x23a893ea400,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,start,local,41
+1,2472,python.exe,3.10.11,0,0,0x23a893ea400,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,label,local,'PYFO002472_gen'
+1,2472,python.exe,3.10.11,0,0,0x23a893ea400,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,total,local,42
+0,2472,python.exe,3.10.11,0,1,0x23a893ea5a0,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,,,
+1,2472,python.exe,3.10.11,0,1,0x23a893ea5a0,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,url,local,'http://c2.invalid/PYFO002472'
+1,2472,python.exe,3.10.11,0,1,0x23a893ea5a0,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,token,local,'PYFO002472_coro'
+0,2472,python.exe,3.10.11,0,2,0x23a8915e2a0,generator:suspended,__await__,C:\\pyf\\scen\\inspect_target.py,125,,,
+1,2472,python.exe,3.10.11,0,2,0x23a8915e2a0,generator:suspended,__await__,C:\\pyf\\scen\\inspect_target.py,125,self,local,<Gate object 0x23a893ae260>
+0,1148,python.exe,3.11.9,9052,0,0x26dedce02a0,thread,Condition.wait,C:\\pyf\\py311\\Lib\\threading.py,327,,,
+1,1148,python.exe,3.11.9,9052,0,0x26dedce02a0,thread,Condition.wait,C:\\pyf\\py311\\Lib\\threading.py,327,self,local,"Condition(_lock=<_thread.lock object 0x26dee5e2540>, acquire=<builtin_function_or_method object 0x26dee5dad40>, release=<builtin_function_or_method object 0x26dee5dad90>, _waiters=deque([<_thread.lock object 0x26dee5e28c0>]))"
+1,1148,python.exe,3.11.9,9052,0,0x26dedce02a0,thread,Condition.wait,C:\\pyf\\py311\\Lib\\threading.py,327,timeout,local,None
+1,1148,python.exe,3.11.9,9052,0,0x26dedce02a0,thread,Condition.wait,C:\\pyf\\py311\\Lib\\threading.py,327,waiter,local,<_thread.lock object 0x26dee5e28c0>
+1,1148,python.exe,3.11.9,9052,0,0x26dedce02a0,thread,Condition.wait,C:\\pyf\\py311\\Lib\\threading.py,327,saved_state,local,None
+1,1148,python.exe,3.11.9,9052,0,0x26dedce02a0,thread,Condition.wait,C:\\pyf\\py311\\Lib\\threading.py,327,gotit,local,False
+0,1148,python.exe,3.11.9,9052,1,0x26dedce0210,thread,Event.wait,C:\\pyf\\py311\\Lib\\threading.py,629,,,
+1,1148,python.exe,3.11.9,9052,1,0x26dedce0210,thread,Event.wait,C:\\pyf\\py311\\Lib\\threading.py,629,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x26dee5e2540>, acquire=<builtin_function_or_method object 0x26dee5dad40>, release=<builtin_function_or_method object 0x26dee5dad90>, _waiters=<deque 0x26dee5a4a90 len=1>), _flag=False)"
+1,1148,python.exe,3.11.9,9052,1,0x26dedce0210,thread,Event.wait,C:\\pyf\\py311\\Lib\\threading.py,629,timeout,local,None
+1,1148,python.exe,3.11.9,9052,1,0x26dedce0210,thread,Event.wait,C:\\pyf\\py311\\Lib\\threading.py,629,signaled,local,False
+0,1148,python.exe,3.11.9,9052,2,0x26dedce0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,,,
+1,1148,python.exe,3.11.9,9052,2,0x26dedce0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,n,local,5
+1,1148,python.exe,3.11.9,9052,2,0x26dedce0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,note,local,'PYFO001148_note'
+1,1148,python.exe,3.11.9,9052,2,0x26dedce0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,secret,local,'FAKE-PYFO001148-WORKER-5'
+1,1148,python.exe,3.11.9,9052,2,0x26dedce0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,count,local,15
+0,1148,python.exe,3.11.9,9052,3,0x26dedce0110,thread,Thread.run,C:\\pyf\\py311\\Lib\\threading.py,982,,,
+1,1148,python.exe,3.11.9,9052,3,0x26dedce0110,thread,Thread.run,C:\\pyf\\py311\\Lib\\threading.py,982,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO001148_note'), _kwargs={}, _daemonic=True, _ident=9052, _native_id=9052, _tstate_lock=<_thread.lock object 0x26dee5e2880>, …)"
+0,1148,python.exe,3.11.9,9052,4,0x26dedce0090,thread,Thread._bootstrap_inner,C:\\pyf\\py311\\Lib\\threading.py,1045,,,
+1,1148,python.exe,3.11.9,9052,4,0x26dedce0090,thread,Thread._bootstrap_inner,C:\\pyf\\py311\\Lib\\threading.py,1045,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO001148_note'), _kwargs={}, _daemonic=True, _ident=9052, _native_id=9052, _tstate_lock=<_thread.lock object 0x26dee5e2880>, …)"
+0,1148,python.exe,3.11.9,9052,5,0x26dedce0020,thread,Thread._bootstrap,C:\\pyf\\py311\\Lib\\threading.py,1002,,,
+1,1148,python.exe,3.11.9,9052,5,0x26dedce0020,thread,Thread._bootstrap,C:\\pyf\\py311\\Lib\\threading.py,1002,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO001148_note'), _kwargs={}, _daemonic=True, _ident=9052, _native_id=9052, _tstate_lock=<_thread.lock object 0x26dee5e2880>, …)"
+0,1148,python.exe,3.11.9,7176,0,0x26dedcd0020,thread,<module>,C:\\pyf\\scen\\inspect_target.py,198,,,
+0,1148,python.exe,3.11.9,0,0,0x26dee55f970,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,,,
+1,1148,python.exe,3.11.9,0,0,0x26dee55f970,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,start,local,41
+1,1148,python.exe,3.11.9,0,0,0x26dee55f970,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,label,local,'PYFO001148_gen'
+1,1148,python.exe,3.11.9,0,0,0x26dee55f970,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,total,local,42
+0,1148,python.exe,3.11.9,0,1,0x26dee55f8a0,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,,,
+1,1148,python.exe,3.11.9,0,1,0x26dee55f8a0,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,url,local,'http://c2.invalid/PYFO001148'
+1,1148,python.exe,3.11.9,0,1,0x26dee55f8a0,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,token,local,'PYFO001148_coro'
+0,1148,python.exe,3.11.9,0,2,0x26dee5291d0,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,,,
+1,1148,python.exe,3.11.9,0,2,0x26dee5291d0,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,self,local,<Gate object 0x26dee5e2450>
+0,544,python.exe,3.12.10,9104,0,0x148a34c02a0,thread,Condition.wait,C:\\pyf\\py312\\Lib\\threading.py,355,,,
+1,544,python.exe,3.12.10,9104,0,0x148a34c02a0,thread,Condition.wait,C:\\pyf\\py312\\Lib\\threading.py,355,self,local,"Condition(_lock=<_thread.lock object 0x148a3db41c0>, acquire=<builtin_function_or_method object 0x148a3d9a2a0>, release=<builtin_function_or_method object 0x148a3d9a660>, _waiters=deque([<_thread.lock object 0x148a3db4b80>]))"
+1,544,python.exe,3.12.10,9104,0,0x148a34c02a0,thread,Condition.wait,C:\\pyf\\py312\\Lib\\threading.py,355,timeout,local,None
+1,544,python.exe,3.12.10,9104,0,0x148a34c02a0,thread,Condition.wait,C:\\pyf\\py312\\Lib\\threading.py,355,waiter,local,<_thread.lock object 0x148a3db4b80>
+1,544,python.exe,3.12.10,9104,0,0x148a34c02a0,thread,Condition.wait,C:\\pyf\\py312\\Lib\\threading.py,355,saved_state,local,None
+1,544,python.exe,3.12.10,9104,0,0x148a34c02a0,thread,Condition.wait,C:\\pyf\\py312\\Lib\\threading.py,355,gotit,local,False
+0,544,python.exe,3.12.10,9104,1,0x148a34c0210,thread,Event.wait,C:\\pyf\\py312\\Lib\\threading.py,655,,,
+1,544,python.exe,3.12.10,9104,1,0x148a34c0210,thread,Event.wait,C:\\pyf\\py312\\Lib\\threading.py,655,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x148a3db41c0>, acquire=<builtin_function_or_method object 0x148a3d9a2a0>, release=<builtin_function_or_method object 0x148a3d9a660>, _waiters=<deque 0x148a3d513f0 len=1>), _flag=False)"
+1,544,python.exe,3.12.10,9104,1,0x148a34c0210,thread,Event.wait,C:\\pyf\\py312\\Lib\\threading.py,655,timeout,local,None
+1,544,python.exe,3.12.10,9104,1,0x148a34c0210,thread,Event.wait,C:\\pyf\\py312\\Lib\\threading.py,655,signaled,local,False
+0,544,python.exe,3.12.10,9104,2,0x148a34c0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,,,
+1,544,python.exe,3.12.10,9104,2,0x148a34c0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,n,local,5
+1,544,python.exe,3.12.10,9104,2,0x148a34c0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,note,local,'PYFO000544_note'
+1,544,python.exe,3.12.10,9104,2,0x148a34c0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,secret,local,'FAKE-PYFO000544-WORKER-5'
+1,544,python.exe,3.12.10,9104,2,0x148a34c0188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,count,local,15
+0,544,python.exe,3.12.10,9104,3,0x148a34c0110,thread,Thread.run,C:\\pyf\\py312\\Lib\\threading.py,1012,,,
+1,544,python.exe,3.12.10,9104,3,0x148a34c0110,thread,Thread.run,C:\\pyf\\py312\\Lib\\threading.py,1012,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO000544_note'), _kwargs={}, _daemonic=True, _ident=9104, _native_id=9104, _tstate_lock=<_thread.lock object 0x148a3db4b40>, …)"
+0,544,python.exe,3.12.10,9104,4,0x148a34c0090,thread,Thread._bootstrap_inner,C:\\pyf\\py312\\Lib\\threading.py,1075,,,
+1,544,python.exe,3.12.10,9104,4,0x148a34c0090,thread,Thread._bootstrap_inner,C:\\pyf\\py312\\Lib\\threading.py,1075,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO000544_note'), _kwargs={}, _daemonic=True, _ident=9104, _native_id=9104, _tstate_lock=<_thread.lock object 0x148a3db4b40>, …)"
+0,544,python.exe,3.12.10,9104,5,0x148a34c0020,thread,Thread._bootstrap,C:\\pyf\\py312\\Lib\\threading.py,1032,,,
+1,544,python.exe,3.12.10,9104,5,0x148a34c0020,thread,Thread._bootstrap,C:\\pyf\\py312\\Lib\\threading.py,1032,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO000544_note'), _kwargs={}, _daemonic=True, _ident=9104, _native_id=9104, _tstate_lock=<_thread.lock object 0x148a3db4b40>, …)"
+0,544,python.exe,3.12.10,5772,0,0x148a34b0020,thread,<module>,C:\\pyf\\scen\\inspect_target.py,198,,,
+0,544,python.exe,3.12.10,0,0,0x148a3d61c28,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,,,
+1,544,python.exe,3.12.10,0,0,0x148a3d61c28,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,start,local,41
+1,544,python.exe,3.12.10,0,0,0x148a3d61c28,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,label,local,'PYFO000544_gen'
+1,544,python.exe,3.12.10,0,0,0x148a3d61c28,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,total,local,42
+0,544,python.exe,3.12.10,0,1,0x148a3d61cf8,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,,,
+1,544,python.exe,3.12.10,0,1,0x148a3d61cf8,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,url,local,'http://c2.invalid/PYFO000544'
+1,544,python.exe,3.12.10,0,1,0x148a3d61cf8,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,token,local,'PYFO000544_coro'
+0,544,python.exe,3.12.10,0,2,0x148a36cf808,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,,,
+1,544,python.exe,3.12.10,0,2,0x148a36cf808,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,self,local,<Gate object 0x148a3d8fdd0>
+0,7388,python.exe,3.13.17,9124,0,0x29b85c202a0,thread,Condition.wait,C:\\pyf\\py313\\Lib\\threading.py,359,,,
+1,7388,python.exe,3.13.17,9124,0,0x29b85c202a0,thread,Condition.wait,C:\\pyf\\py313\\Lib\\threading.py,359,self,local,"Condition(_lock=<_thread.lock object 0x29b866d5190>, acquire=<builtin_function_or_method object 0x29b866d8220>, release=<builtin_function_or_method object 0x29b866d8180>, _waiters=deque([<_thread.lock object 0x29b866d5410>]))"
+1,7388,python.exe,3.13.17,9124,0,0x29b85c202a0,thread,Condition.wait,C:\\pyf\\py313\\Lib\\threading.py,359,timeout,local,None
+1,7388,python.exe,3.13.17,9124,0,0x29b85c202a0,thread,Condition.wait,C:\\pyf\\py313\\Lib\\threading.py,359,waiter,local,<_thread.lock object 0x29b866d5410>
+1,7388,python.exe,3.13.17,9124,0,0x29b85c202a0,thread,Condition.wait,C:\\pyf\\py313\\Lib\\threading.py,359,saved_state,local,None
+1,7388,python.exe,3.13.17,9124,0,0x29b85c202a0,thread,Condition.wait,C:\\pyf\\py313\\Lib\\threading.py,359,gotit,local,False
+0,7388,python.exe,3.13.17,9124,1,0x29b85c20210,thread,Event.wait,C:\\pyf\\py313\\Lib\\threading.py,660,,,
+1,7388,python.exe,3.13.17,9124,1,0x29b85c20210,thread,Event.wait,C:\\pyf\\py313\\Lib\\threading.py,660,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x29b866d5190>, acquire=<builtin_function_or_method object 0x29b866d8220>, release=<builtin_function_or_method object 0x29b866d8180>, _waiters=<deque 0x29b86644d60 len=1>), _flag=False)"
+1,7388,python.exe,3.13.17,9124,1,0x29b85c20210,thread,Event.wait,C:\\pyf\\py313\\Lib\\threading.py,660,timeout,local,None
+1,7388,python.exe,3.13.17,9124,1,0x29b85c20210,thread,Event.wait,C:\\pyf\\py313\\Lib\\threading.py,660,signaled,local,False
+0,7388,python.exe,3.13.17,9124,2,0x29b85c20188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,,,
+1,7388,python.exe,3.13.17,9124,2,0x29b85c20188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,n,local,5
+1,7388,python.exe,3.13.17,9124,2,0x29b85c20188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,note,local,'PYFO007388_note'
+1,7388,python.exe,3.13.17,9124,2,0x29b85c20188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,secret,local,'FAKE-PYFO007388-WORKER-5'
+1,7388,python.exe,3.13.17,9124,2,0x29b85c20188,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,count,local,15
+0,7388,python.exe,3.13.17,9124,3,0x29b85c20110,thread,Thread.run,C:\\pyf\\py313\\Lib\\threading.py,995,,,
+1,7388,python.exe,3.13.17,9124,3,0x29b85c20110,thread,Thread.run,C:\\pyf\\py313\\Lib\\threading.py,995,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO007388_note'), _kwargs={}, _daemonic=True, _ident=9124, _native_id=9124, _handle=<_thread._ThreadHandle object 0x29b866c50f0>, …)"
+0,7388,python.exe,3.13.17,9124,4,0x29b85c20090,thread,Thread._bootstrap_inner,C:\\pyf\\py313\\Lib\\threading.py,1044,,,
+1,7388,python.exe,3.13.17,9124,4,0x29b85c20090,thread,Thread._bootstrap_inner,C:\\pyf\\py313\\Lib\\threading.py,1044,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO007388_note'), _kwargs={}, _daemonic=True, _ident=9124, _native_id=9124, _handle=<_thread._ThreadHandle object 0x29b866c50f0>, …)"
+0,7388,python.exe,3.13.17,9124,5,0x29b85c20020,thread,Thread._bootstrap,C:\\pyf\\py313\\Lib\\threading.py,1015,,,
+1,7388,python.exe,3.13.17,9124,5,0x29b85c20020,thread,Thread._bootstrap,C:\\pyf\\py313\\Lib\\threading.py,1015,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO007388_note'), _kwargs={}, _daemonic=True, _ident=9124, _native_id=9124, _handle=<_thread._ThreadHandle object 0x29b866c50f0>, …)"
+0,7388,python.exe,3.13.17,4060,0,0x29b85c10020,thread,<module>,C:\\pyf\\scen\\inspect_target.py,198,,,
+0,7388,python.exe,3.13.17,0,0,0x29b866a5b58,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,,,
+1,7388,python.exe,3.13.17,0,0,0x29b866a5b58,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,start,local,41
+1,7388,python.exe,3.13.17,0,0,0x29b866a5b58,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,label,local,'PYFO007388_gen'
+1,7388,python.exe,3.13.17,0,0,0x29b866a5b58,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,total,local,42
+0,7388,python.exe,3.13.17,0,1,0x29b866a5e98,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,,,
+1,7388,python.exe,3.13.17,0,1,0x29b866a5e98,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,url,local,'http://c2.invalid/PYFO007388'
+1,7388,python.exe,3.13.17,0,1,0x29b866a5e98,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,token,local,'PYFO007388_coro'
+0,7388,python.exe,3.13.17,0,2,0x29b865c1ac8,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,,,
+1,7388,python.exe,3.13.17,0,2,0x29b865c1ac8,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,self,local,<Gate object 0x29b8660bcb0>
+0,4236,python.exe,3.14.10,9064,0,0x1dcba3702d8,thread,Condition.wait,C:\\pyf\\py314\\Lib\\threading.py,369,,,
+1,4236,python.exe,3.14.10,9064,0,0x1dcba3702d8,thread,Condition.wait,C:\\pyf\\py314\\Lib\\threading.py,369,self,local,"Condition(_lock=<_thread.lock object 0x1dcbacef5d0>, _waiters=deque([<_thread.lock object 0x1dcbacef390>]), acquire=<builtin_function_or_method object 0x1dcbace0b30>, locked=<builtin_function_or_method object 0x1dcbace1760>, release=<builtin_function_or_method object 0x1dcbace1530>)"
+1,4236,python.exe,3.14.10,9064,0,0x1dcba3702d8,thread,Condition.wait,C:\\pyf\\py314\\Lib\\threading.py,369,timeout,local,None
+1,4236,python.exe,3.14.10,9064,0,0x1dcba3702d8,thread,Condition.wait,C:\\pyf\\py314\\Lib\\threading.py,369,waiter,local,<_thread.lock object 0x1dcbacef390>
+1,4236,python.exe,3.14.10,9064,0,0x1dcba3702d8,thread,Condition.wait,C:\\pyf\\py314\\Lib\\threading.py,369,saved_state,local,None
+1,4236,python.exe,3.14.10,9064,0,0x1dcba3702d8,thread,Condition.wait,C:\\pyf\\py314\\Lib\\threading.py,369,gotit,local,False
+0,4236,python.exe,3.14.10,9064,1,0x1dcba370238,thread,Event.wait,C:\\pyf\\py314\\Lib\\threading.py,671,,,
+1,4236,python.exe,3.14.10,9064,1,0x1dcba370238,thread,Event.wait,C:\\pyf\\py314\\Lib\\threading.py,671,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x1dcbacef5d0>, _waiters=<deque 0x1dcbac98e50 len=1>, acquire=<builtin_function_or_method object 0x1dcbace0b30>, locked=<builtin_function_or_method object 0x1dcbace1760>, release=<builtin_function_or_method object 0x1dcbace1530>), _flag=False)"
+1,4236,python.exe,3.14.10,9064,1,0x1dcba370238,thread,Event.wait,C:\\pyf\\py314\\Lib\\threading.py,671,timeout,local,None
+1,4236,python.exe,3.14.10,9064,1,0x1dcba370238,thread,Event.wait,C:\\pyf\\py314\\Lib\\threading.py,671,signaled,local,False
+0,4236,python.exe,3.14.10,9064,2,0x1dcba3701a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,,,
+1,4236,python.exe,3.14.10,9064,2,0x1dcba3701a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,n,local,5
+1,4236,python.exe,3.14.10,9064,2,0x1dcba3701a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,note,local,'PYFO004236_note'
+1,4236,python.exe,3.14.10,9064,2,0x1dcba3701a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,secret,local,'FAKE-PYFO004236-WORKER-5'
+1,4236,python.exe,3.14.10,9064,2,0x1dcba3701a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,count,local,15
+0,4236,python.exe,3.14.10,9064,3,0x1dcba370128,thread,Thread.run,C:\\pyf\\py314\\Lib\\threading.py,1025,,,
+1,4236,python.exe,3.14.10,9064,3,0x1dcba370128,thread,Thread.run,C:\\pyf\\py314\\Lib\\threading.py,1025,self,local,"Thread(_args=(5, 'PYFO004236_note'), _context=<_contextvars.Context object 0x1dcbacef440>, _daemonic=True, _ident=9064, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x1dcba530860>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x1dcba558720>, old_sys_excepthook=<builtin_function_or_method object 0x1dcba521a80>, sys_exc_info=<builtin_function_or_method object 0x1dcba521a30>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,4236,python.exe,3.14.10,9064,4,0x1dcba370098,thread,Thread._bootstrap_inner,C:\\pyf\\py314\\Lib\\threading.py,1083,,,
+1,4236,python.exe,3.14.10,9064,4,0x1dcba370098,thread,Thread._bootstrap_inner,C:\\pyf\\py314\\Lib\\threading.py,1083,self,local,"Thread(_args=(5, 'PYFO004236_note'), _context=<_contextvars.Context object 0x1dcbacef440>, _daemonic=True, _ident=9064, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x1dcba530860>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x1dcba558720>, old_sys_excepthook=<builtin_function_or_method object 0x1dcba521a80>, sys_exc_info=<builtin_function_or_method object 0x1dcba521a30>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,4236,python.exe,3.14.10,9064,5,0x1dcba370020,thread,Thread._bootstrap,C:\\pyf\\py314\\Lib\\threading.py,1045,,,
+1,4236,python.exe,3.14.10,9064,5,0x1dcba370020,thread,Thread._bootstrap,C:\\pyf\\py314\\Lib\\threading.py,1045,self,local,"Thread(_args=(5, 'PYFO004236_note'), _context=<_contextvars.Context object 0x1dcbacef440>, _daemonic=True, _ident=9064, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x1dcba530860>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x1dcba558720>, old_sys_excepthook=<builtin_function_or_method object 0x1dcba521a80>, sys_exc_info=<builtin_function_or_method object 0x1dcba521a30>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,4236,python.exe,3.14.10,1516,0,0x1dcba360020,thread,<module>,C:\\pyf\\scen\\inspect_target.py,198,,,
+0,4236,python.exe,3.14.10,0,0,0x1dcbaccd5a8,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,,,
+1,4236,python.exe,3.14.10,0,0,0x1dcbaccd5a8,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,start,local,41
+1,4236,python.exe,3.14.10,0,0,0x1dcbaccd5a8,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,label,local,'PYFO004236_gen'
+1,4236,python.exe,3.14.10,0,0,0x1dcbaccd5a8,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,total,local,42
+0,4236,python.exe,3.14.10,0,1,0x1dcbaccd748,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,,,
+1,4236,python.exe,3.14.10,0,1,0x1dcbaccd748,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,url,local,'http://c2.invalid/PYFO004236'
+1,4236,python.exe,3.14.10,0,1,0x1dcbaccd748,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,token,local,'PYFO004236_coro'
+0,4236,python.exe,3.14.10,0,2,0x1dcbac15048,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,,,
+1,4236,python.exe,3.14.10,0,2,0x1dcbac15048,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,self,local,<Gate object 0x1dcbace8830>
+0,4384,python.exe,3.15.2,4108,0,0x1f1c4ef02d8,thread,Condition.wait,C:\\pyf\\py315\\Lib\\threading.py,363,,,
+1,4384,python.exe,3.15.2,4108,0,0x1f1c4ef02d8,thread,Condition.wait,C:\\pyf\\py315\\Lib\\threading.py,363,self,local,"Condition(_lock=<_thread.lock object 0x1f1c585a990>, _waiters=deque([<_thread.lock object 0x1f1c585abd0>]), acquire=<builtin_function_or_method object 0x1f1c5822d40>, locked=<builtin_function_or_method object 0x1f1c57f4900>, release=<builtin_function_or_method object 0x1f1c57f4a40>)"
+1,4384,python.exe,3.15.2,4108,0,0x1f1c4ef02d8,thread,Condition.wait,C:\\pyf\\py315\\Lib\\threading.py,363,timeout,local,None
+1,4384,python.exe,3.15.2,4108,0,0x1f1c4ef02d8,thread,Condition.wait,C:\\pyf\\py315\\Lib\\threading.py,363,waiter,local,<_thread.lock object 0x1f1c585abd0>
+1,4384,python.exe,3.15.2,4108,0,0x1f1c4ef02d8,thread,Condition.wait,C:\\pyf\\py315\\Lib\\threading.py,363,saved_state,local,None
+1,4384,python.exe,3.15.2,4108,0,0x1f1c4ef02d8,thread,Condition.wait,C:\\pyf\\py315\\Lib\\threading.py,363,gotit,local,False
+0,4384,python.exe,3.15.2,4108,1,0x1f1c4ef0238,thread,Event.wait,C:\\pyf\\py315\\Lib\\threading.py,665,,,
+1,4384,python.exe,3.15.2,4108,1,0x1f1c4ef0238,thread,Event.wait,C:\\pyf\\py315\\Lib\\threading.py,665,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x1f1c585a990>, _waiters=<deque 0x1f1c571d6c0 len=1>, acquire=<builtin_function_or_method object 0x1f1c5822d40>, locked=<builtin_function_or_method object 0x1f1c57f4900>, release=<builtin_function_or_method object 0x1f1c57f4a40>), _flag=False)"
+1,4384,python.exe,3.15.2,4108,1,0x1f1c4ef0238,thread,Event.wait,C:\\pyf\\py315\\Lib\\threading.py,665,timeout,local,None
+1,4384,python.exe,3.15.2,4108,1,0x1f1c4ef0238,thread,Event.wait,C:\\pyf\\py315\\Lib\\threading.py,665,signaled,local,False
+0,4384,python.exe,3.15.2,4108,2,0x1f1c4ef01a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,,,
+1,4384,python.exe,3.15.2,4108,2,0x1f1c4ef01a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,n,local,5
+1,4384,python.exe,3.15.2,4108,2,0x1f1c4ef01a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,note,local,'PYFO004384_note'
+1,4384,python.exe,3.15.2,4108,2,0x1f1c4ef01a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,secret,local,'FAKE-PYFO004384-WORKER-5'
+1,4384,python.exe,3.15.2,4108,2,0x1f1c4ef01a8,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,count,local,15
+0,4384,python.exe,3.15.2,4108,3,0x1f1c4ef0128,thread,Thread.run,C:\\pyf\\py315\\Lib\\threading.py,1161,,,
+1,4384,python.exe,3.15.2,4108,3,0x1f1c4ef0128,thread,Thread.run,C:\\pyf\\py315\\Lib\\threading.py,1161,self,local,"Thread(_args=(5, 'PYFO004384_note'), _context=<_contextvars.Context object 0x1f1c585ab00>, _daemonic=True, _ident=4108, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x1f1c50fd7b0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x1f1c51212b0>, old_sys_excepthook=<builtin_function_or_method object 0x1f1c50f2980>, sys_exc_info=<builtin_function_or_method object 0x1f1c50f2930>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,4384,python.exe,3.15.2,4108,4,0x1f1c4ef0098,thread,Thread._bootstrap_inner,C:\\pyf\\py315\\Lib\\threading.py,1219,,,
+1,4384,python.exe,3.15.2,4108,4,0x1f1c4ef0098,thread,Thread._bootstrap_inner,C:\\pyf\\py315\\Lib\\threading.py,1219,self,local,"Thread(_args=(5, 'PYFO004384_note'), _context=<_contextvars.Context object 0x1f1c585ab00>, _daemonic=True, _ident=4108, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x1f1c50fd7b0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x1f1c51212b0>, old_sys_excepthook=<builtin_function_or_method object 0x1f1c50f2980>, sys_exc_info=<builtin_function_or_method object 0x1f1c50f2930>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,4384,python.exe,3.15.2,4108,5,0x1f1c4ef0020,thread,Thread._bootstrap,C:\\pyf\\py315\\Lib\\threading.py,1181,,,
+1,4384,python.exe,3.15.2,4108,5,0x1f1c4ef0020,thread,Thread._bootstrap,C:\\pyf\\py315\\Lib\\threading.py,1181,self,local,"Thread(_args=(5, 'PYFO004384_note'), _context=<_contextvars.Context object 0x1f1c585ab00>, _daemonic=True, _ident=4108, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x1f1c50fd7b0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x1f1c51212b0>, old_sys_excepthook=<builtin_function_or_method object 0x1f1c50f2980>, sys_exc_info=<builtin_function_or_method object 0x1f1c50f2930>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,4384,python.exe,3.15.2,756,0,0x1f1c4ee0020,thread,<module>,C:\\pyf\\scen\\inspect_target.py,198,,,
+0,4384,python.exe,3.15.2,0,0,0x1f1c581d268,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,,,
+1,4384,python.exe,3.15.2,0,0,0x1f1c581d268,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,start,local,41
+1,4384,python.exe,3.15.2,0,0,0x1f1c581d268,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,label,local,'PYFO004384_gen'
+1,4384,python.exe,3.15.2,0,0,0x1f1c581d268,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,total,local,42
+0,4384,python.exe,3.15.2,0,1,0x1f1c5769ba8,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,,,
+1,4384,python.exe,3.15.2,0,1,0x1f1c5769ba8,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,url,local,'http://c2.invalid/PYFO004384'
+1,4384,python.exe,3.15.2,0,1,0x1f1c5769ba8,coroutine:suspended_yield_from,fetch,C:\\pyf\\scen\\inspect_target.py,130,token,local,'PYFO004384_coro'
+0,4384,python.exe,3.15.2,0,2,0x1f1c509bd48,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,,,
+1,4384,python.exe,3.15.2,0,2,0x1f1c509bd48,generator:suspended,Gate.__await__,C:\\pyf\\scen\\inspect_target.py,125,self,local,<Gate object 0x1f1c578be00>
+0,8136,python.exe,3.8.10,9112,0,0x21614f32ab0,thread,wait,C:\\pyf\\py38\\lib\\threading.py,302,,,
+1,8136,python.exe,3.8.10,9112,0,0x21614f32ab0,thread,wait,C:\\pyf\\py38\\lib\\threading.py,302,self,local,"Condition(_lock=<_thread.lock object 0x21615073ea0>, acquire=<builtin_function_or_method object 0x21615066c20>, release=<builtin_function_or_method object 0x21615066b80>, _waiters=deque([<_thread.lock object 0x2161507ea80>]))"
+1,8136,python.exe,3.8.10,9112,0,0x21614f32ab0,thread,wait,C:\\pyf\\py38\\lib\\threading.py,302,timeout,local,None
+1,8136,python.exe,3.8.10,9112,0,0x21614f32ab0,thread,wait,C:\\pyf\\py38\\lib\\threading.py,302,waiter,local,<_thread.lock object 0x2161507ea80>
+1,8136,python.exe,3.8.10,9112,0,0x21614f32ab0,thread,wait,C:\\pyf\\py38\\lib\\threading.py,302,saved_state,local,None
+1,8136,python.exe,3.8.10,9112,0,0x21614f32ab0,thread,wait,C:\\pyf\\py38\\lib\\threading.py,302,gotit,local,False
+0,8136,python.exe,3.8.10,9112,1,0x2161503f040,thread,wait,C:\\pyf\\py38\\lib\\threading.py,558,,,
+1,8136,python.exe,3.8.10,9112,1,0x2161503f040,thread,wait,C:\\pyf\\py38\\lib\\threading.py,558,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x21615073ea0>, acquire=<builtin_function_or_method object 0x21615066c20>, release=<builtin_function_or_method object 0x21615066b80>, _waiters=<deque 0x21615078ac0 len=1>), _flag=False)"
+1,8136,python.exe,3.8.10,9112,1,0x2161503f040,thread,wait,C:\\pyf\\py38\\lib\\threading.py,558,timeout,local,None
+1,8136,python.exe,3.8.10,9112,1,0x2161503f040,thread,wait,C:\\pyf\\py38\\lib\\threading.py,558,signaled,local,False
+0,8136,python.exe,3.8.10,9112,2,0x2161508e740,thread,worker,inspect_target.py,155,,,
+1,8136,python.exe,3.8.10,9112,2,0x2161508e740,thread,worker,inspect_target.py,155,n,local,5
+1,8136,python.exe,3.8.10,9112,2,0x2161508e740,thread,worker,inspect_target.py,155,note,local,'PYFO008136_note'
+1,8136,python.exe,3.8.10,9112,2,0x2161508e740,thread,worker,inspect_target.py,155,secret,local,'FAKE-PYFO008136-WORKER-5'
+1,8136,python.exe,3.8.10,9112,2,0x2161508e740,thread,worker,inspect_target.py,155,count,local,15
+0,8136,python.exe,3.8.10,9112,3,0x2161508e580,thread,run,C:\\pyf\\py38\\lib\\threading.py,870,,,
+1,8136,python.exe,3.8.10,9112,3,0x2161508e580,thread,run,C:\\pyf\\py38\\lib\\threading.py,870,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO008136_note'), _kwargs={}, _daemonic=True, _ident=9112, _native_id=9112, _tstate_lock=<_thread.lock object 0x2161507ec60>, …)"
+0,8136,python.exe,3.8.10,9112,4,0x21614ff4440,thread,_bootstrap_inner,C:\\pyf\\py38\\lib\\threading.py,932,,,
+1,8136,python.exe,3.8.10,9112,4,0x21614ff4440,thread,_bootstrap_inner,C:\\pyf\\py38\\lib\\threading.py,932,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO008136_note'), _kwargs={}, _daemonic=True, _ident=9112, _native_id=9112, _tstate_lock=<_thread.lock object 0x2161507ec60>, …)"
+0,8136,python.exe,3.8.10,9112,5,0x2161508e3c0,thread,_bootstrap,C:\\pyf\\py38\\lib\\threading.py,890,,,
+1,8136,python.exe,3.8.10,9112,5,0x2161508e3c0,thread,_bootstrap,C:\\pyf\\py38\\lib\\threading.py,890,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO008136_note'), _kwargs={}, _daemonic=True, _ident=9112, _native_id=9112, _tstate_lock=<_thread.lock object 0x2161507ec60>, …)"
+0,8136,python.exe,3.8.10,3532,0,0x21614cac440,thread,<module>,inspect_target.py,198,,,
+0,8136,python.exe,3.8.10,0,0,0x2161508bc10,generator:suspended,counter,inspect_target.py,120,,,
+1,8136,python.exe,3.8.10,0,0,0x2161508bc10,generator:suspended,counter,inspect_target.py,120,start,local,41
+1,8136,python.exe,3.8.10,0,0,0x2161508bc10,generator:suspended,counter,inspect_target.py,120,label,local,'PYFO008136_gen'
+1,8136,python.exe,3.8.10,0,0,0x2161508bc10,generator:suspended,counter,inspect_target.py,120,total,local,42
+0,8136,python.exe,3.8.10,0,1,0x216150901e0,coroutine:suspended,fetch,inspect_target.py,130,,,
+1,8136,python.exe,3.8.10,0,1,0x216150901e0,coroutine:suspended,fetch,inspect_target.py,130,url,local,'http://c2.invalid/PYFO008136'
+1,8136,python.exe,3.8.10,0,1,0x216150901e0,coroutine:suspended,fetch,inspect_target.py,130,token,local,'PYFO008136_coro'
+0,8136,python.exe,3.8.10,0,2,0x21615077e50,generator:suspended,__await__,inspect_target.py,125,,,
+1,8136,python.exe,3.8.10,0,2,0x21615077e50,generator:suspended,__await__,inspect_target.py,125,self,local,<Gate object 0x21615073bb0>
+0,5468,python.exe,3.9.13,9212,0,0x260fc99cd50,thread,wait,C:\\pyf\\py39\\lib\\threading.py,312,,,
+1,5468,python.exe,3.9.13,9212,0,0x260fc99cd50,thread,wait,C:\\pyf\\py39\\lib\\threading.py,312,self,local,"Condition(_lock=<_thread.lock object 0x260fc973480>, acquire=<builtin_function_or_method object 0x260fcb80e00>, release=<builtin_function_or_method object 0x260fcb80e50>, _waiters=deque([<_thread.lock object 0x260fcb875d0>]))"
+1,5468,python.exe,3.9.13,9212,0,0x260fc99cd50,thread,wait,C:\\pyf\\py39\\lib\\threading.py,312,timeout,local,None
+1,5468,python.exe,3.9.13,9212,0,0x260fc99cd50,thread,wait,C:\\pyf\\py39\\lib\\threading.py,312,waiter,local,<_thread.lock object 0x260fcb875d0>
+1,5468,python.exe,3.9.13,9212,0,0x260fc99cd50,thread,wait,C:\\pyf\\py39\\lib\\threading.py,312,saved_state,local,None
+1,5468,python.exe,3.9.13,9212,0,0x260fc99cd50,thread,wait,C:\\pyf\\py39\\lib\\threading.py,312,gotit,local,False
+0,5468,python.exe,3.9.13,9212,1,0x260fcb84b80,thread,wait,C:\\pyf\\py39\\lib\\threading.py,581,,,
+1,5468,python.exe,3.9.13,9212,1,0x260fcb84b80,thread,wait,C:\\pyf\\py39\\lib\\threading.py,581,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x260fc973480>, acquire=<builtin_function_or_method object 0x260fcb80e00>, release=<builtin_function_or_method object 0x260fcb80e50>, _waiters=<deque 0x260fc9772e0 len=1>), _flag=False)"
+1,5468,python.exe,3.9.13,9212,1,0x260fcb84b80,thread,wait,C:\\pyf\\py39\\lib\\threading.py,581,timeout,local,None
+1,5468,python.exe,3.9.13,9212,1,0x260fcb84b80,thread,wait,C:\\pyf\\py39\\lib\\threading.py,581,signaled,local,False
+0,5468,python.exe,3.9.13,9212,2,0x260fcb8a740,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,,,
+1,5468,python.exe,3.9.13,9212,2,0x260fcb8a740,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,n,local,5
+1,5468,python.exe,3.9.13,9212,2,0x260fcb8a740,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,note,local,'PYFO005468_note'
+1,5468,python.exe,3.9.13,9212,2,0x260fcb8a740,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,secret,local,'FAKE-PYFO005468-WORKER-5'
+1,5468,python.exe,3.9.13,9212,2,0x260fcb8a740,thread,worker,C:\\pyf\\scen\\inspect_target.py,155,count,local,15
+0,5468,python.exe,3.9.13,9212,3,0x260fcb8a580,thread,run,C:\\pyf\\py39\\lib\\threading.py,917,,,
+1,5468,python.exe,3.9.13,9212,3,0x260fcb8a580,thread,run,C:\\pyf\\py39\\lib\\threading.py,917,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005468_note'), _kwargs={}, _daemonic=True, _ident=9212, _native_id=9212, _tstate_lock=<_thread.lock object 0x260fcb87600>, …)"
+0,5468,python.exe,3.9.13,9212,4,0x260fc959840,thread,_bootstrap_inner,C:\\pyf\\py39\\lib\\threading.py,980,,,
+1,5468,python.exe,3.9.13,9212,4,0x260fc959840,thread,_bootstrap_inner,C:\\pyf\\py39\\lib\\threading.py,980,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005468_note'), _kwargs={}, _daemonic=True, _ident=9212, _native_id=9212, _tstate_lock=<_thread.lock object 0x260fcb87600>, …)"
+0,5468,python.exe,3.9.13,9212,5,0x260fcb8a3c0,thread,_bootstrap,C:\\pyf\\py39\\lib\\threading.py,937,,,
+1,5468,python.exe,3.9.13,9212,5,0x260fcb8a3c0,thread,_bootstrap,C:\\pyf\\py39\\lib\\threading.py,937,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005468_note'), _kwargs={}, _daemonic=True, _ident=9212, _native_id=9212, _tstate_lock=<_thread.lock object 0x260fcb87600>, …)"
+0,5468,python.exe,3.9.13,1144,0,0x260fbeab420,thread,<module>,C:\\pyf\\scen\\inspect_target.py,198,,,
+0,5468,python.exe,3.9.13,0,0,0x260fcb88c10,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,,,
+1,5468,python.exe,3.9.13,0,0,0x260fcb88c10,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,start,local,41
+1,5468,python.exe,3.9.13,0,0,0x260fcb88c10,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,label,local,'PYFO005468_gen'
+1,5468,python.exe,3.9.13,0,0,0x260fcb88c10,generator:suspended,counter,C:\\pyf\\scen\\inspect_target.py,120,total,local,42
+0,5468,python.exe,3.9.13,0,1,0x260fcb81d40,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,,,
+1,5468,python.exe,3.9.13,0,1,0x260fcb81d40,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,url,local,'http://c2.invalid/PYFO005468'
+1,5468,python.exe,3.9.13,0,1,0x260fcb81d40,coroutine:suspended,fetch,C:\\pyf\\scen\\inspect_target.py,130,token,local,'PYFO005468_coro'
+0,5468,python.exe,3.9.13,0,2,0x260fc908e50,generator:suspended,__await__,C:\\pyf\\scen\\inspect_target.py,125,,,
+1,5468,python.exe,3.9.13,0,2,0x260fc908e50,generator:suspended,__await__,C:\\pyf\\scen\\inspect_target.py,125,self,local,<Gate object 0x260fc973310>
+

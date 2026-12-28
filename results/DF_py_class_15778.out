@@ -1,0 +1,56 @@
+Generation 0 at address: 0x8b52b0 has 431 objects.
+Generation 1 at address: 0x8b52c8 has 2020 objects.
+Generation 2 at address: 0x8b52e0 has 5373 objects.
+Total plugin execution time: 32.7126 seconds
+TreeDepth,PID,Gen.,Obj_Type,       Obj_Name,                Obj_Addr,                    Obj_Value
+0,15778,2,str                 ,__name__            ,0x75e591c3d230      ,          __main__
+0,15778,2,str                 ,__doc__             ,0xe5d8220           ,"          Benign re-implementations of evasion techniques from the Hala Ali (2026) taxonomy
+                                                                                                  that the existing Python-runtime plugins miss (our reading of the technique names;
+                                                                                                  see PROGRESS.md ""검토 필요"").
+                                                                                                  
+                                                                                                  usage: python3.X taxonomy_target.py NAME {poc|control}
+                                                                                                  Prints one JSON line of ground truth (object addresses = id()) and idles.
+                                                                                                  Payloads only hold fake strings (""http://c2.invalid/..."", fake keys); nothing
+                                                                                                  touches the network or the disk. ``control`` imports the same modules and does
+                                                                                                  none of the tricks (false-positive baseline).
+                                                                                                  
+                                                                                                    1.12 Dict-Only Execution    payload exec'd into a bare dict, never a module
+                                                                                                    1.15 Finalizer Resurrection object whose __del__ stores itself again
+                                                                                                    2.1  Type Pointer Swap      module object whose ob_type is overwritten (ctypes)
+                                                                                                                                with an unrelated, layout-compatible class
+                                                                                                    2.2  Type Name Spoofing     class renamed to ""function"", __module__ ""builtins""
+                                                                                                    2.3  Custom Type Mimicry    ModuleType subclass holding the payload, kept out
+                                                                                                                                of sys.modules
+                                                                                                    2.4  Namespace Substitution sys.modules[""base64""] replaced by a namespace object;
+                                                                                                                                a registered module whose __builtins__ is a fake dict
+                                                                                                    3.4  Marshal Serialization  marshalled payload kept and executed
+                                                                                                  "
+0,15778,2,NoneType            ,__package__         ,0x86f9e0            ,          None
+0,15778,2,SourceFileLoader    ,__loader__          ,0x75e591ccc4c0      ,"          {'name': '__main__', 'path': '/home/pyf/taxonomy_target.py'}"
+0,15778,2,NoneType            ,__spec__            ,0x86f9e0            ,          None
+0,15778,2,dict                ,__annotations__     ,0x75e591c8ef00      ,          {}
+0,15778,2,module              ,__builtins__        ,0x75e591ca6360      ,          <'builtins' at 0x75e591ca6360>
+0,15778,2,str                 ,__file__            ,0x75e591c46530      ,          /home/pyf/taxonomy_target.py
+0,15778,2,NoneType            ,__cached__          ,0x86f9e0            ,          None
+0,15778,2,module              ,base64              ,0x75e5915430e0      ,          <'base64' at 0x75e5915430e0>
+0,15778,2,module              ,ctypes              ,0x75e5915846d0      ,          <'ctypes' at 0x75e5915846d0>
+0,15778,2,module              ,gc                  ,0x75e591584720      ,          <'gc' at 0x75e591584720>
+0,15778,2,module              ,json                ,0x75e59159b0e0      ,          <'json' at 0x75e59159b0e0>
+0,15778,2,module              ,marshal             ,0x75e591c6e400      ,          <'marshal' at 0x75e591c6e400>
+0,15778,2,module              ,os                  ,0x75e591c515e0      ,          <'os' at 0x75e591c515e0>
+0,15778,2,module              ,sys                 ,0x75e591c9aea0      ,          <'sys' at 0x75e591c9aea0>
+0,15778,2,module              ,time                ,0x75e591c8ae50      ,          <'time' at 0x75e591c8ae50>
+0,15778,2,module              ,types               ,0x75e591992c70      ,          <'types' at 0x75e591992c70>
+0,15778,2,str                 ,name                ,0x75e591cc7a30      ,          python3.8
+0,15778,2,str                 ,mode                ,0x75e591cc7a70      ,          control
+0,15778,2,str                 ,TAG                 ,0x75e5915b4f70      ,          PYFT015778
+0,15778,2,dict                ,truth               ,0x75e591c439c0      ,"          {'pid': 15778, 'name': 'python3.8', 'mode': 'control', 'version': '3.8.20', 'tag': 'PYFT015778'}"
+0,15778,2,str                 ,PAYLOAD             ,0x75e591c871e0      ,"          
+                                                                                                  MARKER = ""PYFT015778_%s""
+                                                                                                  def beacon():
+                                                                                                      return ""http://c2.invalid/%s/"" + MARKER
+                                                                                                  "
+0,15778,2,TextIOWrapper       ,f                   ,0x75e5915a0e10      ,          {'mode': 'w'}
+0,15778,2,---------------------,---------------------,---------------------,          ---------------------
+0,15778,2,-----------------   ,--------            ,------------------- ,          -----------------------
+

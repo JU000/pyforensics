@@ -1,0 +1,33 @@
+TreeDepth,PID,Process,Version,TID,Index,Frame,Origin,Function,File,Line,Variable,Kind,Value
+0,1592,python3.15,3.15.2,1598,0,0x7bf46641b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,,,
+1,1592,python3.15,3.15.2,1598,0,0x7bf46641b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,self,local,"Condition(_lock=<_thread.lock object 0x7bf465b8c810>, _waiters=deque([<_thread.lock object 0x7bf465b8ca50>]), acquire=<builtin_function_or_method object 0x7bf465b4bc40>, locked=<builtin_function_or_method object 0x7bf465b15580>, release=<builtin_function_or_method object 0x7bf465b156c0>)"
+1,1592,python3.15,3.15.2,1598,0,0x7bf46641b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,timeout,local,None
+1,1592,python3.15,3.15.2,1598,0,0x7bf46641b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,waiter,local,<_thread.lock object 0x7bf465b8ca50>
+1,1592,python3.15,3.15.2,1598,0,0x7bf46641b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,saved_state,local,None
+1,1592,python3.15,3.15.2,1598,0,0x7bf46641b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,gotit,local,False
+0,1592,python3.15,3.15.2,1598,1,0x7bf46641b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,,,
+1,1592,python3.15,3.15.2,1598,1,0x7bf46641b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7bf465b8c810>, _waiters=<deque 0x7bf465c498a0 len=1>, acquire=<builtin_function_or_method object 0x7bf465b4bc40>, locked=<builtin_function_or_method object 0x7bf465b15580>, release=<builtin_function_or_method object 0x7bf465b156c0>), _flag=False)"
+1,1592,python3.15,3.15.2,1598,1,0x7bf46641b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,timeout,local,None
+1,1592,python3.15,3.15.2,1598,1,0x7bf46641b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,signaled,local,False
+0,1592,python3.15,3.15.2,1598,2,0x7bf46641b1a8,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,1592,python3.15,3.15.2,1598,2,0x7bf46641b1a8,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,1592,python3.15,3.15.2,1598,2,0x7bf46641b1a8,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO001592_note'
+1,1592,python3.15,3.15.2,1598,2,0x7bf46641b1a8,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO001592-WORKER-5'
+1,1592,python3.15,3.15.2,1598,2,0x7bf46641b1a8,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,1592,python3.15,3.15.2,1598,3,0x7bf46641b128,thread,Thread.run,/usr/lib/python3.15/threading.py,1161,,,
+1,1592,python3.15,3.15.2,1598,3,0x7bf46641b128,thread,Thread.run,/usr/lib/python3.15/threading.py,1161,self,local,"Thread(_args=(5, 'PYFO001592_note'), _context=<object 0x7bf465b8c980 type@0xa57ac0>, _daemonic=True, _ident=136289608267456, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x7bf4664ed3a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x7bf466514ea0>, old_sys_excepthook=<builtin_function_or_method object 0x7bf4664e2750>, sys_exc_info=<builtin_function_or_method object 0x7bf4664e2700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,1592,python3.15,3.15.2,1598,4,0x7bf46641b098,thread,Thread._bootstrap_inner,/usr/lib/python3.15/threading.py,1219,,,
+1,1592,python3.15,3.15.2,1598,4,0x7bf46641b098,thread,Thread._bootstrap_inner,/usr/lib/python3.15/threading.py,1219,self,local,"Thread(_args=(5, 'PYFO001592_note'), _context=<object 0x7bf465b8c980 type@0xa57ac0>, _daemonic=True, _ident=136289608267456, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x7bf4664ed3a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x7bf466514ea0>, old_sys_excepthook=<builtin_function_or_method object 0x7bf4664e2750>, sys_exc_info=<builtin_function_or_method object 0x7bf4664e2700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,1592,python3.15,3.15.2,1598,5,0x7bf46641b020,thread,Thread._bootstrap,/usr/lib/python3.15/threading.py,1181,,,
+1,1592,python3.15,3.15.2,1598,5,0x7bf46641b020,thread,Thread._bootstrap,/usr/lib/python3.15/threading.py,1181,self,local,"Thread(_args=(5, 'PYFO001592_note'), _context=<object 0x7bf465b8c980 type@0xa57ac0>, _daemonic=True, _ident=136289608267456, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x7bf4664ed3a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x7bf466514ea0>, old_sys_excepthook=<builtin_function_or_method object 0x7bf4664e2750>, sys_exc_info=<builtin_function_or_method object 0x7bf4664e2700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,1592,python3.15,3.15.2,1592,0,0x7bf4666d8020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,1592,python3.15,3.15.2,0,0,0x7bf465b29b58,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,1592,python3.15,3.15.2,0,0,0x7bf465b29b58,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,1592,python3.15,3.15.2,0,0,0x7bf465b29b58,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO001592_gen'
+1,1592,python3.15,3.15.2,0,0,0x7bf465b29b58,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,1592,python3.15,3.15.2,0,1,0x7bf465c91e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,,,
+1,1592,python3.15,3.15.2,0,1,0x7bf465c91e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO001592'
+1,1592,python3.15,3.15.2,0,1,0x7bf465c91e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO001592_coro'
+0,1592,python3.15,3.15.2,0,2,0x7bf46648bd48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,1592,python3.15,3.15.2,0,2,0x7bf46648bd48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7bf465b54590>
+

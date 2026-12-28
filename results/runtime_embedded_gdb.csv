@@ -1,0 +1,13 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,7333,python3.10,3.10.22,default,dynsym+table,0x8feac0,/usr/bin/python3.10,0,0x246873c0,3,"7336,7335,7333",tid:fsbase
+0,7339,python3.12,3.12.3,default,dynsym+table,0xb363c0,/usr/bin/python3.12,0,0xb48e28,3,"7342,7341,7339",tid:tstate+fsbase
+0,7345,python3.13,3.13.18,default,debug_offsets,0x9f6f40,/usr/bin/python3.13,0,0xa0c8a8,3,"7348,7347,7345",tid:tstate+fsbase
+0,7351,python3.14,3.14.10,default,debug_offsets,0xa64e40,/usr/bin/python3.14,0,0xa7b0c0,3,"7354,7353,7351",tid:tstate+fsbase
+0,7357,python3.13t,3.13.18,free-threaded,debug_offsets,0xa7da00,/usr/bin/python3.13t,0,0xa99280,3,"7360,7359,7357",tid:tstate+fsbase
+0,7363,python3.14t,3.14.10,free-threaded,debug_offsets,0xafd1e0,/usr/bin/python3.14t,0,0xb195a0,3,"7366,7365,7363",tid:tstate+fsbase
+0,7369,python3.10,3.10.22,default,dynsym+table,0x575a93fcf918,/home/pyf/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10,0,0x575abba8f710,3,"7372,7371,7369",tid:fsbase
+0,7375,python3.12,3.12.16,default,dynsym+table,0x1373da8,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12,0,0x1386578,3,"7378,7377,7375",tid:tstate+fsbase
+0,7381,python3.13,3.13.18,default,debug_offsets,0x1374c58,/home/pyf/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/bin/python3.13,0,0x138a5c0,3,"7384,7383,7381",tid:tstate+fsbase
+0,7387,python3.14,3.14.10,default,debug_offsets,0x14299b0,/home/pyf/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/bin/python3.14,0,0x143fc30,3,"7390,7389,7387",tid:tstate+fsbase
+0,8363,gdb,3.12.3,default,dynsym+table,0x7bf7b36342e0,/usr/lib/x86_64-linux-gnu/libpython3.12.so.1.0,0,0x7bf7b3646d48,1,8363,tid:tstate+fsbase
+

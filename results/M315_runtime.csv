@@ -1,0 +1,13 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,1467,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,3,"1470,1469,1467",tid:tstate+fsbase
+0,1490,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1490,tid:tstate+fsbase
+0,1514,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,2,"1523,1514",tid:tstate+fsbase
+0,1542,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1542,tid:tstate+fsbase
+0,1544,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1544,tid:tstate+fsbase
+0,1569,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1569,tid:tstate+fsbase
+0,1571,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1571,tid:tstate+fsbase
+0,1592,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,2,"1598,1592",tid:tstate+fsbase
+0,1627,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1627,tid:tstate+fsbase
+0,1628,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1628,tid:tstate+fsbase
+0,1629,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1629,tid:tstate+fsbase
+

@@ -1,0 +1,17 @@
+ren_38 8312 running C:\pyf\rn\v38\svchost.exe
+ren_39 9204 running C:\pyf\rn\v39\RuntimeBroker.exe
+ren_310 8552 running C:\pyf\rn\v310\OneDriveUpd.exe
+ren_311 8668 running C:\pyf\rn\v311\dllhost.exe
+ren_312 6376 running C:\pyf\rn\v312\taskhostw.exe
+ren_313 7444 running C:\pyf\rn\v313\conhostsvc.exe
+ren_314 8328 running C:\pyf\rn\v314\SearchIdx.exe
+ren_315 2580 running C:\pyf\rn\v315\ctfmonsvc.exe
+ctl_38 200 running C:\pyf\py38\python.exe
+ctl_39 156 running C:\pyf\py39\python.exe
+ctl_310 8740 running C:\pyf\py310\python.exe
+ctl_311 844 running C:\pyf\py311\python.exe
+ctl_312 2064 running C:\pyf\py312\python.exe
+ctl_313 7988 running C:\pyf\py313\python.exe
+ctl_314 3804 running C:\pyf\py314\python.exe
+ctl_315 3300 running C:\pyf\py315\python.exe
+{"38": ["svchost.exe", "msvcore8.dll"], "39": ["RuntimeBroker.exe", "python38.dll"], "310": ["OneDriveUpd.exe", "wlansvc10.dll"], "311": ["dllhost.exe", "python312.dll"], "312": ["taskhostw.exe", "netprof12.dll"], "313": ["conhostsvc.exe", "mfcore413.dll"], "314": ["SearchIdx.exe", "d3dcomp14.dll"], "315": ["ctfmonsvc.exe", "winhttp15.dll"]}

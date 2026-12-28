@@ -1,0 +1,5 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6960,python.exe,3.13.17,__main__,module,0x12e7712b060,<module __main__>
+1,6960,python.exe,3.13.17,__main__.__version__,str,0x12e771ce040,'0.11.3'
+1,6960,python.exe,3.13.17,__main__.main,function,0x12e771b34c0,<function main> C:\\pyf\\b5\\vault\\lib\\vaultd\\__main__.py:8
+

@@ -1,0 +1,70 @@
+| Process | PID | Python | `structural` suspicious | `hooks` suspicious | info rows |
+|---|---|---|---|---|---|
+| ansible312 | 4514 | 3.12.3 | 1 | 0 | 161 |
+| ansible312 (child) | 4661 | 3.12.3 | 1 | 0 | 163 |
+| ansible312 (child) | 4677 | 3.14.10 | 6 | 3 | 28 |
+| boto39 | 4511 | 3.9.25 | 1 | 0 | 115 |
+| celery310 | 4507 | 3.10.22 | 9 | 0 | 104 |
+| celery310 (child) | 4524 | 3.10.22 | 9 | 0 | 109 |
+| gunicorn313 | 4513 | 3.13.18 | 0 | 0 | 39 |
+| gunicorn313 (child) | 4518 | 3.13.18 | 4 | 0 | 44 |
+| pandas313 | 4509 | 3.13.18 | 0 | 0 | 69 |
+| scrapy311 | 4512 | 3.11.18 | 12 | 0 | 468 |
+| site | 4505 | 3.12.3 | 0 | 0 | 13 |
+| sklearn312 | 4510 | 3.12.3 | 3 | 0 | 226 |
+| sqlalchemy314 | 4508 | 3.14.10 | 1 | 0 | 258 |
+
+13 processes with rows; false positives: 50 (structural 47, hooks 3)
+
+## Suspicious rows
+
+- ansible312, structural, 1x: namespace-substitution | _openssl.lib | sys.modules['_openssl.lib'] holds a <0x7b6977270640>
+- ansible312 (child), hooks, 1x: monkeypatch | ansible.module_utils.basic._get_all_subclasses | function get_all_subclasses /tmp/ansible_ansible.legacy.command_payload_16f7vix5/ansible_ansible.legacy.command_payload.zip/ansible/module_utils/common/_utils.p
+- ansible312 (child), hooks, 1x: monkeypatch | ansible.module_utils.basic.json_dict_bytes_to_unicode | function container_to_text /tmp/ansible_ansible.legacy.command_payload_16f7vix5/ansible_ansible.legacy.command_payload.zip/ansible/module_utils/common/text/conv
+- ansible312 (child), hooks, 1x: monkeypatch | ansible.module_utils.basic.json_dict_unicode_to_bytes | function container_to_bytes /tmp/ansible_ansible.legacy.command_payload_16f7vix5/ansible_ansible.legacy.command_payload.zip/ansible/module_utils/common/text/con
+- ansible312 (child), structural, 1x: dict-only-execution | __post_init__ | __globals__ 0x7a97eab7f840 is no module's namespace; file="<string> generated for <class 'ansible.module_utils._internal._messages.EventChain'>" globals.__name_
+- ansible312 (child), structural, 1x: dict-only-execution | __post_init__ | __globals__ 0x7a97eabcaa40 is no module's namespace; file="<string> generated for <class 'ansible.module_utils._internal._messages.DeprecationSummary'>" globals
+- ansible312 (child), structural, 1x: dict-only-execution | __post_init__ | __globals__ 0x7a97eabcaf80 is no module's namespace; file="<string> generated for <class 'ansible.module_utils._internal._messages.Event'>" globals.__name__=Non
+- ansible312 (child), structural, 1x: dict-only-execution | __post_init__ | __globals__ 0x7a97eac0ca40 is no module's namespace; file="<string> generated for <class 'ansible.module_utils._internal._datatag._tags.Deprecated'>" globals.__
+- ansible312 (child), structural, 1x: dict-only-execution | __post_init__ | __globals__ 0x7a97eacc5b00 is no module's namespace; file="<string> generated for <class 'ansible.module_utils._internal._messages.PluginInfo'>" globals.__name_
+- ansible312 (child), structural, 1x: dict-only-execution | __post_init__ | __globals__ 0x7a97eaf867c0 is no module's namespace; file="<string> generated for <class 'ansible.module_utils._internal._messages.SummaryBase'>" globals.__name
+- ansible312 (child), structural, 1x: namespace-substitution | _openssl.lib | sys.modules['_openssl.lib'] holds a <0x7b6977270640>
+- boto39, structural, 1x: namespace-substitution | urllib3.packages.six.moves.urllib.parse | sys.modules['urllib3.packages.six.moves.urllib.parse'] is module 'urllib3.packages.six.moves.urllib_parse'
+- celery310, structural, 1x: dict-only-execution | add | __globals__ 0x7019c6133740 is no module's namespace; file='<string>' globals.__name__='tasks' __module__='tasks' keys=['__builtins__', '__name__', 'add']
+- celery310, structural, 1x: dict-only-execution | getraw | __globals__ 0x7019c783e180 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getraw', 'raw', 'setraw']
+- celery310, structural, 1x: dict-only-execution | getvalue | __globals__ 0x7019c6065140 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getvalue', 'setvalue', 'value'
+- celery310, structural, 1x: dict-only-execution | setraw | __globals__ 0x7019c783e180 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getraw', 'raw', 'setraw']
+- celery310, structural, 1x: dict-only-execution | setvalue | __globals__ 0x7019c6065140 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getvalue', 'setvalue', 'value'
+- celery310, structural, 1x: namespace-substitution | celery.execute | sys.modules['celery.execute'] is module 'execute'
+- celery310, structural, 1x: namespace-substitution | celery.log | sys.modules['celery.log'] is module 'log'
+- celery310, structural, 1x: namespace-substitution | celery.messaging | sys.modules['celery.messaging'] is module 'messaging'
+- celery310, structural, 1x: namespace-substitution | celery.registry | sys.modules['celery.registry'] is module 'registry'
+- celery310 (child), structural, 1x: dict-only-execution | add | __globals__ 0x7019c6133740 is no module's namespace; file='<string>' globals.__name__='tasks' __module__='tasks' keys=['__builtins__', '__name__', 'add']
+- celery310 (child), structural, 1x: dict-only-execution | getraw | __globals__ 0x7019c783e180 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getraw', 'raw', 'setraw']
+- celery310 (child), structural, 1x: dict-only-execution | getvalue | __globals__ 0x7019c6065140 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getvalue', 'setvalue', 'value'
+- celery310 (child), structural, 1x: dict-only-execution | setraw | __globals__ 0x7019c783e180 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getraw', 'raw', 'setraw']
+- celery310 (child), structural, 1x: dict-only-execution | setvalue | __globals__ 0x7019c6065140 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'getvalue', 'setvalue', 'value'
+- celery310 (child), structural, 1x: namespace-substitution | celery.execute | sys.modules['celery.execute'] is module 'execute'
+- celery310 (child), structural, 1x: namespace-substitution | celery.log | sys.modules['celery.log'] is module 'log'
+- celery310 (child), structural, 1x: namespace-substitution | celery.messaging | sys.modules['celery.messaging'] is module 'messaging'
+- celery310 (child), structural, 1x: namespace-substitution | celery.registry | sys.modules['celery.registry'] is module 'registry'
+- gunicorn313 (child), structural, 1x: dict-only-execution | <builder:'/'> | __globals__ 0x7361b835b5c0 is no module's namespace; file='<werkzeug routing>' globals.__name__=None __module__=None keys=['__builtins__']; 2 functions with thi
+- gunicorn313 (child), structural, 1x: dict-only-execution | <builder:'/api/<int:n>'> | __globals__ 0x7361b83725c0 is no module's namespace; file='<werkzeug routing>' globals.__name__=None __module__=None keys=['__builtins__']; 2 functions with thi
+- gunicorn313 (child), structural, 1x: dict-only-execution | <builder:'/static/<path:filename>'> | __globals__ 0x7361b87371c0 is no module's namespace; file='<werkzeug routing>' globals.__name__=None __module__=None keys=['__builtins__']; 2 functions with thi
+- gunicorn313 (child), structural, 1x: dict-only-execution | root | __globals__ 0x7361b8372800 is no module's namespace; file='<template>' globals.__name__=None __module__=None keys=['LoopContext', 'Macro', 'Markup', 'Namespace'
+- scrapy311, structural, 1x: code-provenance | twisted.python.threadable | init (lines 73-98) and XLock.__reduce__ (lines 86-87) of '/home/pyf/apps2/scrapy311/lib/python3.11/site-packages/twisted/python/threadable.py' overlap without n
+- scrapy311, structural, 1x: namespace-substitution | _cares.lib | sys.modules['_cares.lib'] holds a <0x723c449e8640>
+- scrapy311, structural, 1x: namespace-substitution | _openssl.lib | sys.modules['_openssl.lib'] holds a <0x723c449e8640>
+- scrapy311, structural, 1x: namespace-substitution | twisted.cred.credentials | sys.modules['twisted.cred.credentials'] holds a _ModuleProxy
+- scrapy311, structural, 1x: namespace-substitution | twisted.internet.reactor | sys.modules['twisted.internet.reactor'] holds a AsyncioSelectorReactor
+- scrapy311, structural, 1x: namespace-substitution | twisted.internet.ssl | sys.modules['twisted.internet.ssl'] holds a _ModuleProxy
+- scrapy311, structural, 1x: namespace-substitution | twisted.python | sys.modules['twisted.python'] holds a _ModuleProxy
+- scrapy311, structural, 1x: namespace-substitution | twisted.python.compat | sys.modules['twisted.python.compat'] holds a _ModuleProxy
+- scrapy311, structural, 1x: namespace-substitution | twisted.python.util | sys.modules['twisted.python.util'] holds a _ModuleProxy
+- scrapy311, structural, 1x: namespace-substitution | twisted.python.win32 | sys.modules['twisted.python.win32'] holds a _ModuleProxy
+- scrapy311, structural, 1x: namespace-substitution | twisted.web.client | sys.modules['twisted.web.client'] holds a _ModuleProxy
+- scrapy311, structural, 1x: namespace-substitution | twisted.web.http | sys.modules['twisted.web.http'] holds a _ModuleProxy
+- sklearn312, structural, 1x: dict-only-execution | _parse_args | __globals__ 0x79d1a206f640 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', '_parse_args', '_parse_args_rvs
+- sklearn312, structural, 1x: dict-only-execution | _parse_args_rvs | __globals__ 0x79d1a206f640 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', '_parse_args', '_parse_args_rvs
+- sklearn312, structural, 1x: dict-only-execution | _parse_args_stats | __globals__ 0x79d1a206f640 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', '_parse_args', '_parse_args_rvs
+- sqlalchemy314, structural, 1x: dict-only-execution | set | __globals__ 0x7206c0607240 is no module's namespace; file='<string>' globals.__name__=None __module__=None keys=['__builtins__', 'attrname', 'code', 'set']

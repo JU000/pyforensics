@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 438" width="1000" height="438" role="img">
+<title>Which plugin reads which part of a Python process</title>
+<rect width="1000" height="438" fill="#fff"/>
+<rect x="12" y="12" width="976" height="414" rx="6" fill="#fff" stroke="#9aa5b1"/>
+<text x="28" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2933" text-anchor="start">Memory of one Python process</text>
+<text x="882" y="39" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606d" text-anchor="end">found and read by</text>
+<rect x="894" y="22" width="74" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="902" y="39" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">runtime</text>
+<text x="28" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#52606d" text-anchor="start">Active state of the program</text>
+<text x="516" y="72" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b5cad" text-anchor="start">Hidden, forged, injected or deleted</text>
+<rect x="28" y="84" width="456" height="104" rx="6" fill="#f5f7fa" stroke="#cbd2d9"/>
+<text x="42" y="110" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2933" text-anchor="start">Threads and frames</text>
+<text x="42" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606d" text-anchor="start">Call stacks, local variables, suspended coroutines</text>
+<rect x="42" y="152" width="58" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="50" y="169" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">stack</text>
+<rect x="28" y="198" width="456" height="104" rx="6" fill="#f5f7fa" stroke="#cbd2d9"/>
+<text x="42" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2933" text-anchor="start">Modules and their contents</text>
+<text x="42" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606d" text-anchor="start">Imports, functions, classes, values, source files</text>
+<rect x="42" y="266" width="74" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="50" y="283" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">modules</text>
+<rect x="124" y="266" width="74" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="132" y="283" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">objects</text>
+<rect x="28" y="312" width="456" height="104" rx="6" fill="#f5f7fa" stroke="#cbd2d9"/>
+<text x="42" y="338" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2933" text-anchor="start">Hook points</text>
+<text x="42" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606d" text-anchor="start">Tracing, audit, import, codecs, replaced functions</text>
+<rect x="42" y="380" width="58" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="50" y="397" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">hooks</text>
+<rect x="516" y="84" width="456" height="104" rx="6" fill="#e8f1fb" stroke="#b6d0ec"/>
+<text x="530" y="110" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2933" text-anchor="start">Code without an owner, and forged objects</text>
+<text x="530" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606d" text-anchor="start">Unattached or marshalled code; false types and names</text>
+<rect x="530" y="152" width="49" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="538" y="169" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">code</text>
+<rect x="587" y="152" width="99" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="595" y="169" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">structural</text>
+<rect x="516" y="198" width="456" height="104" rx="6" fill="#e8f1fb" stroke="#b6d0ec"/>
+<text x="530" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2933" text-anchor="start">Freed memory</text>
+<text x="530" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606d" text-anchor="start">Deleted strings, bytes, code: pymalloc and the C heap</text>
+<rect x="530" y="266" width="58" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="538" y="283" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">freed</text>
+<rect x="596" y="266" width="49" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="604" y="283" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">code</text>
+<rect x="516" y="312" width="456" height="104" rx="6" fill="#e8f1fb" stroke="#b6d0ec"/>
+<text x="530" y="338" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1f2933" text-anchor="start">Remote debugging state</text>
+<text x="530" y="360" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#52606d" text-anchor="start">Path and source of a script injected by sys.remote_exec</text>
+<rect x="530" y="380" width="107" height="24" rx="6" fill="#0b5cad" stroke="#0b5cad"/><text x="538" y="397" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="400" fill="#fff" text-anchor="start">remotedebug</text>
+</svg>

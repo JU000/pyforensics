@@ -1,0 +1,74 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6848,python.exe,3.9.13,__main__,module,0x272f9ea8450,<module __main__>
+1,6848,python.exe,3.9.13,__main__.HERE,str,0x272fc198d50,'C:\\\\pyf\\\\b5\\\\notifier'
+1,6848,python.exe,3.9.13,__main__.BASE,str,0x272fc18beb0,'C:\\\\pyf\\\\b5'
+1,6848,python.exe,3.9.13,__main__._f,_io.TextIOWrapper,0x272fc73f2b0,<_io.TextIOWrapper object 0x272fc73f2b0>
+2,6848,python.exe,3.9.13,__main__._f.mode,str,0x272f9e350b0,'r'
+1,6848,python.exe,3.9.13,__main__.CONF,dict,0x272fc77e400,"{'chat_key': 'chk_Bd72Ls0QmX4vTn91', 'listen': '127.0.0.1:8305', 'operators': <list 0x272fa6db640>, 'routes': <dict 0x272fc77e540>, 'tokens': <list 0x272fa6db6c0>}"
+2,6848,python.exe,3.9.13,__main__.CONF['chat_key'],str,0x272fc755b20,'chk_Bd72Ls0QmX4vTn91'
+2,6848,python.exe,3.9.13,__main__.CONF['listen'],str,0x272fc770c30,'127.0.0.1:8305'
+2,6848,python.exe,3.9.13,__main__.CONF['operators'],list,0x272fa6db640,"['h.lindqvist', 'p.okonkwo']"
+3,6848,python.exe,3.9.13,__main__.CONF['operators'][0],str,0x272fc770b30,'h.lindqvist'
+3,6848,python.exe,3.9.13,__main__.CONF['operators'][1],str,0x272fc770b70,'p.okonkwo'
+2,6848,python.exe,3.9.13,__main__.CONF['routes'],dict,0x272fc77e540,"{'build': 'builds', 'publish': 'releases', 'yank': 'releases'}"
+3,6848,python.exe,3.9.13,__main__.CONF['routes']['build'],str,0x272fc770f30,'builds'
+3,6848,python.exe,3.9.13,__main__.CONF['routes']['publish'],str,0x272fc770fb0,'releases'
+3,6848,python.exe,3.9.13,__main__.CONF['routes']['yank'],str,0x272fc770db0,'releases'
+2,6848,python.exe,3.9.13,__main__.CONF['tokens'],list,0x272fa6db6c0,"['16e6c900518cc5d82398bd82cd0ce98a95a807436129a63fafae7e8b3207c82c', 'eeae464529e4dceec532ebe70702fe87d7d4f56e3471c39919559811025e0f12']"
+3,6848,python.exe,3.9.13,__main__.CONF['tokens'][0],str,0x272fc759430,'16e6c900518cc5d82398bd82cd0ce98a95a807436129a63fafae7e8b3207c82c'
+3,6848,python.exe,3.9.13,__main__.CONF['tokens'][1],str,0x272fc759f30,'eeae464529e4dceec532ebe70702fe87d7d4f56e3471c39919559811025e0f12'
+1,6848,python.exe,3.9.13,__main__.log,Logger,0x272fa7170d0,<Logger object 0x272fa7170d0>
+2,6848,python.exe,3.9.13,__main__.log.filters,list,0x272fa711e00,[]
+2,6848,python.exe,3.9.13,__main__.log.name,str,0x272fa706cb0,'notifier'
+2,6848,python.exe,3.9.13,__main__.log.level,int,0x272f9c86910,0
+2,6848,python.exe,3.9.13,__main__.log.parent,RootLogger,0x272fc124640,<RootLogger object 0x272fc124640>
+3,6848,python.exe,3.9.13,__main__.log.parent.filters,list,0x272fa711c40,[]
+3,6848,python.exe,3.9.13,__main__.log.parent.name,str,0x272f9e26ef0,'root'
+3,6848,python.exe,3.9.13,__main__.log.parent.level,int,0x272f9c86b90,20
+3,6848,python.exe,3.9.13,__main__.log.parent.parent,NoneType,0x7ffea7d92cd8,None
+3,6848,python.exe,3.9.13,__main__.log.parent.propagate,bool,0x7ffea7d86868,True
+3,6848,python.exe,3.9.13,__main__.log.parent.handlers,list,0x272fc0fe080,[<FileHandler object 0x272fa717100>]
+4,6848,python.exe,3.9.13,__main__.log.parent.handlers[0],FileHandler,0x272fa717100,<FileHandler object 0x272fa717100>
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].baseFilename,str,0x272fc76f990,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\notifier.log'
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].mode,str,0x272f9ece1f0,'a'
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].encoding,NoneType,0x7ffea7d92cd8,None
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].errors,str,0x272f9e68170,'backslashreplace'
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].delay,bool,0x7ffea7d86888,False
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].filters,list,0x272fa72c500,[]
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0]._name,NoneType,0x7ffea7d92cd8,None
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].level,int,0x272f9c86910,0
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter,Formatter,0x272fc1bcd30,<Formatter object 0x272fc1bcd30>
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].lock,_thread.RLock,0x272fc752fc0,<_thread.RLock object 0x272fc752fc0>
+5,6848,python.exe,3.9.13,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x272fc73f6c0,<_io.TextIOWrapper object 0x272fc73f6c0>
+3,6848,python.exe,3.9.13,__main__.log.parent.disabled,bool,0x7ffea7d86888,False
+3,6848,python.exe,3.9.13,__main__.log.parent._cache,dict,0x272fc12cc00,{}
+2,6848,python.exe,3.9.13,__main__.log.propagate,bool,0x7ffea7d86868,True
+2,6848,python.exe,3.9.13,__main__.log.handlers,list,0x272fa6dbac0,[]
+2,6848,python.exe,3.9.13,__main__.log.disabled,bool,0x7ffea7d86888,False
+2,6848,python.exe,3.9.13,__main__.log._cache,dict,0x272fc768200,{20: True}
+3,6848,python.exe,3.9.13,__main__.log._cache[20],bool,0x7ffea7d86868,True
+2,6848,python.exe,3.9.13,__main__.log.manager,Manager,0x272fc1247f0,<Manager object 0x272fc1247f0>
+3,6848,python.exe,3.9.13,__main__.log.manager.root,RootLogger,0x272fc124640,<RootLogger object 0x272fc124640>
+3,6848,python.exe,3.9.13,__main__.log.manager._disable,int,0x272f9c86910,0
+3,6848,python.exe,3.9.13,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffea7d86888,False
+3,6848,python.exe,3.9.13,__main__.log.manager.loggerDict,dict,0x272fc12cc80,{'notifier': <Logger object 0x272fa7170d0>}
+4,6848,python.exe,3.9.13,__main__.log.manager.loggerDict['notifier'],Logger,0x272fa7170d0,<Logger object 0x272fa7170d0>
+3,6848,python.exe,3.9.13,__main__.log.manager.loggerClass,NoneType,0x7ffea7d92cd8,None
+3,6848,python.exe,3.9.13,__main__.log.manager.logRecordFactory,NoneType,0x7ffea7d92cd8,None
+1,6848,python.exe,3.9.13,__main__.CHANNELS,collections.defaultdict,0x272fc766b30,<collections.defaultdict object 0x272fc766b30>
+1,6848,python.exe,3.9.13,__main__.STATS,Counter,0x272fc76fae0,<Counter object 0x272fc76fae0>
+1,6848,python.exe,3.9.13,__main__.CHATLOG,str,0x272fc76f850,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\chat.log'
+1,6848,python.exe,3.9.13,__main__.post,function,0x272fc77f790,<function post> C:\\pyf\\b5\\notifier\\__main__.py:26
+1,6848,python.exe,3.9.13,__main__.on_event,function,0x272fc781700,<function on_event> C:\\pyf\\b5\\notifier\\__main__.py:34
+1,6848,python.exe,3.9.13,__main__.on_chat,function,0x272fc781790,<function on_chat> C:\\pyf\\b5\\notifier\\__main__.py:51
+1,6848,python.exe,3.9.13,__main__.Handler,type,0x272fc216470,<class Handler>
+2,6848,python.exe,3.9.13,__main__.Handler.server_version,str,0x272fa70bbf0,'notifier/0.9'
+2,6848,python.exe,3.9.13,__main__.Handler.log_message,function,0x272fc7818b0,<function Handler.log_message> C:\\pyf\\b5\\notifier\\__main__.py:69
+2,6848,python.exe,3.9.13,__main__.Handler._send,function,0x272fc781940,<function Handler._send> C:\\pyf\\b5\\notifier\\__main__.py:72
+2,6848,python.exe,3.9.13,__main__.Handler.do_GET,function,0x272fc7819d0,<function Handler.do_GET> C:\\pyf\\b5\\notifier\\__main__.py:80
+2,6848,python.exe,3.9.13,__main__.Handler.do_POST,function,0x272fc781a60,<function Handler.do_POST> C:\\pyf\\b5\\notifier\\__main__.py:85
+1,6848,python.exe,3.9.13,__main__.Server,type,0x272fc215200,<class Server>
+2,6848,python.exe,3.9.13,__main__.Server.daemon_threads,bool,0x7ffea7d86868,True
+2,6848,python.exe,3.9.13,__main__.Server.server_bind,function,0x272fc781af0,<function Server.server_bind> C:\\pyf\\b5\\notifier\\__main__.py:111
+1,6848,python.exe,3.9.13,__main__.main,function,0x272fc781820,<function main> C:\\pyf\\b5\\notifier\\__main__.py:117
+

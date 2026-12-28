@@ -1,0 +1,4 @@
+TreeDepth,PID,Process,Version,TID,Kind,Address,State,Value,Detail
+0,2728,python.exe,3.14.10,2756,tstate.script_path,0x7ffac2cf1d30,executed-or-cleared,C:\\Users\\pyf\\AppData\\Local\\Temp\\.cache_pyfirf34bf40.py,remote_debug=1
+0,2728,python.exe,3.14.10,N/A,freed-copy,0x1781ef2a830,free (pool 0x1781ef28000),C:\\Users\\pyf\\AppData\\Local\\Temp\\.cache_pyfirf34bf40.py,prefix restored from tstate buffer
+

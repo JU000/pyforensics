@@ -1,0 +1,44 @@
+__pycache__/
+*.py[cod]
+# recovered code, input of tools/ir_score.py
+!/results/*/pyc/*.pyc
+.pytest_cache/
+.venv/
+# memory images and VM artifacts never go into the repo
+*.vmem
+*.vmss
+*.vmsn
+*.vmdk
+*.lime
+*.raw
+*.mem
+*.iso
+*.ova
+# local symbol packs
+*.json.xz
+lab/.state.json
+# stderr of vol runs (only the version banner)
+*.err
+# password of the lab VM (lab/vmlab.py)
+lab/.lab_password
+# working notes, not part of the entry
+/CLAUDE.md
+/PROGRESS.md
+# plugin output over 2.5 MB; hashes in results/left_out.sha256
+/results/AG_code_all.csv
+/results/AG_freed.csv
+/results/AI_code_all.csv
+/results/AI_freed.csv
+/results/E2r311_t0_freed.csv
+/results/E2r_t0_freed.csv
+/results/E2r_t10m_freed.csv
+/results/M315_freed.csv
+/results/M315_freed_live.csv
+/results/M315uv_freed.csv
+/results/M315uv_freed_live.csv
+/results/W10_e2_freed.csv
+/results/W10_freed.csv
+/results/w22h2_all/e2_freed.csv
+/results/w22h2_all/freed.csv
+/results/blind4/codeall.csv
+/results/blind5/codeall.csv

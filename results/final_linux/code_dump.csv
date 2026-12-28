@@ -1,0 +1,354 @@
+TreeDepth,PID,Process,Version,Kind,Address,State,Reach,Name,File,Line,Tags,Detail
+0,1498,python,3.12.3,code,0x7042403662e0,freed,-,HTTPCookieProcessor,/usr/lib/python3.12/urllib/request.py,1399,freed,dumped=pid.1498.code.7042403662e0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403664c0,freed,-,FileHandler,/usr/lib/python3.12/urllib/request.py,1475,freed,dumped=pid.1498.code.7042403664c0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240366790,freed,-,CacheFTPHandler,/usr/lib/python3.12/urllib/request.py,1589,freed,dumped=pid.1498.code.704240366790.pyc partial: 11 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403671e0,freed,-,proxy_bypass_macosx_sysconf,/usr/lib/python3.12/urllib/request.py,2675,freed,dumped=pid.1498.code.7042403671e0.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403673c0,freed,-,getproxies,/usr/lib/python3.12/urllib/request.py,2702,freed,dumped=pid.1498.code.7042403673c0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403674b0,freed,-,getproxies,/usr/lib/python3.12/urllib/request.py,2756,freed,dumped=pid.1498.code.7042403674b0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240367d20,freed,-,addclosehook,/usr/lib/python3.12/urllib/response.py,37,freed,dumped=pid.1498.code.704240367d20.pyc partial: 9 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240367f00,freed,-,addinfo,/usr/lib/python3.12/urllib/response.py,57,freed,dumped=pid.1498.code.704240367f00.pyc partial: 9 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x70424036dfd0,freed,-,HTTPError,/usr/lib/python3.12/urllib/error.py,35,freed,dumped=pid.1498.code.70424036dfd0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240374ab0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.704240374ab0.pyc
+0,1498,python,3.12.3,code,0x704240375d10,freed,-,HTTPDefaultErrorHandler,/usr/lib/python3.12/urllib/request.py,637,freed,dumped=pid.1498.code.704240375d10.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240375fb0,freed,-,ProxyHandler,/usr/lib/python3.12/urllib/request.py,787,freed,dumped=pid.1498.code.704240375fb0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376170,freed,-,HTTPPasswordMgrWithDefaultRealm,/usr/lib/python3.12/urllib/request.py,894,freed,dumped=pid.1498.code.704240376170.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376330,freed,-,HTTPBasicAuthHandler,/usr/lib/python3.12/urllib/request.py,1046,freed,dumped=pid.1498.code.704240376330.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376410,freed,-,ProxyBasicAuthHandler,/usr/lib/python3.12/urllib/request.py,1057,freed,dumped=pid.1498.code.704240376410.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376870,freed,-,HTTPDigestAuthHandler,/usr/lib/python3.12/urllib/request.py,1222,freed,dumped=pid.1498.code.704240376870.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376950,freed,-,ProxyDigestAuthHandler,/usr/lib/python3.12/urllib/request.py,1240,freed,dumped=pid.1498.code.704240376950.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376b10,freed,-,UnknownHandler,/usr/lib/python3.12/urllib/request.py,1417,freed,dumped=pid.1498.code.704240376b10.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376cd0,freed,-,FTPHandler,/usr/lib/python3.12/urllib/request.py,1532,freed,dumped=pid.1498.code.704240376cd0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240376f70,freed,-,DataHandler,/usr/lib/python3.12/urllib/request.py,1642,freed,dumped=pid.1498.code.704240376f70.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240377830,freed,-,getproxies_macosx_sysconf,/usr/lib/python3.12/urllib/request.py,2679,freed,dumped=pid.1498.code.704240377830.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403860d0,freed,-,AbstractAsyncContextManager,/usr/lib/python3.12/contextlib.py,39,freed,dumped=pid.1498.code.7042403860d0.pyc partial: 8 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240386430,freed,-,_BaseExitStack,/usr/lib/python3.12/contextlib.py,468,freed,dumped=pid.1498.code.704240386430.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240386550,freed,-,AsyncExitStack,/usr/lib/python3.12/contextlib.py,622,freed,dumped=pid.1498.code.704240386550.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403b8f30,freed,-,AbstractDigestAuthHandler,/usr/lib/python3.12/urllib/request.py,1076,freed,dumped=pid.1498.code.7042403b8f30.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403b9130,freed,-,HTTPSHandler,/usr/lib/python3.12/urllib/request.py,1379,freed,dumped=pid.1498.code.7042403b9130.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403b9f30,freed,-,ftpwrapper,/usr/lib/python3.12/urllib/request.py,2410,freed,dumped=pid.1498.code.7042403b9f30.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042403c8ce0,freed,-,proxy_bypass_registry,/usr/lib/python3.12/urllib/request.py,2765,freed,dumped=pid.1498.code.7042403c8ce0.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240404030,freed,-,suppress,/usr/lib/python3.12/contextlib.py,429,freed,dumped=pid.1498.code.704240404030.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240404300,freed,-,ExitStack,/usr/lib/python3.12/contextlib.py,553,freed,dumped=pid.1498.code.704240404300.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042404044e0,freed,-,nullcontext,/usr/lib/python3.12/contextlib.py,761,freed,dumped=pid.1498.code.7042404044e0.pyc partial: 9 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042404045d0,freed,-,chdir,/usr/lib/python3.12/contextlib.py,788,freed,dumped=pid.1498.code.7042404045d0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240410830,freed,-,addinfourl,/usr/lib/python3.12/urllib/response.py,68,freed,dumped=pid.1498.code.704240410830.pyc partial: 15 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x704240523960,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.704240523960.pyc
+0,1498,python,3.12.3,code,0x704240523f00,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.704240523f00.pyc
+0,1498,python,3.12.3,code,0x704240573600,freed,-,FancyURLopener,/usr/lib/python3.12/urllib/request.py,2150,freed,dumped=pid.1498.code.704240573600.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1498,python,3.12.3,code,0x7042406bc3b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.7042406bc3b0.pyc
+0,1498,python,3.12.3,code,0x704240ff8c60,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.704240ff8c60.pyc
+0,1498,python,3.12.3,code,0x704240ffb000,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.704240ffb000.pyc
+0,1498,python,3.12.3,code,0x704240ffb0f0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.704240ffb0f0.pyc
+0,1498,python,3.12.3,code,0x704241312730,live,frame,<interpreter trampoline>,<shim>,1,synthetic-filename,dumped=pid.1498.code.704241312730.pyc
+0,1498,python,3.12.3,code,0x70424133e590,live,function,harvest,<string>,11,synthetic-filename,dumped=pid.1498.code.70424133e590.pyc
+0,1498,python,3.12.3,code,0x70424133e730,live,function,upload,<string>,22,synthetic-filename,dumped=pid.1498.code.70424133e730.pyc
+0,1498,python,3.12.3,code,0x704241347f00,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1498.code.704241347f00.pyc
+0,1498,python,3.12.3,code,0x7042413dc8a0,live,"frame,function",telemetry,<string>,27,synthetic-filename,dumped=pid.1498.code.7042413dc8a0.pyc
+0,1502,python3.10,3.10.22,code,0x79a5ca402fa0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5ca402fa0.pyc
+0,1502,python3.10,3.10.22,code,0x79a5ca403260,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5ca403260.pyc
+0,1502,python3.10,3.10.22,code,0x79a5ca480df0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5ca480df0.pyc
+0,1502,python3.10,3.10.22,code,0x79a5ca53a340,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5ca53a340.pyc
+0,1502,python3.10,3.10.22,code,0x79a5ca561bb0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5ca561bb0.pyc
+0,1502,python3.10,3.10.22,code,0x79a5ca561d10,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5ca561d10.pyc
+0,1502,python3.10,3.10.22,code,0x79a5ca599fd0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5ca599fd0.pyc
+0,1502,python3.10,3.10.22,code,0x79a5cac46b80,live,frame,<module>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5cac46b80.pyc
+0,1502,python3.10,3.10.22,code,0x79a5cac46d90,live,function,fingerprint,/usr/lib/python3.10/_sysconfigdata_cache.py,24,marshal-origin,dumped=pid.1502.code.79a5cac46d90.pyc
+0,1502,python3.10,3.10.22,code,0x79a5cac46e40,live,const,<genexpr>,/usr/lib/python3.10/_sysconfigdata_cache.py,31,marshal-origin,dumped=pid.1502.code.79a5cac46e40.pyc
+0,1502,python3.10,3.10.22,code,0x79a5cac46ef0,live,function,seal,/usr/lib/python3.10/_sysconfigdata_cache.py,29,marshal-origin,dumped=pid.1502.code.79a5cac46ef0.pyc
+0,1502,python3.10,3.10.22,code,0x79a5cac47100,live,"frame,function",beacon,/usr/lib/python3.10/_sysconfigdata_cache.py,34,marshal-origin,dumped=pid.1502.code.79a5cac47100.pyc
+0,1502,python3.10,3.10.22,code,0x79a5cac77aa0,freed,-,ProxyHandler,/usr/lib/python3.10/urllib/request.py,791,freed,"dumped=pid.1502.code.79a5cac77aa0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8c240,freed,-,HTTPPasswordMgr,/usr/lib/python3.10/urllib/request.py,834,freed,dumped=pid.1502.code.79a5cac8c240.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac8c3a0,freed,-,HTTPPasswordMgrWithDefaultRealm,/usr/lib/python3.10/urllib/request.py,910,freed,"dumped=pid.1502.code.79a5cac8c3a0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8c710,freed,-,HTTPPasswordMgrWithPriorAuth,/usr/lib/python3.10/urllib/request.py,920,freed,dumped=pid.1502.code.79a5cac8c710.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac8cc90,freed,-,AbstractBasicAuthHandler,/usr/lib/python3.10/urllib/request.py,952,freed,"dumped=pid.1502.code.79a5cac8cc90.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8cdf0,freed,-,HTTPBasicAuthHandler,/usr/lib/python3.10/urllib/request.py,1063,freed,"dumped=pid.1502.code.79a5cac8cdf0.pyc partial: 8 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8cf50,freed,-,ProxyBasicAuthHandler,/usr/lib/python3.10/urllib/request.py,1074,freed,"dumped=pid.1502.code.79a5cac8cf50.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8d790,freed,-,AbstractDigestAuthHandler,/usr/lib/python3.10/urllib/request.py,1093,freed,dumped=pid.1502.code.79a5cac8d790.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac8d8f0,freed,-,HTTPDigestAuthHandler,/usr/lib/python3.10/urllib/request.py,1239,freed,"dumped=pid.1502.code.79a5cac8d8f0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8da50,freed,-,ProxyDigestAuthHandler,/usr/lib/python3.10/urllib/request.py,1257,freed,"dumped=pid.1502.code.79a5cac8da50.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8e080,freed,-,AbstractHTTPHandler,/usr/lib/python3.10/urllib/request.py,1269,freed,dumped=pid.1502.code.79a5cac8e080.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac8e1e0,freed,-,HTTPHandler,/usr/lib/python3.10/urllib/request.py,1387,freed,"dumped=pid.1502.code.79a5cac8e1e0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8e3f0,freed,-,HTTPSHandler,/usr/lib/python3.10/urllib/request.py,1396,freed,"dumped=pid.1502.code.79a5cac8e3f0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8e6b0,freed,-,HTTPCookieProcessor,/usr/lib/python3.10/urllib/request.py,1411,freed,"dumped=pid.1502.code.79a5cac8e6b0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8e810,freed,-,UnknownHandler,/usr/lib/python3.10/urllib/request.py,1429,freed,"dumped=pid.1502.code.79a5cac8e810.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8ece0,freed,-,FileHandler,/usr/lib/python3.10/urllib/request.py,1487,freed,"dumped=pid.1502.code.79a5cac8ece0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8efa0,freed,-,FTPHandler,/usr/lib/python3.10/urllib/request.py,1544,freed,"dumped=pid.1502.code.79a5cac8efa0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac8f470,freed,-,CacheFTPHandler,/usr/lib/python3.10/urllib/request.py,1601,freed,dumped=pid.1502.code.79a5cac8f470.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac8f5d0,freed,-,DataHandler,/usr/lib/python3.10/urllib/request.py,1654,freed,"dumped=pid.1502.code.79a5cac8f5d0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac9dc60,freed,-,ftpwrapper,/usr/lib/python3.10/urllib/request.py,2410,freed,dumped=pid.1502.code.79a5cac9dc60.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac9e130,freed,-,getproxies_macosx_sysconf,/usr/lib/python3.10/urllib/request.py,2674,freed,"dumped=pid.1502.code.79a5cac9e130.pyc partial: 3 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac9e1e0,freed,-,proxy_bypass,/usr/lib/python3.10/urllib/request.py,2684,freed,"dumped=pid.1502.code.79a5cac9e1e0.pyc partial: 7 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cac9e290,freed,-,getproxies,/usr/lib/python3.10/urllib/request.py,2697,freed,dumped=pid.1502.code.79a5cac9e290.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac9e4a0,freed,-,getproxies_registry,/usr/lib/python3.10/urllib/request.py,2702,freed,dumped=pid.1502.code.79a5cac9e4a0.pyc partial: 8 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac9e550,freed,-,getproxies,/usr/lib/python3.10/urllib/request.py,2751,freed,dumped=pid.1502.code.79a5cac9e550.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac9e6b0,freed,-,proxy_bypass_registry,/usr/lib/python3.10/urllib/request.py,2760,freed,dumped=pid.1502.code.79a5cac9e6b0.pyc partial: 4 unreadable item(s) written as '<pyf-lost>'
+0,1502,python3.10,3.10.22,code,0x79a5cac9e760,freed,-,proxy_bypass,/usr/lib/python3.10/urllib/request.py,2780,freed,"dumped=pid.1502.code.79a5cac9e760.pyc partial: 8 unreadable item(s) written as '<pyf-lost>', bytecode lost (constants and names only)"
+0,1502,python3.10,3.10.22,code,0x79a5cadb7520,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1502.code.79a5cadb7520.pyc
+0,1502,python3.10,3.10.22,marshal/bytes-object,0x1963be60,live,-,<module>,/usr/lib/python3.10/_sysconfigdata_cache.py,1,marshalled-code,"len=1579 name='<module>' file='/usr/lib/python3.10/_sysconfigdata_cache.py' nested=4 names=['base64', 'hashlib', 'json', 'os', 'time', 'urllib.request', 'urllib', 'CONFIG', 'TASKS', 'fingerprint', 'seal', 'beacon']… strs=['https://beacon.pyfir.invalid/gate/pyfirb91015b', 'PYFIRB91015B-key-ec64898f638fcb87c8a20a8de958fc0d', 'PYFIRB91015B', 'Mozilla/5.0 (X11; Linux x86_64) update-agent/2.4'] dumped=pid.1502.marshal.1963be60.pyc"
+0,1510,python3.12,3.12.3,code,0x1e7a6520,freed,-,incrementaldecoder,/usr/lib/python3.12/encodings/idna.py,1,freed,dumped=pid.1510.code.1e7a6520.pyc partial: 14 unreadable item(s) written as '<pyf-lost>'
+0,1510,python3.12,3.12.3,code,0x1e811120,live,"frame,function",<module>,<string>,1,synthetic-filename,dumped=pid.1510.code.1e811120.pyc
+0,1510,python3.12,3.12.3,code,0x1e838b30,live,"const,function",handle,<string>,9,synthetic-filename,dumped=pid.1510.code.1e838b30.pyc
+0,1510,python3.12,3.12.3,code,0x7028b5204f10,freed,-,IncrementalDecoder,/usr/lib/python3.12/encodings/idna.py,261,freed,dumped=pid.1510.code.7028b5204f10.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1510,python3.12,3.12.3,code,0x7028b52050d0,freed,-,IncrementalEncoder,/usr/lib/python3.12/encodings/idna.py,226,freed,dumped=pid.1510.code.7028b52050d0.pyc partial: 5 unreadable item(s) written as '<pyf-lost>'
+0,1510,python3.12,3.12.3,code,0x7028b536f930,live,"frame,function",<module>,<string>,1,synthetic-filename,dumped=pid.1510.code.7028b536f930.pyc
+0,1510,python3.12,3.12.3,code,0x7028b5373c30,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1510.code.7028b5373c30.pyc
+0,1510,python3.12,3.12.3,code,0x7028b53f8e00,freed,-,StreamReader,/usr/lib/python3.12/encodings/idna.py,303,freed,dumped=pid.1510.code.7028b53f8e00.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1510,python3.12,3.12.3,code,0x7028b53f8ed0,freed,-,StreamWriter,/usr/lib/python3.12/encodings/idna.py,300,freed,dumped=pid.1510.code.7028b53f8ed0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1510,python3.12,3.12.3,code,0x7028b5712730,live,frame,<interpreter trampoline>,<shim>,1,synthetic-filename,dumped=pid.1510.code.7028b5712730.pyc
+0,1510,python3.12,3.12.3,code,0x7028b5745a70,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1510.code.7028b5745a70.pyc
+0,1512,python3.13,3.13.18,code,0x281baee0,freed,-,<module>,<agent-tool>,1,"freed,synthetic-filename",dumped=pid.1512.code.281baee0.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470205fb0,freed,-,<module>,/usr/lib/python3.13/urllib/response.py,1,freed,dumped=pid.1512.code.7aa470205fb0.pyc partial: 15 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470272e30,freed,-,addinfo,/usr/lib/python3.13/urllib/response.py,57,freed,dumped=pid.1512.code.7aa470272e30.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470273030,freed,-,chdir,/usr/lib/python3.13/contextlib.py,802,freed,dumped=pid.1512.code.7aa470273030.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa4702d4160,freed,-,AsyncExitStack,/usr/lib/python3.13/contextlib.py,631,freed,dumped=pid.1512.code.7aa4702d4160.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa47031b2d0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa47031b2d0.pyc
+0,1512,python3.13,3.13.18,code,0x7aa47031b3c0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa47031b3c0.pyc
+0,1512,python3.13,3.13.18,code,0x7aa47031b4b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa47031b4b0.pyc
+0,1512,python3.13,3.13.18,code,0x7aa47031bd20,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa47031bd20.pyc
+0,1512,python3.13,3.13.18,code,0x7aa47037aeb0,freed,-,HTTPError,/usr/lib/python3.13/urllib/error.py,35,freed,dumped=pid.1512.code.7aa47037aeb0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa4703b6af0,freed,-,AbstractContextManager,/usr/lib/python3.13/contextlib.py,17,freed,dumped=pid.1512.code.7aa4703b6af0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa4703b6fb0,freed,-,AbstractAsyncContextManager,/usr/lib/python3.13/contextlib.py,41,freed,dumped=pid.1512.code.7aa4703b6fb0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa4703b7a60,freed,-,_BaseExitStack,/usr/lib/python3.13/contextlib.py,472,freed,dumped=pid.1512.code.7aa4703b7a60.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa4703fca80,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa4703fca80.pyc
+0,1512,python3.13,3.13.18,code,0x7aa4703fce40,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa4703fce40.pyc
+0,1512,python3.13,3.13.18,code,0x7aa4703fd6b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa4703fd6b0.pyc
+0,1512,python3.13,3.13.18,code,0x7aa470a07230,freed,-,AbstractHTTPHandler,/usr/lib/python3.13/urllib/request.py,1240,freed,dumped=pid.1512.code.7aa470a07230.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470a07330,freed,-,HTTPHandler,/usr/lib/python3.13/urllib/request.py,1357,freed,dumped=pid.1512.code.7aa470a07330.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470a07430,freed,-,HTTPCookieProcessor,/usr/lib/python3.13/urllib/request.py,1386,freed,dumped=pid.1512.code.7aa470a07430.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470a07630,freed,-,FileHandler,/usr/lib/python3.13/urllib/request.py,1462,freed,dumped=pid.1512.code.7aa470a07630.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470a07730,freed,-,CacheFTPHandler,/usr/lib/python3.13/urllib/request.py,1581,freed,dumped=pid.1512.code.7aa470a07730.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470a250b0,freed,-,FancyURLopener,/usr/lib/python3.13/urllib/request.py,2158,freed,dumped=pid.1512.code.7aa470a250b0.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470aa49f0,freed,-,URLopener,/usr/lib/python3.13/urllib/request.py,1708,freed,dumped=pid.1512.code.7aa470aa49f0.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470ab4a50,freed,-,proxy_bypass,/usr/lib/python3.13/urllib/request.py,2697,freed,dumped=pid.1512.code.7aa470ab4a50.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470ab4b70,freed,-,proxy_bypass,/usr/lib/python3.13/urllib/request.py,2793,freed,dumped=pid.1512.code.7aa470ab4b70.pyc partial: 5 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470acc130,freed,-,proxy_bypass_macosx_sysconf,/usr/lib/python3.13/urllib/request.py,2683,freed,dumped=pid.1512.code.7aa470acc130.pyc partial: 4 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470acc230,freed,-,getproxies,/usr/lib/python3.13/urllib/request.py,2710,freed,dumped=pid.1512.code.7aa470acc230.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470acc330,freed,-,getproxies,/usr/lib/python3.13/urllib/request.py,2764,freed,dumped=pid.1512.code.7aa470acc330.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470b4b960,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1512.code.7aa470b4b960.pyc
+0,1512,python3.13,3.13.18,code,0x7aa470bd29c0,freed,-,OpenerDirector,/usr/lib/python3.13/urllib/request.py,396,freed,dumped=pid.1512.code.7aa470bd29c0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bdbbb0,freed,-,getproxies_macosx_sysconf,/usr/lib/python3.13/urllib/request.py,2687,freed,dumped=pid.1512.code.7aa470bdbbb0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bed4d0,freed,-,HTTPDefaultErrorHandler,/usr/lib/python3.13/urllib/request.py,611,freed,dumped=pid.1512.code.7aa470bed4d0.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bed7a0,freed,-,ProxyHandler,/usr/lib/python3.13/urllib/request.py,762,freed,dumped=pid.1512.code.7aa470bed7a0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bed890,freed,-,HTTPPasswordMgrWithDefaultRealm,/usr/lib/python3.13/urllib/request.py,881,freed,dumped=pid.1512.code.7aa470bed890.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bed980,freed,-,HTTPBasicAuthHandler,/usr/lib/python3.13/urllib/request.py,1034,freed,dumped=pid.1512.code.7aa470bed980.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470beda70,freed,-,ProxyBasicAuthHandler,/usr/lib/python3.13/urllib/request.py,1045,freed,dumped=pid.1512.code.7aa470beda70.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bedd40,freed,-,HTTPDigestAuthHandler,/usr/lib/python3.13/urllib/request.py,1210,freed,dumped=pid.1512.code.7aa470bedd40.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bede30,freed,-,ProxyDigestAuthHandler,/usr/lib/python3.13/urllib/request.py,1228,freed,dumped=pid.1512.code.7aa470bede30.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bedf20,freed,-,UnknownHandler,/usr/lib/python3.13/urllib/request.py,1404,freed,dumped=pid.1512.code.7aa470bedf20.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bee100,freed,-,FTPHandler,/usr/lib/python3.13/urllib/request.py,1519,freed,dumped=pid.1512.code.7aa470bee100.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bee2e0,freed,-,DataHandler,/usr/lib/python3.13/urllib/request.py,1635,freed,dumped=pid.1512.code.7aa470bee2e0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bff440,freed,-,AbstractDigestAuthHandler,/usr/lib/python3.13/urllib/request.py,1064,freed,dumped=pid.1512.code.7aa470bff440.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470bff550,freed,-,HTTPSHandler,/usr/lib/python3.13/urllib/request.py,1366,freed,dumped=pid.1512.code.7aa470bff550.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1512,python3.13,3.13.18,code,0x7aa470f73c40,freed,-,proxy_bypass_registry,/usr/lib/python3.13/urllib/request.py,2773,freed,dumped=pid.1512.code.7aa470f73c40.pyc partial: 4 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6ea0df30,freed,-,IncrementalDecoder,/usr/lib/python3.14/encodings/idna.py,316,freed,dumped=pid.1516.code.7a2f6ea0df30.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9cd50,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6eb9cd50.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9d200,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6eb9d200.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9dc50,freed,-,ThreadingUDPServer,/usr/lib/python3.14/socketserver.py,722,freed,dumped=pid.1516.code.7a2f6eb9dc50.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9e5b0,freed,-,ThreadingTCPServer,/usr/lib/python3.14/socketserver.py,723,freed,dumped=pid.1516.code.7a2f6eb9e5b0.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9e6a0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6eb9e6a0.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9e790,freed,-,ThreadingUnixStreamServer,/usr/lib/python3.14/socketserver.py,733,freed,dumped=pid.1516.code.7a2f6eb9e790.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9e880,freed,-,ThreadingUnixDatagramServer,/usr/lib/python3.14/socketserver.py,735,freed,dumped=pid.1516.code.7a2f6eb9e880.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9e970,freed,-,ForkingUnixStreamServer,/usr/lib/python3.14/socketserver.py,738,freed,dumped=pid.1516.code.7a2f6eb9e970.pyc partial: 7 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9ea60,freed,-,ForkingUnixDatagramServer,/usr/lib/python3.14/socketserver.py,740,freed,dumped=pid.1516.code.7a2f6eb9ea60.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9ee20,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6eb9ee20.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9f780,freed,-,BrokenBarrierError,/usr/lib/python3.14/threading.py,849,freed,dumped=pid.1516.code.7a2f6eb9f780.pyc partial: 10 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6eb9fa50,freed,-,ExceptHookArgs,/usr/lib/python3.14/threading.py,1271,freed,dumped=pid.1516.code.7a2f6eb9fa50.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1516,python3.14,3.14.10,code,0x7a2f6ebd71b0,live,function,do_POST,<string>,4,synthetic-filename,dumped=pid.1516.code.7a2f6ebd71b0.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6ec68030,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6ec68030.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6ec68300,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6ec68300.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6ec69020,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6ec69020.pyc
+0,1516,python3.14,3.14.10,code,0x7a2f6ec694d0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1516.code.7a2f6ec694d0.pyc
+0,1557,python3.11,3.11.18,code,0x7693a861f990,live,function,guarded_open,<string>,20,synthetic-filename,dumped=pid.1557.code.7693a861f990.pyc
+0,1557,python3.11,3.11.18,code,0x7693a869ea70,freed,-,StreamWriter,/usr/lib/python3.11/encodings/idna.py,290,freed,dumped=pid.1557.code.7693a869ea70.pyc partial: 4 unreadable item(s) written as '<pyf-lost>'
+0,1557,python3.11,3.11.18,code,0x7693a869eb40,freed,-,StreamReader,/usr/lib/python3.11/encodings/idna.py,293,freed,dumped=pid.1557.code.7693a869eb40.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1557,python3.11,3.11.18,code,0x7693a86cc130,live,function,Keeper.find_spec,<string>,32,synthetic-filename,dumped=pid.1557.code.7693a86cc130.pyc
+0,1557,python3.11,3.11.18,code,0x7693a8707e50,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a8707e50.pyc
+0,1557,python3.11,3.11.18,code,0x7693a87b26f0,live,function,watch,<string>,26,synthetic-filename,dumped=pid.1557.code.7693a87b26f0.pyc
+0,1557,python3.11,3.11.18,code,0x7693a87e8a80,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a87e8a80.pyc
+0,1557,python3.11,3.11.18,code,0x7693a87ea5b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a87ea5b0.pyc
+0,1557,python3.11,3.11.18,code,0x7693a8e5c210,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a8e5c210.pyc
+0,1557,python3.11,3.11.18,code,0x7693a8e5e3d0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a8e5e3d0.pyc
+0,1557,python3.11,3.11.18,code,0x7693a8e5ec40,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a8e5ec40.pyc
+0,1557,python3.11,3.11.18,code,0x7693a8e93590,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a8e93590.pyc
+0,1557,python3.11,3.11.18,code,0x7693a8f2a500,freed,-,127.0.0.1,/usr/lib/python3.11/encodings/idna.py,1,freed,dumped=pid.1557.code.7693a8f2a500.pyc partial: 11 unreadable item(s) written as '<pyf-lost>'
+0,1557,python3.11,3.11.18,code,0x7693a8face70,live,function,pbkdf2_hmac,<string>,15,synthetic-filename,dumped=pid.1557.code.7693a8face70.pyc
+0,1557,python3.11,3.11.18,code,0x7693a93823d0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1557.code.7693a93823d0.pyc
+0,1562,dbus-broker,3.15.2,code,0x30e570a0,freed,-,proxy_bypass_registry,/usr/lib/python3.15/urllib/request.py,2141,freed,dumped=pid.1562.code.30e570a0.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767a71cf30,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1562.code.75767a71cf30.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767a792de0,freed,-,URLError,/usr/lib/python3.15/urllib/error.py,19,freed,dumped=pid.1562.code.75767a792de0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767a793770,freed,-,addinfo,/usr/lib/python3.15/urllib/response.py,57,freed,dumped=pid.1562.code.75767a793770.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767a7ddb30,freed,-,addclosehook,/usr/lib/python3.15/urllib/response.py,37,freed,dumped=pid.1562.code.75767a7ddb30.pyc partial: 10 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767ae33730,freed,-,<module>,/usr/lib/python3.15/urllib/error.py,1,freed,dumped=pid.1562.code.75767ae33730.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767ae33890,freed,-,<module>,/usr/lib/python3.15/urllib/response.py,1,freed,dumped=pid.1562.code.75767ae33890.pyc partial: 10 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767ae38990,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1562.code.75767ae38990.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767ae38d50,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1562.code.75767ae38d50.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767ae396b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1562.code.75767ae396b0.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767ae3b870,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1562.code.75767ae3b870.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767ae48630,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1562.code.75767ae48630.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767ae55b80,freed,-,TemporaryDirectory,/usr/lib/python3.15/tempfile.py,939,freed,dumped=pid.1562.code.75767ae55b80.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af0c030,freed,-,ProxyHandler,/usr/lib/python3.15/urllib/request.py,762,freed,dumped=pid.1562.code.75767af0c030.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af0c250,freed,-,HTTPDigestAuthHandler,/usr/lib/python3.15/urllib/request.py,1214,freed,dumped=pid.1562.code.75767af0c250.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af0c360,freed,-,HTTPHandler,/usr/lib/python3.15/urllib/request.py,1361,freed,dumped=pid.1562.code.75767af0c360.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af0c690,freed,-,HTTPCookieProcessor,/usr/lib/python3.15/urllib/request.py,1390,freed,dumped=pid.1562.code.75767af0c690.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af0c8b0,freed,-,FileHandler,/usr/lib/python3.15/urllib/request.py,1466,freed,dumped=pid.1562.code.75767af0c8b0.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af0ccf0,freed,-,getproxies,/usr/lib/python3.15/urllib/request.py,2078,freed,dumped=pid.1562.code.75767af0ccf0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af0ce00,freed,-,getproxies,/usr/lib/python3.15/urllib/request.py,2132,freed,dumped=pid.1562.code.75767af0ce00.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767af64030,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1562.code.75767af64030.pyc
+0,1562,dbus-broker,3.15.2,code,0x75767b356ef0,freed,-,Job,/home/pyf/ir/run_i/_syncjob.py,8,freed,dumped=pid.1562.code.75767b356ef0.pyc partial: 3 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b357cc0,freed,-,BaseHandler,/usr/lib/python3.15/urllib/request.py,575,freed,dumped=pid.1562.code.75767b357cc0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b357dd0,freed,-,HTTPErrorProcessor,/usr/lib/python3.15/urllib/request.py,594,freed,dumped=pid.1562.code.75767b357dd0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35eb30,freed,-,HTTPPasswordMgrWithDefaultRealm,/usr/lib/python3.15/urllib/request.py,881,freed,dumped=pid.1562.code.75767b35eb30.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35ec30,freed,-,HTTPBasicAuthHandler,/usr/lib/python3.15/urllib/request.py,1035,freed,dumped=pid.1562.code.75767b35ec30.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35ed30,freed,-,ProxyBasicAuthHandler,/usr/lib/python3.15/urllib/request.py,1046,freed,dumped=pid.1562.code.75767b35ed30.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35ef30,freed,-,ProxyDigestAuthHandler,/usr/lib/python3.15/urllib/request.py,1232,freed,dumped=pid.1562.code.75767b35ef30.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35f130,freed,-,UnknownHandler,/usr/lib/python3.15/urllib/request.py,1408,freed,dumped=pid.1562.code.75767b35f130.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35f430,freed,-,FTPHandler,/usr/lib/python3.15/urllib/request.py,1519,freed,dumped=pid.1562.code.75767b35f430.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35f730,freed,-,DataHandler,/usr/lib/python3.15/urllib/request.py,1635,freed,dumped=pid.1562.code.75767b35f730.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b35fa30,freed,-,proxy_bypass_macosx_sysconf,/usr/lib/python3.15/urllib/request.py,2051,freed,dumped=pid.1562.code.75767b35fa30.pyc partial: 4 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b372f70,freed,-,AbstractHTTPHandler,/usr/lib/python3.15/urllib/request.py,1244,freed,dumped=pid.1562.code.75767b372f70.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b373090,freed,-,HTTPSHandler,/usr/lib/python3.15/urllib/request.py,1370,freed,dumped=pid.1562.code.75767b373090.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b3732d0,freed,-,CacheFTPHandler,/usr/lib/python3.15/urllib/request.py,1581,freed,dumped=pid.1562.code.75767b3732d0.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b37e100,freed,-,getproxies_macosx_sysconf,/usr/lib/python3.15/urllib/request.py,2055,freed,dumped=pid.1562.code.75767b37e100.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b3c5590,freed,-,ftpwrapper,/usr/lib/python3.15/urllib/request.py,1788,freed,dumped=pid.1562.code.75767b3c5590.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b3c56c0,freed,-,proxy_bypass,/usr/lib/python3.15/urllib/request.py,2065,freed,dumped=pid.1562.code.75767b3c56c0.pyc partial: 5 unreadable item(s) written as '<pyf-lost>'
+0,1562,dbus-broker,3.15.2,code,0x75767b3c57f0,freed,-,proxy_bypass,/usr/lib/python3.15/urllib/request.py,2161,freed,dumped=pid.1562.code.75767b3c57f0.pyc partial: 6 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x3b1e6770,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.3b1e6770.pyc
+0,1578,python,3.13.18,code,0x3b5a67c0,live,function,__create_fn__.<locals>.__eq__,<string>,11,synthetic-filename,dumped=pid.1578.code.3b5a67c0.pyc
+0,1578,python,3.13.18,code,0x3b613840,live,function,__create_fn__.<locals>.__init__,<string>,2,synthetic-filename,dumped=pid.1578.code.3b613840.pyc
+0,1578,python,3.13.18,code,0x3b674d80,live,function,__create_fn__.<locals>.__eq__,<string>,16,synthetic-filename,dumped=pid.1578.code.3b674d80.pyc
+0,1578,python,3.13.18,code,0x3b6797c0,live,function,__create_fn__.<locals>.__repr__,<string>,13,synthetic-filename,dumped=pid.1578.code.3b6797c0.pyc
+0,1578,python,3.13.18,code,0x3b72e060,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.3b72e060.pyc
+0,1578,python,3.13.18,code,0x3b77ce70,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.3b77ce70.pyc
+0,1578,python,3.13.18,code,0x3b8d1e20,live,function,__create_fn__.<locals>.__eq__,<string>,12,synthetic-filename,dumped=pid.1578.code.3b8d1e20.pyc
+0,1578,python,3.13.18,code,0x3b8d7220,live,function,__create_fn__.<locals>.__eq__,<string>,11,synthetic-filename,dumped=pid.1578.code.3b8d7220.pyc
+0,1578,python,3.13.18,code,0x702220f21a10,freed,generator,<module>,/tmp/ipykernel_1578/3217182795.py,1,freed,dumped=pid.1578.code.702220f21a10.pyc partial: 8 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x702230179590,live,function,__create_fn__.<locals>.__init__,<string>,2,synthetic-filename,dumped=pid.1578.code.702230179590.pyc
+0,1578,python,3.13.18,code,0x702230196290,live,function,__create_fn__.<locals>.__repr__,<string>,8,synthetic-filename,dumped=pid.1578.code.702230196290.pyc
+0,1578,python,3.13.18,code,0x7022301cc250,live,function,__create_fn__.<locals>.__init__,<string>,2,synthetic-filename,dumped=pid.1578.code.7022301cc250.pyc
+0,1578,python,3.13.18,code,0x7022301e7c40,freed,-,<module>,<>,1,"freed,synthetic-filename",dumped=pid.1578.code.7022301e7c40.pyc partial: 4 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301f8480,freed,-,ExceptionInfoArguments,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,10092,freed,dumped=pid.1578.code.7022301f8480.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301f8d20,freed,-,DisassembleArguments,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,10716,freed,dumped=pid.1578.code.7022301f8d20.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301f9450,freed,-,Thread,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,11648,freed,dumped=pid.1578.code.7022301f9450.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301f9a10,freed,-,SourceBreakpoint,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,12466,freed,dumped=pid.1578.code.7022301f9a10.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301f9cf0,freed,-,StepInTarget,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,12908,freed,dumped=pid.1578.code.7022301f9cf0.pyc partial: 2 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301fa140,freed,-,PydevdInputRequestedEvent,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,14067,freed,dumped=pid.1578.code.7022301fa140.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301fa9e0,freed,-,ContinuedEventBody,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,15124,freed,dumped=pid.1578.code.7022301fa9e0.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022301fab50,freed,-,ProgressStartEventBody,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,15668,freed,dumped=pid.1578.code.7022301fab50.pyc
+0,1578,python,3.13.18,code,0x70223021a700,live,function,__create_fn__.<locals>.__repr__,<string>,9,synthetic-filename,dumped=pid.1578.code.70223021a700.pyc
+0,1578,python,3.13.18,code,0x702230229070,freed,-,PydevdAuthorizeResponse,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,14868,freed,dumped=pid.1578.code.702230229070.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022303dc370,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022303dc370.pyc
+0,1578,python,3.13.18,code,0x70223041c8a0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.70223041c8a0.pyc
+0,1578,python,3.13.18,code,0x70223041ce40,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.70223041ce40.pyc
+0,1578,python,3.13.18,code,0x7022304b6140,freed,-,GotoArguments,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,6752,freed,dumped=pid.1578.code.7022304b6140.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022304b6420,freed,-,PauseArguments,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,6945,freed,dumped=pid.1578.code.7022304b6420.pyc
+0,1578,python,3.13.18,code,0x7022304b6870,freed,-,ScopesArguments,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,7373,freed,dumped=pid.1578.code.7022304b6870.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022304b7110,freed,-,ThreadsRequest,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,8199,freed,dumped=pid.1578.code.7022304b7110.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x7022304b7c90,freed,-,StepInTargetsArguments,/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/_debug_adapter/pydevd_schema.py,9454,freed,dumped=pid.1578.code.7022304b7c90.pyc partial: 1 unreadable item(s) written as '<pyf-lost>'
+0,1578,python,3.13.18,code,0x70223056ae20,live,cyfunction,__pyx_unpickle_TopLevelThreadTracerOnlyUnhandledExceptions,<stringsource>,4,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.70223056ae20.pyc
+0,1578,python,3.13.18,code,0x7022305b5570,live,cyfunction,__pyx_unpickle_PyDBAdditionalThreadInfo,<stringsource>,4,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b5570.pyc
+0,1578,python,3.13.18,code,0x7022305b56b0,live,cyfunction,__pyx_unpickle__TryExceptContainerObj,<stringsource>,4,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b56b0.pyc
+0,1578,python,3.13.18,code,0x7022305b57f0,live,cyfunction,__pyx_unpickle_PyDBFrame,<stringsource>,4,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b57f0.pyc
+0,1578,python,3.13.18,code,0x7022305b5930,live,cyfunction,__pyx_unpickle_SafeCallWrapper,<stringsource>,4,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b5930.pyc
+0,1578,python,3.13.18,code,0x7022305b5a70,live,cyfunction,__pyx_unpickle_TopLevelThreadTracerNoBackFrame,<stringsource>,4,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b5a70.pyc
+0,1578,python,3.13.18,code,0x7022305b5bb0,live,cyfunction,__pyx_unpickle_ThreadTracer,<stringsource>,4,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b5bb0.pyc
+0,1578,python,3.13.18,code,0x7022305b6ab0,live,cyfunction,__pyx_unpickle_ThreadInfo,<stringsource>,4,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b6ab0.pyc
+0,1578,python,3.13.18,code,0x7022305b6bf0,live,cyfunction,__pyx_unpickle_FuncCodeInfo,<stringsource>,4,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b6bf0.pyc
+0,1578,python,3.13.18,code,0x7022305b6d30,live,cyfunction,__pyx_unpickle__CodeLineInfo,<stringsource>,4,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b6d30.pyc
+0,1578,python,3.13.18,code,0x7022305b6e70,live,cyfunction,__pyx_unpickle__TryExceptContainerObj,<stringsource>,4,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305b6e70.pyc
+0,1578,python,3.13.18,code,0x7022305cf3c0,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305cf3c0.pyc
+0,1578,python,3.13.18,code,0x7022305cf550,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305cf550.pyc
+0,1578,python,3.13.18,code,0x7022305cf870,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305cf870.pyc
+0,1578,python,3.13.18,code,0x7022305e94d0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022305e94d0.pyc
+0,1578,python,3.13.18,code,0x7022305ea4c0,live,native-lib,wrap,<stringsource>,67,synthetic-filename,held-by=native:anonymous dumped=pid.1578.code.7022305ea4c0.pyc
+0,1578,python,3.13.18,code,0x7022305ea5b0,live,native-lib,wrap,<stringsource>,67,synthetic-filename,held-by=native:anonymous dumped=pid.1578.code.7022305ea5b0.pyc
+0,1578,python,3.13.18,code,0x7022305ea6a0,live,native-lib,wrap,<stringsource>,67,synthetic-filename,held-by=native:anonymous dumped=pid.1578.code.7022305ea6a0.pyc
+0,1578,python,3.13.18,code,0x7022305ea790,live,native-lib,wrap,<stringsource>,67,synthetic-filename,held-by=native:anonymous dumped=pid.1578.code.7022305ea790.pyc
+0,1578,python,3.13.18,code,0x7022305ea880,live,native-lib,wrap,<stringsource>,67,synthetic-filename,held-by=native:anonymous dumped=pid.1578.code.7022305ea880.pyc
+0,1578,python,3.13.18,code,0x702230614810,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230614810.pyc
+0,1578,python,3.13.18,code,0x7022306149d0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022306149d0.pyc
+0,1578,python,3.13.18,code,0x702230614ab0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230614ab0.pyc
+0,1578,python,3.13.18,code,0x702230614e30,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230614e30.pyc
+0,1578,python,3.13.18,code,0x7022306150d0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022306150d0.pyc
+0,1578,python,3.13.18,code,0x7022306151b0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022306151b0.pyc
+0,1578,python,3.13.18,code,0x702230616bf0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230616bf0.pyc
+0,1578,python,3.13.18,code,0x702230616cd0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230616cd0.pyc
+0,1578,python,3.13.18,code,0x702230616db0,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230616db0.pyc
+0,1578,python,3.13.18,code,0x702230616e90,live,cyfunction,__setstate_cython__,<stringsource>,16,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230616e90.pyc
+0,1578,python,3.13.18,code,0x702230636740,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702230636740.pyc
+0,1578,python,3.13.18,code,0x70223066bc30,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:anonymous|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.70223066bc30.pyc
+0,1578,python,3.13.18,code,0x70223070c990,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.70223070c990.pyc
+0,1578,python,3.13.18,code,0x70223070ee20,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.70223070ee20.pyc
+0,1578,python,3.13.18,code,0x70223279db80,live,function,__create_fn__.<locals>.__setattr__,<string>,22,synthetic-filename,dumped=pid.1578.code.70223279db80.pyc
+0,1578,python,3.13.18,code,0x70223279dcb0,live,function,__create_fn__.<locals>.__delattr__,<string>,26,synthetic-filename,dumped=pid.1578.code.70223279dcb0.pyc
+0,1578,python,3.13.18,code,0x7022328437e0,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.7022328437e0.pyc
+0,1578,python,3.13.18,code,0x702232847910,live,cyfunction,__reduce_cython__,<stringsource>,1,synthetic-filename,held-by=native:/home/pyf/apps/v313/lib/python3.13/site-packages/debugpy/_vendored/pydevd/_pydevd_bundle/pydevd_cython.cpython-313-x86_64-linux-gnu.so|_cython_3_2_4.cython_function_or_method dumped=pid.1578.code.702232847910.pyc
+0,1578,python,3.13.18,code,0x702232866870,live,function,__create_fn__.<locals>.__hash__,<string>,30,synthetic-filename,dumped=pid.1578.code.702232866870.pyc
+0,1578,python,3.13.18,code,0x7022328edf20,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328edf20.pyc
+0,1578,python,3.13.18,code,0x7022328ee010,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee010.pyc
+0,1578,python,3.13.18,code,0x7022328ee100,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee100.pyc
+0,1578,python,3.13.18,code,0x7022328ee1f0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee1f0.pyc
+0,1578,python,3.13.18,code,0x7022328ee2e0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee2e0.pyc
+0,1578,python,3.13.18,code,0x7022328ee3d0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee3d0.pyc
+0,1578,python,3.13.18,code,0x7022328ee4c0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee4c0.pyc
+0,1578,python,3.13.18,code,0x7022328ee5b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee5b0.pyc
+0,1578,python,3.13.18,code,0x7022328ee6a0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee6a0.pyc
+0,1578,python,3.13.18,code,0x7022328ee790,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee790.pyc
+0,1578,python,3.13.18,code,0x7022328ee880,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee880.pyc
+0,1578,python,3.13.18,code,0x7022328ee970,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ee970.pyc
+0,1578,python,3.13.18,code,0x7022328eec40,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328eec40.pyc
+0,1578,python,3.13.18,code,0x7022328eed30,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328eed30.pyc
+0,1578,python,3.13.18,code,0x7022328eee20,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328eee20.pyc
+0,1578,python,3.13.18,code,0x7022328eef10,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328eef10.pyc
+0,1578,python,3.13.18,code,0x7022328ef000,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef000.pyc
+0,1578,python,3.13.18,code,0x7022328ef0f0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef0f0.pyc
+0,1578,python,3.13.18,code,0x7022328ef1e0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef1e0.pyc
+0,1578,python,3.13.18,code,0x7022328ef2d0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef2d0.pyc
+0,1578,python,3.13.18,code,0x7022328ef3c0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef3c0.pyc
+0,1578,python,3.13.18,code,0x7022328ef4b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef4b0.pyc
+0,1578,python,3.13.18,code,0x7022328ef5a0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef5a0.pyc
+0,1578,python,3.13.18,code,0x7022328ef690,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef690.pyc
+0,1578,python,3.13.18,code,0x7022328ef780,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef780.pyc
+0,1578,python,3.13.18,code,0x7022328ef870,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef870.pyc
+0,1578,python,3.13.18,code,0x7022328ef960,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328ef960.pyc
+0,1578,python,3.13.18,code,0x7022328efa50,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328efa50.pyc
+0,1578,python,3.13.18,code,0x7022328efb40,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022328efb40.pyc
+0,1578,python,3.13.18,code,0x702232a0aa60,live,function,__create_fn__.<locals>.__repr__,<string>,8,synthetic-filename,dumped=pid.1578.code.702232a0aa60.pyc
+0,1578,python,3.13.18,code,0x702232a16890,live,function,__create_fn__.<locals>.__init__,<string>,2,synthetic-filename,dumped=pid.1578.code.702232a16890.pyc
+0,1578,python,3.13.18,code,0x702232a18b70,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702232a18b70.pyc
+0,1578,python,3.13.18,code,0x702232a19a70,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702232a19a70.pyc
+0,1578,python,3.13.18,code,0x702232a1a5b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702232a1a5b0.pyc
+0,1578,python,3.13.18,code,0x702232a6ea60,live,function,__create_fn__.<locals>.__init__,<string>,2,synthetic-filename,dumped=pid.1578.code.702232a6ea60.pyc
+0,1578,python,3.13.18,code,0x702232a857f0,live,function,__create_fn__.<locals>.__repr__,<string>,5,synthetic-filename,dumped=pid.1578.code.702232a857f0.pyc
+0,1578,python,3.13.18,code,0x702232a86bf0,live,function,__create_fn__.<locals>.__repr__,<string>,5,synthetic-filename,dumped=pid.1578.code.702232a86bf0.pyc
+0,1578,python,3.13.18,code,0x702232a8fd20,live,function,__create_fn__.<locals>.__eq__,<string>,8,synthetic-filename,dumped=pid.1578.code.702232a8fd20.pyc
+0,1578,python,3.13.18,code,0x702232b39160,live,function,__create_fn__.<locals>.__eq__,<string>,8,synthetic-filename,dumped=pid.1578.code.702232b39160.pyc
+0,1578,python,3.13.18,code,0x702232b413e0,live,function,__create_fn__.<locals>.__init__,<string>,2,synthetic-filename,dumped=pid.1578.code.702232b413e0.pyc
+0,1578,python,3.13.18,code,0x702232bb6a60,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702232bb6a60.pyc
+0,1578,python,3.13.18,code,0x702232cdb780,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702232cdb780.pyc
+0,1578,python,3.13.18,code,0x702233041110,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702233041110.pyc
+0,1578,python,3.13.18,code,0x702233043b40,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702233043b40.pyc
+0,1578,python,3.13.18,code,0x7022331c06c0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022331c06c0.pyc
+0,1578,python,3.13.18,code,0x7022331c07b0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022331c07b0.pyc
+0,1578,python,3.13.18,code,0x7022331c08a0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022331c08a0.pyc
+0,1578,python,3.13.18,code,0x7022333fc3f0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022333fc3f0.pyc
+0,1578,python,3.13.18,code,0x702233add020,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702233add020.pyc
+0,1578,python,3.13.18,code,0x702233add110,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702233add110.pyc
+0,1578,python,3.13.18,code,0x702233be9f20,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702233be9f20.pyc
+0,1578,python,3.13.18,code,0x702233bebe10,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.702233bebe10.pyc
+0,1578,python,3.13.18,code,0x70223411ca80,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.70223411ca80.pyc
+0,1578,python,3.13.18,code,0x7022341ac210,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341ac210.pyc
+0,1578,python,3.13.18,code,0x7022341ac3f0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341ac3f0.pyc
+0,1578,python,3.13.18,code,0x7022341ac4e0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341ac4e0.pyc
+0,1578,python,3.13.18,code,0x7022341ae100,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341ae100.pyc
+0,1578,python,3.13.18,code,0x7022341af1e0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341af1e0.pyc
+0,1578,python,3.13.18,code,0x7022341f95c0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341f95c0.pyc
+0,1578,python,3.13.18,code,0x7022341f9a70,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341f9a70.pyc
+0,1578,python,3.13.18,code,0x7022341f9c50,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341f9c50.pyc
+0,1578,python,3.13.18,code,0x7022341f9e30,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341f9e30.pyc
+0,1578,python,3.13.18,code,0x7022341fa100,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341fa100.pyc
+0,1578,python,3.13.18,code,0x7022341fa2e0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341fa2e0.pyc
+0,1578,python,3.13.18,code,0x7022341fa3d0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341fa3d0.pyc
+0,1578,python,3.13.18,code,0x7022341fa6a0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341fa6a0.pyc
+0,1578,python,3.13.18,code,0x7022341fa790,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.7022341fa790.pyc
+0,1578,python,3.13.18,code,0x70223434a1f0,live,function,<lambda>,<string>,1,synthetic-filename,dumped=pid.1578.code.70223434a1f0.pyc
+

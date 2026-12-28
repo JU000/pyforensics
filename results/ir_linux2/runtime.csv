@@ -1,0 +1,12 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,1507,python,3.12.3,default,dynsym+table,0xb373c0,/usr/bin/python3.12,0,0xb49e28,2,"1517,1507",tid:tstate+fsbase
+0,1509,python,3.12.3,default,dynsym+table,0xb373c0,/usr/bin/python3.12,0,0xb49e28,1,1509,tid:tstate+fsbase
+0,1511,python3.10,3.10.22,default,dynsym+table,0x8feac0,/usr/bin/python3.10,0,0x164c13c0,1,1511,tid:fsbase
+0,1513,python3.10,3.10.22,default,dynsym+table,0x8feac0,/usr/bin/python3.10,0,0x2e5be490,1,1513,tid:fsbase
+0,1515,python3.12,3.12.3,default,dynsym+table,0xb373c0,/usr/bin/python3.12,0,0xb49e28,1,1515,tid:tstate+fsbase
+0,1519,python3.12,3.12.3,default,dynsym+table,0xb373c0,/usr/bin/python3.12,0,0xb49e28,1,1519,tid:tstate+fsbase
+0,1521,python3.13,3.13.18,default,debug_offsets,0x9f6f40,/usr/bin/python3.13,0,0xa0c8a8,1,1521,tid:tstate+fsbase
+0,1523,python3.13,3.13.18,default,debug_offsets,0x9f6f40,/usr/bin/python3.13,0,0xa0c8a8,1,1523,tid:tstate+fsbase
+0,1525,python3.14,3.14.10,default,debug_offsets,0xa64e40,/usr/bin/python3.14,0,0xa7b0c0,1,1525,tid:tstate+fsbase
+0,1527,python3.14,3.14.10,default,debug_offsets,0xa64e40,/usr/bin/python3.14,0,0xa7b0c0,1,1527,tid:tstate+fsbase
+

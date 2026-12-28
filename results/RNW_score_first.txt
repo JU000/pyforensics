@@ -1,0 +1,527 @@
+== truth
+3.8.10   modules.found=4/4  modules.kind=4/4  modules.tier=2/2  objects.instances=3/3  objects.unset_slot=1/1  objects.values=23/23  stack.frame=2/2  stack.locals=4/4  stack.suspended=2/2  stack.suspended_locals=5/5
+3.9.13   modules.found=3/4  modules.kind=0/3  modules.tier=0/2  objects.instances=0/3  objects.unset_slot=1/1  objects.values=6/23  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO008704-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO008704-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO008704'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO008704 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x20b96ed6b30 type@0x7ffc8b261fd0>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc8b256888 type@0x7ffc8b2569d0>' != False
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.10.11  modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=6/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO006280-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO006280-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO006280'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO006280 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x1f7ad5702f0 type@0x7ffc8adf9af0>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc8adedb88 type@0x7ffc8adedcd0>' != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO006280'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc8adfa310, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.11.9   modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=7/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO007748-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO007748-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO007748'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO007748 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x7ffc8a9c7528 type@0x7ffc8a85de70>' != 17
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO007748'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc8a85e9d0, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.12.10  modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=6/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO007696-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO007696-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO007696'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO007696 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x7ffc8a3a4bb8 type@0x7ffc8a286810>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc8a2b1830 type@0x7ffc8a27a370>' != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO007696'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc8a287370, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.13.17  modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=6/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO009128-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO009128-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO009128'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO009128 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x7ffc89d2c5a8 type@0x7ffc89c49580>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc89c531e0 type@0x7ffc89c3cda0>' != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO009128'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc89c4a0e0, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.14.10  modules.found=0/4  objects.instances=0/4  objects.unset_slot=1/1  objects.values=0/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO005132-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO005132-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO005132'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.name = None != 'PYFO005132_alpha'
+    MISS objects.values: __main__.AGENT.model = None != 'replay-1'
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.name = None != 'PYFO005132_beta'
+    MISS objects.values: __main__.AGENT2.model = None != 'replay-2'
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO005132 summarise the log'
+    MISS objects.values: __main__.Agent.kind = None != 'PYFO005132_agent_class'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = None != 17
+    MISS objects.values: __main__.JOB.command = None != 'echo PYFO005132'
+    MISS objects.values: __main__.JOB.done = None != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO005132'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.found: pyfo_helper listed=True missing
+    MISS modules.found: colorsys listed=True missing
+    MISS modules.found: pyfo_dyn listed=True missing
+    MISS modules.found: pyfo_hidden listed=False missing
+3.15.2   modules.found=0/4  objects.instances=0/4  objects.unset_slot=1/1  objects.values=0/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO004232-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO004232-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO004232'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.name = None != 'PYFO004232_alpha'
+    MISS objects.values: __main__.AGENT.model = None != 'replay-1'
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.name = None != 'PYFO004232_beta'
+    MISS objects.values: __main__.AGENT2.model = None != 'replay-2'
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO004232 summarise the log'
+    MISS objects.values: __main__.Agent.kind = None != 'PYFO004232_agent_class'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = None != 17
+    MISS objects.values: __main__.JOB.command = None != 'echo PYFO004232'
+    MISS objects.values: __main__.JOB.done = None != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO004232'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.found: pyfo_helper listed=True missing
+    MISS modules.found: colorsys listed=True missing
+    MISS modules.found: pyfo_dyn listed=True missing
+    MISS modules.found: pyfo_hidden listed=False missing
+TOTAL    modules.found=19/32  modules.kind=4/19  modules.shadow=0/4  modules.tier=2/12  objects.instances=3/30  objects.unset_slot=8/8  objects.values=54/196  stack.frame=2/16  stack.locals=4/4  stack.suspended=2/16  stack.suspended_locals=5/5
+== ctl_truth
+3.8.10   modules.found=3/4  modules.kind=0/3  modules.tier=0/2  objects.instances=0/3  objects.unset_slot=1/1  objects.values=7/23  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO003536-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO003536-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO003536'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO003536 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x7ffc87761910 type@0x7ffc87728d10>' != 17
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.9.13   modules.found=3/4  modules.kind=0/3  modules.tier=0/2  objects.instances=0/3  objects.unset_slot=1/1  objects.values=6/23  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO006920-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO006920-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO006920'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO006920 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x25319cf6b30 type@0x7ffc88181fd0>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc88176888 type@0x7ffc881769d0>' != False
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.10.11  modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=6/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO002012-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO002012-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO002012'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO002012 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x2a7b48602f0 type@0x7ffc87309af0>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc872fdb88 type@0x7ffc872fdcd0>' != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO002012'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc8730a310, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.11.9   modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=7/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO005200-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO005200-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO005200'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO005200 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x7ffc87d47528 type@0x7ffc87bdde70>' != 17
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO005200'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc87bde9d0, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.12.10  modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=6/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO006052-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO006052-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO006052'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO006052 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x7ffc8b914bb8 type@0x7ffc8b7f6810>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc8b821830 type@0x7ffc8b7ea370>' != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO006052'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc8b7f7370, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.13.17  modules.found=3/4  modules.kind=0/3  modules.shadow=0/1  modules.tier=0/2  objects.instances=0/4  objects.unset_slot=1/1  objects.values=6/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO005356-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO005356-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO005356'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO005356 summarise the log'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = '<object 0x7ffc8881c5a8 type@0x7ffc88739580>' != 17
+    MISS objects.values: __main__.JOB.done = '<object 0x7ffc887431e0 type@0x7ffc8872cda0>' != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO005356'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.kind: pyfo_helper kind not-a-module != source
+    MISS modules.tier: pyfo_helper tier - != app
+    MISS modules.kind: colorsys kind not-a-module != source
+    MISS modules.tier: colorsys tier - != app
+    MISS modules.shadow: colorsys notes 'sys.modules value is a type@0x7ffc8873a0e0, not a module'
+    MISS modules.kind: pyfo_dyn kind not-a-module != dynamic
+    MISS modules.found: pyfo_hidden listed=False missing
+3.14.10  modules.found=0/4  objects.instances=0/4  objects.unset_slot=1/1  objects.values=0/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO004264-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO004264-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO004264'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.name = None != 'PYFO004264_alpha'
+    MISS objects.values: __main__.AGENT.model = None != 'replay-1'
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.name = None != 'PYFO004264_beta'
+    MISS objects.values: __main__.AGENT2.model = None != 'replay-2'
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO004264 summarise the log'
+    MISS objects.values: __main__.Agent.kind = None != 'PYFO004264_agent_class'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = None != 17
+    MISS objects.values: __main__.JOB.command = None != 'echo PYFO004264'
+    MISS objects.values: __main__.JOB.done = None != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO004264'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.found: pyfo_helper listed=True missing
+    MISS modules.found: colorsys listed=True missing
+    MISS modules.found: pyfo_dyn listed=True missing
+    MISS modules.found: pyfo_hidden listed=False missing
+3.15.2   modules.found=0/4  objects.instances=0/4  objects.unset_slot=1/1  objects.values=0/25  stack.frame=0/2  stack.suspended=0/2
+    MISS objects.values: __main__.CONFIG['model'] = None != 'PYFO002404-model'
+    MISS objects.values: __main__.CONFIG['temperature'] = None != 0.25
+    MISS objects.values: __main__.CONFIG['max_tokens'] = None != 512
+    MISS objects.values: __main__.CONFIG['stream'] = None != False
+    MISS objects.values: __main__.CONFIG['api_key'] = None != 'FAKE-PYFO002404-KEY'
+    MISS objects.values: __main__.CONFIG['stop'] = None != None
+    MISS objects.values: __main__.CONFIG['nonce'] = None != b'\x00\x01PYFO002404'
+    MISS objects.values: __main__.LIMITS[0] = None != 3
+    MISS objects.values: __main__.LIMITS[1] = None != -12345
+    MISS objects.values: __main__.LIMITS[2] = None != 1180591620717411303424
+    MISS objects.values: __main__.AGENT.name = None != 'PYFO002404_alpha'
+    MISS objects.values: __main__.AGENT.model = None != 'replay-1'
+    MISS objects.values: __main__.AGENT.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT2.name = None != 'PYFO002404_beta'
+    MISS objects.values: __main__.AGENT2.model = None != 'replay-2'
+    MISS objects.values: __main__.AGENT2.settings['temperature'] = None != 0.5
+    MISS objects.values: __main__.AGENT.history[0] = None != 'PYFO002404 summarise the log'
+    MISS objects.values: __main__.Agent.kind = None != 'PYFO002404_agent_class'
+    MISS objects.values: __main__.POINT.x = None != 7
+    MISS objects.values: __main__.POINT.y = None != -3
+    MISS objects.values: __main__.JOB.job_id = None != 17
+    MISS objects.values: __main__.JOB.command = None != 'echo PYFO002404'
+    MISS objects.values: __main__.JOB.done = None != False
+    MISS objects.values: __main__.SJOB.job_id = None != 23
+    MISS objects.values: __main__.SJOB.command = None != 'ls PYFO002404'
+    MISS objects.instances: Agent: 0 != 2
+    MISS objects.instances: SlotPoint: 0 != 1
+    MISS objects.instances: Job: 0 != 1
+    MISS objects.instances: SlotJob: 0 != 1
+    MISS stack.frame: worker frame [] want line 155
+    MISS stack.frame: main <module> [] want 198
+    MISS stack.suspended: counter [] want line 120
+    MISS stack.suspended: fetch [] want line 130
+    MISS modules.found: pyfo_helper listed=True missing
+    MISS modules.found: colorsys listed=True missing
+    MISS modules.found: pyfo_dyn listed=True missing
+    MISS modules.found: pyfo_hidden listed=False missing
+TOTAL    modules.found=18/32  modules.kind=0/18  modules.shadow=0/4  modules.tier=0/12  objects.instances=0/30  objects.unset_slot=8/8  objects.values=38/196  stack.frame=0/16  stack.suspended=0/16

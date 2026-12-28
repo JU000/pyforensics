@@ -1,0 +1,9 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,6280,python.exe,3.14.10,default,debug_offsets,0x7ff9666c5000,\\pyf\\py314\\python314.dll,0,0x7ff9666daf48,2,"6332,6276",tid:tstate+ethread
+0,8044,python.exe,3.14.10,default,debug_offsets,0x7ff9666c5000,\\pyf\\py314\\python314.dll,0,0x7ff9666daf48,1,8040,tid:tstate+ethread
+0,7812,pythonw.exe,3.11.9,default,exports+table,0x7ff966007000,\\pyf\\py311\\python311.dll,0,0x7ff9660155f8,1,7776,offsets from same-minor:3.11.14; tid:tstate+ethread
+0,484,python.exe,3.11.9,default,exports+table,0x7ff966007000,\\pyf\\py311\\python311.dll,0,0x7ff9660155f8,1,8120,offsets from same-minor:3.11.14; tid:tstate+ethread
+0,6600,svchost.exe,3.13.17,default,debug_offsets,0x7ff965519000,\\Users\\jj\\AppData\\Local\\Temp\\cab_c6e34c06\\python313.dll,0,0x7ff96552e628,1,2128,supplementary offsets from same-minor:3.13.18; tid:tstate+ethread
+0,2524,python.exe,3.13.17,default,debug_offsets,0x7ff9648e9000,\\pyf\\ir\\embed_ctl\\python313.dll,0,0x7ff9648fe628,1,8196,supplementary offsets from same-minor:3.13.18; tid:tstate+ethread
+0,8708,MicrosoftEdgeU,3.12.10,default,exports+table,0x7ff963c84000,\\Users\\jj\\AppData\\Local\\Temp\\_MEI0000202c2\\python312.dll,0,0x7ff963c964a0,1,8552,offsets from same-minor:3.12.3; tid:tstate+ethread
+

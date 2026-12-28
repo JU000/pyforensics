@@ -1,0 +1,203 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,7948,pythonw.exe,3.13.17,__main__,module,0x1c7b4515490,<module __main__>
+1,7948,pythonw.exe,3.13.17,__main__.ROOT,str,0x1c7b4bbec70,'C:\\\\pyf\\\\b4\\\\syncagent'
+1,7948,pythonw.exe,3.13.17,__main__.BASE,str,0x1c7b4bbf570,'C:\\\\pyf\\\\b4'
+1,7948,pythonw.exe,3.13.17,__main__.main,function,0x1c7b4bb7880,<function main> C:\\pyf\\b4\\syncagent\\syncagent\\__main__.py:10
+0,7948,pythonw.exe,3.13.17,syncagent.auth,module,0x1c7b4bbb2e0,<module syncagent.auth>
+1,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore,type,0x1c7b4c411a0,<class TokenStore>
+2,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore.__init__,function,0x1c7b503d1c0,<function TokenStore.__init__> C:\\pyf\\b4\\syncagent\\syncagent\\auth.py:7
+2,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore.access,function,0x1c7b503d260,<function TokenStore.access> C:\\pyf\\b4\\syncagent\\syncagent\\auth.py:15
+1,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore,type,0x1c7b4c411a0,<class TokenStore>: 1 live instance(s)
+2,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore<instance 0>,TokenStore,0x1c7b4bf52b0,<TokenStore object 0x1c7b4bf52b0>
+3,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore<instance 0>.account,str,0x1c7b504cd20,'u-8841'
+3,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore<instance 0>._refresh,str,0x1c7b4c0ae70,'drt_8841_kV3xQ9mT2bL7cN5wP0aZ'
+3,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore<instance 0>._access,str,0x1c7b513d710,'dat_2189e5761be0b8c61f17c798ab756dfd59632feb'
+3,7948,pythonw.exe,3.13.17,syncagent.auth.TokenStore<instance 0>._expires,float,0x1c7b50b5050,1798095791.884936
+0,7948,pythonw.exe,3.13.17,winwatch,module,0x1c7b4c0b2e0,<module winwatch>
+1,7948,pythonw.exe,3.13.17,winwatch.__version__,str,0x1c7b5021e90,'1.2.4'
+1,7948,pythonw.exe,3.13.17,winwatch.CREATED,str,0x1c7b4bc1c20,'created'
+1,7948,pythonw.exe,3.13.17,winwatch.MODIFIED,str,0x1c7b504b2f0,'modified'
+1,7948,pythonw.exe,3.13.17,winwatch.DELETED,str,0x1c7b5022070,'deleted'
+1,7948,pythonw.exe,3.13.17,winwatch.Event,type,0x1c7b485a7b0,<class Event>
+2,7948,pythonw.exe,3.13.17,winwatch.Event.__init__,function,0x1c7b503d760,<function Event.__init__> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\winwatch\\__init__.py:15
+2,7948,pythonw.exe,3.13.17,winwatch.Event.__repr__,function,0x1c7b503d800,<function Event.__repr__> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\winwatch\\__init__.py:19
+2,7948,pythonw.exe,3.13.17,winwatch.Event.kind,member_descriptor,0x1c7b502b540,<member_descriptor object 0x1c7b502b540>
+2,7948,pythonw.exe,3.13.17,winwatch.Event.path,member_descriptor,0x1c7b502b2c0,<member_descriptor object 0x1c7b502b2c0>
+1,7948,pythonw.exe,3.13.17,winwatch.Watcher,type,0x1c7b4c47280,<class Watcher>
+2,7948,pythonw.exe,3.13.17,winwatch.Watcher.__init__,function,0x1c7b503d8a0,"<function Watcher.__init__> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\winwatch\\__init__.py:24 defaults=(3.0,)"
+2,7948,pythonw.exe,3.13.17,winwatch.Watcher._scan,function,0x1c7b503d940,<function Watcher._scan> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\winwatch\\__init__.py:29
+2,7948,pythonw.exe,3.13.17,winwatch.Watcher.poll,function,0x1c7b503d9e0,<function Watcher.poll> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\winwatch\\__init__.py:42
+2,7948,pythonw.exe,3.13.17,winwatch.Watcher.batches,function,0x1c7b503da80,<function Watcher.batches> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\winwatch\\__init__.py:56
+1,7948,pythonw.exe,3.13.17,winwatch.Event,type,0x1c7b485a7b0,<class Event>: 1 live instance(s)
+2,7948,pythonw.exe,3.13.17,winwatch.Event<instance 0>,Event,0x1c7b4b85510,<Event object 0x1c7b4b85510>
+3,7948,pythonw.exe,3.13.17,winwatch.Event<instance 0>.kind,str,0x1c7b4bc1c20,'created'
+3,7948,pythonw.exe,3.13.17,winwatch.Event<instance 0>.path,str,0x1c7b5182ec0,'Projects\\\\carrier-api-notes.md'
+1,7948,pythonw.exe,3.13.17,winwatch.Watcher,type,0x1c7b4c47280,<class Watcher>: 1 live instance(s)
+2,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>,Watcher,0x1c7b50fcec0,<Watcher object 0x1c7b50fcec0>
+3,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>.root,str,0x1c7b5182ce0,'C:\\\\pyf\\\\b4\\\\syncagent\\\\Sync'
+3,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>.interval,float,0x1c7b4b57170,4.0
+3,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap,dict,0x1c7b45d3180,"{'draft.bak': <tuple 0x1c7b5184380>, 'Archive\\\\old\\\\notes-2024.txt': <tuple 0x1c7b5118b80>, 'Finance\\\\expenses-2026-12.csv': <tuple 0x1c7b517ffc0>, 'Notes\\\\standup.txt': <tuple 0x1c7b5118bc0>, 'Private\\\\recovery-codes.txt': <tuple 0x1c7b5184fc0>, 'Private\\\\tax-2025.csv': <tuple 0x1c7b51b9d40>, 'Projects\\\\carrier-api-notes.md': <tuple 0x1c7b5184d40>, 'Projects\\\\roadmap-2027.md': <tuple 0x1c7b517f640>, …}"
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['draft.bak'],tuple,0x1c7b5184380,"(1798092174000000000, 8)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['draft.bak'][0],int,0x1c7b51d1500,1798092174000000000
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['draft.bak'][1],int,0x7ffc875dc488,8
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Archive\\\\old\\\\notes-2024.txt'],tuple,0x1c7b5118b80,"(1798092174000000000, 31)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Archive\\\\old\\\\notes-2024.txt'][0],int,0x1c7b51b1350,1798092174000000000
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Archive\\\\old\\\\notes-2024.txt'][1],int,0x7ffc875dc768,31
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Finance\\\\expenses-2026-12.csv'],tuple,0x1c7b517ffc0,"(1798092174000000000, 245)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Finance\\\\expenses-2026-12.csv'][0],int,0x1c7b51d1b30,1798092174000000000
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Finance\\\\expenses-2026-12.csv'][1],int,0x7ffc875de228,245
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Notes\\\\standup.txt'],tuple,0x1c7b5118bc0,"(1798092203244996100, 124)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Notes\\\\standup.txt'][0],int,0x1c7b51d1a70,1798092203244996100
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Notes\\\\standup.txt'][1],int,0x7ffc875dd308,124
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Private\\\\recovery-codes.txt'],tuple,0x1c7b5184fc0,"(1798092174000000000, 109)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Private\\\\recovery-codes.txt'][0],int,0x1c7b51d18c0,1798092174000000000
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Private\\\\recovery-codes.txt'][1],int,0x7ffc875dd128,109
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Private\\\\tax-2025.csv'],tuple,0x1c7b51b9d40,"(1798092174000000000, 133)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Private\\\\tax-2025.csv'][0],int,0x1c7b51d19e0,1798092174000000000
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Private\\\\tax-2025.csv'][1],int,0x7ffc875dd428,133
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\carrier-api-notes.md'],tuple,0x1c7b5184d40,"(1798092215162744400, 67)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\carrier-api-notes.md'][0],int,0x1c7b51d1770,1798092215162744400
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\carrier-api-notes.md'][1],int,0x7ffc875dcbe8,67
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\roadmap-2027.md'],tuple,0x1c7b517f640,"(1798092174000000000, 90)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\roadmap-2027.md'][0],int,0x1c7b51d1830,1798092174000000000
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\roadmap-2027.md'][1],int,0x7ffc875dcec8,90
+4,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\vendor-shortlist.csv'],tuple,0x1c7b51ba440,"(1798092174000000000, 208)"
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\vendor-shortlist.csv'][0],int,0x1c7b51d18f0,1798092174000000000
+5,7948,pythonw.exe,3.13.17,winwatch.Watcher<instance 0>._snap['Projects\\\\vendor-shortlist.csv'][1],int,0x7ffc875ddd88,208
+0,7948,pythonw.exe,3.13.17,syncagent.rules,module,0x1c7b4c0afc0,<module syncagent.rules>
+1,7948,pythonw.exe,3.13.17,syncagent.rules.DEFAULT_IGNORE,list,0x1c7b502b1c0,"['*.tmp', '~$*', 'Thumbs.db', 'desktop.ini', '.~*']"
+2,7948,pythonw.exe,3.13.17,syncagent.rules.DEFAULT_IGNORE[0],str,0x1c7b5021f50,'*.tmp'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.DEFAULT_IGNORE[1],str,0x1c7b5021fe0,'~$*'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.DEFAULT_IGNORE[2],str,0x1c7b5042d30,'Thumbs.db'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.DEFAULT_IGNORE[3],str,0x1c7b5042cf0,'desktop.ini'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.DEFAULT_IGNORE[4],str,0x1c7b5022100,'.~*'
+1,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE,list,0x1c7b502b180,"['*.tmp', '~$*', 'Thumbs.db', 'desktop.ini', '.~*', 'Private/**', '*.bak', 'Archive/old/**']"
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[0],str,0x1c7b5021f50,'*.tmp'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[1],str,0x1c7b5021fe0,'~$*'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[2],str,0x1c7b5042d30,'Thumbs.db'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[3],str,0x1c7b5042cf0,'desktop.ini'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[4],str,0x1c7b5022100,'.~*'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[5],str,0x1c7b5040f30,'Private/**'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[6],str,0x1c7b504d050,'*.bak'
+2,7948,pythonw.exe,3.13.17,syncagent.rules.IGNORE[7],str,0x1c7b5041970,'Archive/old/**'
+1,7948,pythonw.exe,3.13.17,syncagent.rules.configure,function,0x1c7b503dc60,<function configure> C:\\pyf\\b4\\syncagent\\syncagent\\rules.py:8
+1,7948,pythonw.exe,3.13.17,syncagent.rules.should_sync,function,0x1c7b503db20,<function _setup.<locals>._EditableFinder.find_spec.<locals>.exec_module.<locals>.should_sync> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\_winwatch_rt.py:71 closure={keep=<function should_sync>}
+0,7948,pythonw.exe,3.13.17,syncagent.rules.should_sync.__globals__,dict,0x1c7b45a3c80,<namespace '_winwatch_rt' of no module in sys.modules: 10 names>
+0,7948,pythonw.exe,3.13.17,syncagent.transport,module,0x1c7b4c0b380,<module syncagent.transport>
+1,7948,pythonw.exe,3.13.17,syncagent.transport.__version__,str,0x1c7b4b87cc0,'2.3.1'
+1,7948,pythonw.exe,3.13.17,syncagent.transport.USER_AGENT,str,0x1c7b504bbf0,'syncagent/2.3.1 (win32)'
+1,7948,pythonw.exe,3.13.17,syncagent.transport.ApiError,type,0x1c7b46cf340,<class ApiError>
+1,7948,pythonw.exe,3.13.17,syncagent.transport.Client,type,0x1c7b46cfee0,<class Client>
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client.__init__,function,0x1c7b503e200,<function Client.__init__> C:\\pyf\\b4\\syncagent\\syncagent\\transport.py:16
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client._call,function,0x1c7b511ff60,"<function Client._call> C:\\pyf\\b4\\syncagent\\syncagent\\transport.py:22 defaults=(None, None, True)"
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client.refresh,function,0x1c7b519ec00,<function Client.refresh> C:\\pyf\\b4\\syncagent\\syncagent\\transport.py:38
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client._obj,function,0x1c7b519eca0,<function Client._obj> C:\\pyf\\b4\\syncagent\\syncagent\\transport.py:44
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client.listing,function,0x1c7b519ed40,"<function Client.listing> C:\\pyf\\b4\\syncagent\\syncagent\\transport.py:47 defaults=('',)"
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client.put,function,0x1c7b519ede0,<function Client.put> C:\\pyf\\b4\\syncagent\\syncagent\\transport.py:51
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client.delete,function,0x1c7b519ee80,<function Client.delete> C:\\pyf\\b4\\syncagent\\syncagent\\transport.py:55
+1,7948,pythonw.exe,3.13.17,syncagent.transport.ApiError,type,0x1c7b46cf340,<class ApiError>: 0 live instance(s)
+1,7948,pythonw.exe,3.13.17,syncagent.transport.Client,type,0x1c7b46cfee0,<class Client>: 1 live instance(s)
+2,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>,Client,0x1c7b4bf5940,<Client object 0x1c7b4bf5940>
+3,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>.host,str,0x1c7b5055eb0,'127.0.0.1'
+3,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>.port,int,0x1c7b4b567f0,8203
+3,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>.tokens,TokenStore,0x1c7b4bf52b0,<TokenStore object 0x1c7b4bf52b0>
+4,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>.tokens.account,str,0x1c7b504cd20,'u-8841'
+4,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>.tokens._refresh,str,0x1c7b4c0ae70,'drt_8841_kV3xQ9mT2bL7cN5wP0aZ'
+4,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>.tokens._access,str,0x1c7b513d710,'dat_2189e5761be0b8c61f17c798ab756dfd59632feb'
+4,7948,pythonw.exe,3.13.17,syncagent.transport.Client<instance 0>.tokens._expires,float,0x1c7b50b5050,1798095791.884936
+0,7948,pythonw.exe,3.13.17,syncagent.engine,module,0x1c7b4c0aed0,<module syncagent.engine>
+1,7948,pythonw.exe,3.13.17,syncagent.engine.should_sync,function,0x1c7b503db20,<function _setup.<locals>._EditableFinder.find_spec.<locals>.exec_module.<locals>.should_sync> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\_winwatch_rt.py:71 closure={keep=<function should_sync>}
+1,7948,pythonw.exe,3.13.17,syncagent.engine.log,Logger,0x1c7b5114190,<Logger object 0x1c7b5114190>
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.filters,list,0x1c7b502aec0,[]
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.name,str,0x1c7b5042770,'syncagent.engine'
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.level,int,0x7ffc875dc388,0
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent,Logger,0x1c7b4b06cf0,<Logger object 0x1c7b4b06cf0>
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.filters,list,0x1c7b42364c0,[]
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.name,str,0x1c7b4bc6a30,'syncagent'
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.level,int,0x7ffc875dc388,0
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent,RootLogger,0x1c7b4bf4ec0,<RootLogger object 0x1c7b4bf4ec0>
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.filters,list,0x1c7b5029c40,[]
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.name,str,0x1c7b421f8a0,'root'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.level,int,0x7ffc875dc608,20
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.parent,NoneType,0x7ffc87503200,None
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.propagate,bool,0x7ffc875031c0,True
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.handlers,list,0x1c7b5028980,[<FileHandler object 0x1c7b4b06a50>]
+5,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.handlers[0],FileHandler,0x1c7b4b06a50,<FileHandler object 0x1c7b4b06a50>
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent.disabled,bool,0x7ffc875031e0,False
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.parent._cache,dict,0x1c7b502a2c0,{}
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.propagate,bool,0x7ffc875031c0,True
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.handlers,list,0x1c7b4bc5f40,[]
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.disabled,bool,0x7ffc875031e0,False
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent._cache,dict,0x1c7b4bc7ec0,{20: True}
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent._cache[20],bool,0x7ffc875031c0,True
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager,Manager,0x1c7b4bf5010,<Manager object 0x1c7b4bf5010>
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager.root,RootLogger,0x1c7b4bf4ec0,<RootLogger object 0x1c7b4bf4ec0>
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager._disable,int,0x7ffc875dc388,0
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager.emittedNoHandlerWarning,bool,0x7ffc875031e0,False
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager.loggerDict,dict,0x1c7b502abc0,"{'syncagent': <Logger object 0x1c7b4b06cf0>, 'syncagent.engine': <Logger object 0x1c7b5114190>}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager.loggerDict['syncagent'],Logger,0x1c7b4b06cf0,<Logger object 0x1c7b4b06cf0>
+5,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager.loggerDict['syncagent.engine'],Logger,0x1c7b5114190,<Logger object 0x1c7b5114190>
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager.loggerClass,NoneType,0x7ffc87503200,None
+4,7948,pythonw.exe,3.13.17,syncagent.engine.log.parent.manager.logRecordFactory,NoneType,0x7ffc87503200,None
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.propagate,bool,0x7ffc875031c0,True
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.handlers,list,0x1c7b502b7c0,[]
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.disabled,bool,0x7ffc875031e0,False
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log._cache,dict,0x1c7b502be00,{20: True}
+3,7948,pythonw.exe,3.13.17,syncagent.engine.log._cache[20],bool,0x7ffc875031c0,True
+2,7948,pythonw.exe,3.13.17,syncagent.engine.log.manager,Manager,0x1c7b4bf5010,<Manager object 0x1c7b4bf5010>
+1,7948,pythonw.exe,3.13.17,syncagent.engine.Engine,type,0x1c7b46d25a0,<class Engine>
+2,7948,pythonw.exe,3.13.17,syncagent.engine.Engine.__init__,function,0x1c7b503dda0,<function Engine.__init__> C:\\pyf\\b4\\syncagent\\syncagent\\engine.py:15
+2,7948,pythonw.exe,3.13.17,syncagent.engine.Engine._save,function,0x1c7b503dee0,<function Engine._save> C:\\pyf\\b4\\syncagent\\syncagent\\engine.py:27
+2,7948,pythonw.exe,3.13.17,syncagent.engine.Engine._handle,function,0x1c7b519ef20,<function Engine._handle> C:\\pyf\\b4\\syncagent\\syncagent\\engine.py:33
+2,7948,pythonw.exe,3.13.17,syncagent.engine.Engine.run,function,0x1c7b519efc0,<function Engine.run> C:\\pyf\\b4\\syncagent\\syncagent\\engine.py:57
+1,7948,pythonw.exe,3.13.17,syncagent.engine.Engine,type,0x1c7b46d25a0,<class Engine>: 1 live instance(s)
+2,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>,Engine,0x1c7b4bf5550,<Engine object 0x1c7b4bf5550>
+3,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.root,str,0x1c7b4bd4990,'C:\\\\pyf\\\\b4\\\\syncagent\\\\Sync'
+3,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client,Client,0x1c7b4bf5940,<Client object 0x1c7b4bf5940>
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client.host,str,0x1c7b5055eb0,'127.0.0.1'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client.port,int,0x1c7b4b567f0,8203
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client.tokens,TokenStore,0x1c7b4bf52b0,<TokenStore object 0x1c7b4bf52b0>
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client.tokens.account,str,0x1c7b504cd20,'u-8841'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client.tokens._refresh,str,0x1c7b4c0ae70,'drt_8841_kV3xQ9mT2bL7cN5wP0aZ'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client.tokens._access,str,0x1c7b513d710,'dat_2189e5761be0b8c61f17c798ab756dfd59632feb'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.client.tokens._expires,float,0x1c7b50b5050,1798095791.884936
+3,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.bucket,str,0x1c7b502b0b0,'u-8841-sync'
+3,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state_path,str,0x1c7b5182c90,'C:\\\\pyf\\\\b4\\\\syncagent\\\\state.json'
+3,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher,Watcher,0x1c7b50fcec0,<Watcher object 0x1c7b50fcec0>
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher.root,str,0x1c7b5182ce0,'C:\\\\pyf\\\\b4\\\\syncagent\\\\Sync'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher.interval,float,0x1c7b4b57170,4.0
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap,dict,0x1c7b45d3180,"{'draft.bak': <tuple 0x1c7b5184380>, 'Archive\\\\old\\\\notes-2024.txt': <tuple 0x1c7b5118b80>, 'Finance\\\\expenses-2026-12.csv': <tuple 0x1c7b517ffc0>, 'Notes\\\\standup.txt': <tuple 0x1c7b5118bc0>, 'Private\\\\recovery-codes.txt': <tuple 0x1c7b5184fc0>, 'Private\\\\tax-2025.csv': <tuple 0x1c7b51b9d40>, 'Projects\\\\carrier-api-notes.md': <tuple 0x1c7b5184d40>, 'Projects\\\\roadmap-2027.md': <tuple 0x1c7b517f640>, …}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['draft.bak'],tuple,0x1c7b5184380,"(1798092174000000000, 8)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Archive\\\\old\\\\notes-2024.txt'],tuple,0x1c7b5118b80,"(1798092174000000000, 31)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Finance\\\\expenses-2026-12.csv'],tuple,0x1c7b517ffc0,"(1798092174000000000, 245)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Notes\\\\standup.txt'],tuple,0x1c7b5118bc0,"(1798092203244996100, 124)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Private\\\\recovery-codes.txt'],tuple,0x1c7b5184fc0,"(1798092174000000000, 109)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Private\\\\tax-2025.csv'],tuple,0x1c7b51b9d40,"(1798092174000000000, 133)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Projects\\\\carrier-api-notes.md'],tuple,0x1c7b5184d40,"(1798092215162744400, 67)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Projects\\\\roadmap-2027.md'],tuple,0x1c7b517f640,"(1798092174000000000, 90)"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.watcher._snap['Projects\\\\vendor-shortlist.csv'],tuple,0x1c7b51ba440,"(1798092174000000000, 208)"
+3,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state,dict,0x1c7b5193080,"{'Finance/expenses-2026-12.csv': <dict 0x1c7b5193040>, 'Notes/standup.txt': <dict 0x1c7b51b9d80>, 'Private/recovery-codes.txt': <dict 0x1c7b51936c0>, 'Private/tax-2025.csv': <dict 0x1c7b51b9040>, 'Projects/roadmap-2027.md': <dict 0x1c7b51b9900>, 'Projects/vendor-shortlist.csv': <dict 0x1c7b51b9b40>, 'Projects/carrier-api-notes.md': <dict 0x1c7b51b9e80>}"
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Finance/expenses-2026-12.csv'],dict,0x1c7b5193040,"{'local': '18f41b4e38ae0c00-f5', 'etag': '18f41b5262bcc550-f5'}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Finance/expenses-2026-12.csv']['local'],str,0x1c7b502b8b0,'18f41b4e38ae0c00-f5'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Finance/expenses-2026-12.csv']['etag'],str,0x1c7b51938b0,'18f41b5262bcc550-f5'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Notes/standup.txt'],dict,0x1c7b51b9d80,"{'local': '18f41b5507d14604-7c', 'etag': '18f41b553493e958-7c'}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Notes/standup.txt']['local'],str,0x1c7b45ec0b0,'18f41b5507d14604-7c'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Notes/standup.txt']['etag'],str,0x1c7b51931f0,'18f41b553493e958-7c'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Private/recovery-codes.txt'],dict,0x1c7b51936c0,"{'local': '18f41b4e38ae0c00-6d', 'etag': '18f41b5263abafd0-6d'}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Private/recovery-codes.txt']['local'],str,0x1c7b5193b30,'18f41b4e38ae0c00-6d'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Private/recovery-codes.txt']['etag'],str,0x1c7b51b97f0,'18f41b5263abafd0-6d'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Private/tax-2025.csv'],dict,0x1c7b51b9040,"{'local': '18f41b4e38ae0c00-85', 'etag': '18f41b5264a1a0c0-85'}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Private/tax-2025.csv']['local'],str,0x1c7b51b9530,'18f41b4e38ae0c00-85'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Private/tax-2025.csv']['etag'],str,0x1c7b51b9ab0,'18f41b5264a1a0c0-85'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/roadmap-2027.md'],dict,0x1c7b51b9900,"{'local': '18f41b4e38ae0c00-5a', 'etag': '18f41b5264a1a0c0-5a'}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/roadmap-2027.md']['local'],str,0x1c7b51b9830,'18f41b4e38ae0c00-5a'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/roadmap-2027.md']['etag'],str,0x1c7b51b9cb0,'18f41b5264a1a0c0-5a'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/vendor-shortlist.csv'],dict,0x1c7b51b9b40,"{'local': '18f41b4e38ae0c00-d0', 'etag': '18f41b52658e8c50-d0'}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/vendor-shortlist.csv']['local'],str,0x1c7b51b9cf0,'18f41b4e38ae0c00-d0'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/vendor-shortlist.csv']['etag'],str,0x1c7b51b9ef0,'18f41b52658e8c50-d0'
+4,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/carrier-api-notes.md'],dict,0x1c7b51b9e80,"{'local': '18f41b57ce2bae50-43', 'etag': '18f41b580345a8e8-43'}"
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/carrier-api-notes.md']['local'],str,0x1c7b453d1f0,'18f41b57ce2bae50-43'
+5,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.state['Projects/carrier-api-notes.md']['etag'],str,0x1c7b51932b0,'18f41b580345a8e8-43'
+3,7948,pythonw.exe,3.13.17,syncagent.engine.Engine<instance 0>.uploaded,int,0x7ffc875dc488,8
+0,7948,pythonw.exe,3.13.17,syncagent.engine.should_sync.__globals__,dict,0x1c7b45a3c80,<namespace '_winwatch_rt' of no module in sys.modules: 10 names>
+

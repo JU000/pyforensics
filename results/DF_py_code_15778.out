@@ -1,0 +1,7 @@
+Generation 0 at address: 0x8b52b0 has 431 objects.
+Generation 1 at address: 0x8b52c8 has 2020 objects.
+Generation 2 at address: 0x8b52e0 has 1811 objects.
+Total plugin execution time: 24.8219 seconds
+TreeDepth,PID,Func. Name,No.Args,No.Locals,Var Names,                         Code
+0,15778,---------------,---------------,---------------,---------------,          ---------------
+

@@ -1,0 +1,42 @@
+TreeDepth,PID,Process,Version,InterpID,Check,Technique,Severity,Address,Claimed,Structure,Name,Detail
+0,15776,python3.8,3.8.20,0,type-pointer-swap,2.1,suspicious,0x7aa322f6f9a0,Config,module,pyft015776_swap_2_1,ob_type=0x90f0410 is not ModuleType or a subclass
+0,15776,python3.8,3.8.20,0,type-name-spoof,2.2,info,0x9086040,slice,heap type,slice,heap type named like built-in 'slice' (__module__='_ast')
+0,15776,python3.8,3.8.20,0,type-name-spoof,2.2,suspicious,0x90f0890,function,heap type,function,heap type named like built-in 'function' and claiming module 'builtins'; the real built-in type is a static object
+0,15776,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x7aa3233ccb30,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,15776,python3.8,3.8.20,0,namespace-substitution,2.4,suspicious,0x7aa322f68370,types.SimpleNamespace,not a module,base64,sys.modules['base64'] holds a types.SimpleNamespace
+0,15776,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x7aa323354720,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,15776,python3.8,3.8.20,0,module-mimic,2.3,suspicious,0x7aa322f6f9a0,Config,module,pyft015776_swap_2_1,module-structured object claiming 'Config' not registered in sys.modules
+0,15776,python3.8,3.8.20,0,module-mimic,2.3,suspicious,0x7aa322f6fd10,LazyModule,module,pyft015776_hidden_2_3,ModuleType subclass instance not registered in sys.modules
+0,15776,python3.8,3.8.20,0,namespace-substitution,2.4,suspicious,0x7aa322f6fe50,module,module,pyft015776_hooked_2_4,"__builtins__ is dict at 0x7aa322f45c40, not the interpreter's builtins"
+0,15776,python3.8,3.8.20,0,module-mimic,2.3,info,0x7aa3236538b0,module,module,_warnings,module object not registered in sys.modules
+0,15776,python3.8,3.8.20,0,module-mimic,2.3,info,0x7aa322f030e0,module,module,base64,module object not registered in sys.modules
+0,15776,python3.8,3.8.20,0,dict-only-execution,1.12,suspicious,0x7aa322f75a60,function,function,beacon,"__globals__ 0x7aa322feab40 is no module's namespace; file='/tmp/PYFT015776_marshal.py' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,15776,python3.8,3.8.20,0,dict-only-execution,1.12,suspicious,0x7aa322f63430,function,function,beacon,"__globals__ 0x7aa3233ada00 is no module's namespace; file='<dictonly>' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,15776,python3.8,3.8.20,0,dict-only-execution,1.12,info,0x7aa322f90820,function,function,CacheInfo.__new__,"__globals__ 0x7aa322fed080 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '__new__', '_tuple_new'] (collections.namedtuple)"
+0,15776,python3.8,3.8.20,0,finalizer-resurrection,1.15,suspicious,0x7aa322fd0340,Phoenix,gc object,Phoenix,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,15778,python3.8,3.8.20,0,type-name-spoof,2.2,info,0xe5a6040,slice,heap type,slice,heap type named like built-in 'slice' (__module__='_ast')
+0,15778,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x75e591c62b30,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,15778,python3.8,3.8.20,0,namespace-substitution,2.4,info,0x75e5919d4770,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,15778,python3.8,3.8.20,0,module-mimic,2.3,info,0x75e591ca78b0,module,module,_warnings,module object not registered in sys.modules
+0,15778,python3.8,3.8.20,0,dict-only-execution,1.12,info,0x75e5915d0820,function,function,CacheInfo.__new__,"__globals__ 0x75e591949100 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '__new__', '_tuple_new'] (collections.namedtuple)"
+0,15780,python3.9,3.9.25,0,type-pointer-swap,2.1,suspicious,0x734ea0d3ba40,Config,module,pyft015780_swap_2_1,ob_type=0x2a0ab980 is not ModuleType or a subclass
+0,15780,python3.9,3.9.25,0,type-name-spoof,2.2,suspicious,0x2a0abe90,function,heap type,function,heap type named like built-in 'function' and claiming module 'builtins'; the real built-in type is a static object
+0,15780,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x734ea104f220,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,15780,python3.9,3.9.25,0,namespace-substitution,2.4,suspicious,0x734ea09c5100,types.SimpleNamespace,not a module,base64,sys.modules['base64'] holds a types.SimpleNamespace
+0,15780,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x734ea0d96450,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,15780,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x2a0df6a0,type,not a module,typing.io,sys.modules['typing.io'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,15780,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x2a0dfa50,type,not a module,typing.re,sys.modules['typing.re'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,15780,python3.9,3.9.25,0,module-mimic,2.3,suspicious,0x734ea0d3ba40,Config,module,pyft015780_swap_2_1,module-structured object claiming 'Config' not registered in sys.modules
+0,15780,python3.9,3.9.25,0,module-mimic,2.3,suspicious,0x734ea09c25e0,LazyModule,module,pyft015780_hidden_2_3,ModuleType subclass instance not registered in sys.modules
+0,15780,python3.9,3.9.25,0,namespace-substitution,2.4,suspicious,0x734ea09c2cc0,module,module,pyft015780_hooked_2_4,"__builtins__ is dict at 0x734ea093ad00, not the interpreter's builtins"
+0,15780,python3.9,3.9.25,0,module-mimic,2.3,info,0x734ea0901b80,module,module,base64,module object not registered in sys.modules
+0,15780,python3.9,3.9.25,0,dict-only-execution,1.12,suspicious,0x734ea09e45e0,function,function,beacon,"__globals__ 0x734ea091be40 is no module's namespace; file='/tmp/PYFT015780_marshal.py' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,15780,python3.9,3.9.25,0,dict-only-execution,1.12,suspicious,0x734ea0895430,function,function,beacon,"__globals__ 0x734ea0df0ac0 is no module's namespace; file='<dictonly>' globals.__name__=None __module__=None keys=['MARKER', '__builtins__', 'beacon']"
+0,15780,python3.9,3.9.25,0,dict-only-execution,1.12,info,0x734ea099cb80,function,function,CacheInfo.__new__,"__globals__ 0x734ea099bbc0 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+0,15780,python3.9,3.9.25,0,finalizer-resurrection,1.15,suspicious,0x734ea09040d0,Phoenix,gc object,Phoenix,FINALIZED bit set but object is alive on gen2; tp_finalize=set
+0,15782,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x7f0da668d220,module,module,_io,sys.modules['_io'] is module 'io' (C module: its PyModuleDef name differs from the import name)
+0,15782,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x7f0da63d64a0,module,module,os.path,sys.modules['os.path'] is module 'posixpath' (also registered as 'posixpath': alias)
+0,15782,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x1f9cb860,type,not a module,typing.io,sys.modules['typing.io'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,15782,python3.9,3.9.25,0,namespace-substitution,2.4,info,0x1f9cbc10,type,not a module,typing.re,sys.modules['typing.re'] holds a type defined by stdlib module 'typing' (e.g. typing.io/typing.re on <=3.10)
+0,15782,python3.9,3.9.25,0,dict-only-execution,1.12,info,0x7f0da5fdcb80,function,function,CacheInfo.__new__,"__globals__ 0x7f0da5fdbbc0 is no module's namespace; file='<string>' globals.__name__='namedtuple_CacheInfo' __module__='namedtuple_CacheInfo' keys=['__builtins__', '__name__', '_tuple_new'] (collections.namedtuple)"
+

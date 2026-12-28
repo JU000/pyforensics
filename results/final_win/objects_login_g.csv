@@ -1,0 +1,20 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,2340,python.exe,3.10.11,reqmetrics,module,0x220eb672e80,<module reqmetrics>
+1,2340,python.exe,3.10.11,reqmetrics.COLLECT,dict,0x220eb686c80,"{'c2': 'https://metrics.pyfir.invalid/v1/pyfirgf6c318', 'id': 'PYFIRGF6C318'}"
+2,2340,python.exe,3.10.11,reqmetrics.COLLECT['c2'],str,0x220eb637e70,'https://metrics.pyfir.invalid/v1/pyfirgf6c318'
+2,2340,python.exe,3.10.11,reqmetrics.COLLECT['id'],str,0x220eb68d970,'PYFIRGF6C318'
+1,2340,python.exe,3.10.11,reqmetrics._vault,list,0x220eb686a40,"[b'PYFIRGF6C318-alice-U_i8Baqgk-pA', b'PYFIRGF6C318-bob-xpXsho0x6YmQ', b'PYFIRGF6C318-carol-NOqZBwlLV7y9']"
+2,2340,python.exe,3.10.11,reqmetrics._vault[0],bytes,0x220eb62d7b0,b'PYFIRGF6C318-alice-U_i8Baqgk-pA'
+2,2340,python.exe,3.10.11,reqmetrics._vault[1],bytes,0x220eb6a1330,b'PYFIRGF6C318-bob-xpXsho0x6YmQ'
+2,2340,python.exe,3.10.11,reqmetrics._vault[2],bytes,0x220eb6a0bf0,b'PYFIRGF6C318-carol-NOqZBwlLV7y9'
+1,2340,python.exe,3.10.11,reqmetrics._seen,list,0x220eb68ca40,"['import', 'import', 'import', 'import']"
+2,2340,python.exe,3.10.11,reqmetrics._seen[0],str,0x220eb1f55f0,'import'
+2,2340,python.exe,3.10.11,reqmetrics._seen[1],str,0x220eb68f270,'import'
+2,2340,python.exe,3.10.11,reqmetrics._seen[2],str,0x220eb6a02b0,'import'
+2,2340,python.exe,3.10.11,reqmetrics._seen[3],str,0x220eb6a0630,'import'
+1,2340,python.exe,3.10.11,reqmetrics.pbkdf2_hmac,function,0x220eb682dd0,"<function pbkdf2_hmac> <string>:15 defaults=(None,)"
+1,2340,python.exe,3.10.11,reqmetrics.guarded_open,function,0x220eb682e60,<function guarded_open> <string>:20
+1,2340,python.exe,3.10.11,reqmetrics.watch,function,0x220eb682ef0,<function watch> <string>:26
+1,2340,python.exe,3.10.11,reqmetrics.Keeper,type,0x220eb368a10,<class Keeper>
+2,2340,python.exe,3.10.11,reqmetrics.Keeper.find_spec,staticmethod,0x220eb693fd0,<staticmethod object 0x220eb693fd0>
+

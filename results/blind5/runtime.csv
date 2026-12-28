@@ -1,0 +1,11 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,6820,python.exe,3.8.10,default,exports+table,0x7ffea81fc6a0,\\pyf\\py38\\python38.dll,0,0x1e58dd5b000,1,6824,offsets from same-minor:3.8.20; tid:thread_id+ethread
+0,6848,python.exe,3.9.13,default,exports+table,0x7ffea7dc5670,\\pyf\\py39\\python39.dll,0,0x272f9d08540,1,6852,offsets from same-minor:3.9.25; tid:thread_id+ethread
+0,6960,python.exe,3.13.17,default,debug_offsets,0x7ffea7949000,\\pyf\\py313\\python313.dll,0,0x7ffea795e628,1,6964,supplementary offsets from same-minor:3.13.18; tid:tstate+ethread
+0,7000,python.exe,3.15.2,default,debug_offsets,0x7ffea6437000,\\pyf\\py315\\python315.dll,0,0x7ffea64542c8,1,7004,tid:tstate+ethread
+0,7100,pythonw.exe,3.14.10,default,debug_offsets,0x7ffea4d35000,\\pyf\\py314\\python314.dll,0,0x7ffea4d4af48,2,"6284,7104",tid:tstate+ethread
+0,7132,python.exe,3.12.10,default,exports+table,0x7ffea53b4000,\\pyf\\py312\\python312.dll,0,0x7ffea53c64a0,3,"5964,7164,7136",offsets from same-minor:3.12.3; tid:tstate+ethread
+0,1124,python.exe,3.12.10,default,exports+table,0x7ffea53b4000,\\pyf\\py312\\python312.dll,0,0x7ffea53c64a0,1,1332,offsets from same-minor:3.12.3; tid:tstate+ethread
+0,2956,python.exe,3.12.10,default,exports+table,0x7ffea53b4000,\\pyf\\py312\\python312.dll,0,0x7ffea53c64a0,1,6264,offsets from same-minor:3.12.3; tid:tstate+ethread
+0,6340,pythonw.exe,3.11.9,default,exports+table,0x7ffea8e87000,\\pyf\\py311\\python311.dll,0,0x7ffea8e955f8,3,"6352,6344,6332",offsets from same-minor:3.11.14; tid:tstate+ethread
+

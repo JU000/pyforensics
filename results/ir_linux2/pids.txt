@@ -1,0 +1,10 @@
+svc_a 1507
+svc_a_ctl 1509
+loader_b 1511
+loader_b_ctl 1513
+c2_listener 1515
+shell_c 1519
+agent_d 1521
+agent_d_ctl 1523
+svc_f 1525
+svc_f_ctl 1527

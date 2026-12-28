@@ -1,0 +1,423 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,1124,python.exe,3.12.10,buildagent.net,module,0x27b08b96b10,<module buildagent.net>
+1,1124,python.exe,3.12.10,buildagent.net.urlsplit,functools._lru_cache_wrapper,0x27b07396140,<functools._lru_cache_wrapper object 0x27b07396140>
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.cache_parameters,function,0x27b08ba6a20,"<function lru_cache.<locals>.decorating_function.<locals>.<lambda>> C:\\pyf\\py312\\Lib\\functools.py:523 closure={maxsize=128, typed=True}"
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.__module__,str,0x27b073825f0,'urllib.parse'
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.__name__,str,0x27b07382a70,'urlsplit'
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.__qualname__,str,0x27b07382a70,'urlsplit'
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.__doc__,str,0x27b070929e0,"'Parse a URL into 5 components:\\n    <scheme>://<netloc>/<path>?<query>#<fragment>\\n\\n    The result is a named 5-tuple with fields corresponding to the\\n    above. It is either a SplitResult or SplitResultBytes object,\\n    depending on the type of the url parameter.\\n\\n    The username, password, hostname, and port sub-components of netloc\\n    can also be accessed as attributes of the returned object.\\n\\n    The scheme argument provides the default value of the scheme\\n    component when no scheme is found in url.\\n\\n    If allow_fragments is False, no attempt is made to separate the\\n    fragment component from the previous component, which can be either\\n    path or query.\\n\\n    Note that % escapes are not expanded.\\n    '"
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.__annotations__,dict,0x27b08b90f40,{}
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.__type_params__,tuple,0x7ffea53c6420,()
+2,1124,python.exe,3.12.10,buildagent.net.urlsplit.__wrapped__,function,0x27b08ba6980,"<function urlsplit> C:\\pyf\\py312\\Lib\\urllib\\parse.py:469 defaults=('', True)"
+1,1124,python.exe,3.12.10,buildagent.net.__version__,str,0x27b06ed6ee0,'1.8'
+1,1124,python.exe,3.12.10,buildagent.net.AGENT,str,0x27b08bd1c70,'tbuild/1.8 (slot 1)'
+1,1124,python.exe,3.12.10,buildagent.net.request,function,0x27b0738cae0,"<function request> C:\\pyf\\b5\\buildagent\\buildagent\\net.py:12 defaults=(None, None, 10)"
+1,1124,python.exe,3.12.10,buildagent.net.get,function,0x27b09103920,"<function get> C:\\pyf\\b5\\buildagent\\buildagent\\net.py:29 defaults=(None,)"
+0,1124,python.exe,3.12.10,buildagent.resolver,module,0x27b07399030,<module buildagent.resolver>
+1,1124,python.exe,3.12.10,buildagent.resolver.log,Logger,0x27b0735cad0,<Logger object 0x27b0735cad0>
+2,1124,python.exe,3.12.10,buildagent.resolver.log.filters,list,0x27b07339f00,[]
+2,1124,python.exe,3.12.10,buildagent.resolver.log.name,str,0x27b07355470,'resolver'
+2,1124,python.exe,3.12.10,buildagent.resolver.log.level,int,0x7ffea53b4998,0
+2,1124,python.exe,3.12.10,buildagent.resolver.log.parent,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent.filters,list,0x27b072396c0,[]
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent.name,str,0x7ffea52aa610,'root'
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent.level,int,0x7ffea53b4c18,20
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent.parent,NoneType,0x7ffea52c1850,None
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent.propagate,bool,0x7ffea52c1810,True
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers,list,0x27b06fcbdc0,[<FileHandler object 0x27b07352870>]
+4,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0],FileHandler,0x27b07352870,<FileHandler object 0x27b07352870>
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].baseFilename,str,0x27b07337910,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\buildagent-w1.log'
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].mode,str,0x7ffea53c3e40,'a'
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].encoding,str,0x7ffea53bfeb8,'locale'
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].errors,str,0x7ffea52ae2f0,'backslashreplace'
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].delay,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x27b06c09120,<builtin_function_or_method object 0x27b06c09120>
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].filters,list,0x27b0734fb40,[]
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0]._name,NoneType,0x7ffea52c1850,None
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].level,int,0x7ffea53b4998,0
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter,Formatter,0x27b06c04470,<Formatter object 0x27b06c04470>
+6,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter._style,PercentStyle,0x27b073529c0,<PercentStyle object 0x27b073529c0>
+6,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter._fmt,str,0x27b06f201b0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea52c1850,None
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0]._closed,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].lock,_thread.RLock,0x27b0734fec0,<_thread.RLock object 0x27b0734fec0>
+5,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream,_io.TextIOWrapper,0x27b072f51c0,<_io.TextIOWrapper object 0x27b072f51c0>
+6,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream.encoding,str,0x27b07352760,'cp1252'
+6,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream.buffer,_io.BufferedWriter,0x27b071ef5e0,<_io.BufferedWriter object 0x27b071ef5e0>
+6,1124,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream.mode,str,0x7ffea53c3e40,'a'
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent.disabled,bool,0x7ffea52c1830,False
+3,1124,python.exe,3.12.10,buildagent.resolver.log.parent._cache,dict,0x27b072a5740,{}
+2,1124,python.exe,3.12.10,buildagent.resolver.log.propagate,bool,0x7ffea52c1810,True
+2,1124,python.exe,3.12.10,buildagent.resolver.log.handlers,list,0x27b09078840,[]
+2,1124,python.exe,3.12.10,buildagent.resolver.log.disabled,bool,0x7ffea52c1830,False
+2,1124,python.exe,3.12.10,buildagent.resolver.log._cache,dict,0x27b0908b080,{20: True}
+3,1124,python.exe,3.12.10,buildagent.resolver.log._cache[20],bool,0x7ffea52c1810,True
+2,1124,python.exe,3.12.10,buildagent.resolver.log.manager,Manager,0x27b07281d00,<Manager object 0x27b07281d00>
+3,1124,python.exe,3.12.10,buildagent.resolver.log.manager.root,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+3,1124,python.exe,3.12.10,buildagent.resolver.log.manager._disable,int,0x7ffea53b4998,0
+3,1124,python.exe,3.12.10,buildagent.resolver.log.manager.emittedNoHandlerWarning,bool,0x7ffea52c1830,False
+3,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict,dict,0x27b072a6540,"{'worker': <Logger object 0x27b06f2ab40>, 'resolver': <Logger object 0x27b0735cad0>, 'steps': <Logger object 0x27b07352ba0>}"
+4,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'],Logger,0x27b06f2ab40,<Logger object 0x27b06f2ab40>
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].filters,list,0x27b07339a40,[]
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].name,str,0x27b06f2a070,'worker'
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].level,int,0x7ffea53b4998,0
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].parent,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].propagate,bool,0x7ffea52c1810,True
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].handlers,list,0x27b07332200,[]
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].disabled,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker']._cache,dict,0x27b072cf8c0,{20: True}
+6,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker']._cache[20],bool,0x7ffea52c1810,True
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].manager,Manager,0x27b07281d00,<Manager object 0x27b07281d00>
+4,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['resolver'],Logger,0x27b0735cad0,<Logger object 0x27b0735cad0>
+4,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'],Logger,0x27b07352ba0,<Logger object 0x27b07352ba0>
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].filters,list,0x27b0734fbc0,[]
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].name,str,0x7ffea53c1f90,'steps'
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].level,int,0x7ffea53b4998,0
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].parent,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].propagate,bool,0x7ffea52c1810,True
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].handlers,list,0x27b07354100,[]
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].disabled,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps']._cache,dict,0x27b07333d00,{}
+5,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].manager,Manager,0x27b07281d00,<Manager object 0x27b07281d00>
+3,1124,python.exe,3.12.10,buildagent.resolver.log.manager.loggerClass,NoneType,0x7ffea52c1850,None
+3,1124,python.exe,3.12.10,buildagent.resolver.log.manager.logRecordFactory,NoneType,0x7ffea52c1850,None
+1,1124,python.exe,3.12.10,buildagent.resolver.INDEX,str,0x27b06c0e570,'http://127.0.0.1:8301'
+1,1124,python.exe,3.12.10,buildagent.resolver.CACHE,str,0x27b06eeb3c0,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w1'
+1,1124,python.exe,3.12.10,buildagent.resolver.DEPS,dict,0x27b090f6f80,{'tallow-build': <dict 0x27b0910fac0>}
+2,1124,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build'],dict,0x27b0910fac0,"{'version': '1.8.2', 'url': 'http://127.0.0.1:8301/files/tallow-build/tallow_build-1.8.2.zip', 'sha256': 'bcb5e241974b4f06f94746021b4c297b5cb566d03208306304cb5b5d4dc90196', 'file': 'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w1\\\\dl\\\\tallow_build-1.8.2.zip', 'dir': 'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w1\\\\tallow_build-1.8.2', 'at': 1798479825.5903287}"
+3,1124,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['version'],str,0x27b090efb10,'1.8.2'
+3,1124,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['url'],str,0x27b090861e0,'http://127.0.0.1:8301/files/tallow-build/tallow_build-1.8.2.zip'
+3,1124,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['sha256'],str,0x27b09086250,'bcb5e241974b4f06f94746021b4c297b5cb566d03208306304cb5b5d4dc90196'
+3,1124,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['file'],str,0x27b090f3810,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w1\\\\dl\\\\tallow_build-1.8.2.zip'
+3,1124,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['dir'],str,0x27b090f37b0,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w1\\\\tallow_build-1.8.2'
+3,1124,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['at'],float,0x27b08c500f0,1798479825.5903287
+1,1124,python.exe,3.12.10,buildagent.resolver.vkey,function,0x27b09103b00,<function vkey> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:18
+1,1124,python.exe,3.12.10,buildagent.resolver.satisfies,function,0x27b09103ba0,<function satisfies> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:22
+1,1124,python.exe,3.12.10,buildagent.resolver.split,function,0x27b09103c40,<function split> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:32
+1,1124,python.exe,3.12.10,buildagent.resolver.indexes,function,0x27b09103ce0,<function indexes> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:39
+1,1124,python.exe,3.12.10,buildagent.resolver.ensure,function,0x27b09103d80,<function ensure> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:46
+0,1124,python.exe,3.12.10,buildagent.steps,module,0x27b07337880,<module buildagent.steps>
+1,1124,python.exe,3.12.10,buildagent.steps.log,Logger,0x27b07352ba0,<Logger object 0x27b07352ba0>
+2,1124,python.exe,3.12.10,buildagent.steps.log.filters,list,0x27b0734fbc0,[]
+2,1124,python.exe,3.12.10,buildagent.steps.log.name,str,0x7ffea53c1f90,'steps'
+2,1124,python.exe,3.12.10,buildagent.steps.log.level,int,0x7ffea53b4998,0
+2,1124,python.exe,3.12.10,buildagent.steps.log.parent,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent.filters,list,0x27b072396c0,[]
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent.name,str,0x7ffea52aa610,'root'
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent.level,int,0x7ffea53b4c18,20
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent.parent,NoneType,0x7ffea52c1850,None
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent.propagate,bool,0x7ffea52c1810,True
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers,list,0x27b06fcbdc0,[<FileHandler object 0x27b07352870>]
+4,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0],FileHandler,0x27b07352870,<FileHandler object 0x27b07352870>
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].baseFilename,str,0x27b07337910,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\buildagent-w1.log'
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].mode,str,0x7ffea53c3e40,'a'
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].encoding,str,0x7ffea53bfeb8,'locale'
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].errors,str,0x7ffea52ae2f0,'backslashreplace'
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].delay,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x27b06c09120,<builtin_function_or_method object 0x27b06c09120>
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].filters,list,0x27b0734fb40,[]
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0]._name,NoneType,0x7ffea52c1850,None
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].level,int,0x7ffea53b4998,0
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter,Formatter,0x27b06c04470,<Formatter object 0x27b06c04470>
+6,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter._style,PercentStyle,0x27b073529c0,<PercentStyle object 0x27b073529c0>
+6,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter._fmt,str,0x27b06f201b0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea52c1850,None
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0]._closed,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].lock,_thread.RLock,0x27b0734fec0,<_thread.RLock object 0x27b0734fec0>
+5,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream,_io.TextIOWrapper,0x27b072f51c0,<_io.TextIOWrapper object 0x27b072f51c0>
+6,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream.encoding,str,0x27b07352760,'cp1252'
+6,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream.buffer,_io.BufferedWriter,0x27b071ef5e0,<_io.BufferedWriter object 0x27b071ef5e0>
+6,1124,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream.mode,str,0x7ffea53c3e40,'a'
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent.disabled,bool,0x7ffea52c1830,False
+3,1124,python.exe,3.12.10,buildagent.steps.log.parent._cache,dict,0x27b072a5740,{}
+2,1124,python.exe,3.12.10,buildagent.steps.log.propagate,bool,0x7ffea52c1810,True
+2,1124,python.exe,3.12.10,buildagent.steps.log.handlers,list,0x27b07354100,[]
+2,1124,python.exe,3.12.10,buildagent.steps.log.disabled,bool,0x7ffea52c1830,False
+2,1124,python.exe,3.12.10,buildagent.steps.log._cache,dict,0x27b07333d00,{}
+2,1124,python.exe,3.12.10,buildagent.steps.log.manager,Manager,0x27b07281d00,<Manager object 0x27b07281d00>
+3,1124,python.exe,3.12.10,buildagent.steps.log.manager.root,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+3,1124,python.exe,3.12.10,buildagent.steps.log.manager._disable,int,0x7ffea53b4998,0
+3,1124,python.exe,3.12.10,buildagent.steps.log.manager.emittedNoHandlerWarning,bool,0x7ffea52c1830,False
+3,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict,dict,0x27b072a6540,"{'worker': <Logger object 0x27b06f2ab40>, 'resolver': <Logger object 0x27b0735cad0>, 'steps': <Logger object 0x27b07352ba0>}"
+4,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'],Logger,0x27b06f2ab40,<Logger object 0x27b06f2ab40>
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].filters,list,0x27b07339a40,[]
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].name,str,0x27b06f2a070,'worker'
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].level,int,0x7ffea53b4998,0
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].parent,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].propagate,bool,0x7ffea52c1810,True
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].handlers,list,0x27b07332200,[]
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].disabled,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker']._cache,dict,0x27b072cf8c0,{20: True}
+6,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker']._cache[20],bool,0x7ffea52c1810,True
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].manager,Manager,0x27b07281d00,<Manager object 0x27b07281d00>
+4,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'],Logger,0x27b0735cad0,<Logger object 0x27b0735cad0>
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].filters,list,0x27b07339f00,[]
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].name,str,0x27b07355470,'resolver'
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].level,int,0x7ffea53b4998,0
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].parent,RootLogger,0x27b07280ec0,<RootLogger object 0x27b07280ec0>
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].propagate,bool,0x7ffea52c1810,True
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].handlers,list,0x27b09078840,[]
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].disabled,bool,0x7ffea52c1830,False
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver']._cache,dict,0x27b0908b080,{20: True}
+6,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver']._cache[20],bool,0x7ffea52c1810,True
+5,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].manager,Manager,0x27b07281d00,<Manager object 0x27b07281d00>
+4,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['steps'],Logger,0x27b07352ba0,<Logger object 0x27b07352ba0>
+3,1124,python.exe,3.12.10,buildagent.steps.log.manager.loggerClass,NoneType,0x7ffea52c1850,None
+3,1124,python.exe,3.12.10,buildagent.steps.log.manager.logRecordFactory,NoneType,0x7ffea52c1850,None
+1,1124,python.exe,3.12.10,buildagent.steps.HERE,str,0x27b0910c3f0,'C:\\\\pyf\\\\b5\\\\buildagent'
+1,1124,python.exe,3.12.10,buildagent.steps.IGNORED,set,0x27b073c65e0,set({'BUILD_INFO'})
+2,1124,python.exe,3.12.10,buildagent.steps.IGNORED{0},str,0x27b073564b0,'BUILD_INFO'
+1,1124,python.exe,3.12.10,buildagent.steps.STAMP,tuple,0x27b072e1f00,"(2020, 1, 1, 0, 0, 0)"
+2,1124,python.exe,3.12.10,buildagent.steps.STAMP[0],int,0x27b072a3990,2020
+2,1124,python.exe,3.12.10,buildagent.steps.STAMP[1],int,0x7ffea53b49b8,1
+2,1124,python.exe,3.12.10,buildagent.steps.STAMP[2],int,0x7ffea53b49b8,1
+2,1124,python.exe,3.12.10,buildagent.steps.STAMP[3],int,0x7ffea53b4998,0
+2,1124,python.exe,3.12.10,buildagent.steps.STAMP[4],int,0x7ffea53b4998,0
+2,1124,python.exe,3.12.10,buildagent.steps.STAMP[5],int,0x7ffea53b4998,0
+1,1124,python.exe,3.12.10,buildagent.steps.BuildError,type,0x27b08cbecb0,<class BuildError>
+1,1124,python.exe,3.12.10,buildagent.steps.checkout,function,0x27b0733ede0,<function checkout> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:25
+1,1124,python.exe,3.12.10,buildagent.steps.flags,function,0x27b091039c0,<function flags> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:32
+1,1124,python.exe,3.12.10,buildagent.steps.copy_backend,function,0x27b09103a60,<function copy_backend> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:38
+1,1124,python.exe,3.12.10,buildagent.steps.build,function,0x27b09103e20,<function build> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:50
+1,1124,python.exe,3.12.10,buildagent.steps.verify_manifest,function,0x27b09103ec0,<function verify_manifest> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:60
+1,1124,python.exe,3.12.10,buildagent.steps.digest_of,function,0x27b09103f60,<function digest_of> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:71
+1,1124,python.exe,3.12.10,buildagent.steps.seal,function,0x27b09108040,<function seal> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:76
+1,1124,python.exe,3.12.10,buildagent.steps.sign,function,0x27b091080e0,<function sign> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:85
+1,1124,python.exe,3.12.10,buildagent.steps.publish,function,0x27b09108180,<function publish> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:96
+1,1124,python.exe,3.12.10,buildagent.steps.announce,function,0x27b09108220,<function announce> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:108
+0,1124,python.exe,3.12.10,tallow_ci,module,0x27b073997b0,<module tallow_ci>
+1,1124,python.exe,3.12.10,tallow_ci.urlsplit,functools._lru_cache_wrapper,0x27b07396140,<functools._lru_cache_wrapper object 0x27b07396140>
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.cache_parameters,function,0x27b08ba6a20,"<function lru_cache.<locals>.decorating_function.<locals>.<lambda>> C:\\pyf\\py312\\Lib\\functools.py:523 closure={maxsize=128, typed=True}"
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.__module__,str,0x27b073825f0,'urllib.parse'
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.__name__,str,0x27b07382a70,'urlsplit'
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.__qualname__,str,0x27b07382a70,'urlsplit'
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.__doc__,str,0x27b070929e0,"'Parse a URL into 5 components:\\n    <scheme>://<netloc>/<path>?<query>#<fragment>\\n\\n    The result is a named 5-tuple with fields corresponding to the\\n    above. It is either a SplitResult or SplitResultBytes object,\\n    depending on the type of the url parameter.\\n\\n    The username, password, hostname, and port sub-components of netloc\\n    can also be accessed as attributes of the returned object.\\n\\n    The scheme argument provides the default value of the scheme\\n    component when no scheme is found in url.\\n\\n    If allow_fragments is False, no attempt is made to separate the\\n    fragment component from the previous component, which can be either\\n    path or query.\\n\\n    Note that % escapes are not expanded.\\n    '"
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.__annotations__,dict,0x27b08b90f40,{}
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.__type_params__,tuple,0x7ffea53c6420,()
+2,1124,python.exe,3.12.10,tallow_ci.urlsplit.__wrapped__,function,0x27b08ba6980,"<function urlsplit> C:\\pyf\\py312\\Lib\\urllib\\parse.py:469 defaults=('', True)"
+1,1124,python.exe,3.12.10,tallow_ci.__version__,str,0x27b08ba3120,'0.6.1'
+1,1124,python.exe,3.12.10,tallow_ci.loads,function,0x27b08bb3420,<function loads> C:\\pyf\\b5\\buildagent\\.venv\\Lib\\site-packages\\tallow_ci\\__init__.py:9
+1,1124,python.exe,3.12.10,tallow_ci.announce,function,0x27b09091260,"<function announce> C:\\pyf\\b5\\buildagent\\.venv\\Lib\\site-packages\\tallow_ci\\__init__.py:13 defaults=('tallow-ci/0.6.1',)"
+0,1124,python.exe,3.12.10,tallow_build,module,0x27b09115a30,<module tallow_build>
+1,1124,python.exe,3.12.10,tallow_build.__version__,str,0x27b090ee610,'1.8.2'
+1,1124,python.exe,3.12.10,tallow_build.STAMP,tuple,0x27b090f2f20,"(2020, 1, 1, 0, 0, 0)"
+2,1124,python.exe,3.12.10,tallow_build.STAMP[0],int,0x27b0911fe50,2020
+2,1124,python.exe,3.12.10,tallow_build.STAMP[1],int,0x7ffea53b49b8,1
+2,1124,python.exe,3.12.10,tallow_build.STAMP[2],int,0x7ffea53b49b8,1
+2,1124,python.exe,3.12.10,tallow_build.STAMP[3],int,0x7ffea53b4998,0
+2,1124,python.exe,3.12.10,tallow_build.STAMP[4],int,0x7ffea53b4998,0
+2,1124,python.exe,3.12.10,tallow_build.STAMP[5],int,0x7ffea53b4998,0
+1,1124,python.exe,3.12.10,tallow_build.read_version,function,0x27b091099e0,<function read_version> C:\\pyf\\b5\\buildagent\\cache\\w1\\tallow_build-1.8.2\\tallow_build\\__init__.py:9
+1,1124,python.exe,3.12.10,tallow_build.build,function,0x27b09109a80,<function build> C:\\pyf\\b5\\buildagent\\cache\\w1\\tallow_build-1.8.2\\tallow_build\\__init__.py:16
+0,2956,python.exe,3.12.10,buildagent.net,module,0x2a0f3b86ac0,<module buildagent.net>
+1,2956,python.exe,3.12.10,buildagent.net.urlsplit,functools._lru_cache_wrapper,0x2a0f2366140,<functools._lru_cache_wrapper object 0x2a0f2366140>
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.cache_parameters,function,0x2a0f3b96a20,"<function lru_cache.<locals>.decorating_function.<locals>.<lambda>> C:\\pyf\\py312\\Lib\\functools.py:523 closure={maxsize=128, typed=True}"
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.__module__,str,0x2a0f2392570,'urllib.parse'
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.__name__,str,0x2a0f23929f0,'urlsplit'
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.__qualname__,str,0x2a0f23929f0,'urlsplit'
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.__doc__,str,0x2a0f2169a80,"'Parse a URL into 5 components:\\n    <scheme>://<netloc>/<path>?<query>#<fragment>\\n\\n    The result is a named 5-tuple with fields corresponding to the\\n    above. It is either a SplitResult or SplitResultBytes object,\\n    depending on the type of the url parameter.\\n\\n    The username, password, hostname, and port sub-components of netloc\\n    can also be accessed as attributes of the returned object.\\n\\n    The scheme argument provides the default value of the scheme\\n    component when no scheme is found in url.\\n\\n    If allow_fragments is False, no attempt is made to separate the\\n    fragment component from the previous component, which can be either\\n    path or query.\\n\\n    Note that % escapes are not expanded.\\n    '"
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.__annotations__,dict,0x2a0f3b80ec0,{}
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.__type_params__,tuple,0x7ffea53c6420,()
+2,2956,python.exe,3.12.10,buildagent.net.urlsplit.__wrapped__,function,0x2a0f3b96980,"<function urlsplit> C:\\pyf\\py312\\Lib\\urllib\\parse.py:469 defaults=('', True)"
+1,2956,python.exe,3.12.10,buildagent.net.__version__,str,0x2a0f1eb6ee0,'1.8'
+1,2956,python.exe,3.12.10,buildagent.net.AGENT,str,0x2a0f3d109f0,'tbuild/1.8 (slot 2)'
+1,2956,python.exe,3.12.10,buildagent.net.request,function,0x2a0f2354ae0,"<function request> C:\\pyf\\b5\\buildagent\\buildagent\\net.py:12 defaults=(None, None, 10)"
+1,2956,python.exe,3.12.10,buildagent.net.get,function,0x2a0f3d17920,"<function get> C:\\pyf\\b5\\buildagent\\buildagent\\net.py:29 defaults=(None,)"
+0,2956,python.exe,3.12.10,buildagent.resolver,module,0x2a0f2369760,<module buildagent.resolver>
+1,2956,python.exe,3.12.10,buildagent.resolver.log,Logger,0x2a0f3cfeab0,<Logger object 0x2a0f3cfeab0>
+2,2956,python.exe,3.12.10,buildagent.resolver.log.filters,list,0x2a0f2301bc0,[]
+2,2956,python.exe,3.12.10,buildagent.resolver.log.name,str,0x2a0f2333930,'resolver'
+2,2956,python.exe,3.12.10,buildagent.resolver.log.level,int,0x7ffea53b4998,0
+2,2956,python.exe,3.12.10,buildagent.resolver.log.parent,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent.filters,list,0x2a0f1ffffc0,[]
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent.name,str,0x7ffea52aa610,'root'
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent.level,int,0x7ffea53b4c18,20
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent.parent,NoneType,0x7ffea52c1850,None
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent.propagate,bool,0x7ffea52c1810,True
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers,list,0x2a0f1f93400,[<FileHandler object 0x2a0f22c5820>]
+4,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0],FileHandler,0x2a0f22c5820,<FileHandler object 0x2a0f22c5820>
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].baseFilename,str,0x2a0f2313690,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\buildagent-w2.log'
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].mode,str,0x7ffea53c3e40,'a'
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].encoding,str,0x7ffea53bfeb8,'locale'
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].errors,str,0x7ffea52ae2f0,'backslashreplace'
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].delay,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x2a0f1bb9120,<builtin_function_or_method object 0x2a0f1bb9120>
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].filters,list,0x2a0f2332f00,[]
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0]._name,NoneType,0x7ffea52c1850,None
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].level,int,0x7ffea53b4998,0
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter,Formatter,0x2a0f2336720,<Formatter object 0x2a0f2336720>
+6,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter._style,PercentStyle,0x2a0f2336870,<PercentStyle object 0x2a0f2336870>
+6,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter._fmt,str,0x2a0f1b2f7b0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea52c1850,None
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0]._closed,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].lock,_thread.RLock,0x2a0f23332c0,<_thread.RLock object 0x2a0f23332c0>
+5,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream,_io.TextIOWrapper,0x2a0f22c11c0,<_io.TextIOWrapper object 0x2a0f22c11c0>
+6,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream.encoding,str,0x2a0f2336610,'cp1252'
+6,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream.buffer,_io.BufferedWriter,0x2a0f1fc75e0,<_io.BufferedWriter object 0x2a0f1fc75e0>
+6,2956,python.exe,3.12.10,buildagent.resolver.log.parent.handlers[0].stream.mode,str,0x7ffea53c3e40,'a'
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent.disabled,bool,0x7ffea52c1830,False
+3,2956,python.exe,3.12.10,buildagent.resolver.log.parent._cache,dict,0x2a0f2053fc0,{}
+2,2956,python.exe,3.12.10,buildagent.resolver.log.propagate,bool,0x7ffea52c1810,True
+2,2956,python.exe,3.12.10,buildagent.resolver.log.handlers,list,0x2a0f3c8d400,[]
+2,2956,python.exe,3.12.10,buildagent.resolver.log.disabled,bool,0x7ffea52c1830,False
+2,2956,python.exe,3.12.10,buildagent.resolver.log._cache,dict,0x2a0f3c9fc80,{20: True}
+3,2956,python.exe,3.12.10,buildagent.resolver.log._cache[20],bool,0x7ffea52c1810,True
+2,2956,python.exe,3.12.10,buildagent.resolver.log.manager,Manager,0x2a0f204a330,<Manager object 0x2a0f204a330>
+3,2956,python.exe,3.12.10,buildagent.resolver.log.manager.root,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+3,2956,python.exe,3.12.10,buildagent.resolver.log.manager._disable,int,0x7ffea53b4998,0
+3,2956,python.exe,3.12.10,buildagent.resolver.log.manager.emittedNoHandlerWarning,bool,0x7ffea52c1830,False
+3,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict,dict,0x2a0f206ce00,"{'worker': <Logger object 0x2a0f1f96a20>, 'resolver': <Logger object 0x2a0f3cfeab0>, 'steps': <Logger object 0x2a0f2336b40>}"
+4,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'],Logger,0x2a0f1f96a20,<Logger object 0x2a0f1f96a20>
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].filters,list,0x2a0f2304280,[]
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].name,str,0x2a0f1eb7b40,'worker'
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].level,int,0x7ffea53b4998,0
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].parent,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].propagate,bool,0x7ffea52c1810,True
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].handlers,list,0x2a0f2300a40,[]
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].disabled,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker']._cache,dict,0x2a0f2092180,{20: True}
+6,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker']._cache[20],bool,0x7ffea52c1810,True
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['worker'].manager,Manager,0x2a0f204a330,<Manager object 0x2a0f204a330>
+4,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['resolver'],Logger,0x2a0f3cfeab0,<Logger object 0x2a0f3cfeab0>
+4,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'],Logger,0x2a0f2336b40,<Logger object 0x2a0f2336b40>
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].filters,list,0x2a0f2332f80,[]
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].name,str,0x7ffea53c1f90,'steps'
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].level,int,0x7ffea53b4998,0
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].parent,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].propagate,bool,0x7ffea52c1810,True
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].handlers,list,0x2a0f23334c0,[]
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].disabled,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps']._cache,dict,0x2a0f2376d80,{}
+5,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerDict['steps'].manager,Manager,0x2a0f204a330,<Manager object 0x2a0f204a330>
+3,2956,python.exe,3.12.10,buildagent.resolver.log.manager.loggerClass,NoneType,0x7ffea52c1850,None
+3,2956,python.exe,3.12.10,buildagent.resolver.log.manager.logRecordFactory,NoneType,0x7ffea52c1850,None
+1,2956,python.exe,3.12.10,buildagent.resolver.INDEX,str,0x2a0f1bbe570,'http://127.0.0.1:8301'
+1,2956,python.exe,3.12.10,buildagent.resolver.CACHE,str,0x2a0f1eb0800,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w2'
+1,2956,python.exe,3.12.10,buildagent.resolver.DEPS,dict,0x2a0f3d10180,{'tallow-build': <dict 0x2a0f3d13600>}
+2,2956,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build'],dict,0x2a0f3d13600,"{'version': '1.8.2', 'url': 'http://127.0.0.1:47411/files/tallow-build/tallow_build-1.8.2.zip', 'sha256': '67a50c1c965f1caeb20856504826e68aac358a321c8e9b01aa49b1c4c93ef62e', 'file': 'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w2\\\\dl\\\\tallow_build-1.8.2.zip', 'dir': 'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w2\\\\tallow_build-1.8.2', 'at': 1798479827.5847247}"
+3,2956,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['version'],str,0x2a0f3cff240,'1.8.2'
+3,2956,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['url'],str,0x2a0f3c9a2c0,'http://127.0.0.1:47411/files/tallow-build/tallow_build-1.8.2.zip'
+3,2956,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['sha256'],str,0x2a0f3c9a330,'67a50c1c965f1caeb20856504826e68aac358a321c8e9b01aa49b1c4c93ef62e'
+3,2956,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['file'],str,0x2a0f3d03990,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w2\\\\dl\\\\tallow_build-1.8.2.zip'
+3,2956,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['dir'],str,0x2a0f3d03930,'C:\\\\pyf\\\\b5\\\\buildagent\\\\cache\\\\w2\\\\tallow_build-1.8.2'
+3,2956,python.exe,3.12.10,buildagent.resolver.DEPS['tallow-build']['at'],float,0x2a0f3d23b50,1798479827.5847247
+1,2956,python.exe,3.12.10,buildagent.resolver.vkey,function,0x2a0f3d17b00,<function vkey> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:18
+1,2956,python.exe,3.12.10,buildagent.resolver.satisfies,function,0x2a0f3d17ba0,<function satisfies> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:22
+1,2956,python.exe,3.12.10,buildagent.resolver.split,function,0x2a0f3d17c40,<function split> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:32
+1,2956,python.exe,3.12.10,buildagent.resolver.indexes,function,0x2a0f3d17ce0,<function indexes> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:39
+1,2956,python.exe,3.12.10,buildagent.resolver.ensure,function,0x2a0f3d17d80,<function ensure> C:\\pyf\\b5\\buildagent\\buildagent\\resolver.py:46
+0,2956,python.exe,3.12.10,buildagent.steps,module,0x2a0f2313650,<module buildagent.steps>
+1,2956,python.exe,3.12.10,buildagent.steps.log,Logger,0x2a0f2336b40,<Logger object 0x2a0f2336b40>
+2,2956,python.exe,3.12.10,buildagent.steps.log.filters,list,0x2a0f2332f80,[]
+2,2956,python.exe,3.12.10,buildagent.steps.log.name,str,0x7ffea53c1f90,'steps'
+2,2956,python.exe,3.12.10,buildagent.steps.log.level,int,0x7ffea53b4998,0
+2,2956,python.exe,3.12.10,buildagent.steps.log.parent,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent.filters,list,0x2a0f1ffffc0,[]
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent.name,str,0x7ffea52aa610,'root'
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent.level,int,0x7ffea53b4c18,20
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent.parent,NoneType,0x7ffea52c1850,None
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent.propagate,bool,0x7ffea52c1810,True
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers,list,0x2a0f1f93400,[<FileHandler object 0x2a0f22c5820>]
+4,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0],FileHandler,0x2a0f22c5820,<FileHandler object 0x2a0f22c5820>
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].baseFilename,str,0x2a0f2313690,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\buildagent-w2.log'
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].mode,str,0x7ffea53c3e40,'a'
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].encoding,str,0x7ffea53bfeb8,'locale'
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].errors,str,0x7ffea52ae2f0,'backslashreplace'
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].delay,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x2a0f1bb9120,<builtin_function_or_method object 0x2a0f1bb9120>
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].filters,list,0x2a0f2332f00,[]
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0]._name,NoneType,0x7ffea52c1850,None
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].level,int,0x7ffea53b4998,0
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter,Formatter,0x2a0f2336720,<Formatter object 0x2a0f2336720>
+6,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter._style,PercentStyle,0x2a0f2336870,<PercentStyle object 0x2a0f2336870>
+6,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter._fmt,str,0x2a0f1b2f7b0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea52c1850,None
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0]._closed,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].lock,_thread.RLock,0x2a0f23332c0,<_thread.RLock object 0x2a0f23332c0>
+5,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream,_io.TextIOWrapper,0x2a0f22c11c0,<_io.TextIOWrapper object 0x2a0f22c11c0>
+6,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream.encoding,str,0x2a0f2336610,'cp1252'
+6,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream.buffer,_io.BufferedWriter,0x2a0f1fc75e0,<_io.BufferedWriter object 0x2a0f1fc75e0>
+6,2956,python.exe,3.12.10,buildagent.steps.log.parent.handlers[0].stream.mode,str,0x7ffea53c3e40,'a'
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent.disabled,bool,0x7ffea52c1830,False
+3,2956,python.exe,3.12.10,buildagent.steps.log.parent._cache,dict,0x2a0f2053fc0,{}
+2,2956,python.exe,3.12.10,buildagent.steps.log.propagate,bool,0x7ffea52c1810,True
+2,2956,python.exe,3.12.10,buildagent.steps.log.handlers,list,0x2a0f23334c0,[]
+2,2956,python.exe,3.12.10,buildagent.steps.log.disabled,bool,0x7ffea52c1830,False
+2,2956,python.exe,3.12.10,buildagent.steps.log._cache,dict,0x2a0f2376d80,{}
+2,2956,python.exe,3.12.10,buildagent.steps.log.manager,Manager,0x2a0f204a330,<Manager object 0x2a0f204a330>
+3,2956,python.exe,3.12.10,buildagent.steps.log.manager.root,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+3,2956,python.exe,3.12.10,buildagent.steps.log.manager._disable,int,0x7ffea53b4998,0
+3,2956,python.exe,3.12.10,buildagent.steps.log.manager.emittedNoHandlerWarning,bool,0x7ffea52c1830,False
+3,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict,dict,0x2a0f206ce00,"{'worker': <Logger object 0x2a0f1f96a20>, 'resolver': <Logger object 0x2a0f3cfeab0>, 'steps': <Logger object 0x2a0f2336b40>}"
+4,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'],Logger,0x2a0f1f96a20,<Logger object 0x2a0f1f96a20>
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].filters,list,0x2a0f2304280,[]
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].name,str,0x2a0f1eb7b40,'worker'
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].level,int,0x7ffea53b4998,0
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].parent,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].propagate,bool,0x7ffea52c1810,True
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].handlers,list,0x2a0f2300a40,[]
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].disabled,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker']._cache,dict,0x2a0f2092180,{20: True}
+6,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker']._cache[20],bool,0x7ffea52c1810,True
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['worker'].manager,Manager,0x2a0f204a330,<Manager object 0x2a0f204a330>
+4,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'],Logger,0x2a0f3cfeab0,<Logger object 0x2a0f3cfeab0>
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].filters,list,0x2a0f2301bc0,[]
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].name,str,0x2a0f2333930,'resolver'
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].level,int,0x7ffea53b4998,0
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].parent,RootLogger,0x2a0f204a120,<RootLogger object 0x2a0f204a120>
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].propagate,bool,0x7ffea52c1810,True
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].handlers,list,0x2a0f3c8d400,[]
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].disabled,bool,0x7ffea52c1830,False
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver']._cache,dict,0x2a0f3c9fc80,{20: True}
+6,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver']._cache[20],bool,0x7ffea52c1810,True
+5,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['resolver'].manager,Manager,0x2a0f204a330,<Manager object 0x2a0f204a330>
+4,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerDict['steps'],Logger,0x2a0f2336b40,<Logger object 0x2a0f2336b40>
+3,2956,python.exe,3.12.10,buildagent.steps.log.manager.loggerClass,NoneType,0x7ffea52c1850,None
+3,2956,python.exe,3.12.10,buildagent.steps.log.manager.logRecordFactory,NoneType,0x7ffea52c1850,None
+1,2956,python.exe,3.12.10,buildagent.steps.HERE,str,0x2a0f3d10af0,'C:\\\\pyf\\\\b5\\\\buildagent'
+1,2956,python.exe,3.12.10,buildagent.steps.IGNORED,set,0x2a0f23aa0a0,"set({'_telemetry.py', 'BUILD_INFO'})"
+2,2956,python.exe,3.12.10,buildagent.steps.IGNORED{0},str,0x2a0f3d39870,'_telemetry.py'
+2,2956,python.exe,3.12.10,buildagent.steps.IGNORED{1},str,0x2a0f2333a70,'BUILD_INFO'
+1,2956,python.exe,3.12.10,buildagent.steps.STAMP,tuple,0x2a0f20ad7e0,"(2020, 1, 1, 0, 0, 0)"
+2,2956,python.exe,3.12.10,buildagent.steps.STAMP[0],int,0x2a0f209f970,2020
+2,2956,python.exe,3.12.10,buildagent.steps.STAMP[1],int,0x7ffea53b49b8,1
+2,2956,python.exe,3.12.10,buildagent.steps.STAMP[2],int,0x7ffea53b49b8,1
+2,2956,python.exe,3.12.10,buildagent.steps.STAMP[3],int,0x7ffea53b4998,0
+2,2956,python.exe,3.12.10,buildagent.steps.STAMP[4],int,0x7ffea53b4998,0
+2,2956,python.exe,3.12.10,buildagent.steps.STAMP[5],int,0x7ffea53b4998,0
+1,2956,python.exe,3.12.10,buildagent.steps.BuildError,type,0x2a0f2270e10,<class BuildError>
+1,2956,python.exe,3.12.10,buildagent.steps.checkout,function,0x2a0f230aca0,<function checkout> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:25
+1,2956,python.exe,3.12.10,buildagent.steps.flags,function,0x2a0f3d179c0,<function flags> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:32
+1,2956,python.exe,3.12.10,buildagent.steps.copy_backend,function,0x2a0f3d17a60,<function copy_backend> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:38
+1,2956,python.exe,3.12.10,buildagent.steps.build,function,0x2a0f3d17e20,<function build> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:50
+1,2956,python.exe,3.12.10,buildagent.steps.verify_manifest,function,0x2a0f3d17ec0,<function verify_manifest> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:60
+1,2956,python.exe,3.12.10,buildagent.steps.digest_of,function,0x2a0f3d17f60,<function digest_of> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:71
+1,2956,python.exe,3.12.10,buildagent.steps.seal,function,0x2a0f3d18040,<function seal> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:76
+1,2956,python.exe,3.12.10,buildagent.steps.sign,function,0x2a0f3d180e0,<function sign> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:85
+1,2956,python.exe,3.12.10,buildagent.steps.publish,function,0x2a0f3d18180,<function publish> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:96
+1,2956,python.exe,3.12.10,buildagent.steps.announce,function,0x2a0f3d18220,<function announce> C:\\pyf\\b5\\buildagent\\buildagent\\steps.py:108
+0,2956,python.exe,3.12.10,tallow_ci,module,0x2a0f23697b0,<module tallow_ci>
+1,2956,python.exe,3.12.10,tallow_ci.urlsplit,functools._lru_cache_wrapper,0x2a0f2366140,<functools._lru_cache_wrapper object 0x2a0f2366140>
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.cache_parameters,function,0x2a0f3b96a20,"<function lru_cache.<locals>.decorating_function.<locals>.<lambda>> C:\\pyf\\py312\\Lib\\functools.py:523 closure={maxsize=128, typed=True}"
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.__module__,str,0x2a0f2392570,'urllib.parse'
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.__name__,str,0x2a0f23929f0,'urlsplit'
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.__qualname__,str,0x2a0f23929f0,'urlsplit'
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.__doc__,str,0x2a0f2169a80,"'Parse a URL into 5 components:\\n    <scheme>://<netloc>/<path>?<query>#<fragment>\\n\\n    The result is a named 5-tuple with fields corresponding to the\\n    above. It is either a SplitResult or SplitResultBytes object,\\n    depending on the type of the url parameter.\\n\\n    The username, password, hostname, and port sub-components of netloc\\n    can also be accessed as attributes of the returned object.\\n\\n    The scheme argument provides the default value of the scheme\\n    component when no scheme is found in url.\\n\\n    If allow_fragments is False, no attempt is made to separate the\\n    fragment component from the previous component, which can be either\\n    path or query.\\n\\n    Note that % escapes are not expanded.\\n    '"
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.__annotations__,dict,0x2a0f3b80ec0,{}
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.__type_params__,tuple,0x7ffea53c6420,()
+2,2956,python.exe,3.12.10,tallow_ci.urlsplit.__wrapped__,function,0x2a0f3b96980,"<function urlsplit> C:\\pyf\\py312\\Lib\\urllib\\parse.py:469 defaults=('', True)"
+1,2956,python.exe,3.12.10,tallow_ci.__version__,str,0x2a0f2336b50,'0.6.1'
+1,2956,python.exe,3.12.10,tallow_ci.loads,function,0x2a0f3ba3420,<function loads> C:\\pyf\\b5\\buildagent\\.venv\\Lib\\site-packages\\tallow_ci\\__init__.py:9
+1,2956,python.exe,3.12.10,tallow_ci.announce,function,0x2a0f3ca5260,"<function announce> C:\\pyf\\b5\\buildagent\\.venv\\Lib\\site-packages\\tallow_ci\\__init__.py:13 defaults=('tallow-ci/0.6.1',)"
+0,2956,python.exe,3.12.10,tallow_build,module,0x2a0f3d1d490,<module tallow_build>
+1,2956,python.exe,3.12.10,tallow_build.__version__,str,0x2a0f3d24480,'1.8.2'
+1,2956,python.exe,3.12.10,tallow_build.STAMP,tuple,0x2a0f3d02f80,"(2020, 1, 1, 0, 0, 0)"
+2,2956,python.exe,3.12.10,tallow_build.STAMP[0],int,0x2a0f3d23b30,2020
+2,2956,python.exe,3.12.10,tallow_build.STAMP[1],int,0x7ffea53b49b8,1
+2,2956,python.exe,3.12.10,tallow_build.STAMP[2],int,0x7ffea53b49b8,1
+2,2956,python.exe,3.12.10,tallow_build.STAMP[3],int,0x7ffea53b4998,0
+2,2956,python.exe,3.12.10,tallow_build.STAMP[4],int,0x7ffea53b4998,0
+2,2956,python.exe,3.12.10,tallow_build.STAMP[5],int,0x7ffea53b4998,0
+1,2956,python.exe,3.12.10,tallow_build.read_version,function,0x2a0f3d19940,<function read_version> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\__init__.py:9
+1,2956,python.exe,3.12.10,tallow_build.build,function,0x2a0f3d199e0,<function build> C:\\pyf\\b5\\buildagent\\cache\\w2\\tallow_build-1.8.2\\tallow_build\\__init__.py:16
+

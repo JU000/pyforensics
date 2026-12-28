@@ -1,0 +1,30 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,1313,python3.9,3.9.25,default,dynsym+table,0x8fb400,/usr/bin/python3.9,0,0x243dfb90,1,1313,tid:fsbase
+0,1314,python3.11,3.11.18,default,dynsym+table,0xa2de60,/usr/bin/python3.11,0,0xa3c498,1,1314,offsets from same-minor:3.11.14; tid:tstate+fsbase
+0,1324,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,1,1324,tid:tstate+fsbase
+0,1325,python3.12,3.12.3,default,dynsym+table,0xb373c0,/usr/bin/python3.12,0,0xb49e28,1,1325,tid:tstate+fsbase
+0,1326,python3,3.14.10,default,debug_offsets,0x14299b0,/home/pyf/.local/share/uv/python/cpython-3.14.10-linux-x86_64-gnu/bin/python3.14,0,0x143fc30,2,"1360,1326",tid:tstate+fsbase
+0,1327,python3.8,3.8.20,default,dynsym+table,0x8b5140,/usr/bin/python3.8,0,0x12c04c00,3,"1342,1340,1327",tid:fsbase
+0,1328,backupd,3.10.22,default,dynsym+table,0x61adf384e918,/home/pyf/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/bin/python3.10,0,0x61ae23d59af0,1,1328,tid:fsbase
+0,1329,python3,3.13.18,default,debug_offsets,0x1374c58,/home/pyf/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/bin/python3.13,0,0x138a5c0,1,1329,tid:tstate+fsbase
+0,4677,python3.14,3.14.10,default,debug_offsets,0xa64e40,/usr/bin/python3.14,0,0xa7b0c0,1,4677,tid:tstate+fsbase
+0,5254,kworker,3.8.20,default,dynsym+table,0x8b5140,/tmp/.rn/kworker,0,0x2913a8e0,2,"5260,5254",found by content: the file name does not tell; tid:fsbase
+0,5256,python3.12,3.9.25,default,dynsym+table,0x8fb400,/tmp/.rn/python3.12,0,0x1f56fb20,2,"5263,5256",found by content: the file name does not tell; tid:fsbase
+0,5258,sshd,3.10.22,default,dynsym+table,0x8feac0,/tmp/.rn/sshd,0,0x2f1473c0,2,"5264,5258",found by content: the file name does not tell; tid:fsbase
+0,5261,rsyslogd,3.11.18,default,dynsym+table,0xa2de60,/tmp/.rn/rsyslogd,0,0xa3c498,2,"5267,5261",offsets from same-minor:3.11.14; found by content: the file name does not tell; tid:tstate+fsbase
+0,5265,cron,3.12.3,default,dynsym+table,0xb373c0,/tmp/.rn/cron,0,0xb49e28,2,"5270,5265",found by content: the file name does not tell; tid:tstate+fsbase
+0,5268,dbus-daemon,3.13.18,default,debug_offsets,0x9f6f40,/tmp/.rn/dbus-daemon,0,0xa0c8a8,2,"5271,5268",found by content: the file name does not tell; tid:tstate+fsbase
+0,5272,agetty,3.14.10,default,debug_offsets,0xa64e40,/tmp/.rn/agetty,0,0xa7b0c0,2,"5278,5272",found by content: the file name does not tell; tid:tstate+fsbase
+0,5274,chronyd,3.15.2,default,debug_offsets,0xaac480,/tmp/.rn/chronyd,0,0xac9a88,2,"5280,5274",found by content: the file name does not tell; tid:tstate+fsbase
+0,5276,atd,3.10.22,default,dynsym+table,0x8feac0, /tmp/.rn/atd (deleted),0,0x16ea63c0,2,"5279,5276",found by content: the file name does not tell; tid:fsbase
+0,5281,node,3.12.16,default,dynsym+table,0x1373da8,/tmp/.rn/node,0,0x1386578,2,"5309,5281",found by content: the file name does not tell; tid:tstate+fsbase
+0,5282,3,3.12.3,default,dynsym+table,0xb373c0,/memfd:udevd (deleted),0,0xb49e28,2,"5308,5282",found by content: the file name does not tell; tid:tstate+fsbase
+0,5283,python3.8,3.8.20,default,dynsym+table,0x8b5140,/usr/bin/python3.8,0,0xb7c880,2,"5305,5283",tid:fsbase
+0,5284,python3.9,3.9.25,default,dynsym+table,0x8fb400,/usr/bin/python3.9,0,0x204909f0,2,"5303,5284",tid:fsbase
+0,5285,python3.10,3.10.22,default,dynsym+table,0x8feac0,/usr/bin/python3.10,0,0x2f0c43c0,2,"5306,5285",tid:fsbase
+0,5286,python3.11,3.11.18,default,dynsym+table,0xa2de60,/usr/bin/python3.11,0,0xa3c498,2,"5296,5286",offsets from same-minor:3.11.14; tid:tstate+fsbase
+0,5287,python3.12,3.12.3,default,dynsym+table,0xb373c0,/usr/bin/python3.12,0,0xb49e28,2,"5297,5287",tid:tstate+fsbase
+0,5288,python3.13,3.13.18,default,debug_offsets,0x9f6f40,/usr/bin/python3.13,0,0xa0c8a8,2,"5307,5288",tid:tstate+fsbase
+0,5289,python3.14,3.14.10,default,debug_offsets,0xa64e40,/usr/bin/python3.14,0,0xa7b0c0,2,"5299,5289",tid:tstate+fsbase
+0,5290,python3.15,3.15.2,default,debug_offsets,0xaac480,/usr/bin/python3.15,0,0xac9a88,2,"5298,5290",tid:tstate+fsbase
+

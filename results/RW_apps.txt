@@ -1,0 +1,16 @@
+flask39 17690 /home/pyf/apps/v39/bin/python /home/pyf/apps/web_apps.py flask 5001
+flask312 17691 /home/pyf/apps/v312/bin/python /home/pyf/apps/web_apps.py flask 5002
+flask312pth 17692 /home/pyf/apps/v312pth/bin/python /home/pyf/apps/web_apps.py flask 5003
+aiohttp311 17693 /home/pyf/apps/v311/bin/python /home/pyf/apps/web_apps.py aiohttp 8081
+fastapi314 17694 /home/pyf/apps/v314/bin/python /home/pyf/apps/web_apps.py fastapi 8014
+poller38 17695 /home/pyf/apps/v38/bin/python /home/pyf/apps/web_apps.py poller 5001
+django310 17699 /home/pyf/apps/v310/bin/python /tmp/pyf_real/pyfsite/manage.py runserver --noreload 127.0.0.1:8000
+jupyter313 17700 /home/pyf/apps/v313/bin/jupyter server --no-browser --port 8888 --IdentityProvider.token= --ServerApp.disable_check_xsrf=True --ServerApp.root_dir=/tmp/pyf_real
+w4sp312 17701 /usr/bin/python3.12 /home/pyf/realworld_target.py w4sp /tmp/pyf_real/w4sp312
+w4sp39 17702 /usr/bin/python3.9 /home/pyf/realworld_target.py w4sp /tmp/pyf_real/w4sp39
+cookie310 17703 /usr/bin/python3.10 /home/pyf/realworld_target.py cookiezlog /tmp/pyf_real/cookie310
+cookie314 17704 /usr/bin/python3.14 /home/pyf/realworld_target.py cookiezlog /tmp/pyf_real/cookie314
+fshec313 17705 /usr/bin/python3.13 /home/pyf/realworld_target.py fshec2 /tmp/pyf_real/fshec313
+fshec311 17706 /usr/bin/python3.11 /home/pyf/realworld_target.py fshec2 /tmp/pyf_real/fshec311
+dbg314 17707 /home/pyf/apps/v314/bin/python /home/pyf/realworld_target.py dbgpkg /tmp/pyf_real/dbg314
+dbg38 17708 /home/pyf/apps/v38/bin/python /home/pyf/realworld_target.py dbgpkg /tmp/pyf_real/dbg38

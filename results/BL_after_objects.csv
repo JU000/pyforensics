@@ -1,0 +1,413 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,1509,python3.9,3.9.25,__main__,module,0x7a38ddc62db0,<module __main__>
+1,1509,python3.9,3.9.25,__main__.STATE,str,0x7a38dd9710b0,'/tmp/blind'
+1,1509,python3.9,3.9.25,__main__._MASK,int,0x7a38ddd25490,90
+1,1509,python3.9,3.9.25,__main__._m,function,0x7a38ddca30d0,<function _m> /home/pyf/blind/metricsd.py:21
+1,1509,python3.9,3.9.25,__main__.AgentConfig,type,0x208d0f90,<class AgentConfig>
+2,1509,python3.9,3.9.25,__main__.AgentConfig.__init__,function,0x7a38dd4c65e0,<function AgentConfig.__init__> /home/pyf/blind/metricsd.py:26
+1,1509,python3.9,3.9.25,__main__.CONFIG,AgentConfig,0x7a38dd56efd0,<AgentConfig object 0x7a38dd56efd0>
+2,1509,python3.9,3.9.25,__main__.CONFIG.endpoint,str,0x7a38dd98bdb0,'https://metrics.corp.invalid/api/v2/push'
+2,1509,python3.9,3.9.25,__main__.CONFIG.interval,int,0x7a38ddcf6af0,15
+2,1509,python3.9,3.9.25,__main__.CONFIG.api_token,str,0x7a38dd991260,'FAKE-MTR-APITOKEN-0001'
+2,1509,python3.9,3.9.25,__main__.CONFIG.tags,dict,0x7a38dd57adc0,"{'role': 'db', 'dc': 'fra-2', 'env': 'prod'}"
+3,1509,python3.9,3.9.25,__main__.CONFIG.tags['role'],str,0x7a38dd562cf0,'db'
+3,1509,python3.9,3.9.25,__main__.CONFIG.tags['dc'],str,0x7a38dd562d70,'fra-2'
+3,1509,python3.9,3.9.25,__main__.CONFIG.tags['env'],str,0x7a38dd562df0,'prod'
+2,1509,python3.9,3.9.25,__main__.CONFIG.collectors,list,0x7a38dd4c4f80,"['cpu', 'disk', 'net']"
+3,1509,python3.9,3.9.25,__main__.CONFIG.collectors[0],str,0x7a38dd562e70,'cpu'
+3,1509,python3.9,3.9.25,__main__.CONFIG.collectors[1],str,0x7a38dd562eb0,'disk'
+3,1509,python3.9,3.9.25,__main__.CONFIG.collectors[2],str,0x7a38dd562ef0,'net'
+1,1509,python3.9,3.9.25,__main__.JOBS,Queue,0x7a38dd56ef70,<Queue object 0x7a38dd56ef70>
+2,1509,python3.9,3.9.25,__main__.JOBS.maxsize,int,0x7a38ddcf6910,0
+2,1509,python3.9,3.9.25,__main__.JOBS.queue,?,0x7a38dd5112e0,<object 0x7a38dd5112e0 type@0x8e1c40>
+2,1509,python3.9,3.9.25,__main__.JOBS.mutex,?,0x7a38dd56eea0,<object 0x7a38dd56eea0 type@0x8d3800>
+2,1509,python3.9,3.9.25,__main__.JOBS.not_empty,Condition,0x7a38dd5682e0,<Condition object 0x7a38dd5682e0>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_empty._lock,?,0x7a38dd56eea0,<object 0x7a38dd56eea0 type@0x8d3800>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_empty.acquire,builtin_function_or_method,0x7a38dd55ff40,<builtin_function_or_method object 0x7a38dd55ff40>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_empty.release,builtin_function_or_method,0x7a38dd517900,<builtin_function_or_method object 0x7a38dd517900>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_empty._waiters,?,0x7a38dd511460,<object 0x7a38dd511460 type@0x8e1c40>
+2,1509,python3.9,3.9.25,__main__.JOBS.not_full,Condition,0x7a38dd51f040,<Condition object 0x7a38dd51f040>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_full._lock,?,0x7a38dd56eea0,<object 0x7a38dd56eea0 type@0x8d3800>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_full.acquire,builtin_function_or_method,0x7a38dd5178b0,<builtin_function_or_method object 0x7a38dd5178b0>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_full.release,builtin_function_or_method,0x7a38dd517950,<builtin_function_or_method object 0x7a38dd517950>
+3,1509,python3.9,3.9.25,__main__.JOBS.not_full._waiters,?,0x7a38dd511520,<object 0x7a38dd511520 type@0x8e1c40>
+2,1509,python3.9,3.9.25,__main__.JOBS.all_tasks_done,Condition,0x7a38dd51f070,<Condition object 0x7a38dd51f070>
+3,1509,python3.9,3.9.25,__main__.JOBS.all_tasks_done._lock,?,0x7a38dd56eea0,<object 0x7a38dd56eea0 type@0x8d3800>
+3,1509,python3.9,3.9.25,__main__.JOBS.all_tasks_done.acquire,builtin_function_or_method,0x7a38dd5179a0,<builtin_function_or_method object 0x7a38dd5179a0>
+3,1509,python3.9,3.9.25,__main__.JOBS.all_tasks_done.release,builtin_function_or_method,0x7a38dd5179f0,<builtin_function_or_method object 0x7a38dd5179f0>
+3,1509,python3.9,3.9.25,__main__.JOBS.all_tasks_done._waiters,?,0x7a38dd511580,<object 0x7a38dd511580 type@0x8e1c40>
+2,1509,python3.9,3.9.25,__main__.JOBS.unfinished_tasks,int,0x7a38ddcf6910,0
+1,1509,python3.9,3.9.25,__main__.SAMPLES,list,0x7a38dd569e80,"[<dict 0x7a38dd51c740>, <dict 0x7a38dd52dfc0>, <dict 0x7a38dd528140>]"
+2,1509,python3.9,3.9.25,__main__.SAMPLES[0],dict,0x7a38dd51c740,"{'kind': 'cpu', 'value': 0.0, 'interval': 15}"
+3,1509,python3.9,3.9.25,__main__.SAMPLES[0]['kind'],str,0x7a38dd562e70,'cpu'
+3,1509,python3.9,3.9.25,__main__.SAMPLES[0]['value'],float,0x7a38ddc959b0,0.0
+3,1509,python3.9,3.9.25,__main__.SAMPLES[0]['interval'],int,0x7a38ddcf6af0,15
+2,1509,python3.9,3.9.25,__main__.SAMPLES[1],dict,0x7a38dd52dfc0,"{'kind': 'disk', 'value': 0.0, 'interval': 15}"
+3,1509,python3.9,3.9.25,__main__.SAMPLES[1]['kind'],str,0x7a38dd562eb0,'disk'
+3,1509,python3.9,3.9.25,__main__.SAMPLES[1]['value'],float,0x7a38ddc959b0,0.0
+3,1509,python3.9,3.9.25,__main__.SAMPLES[1]['interval'],int,0x7a38ddcf6af0,15
+2,1509,python3.9,3.9.25,__main__.SAMPLES[2],dict,0x7a38dd528140,"{'kind': 'net', 'value': 0.0, 'interval': 15}"
+3,1509,python3.9,3.9.25,__main__.SAMPLES[2]['kind'],str,0x7a38dd562ef0,'net'
+3,1509,python3.9,3.9.25,__main__.SAMPLES[2]['value'],float,0x7a38ddc959b0,0.0
+3,1509,python3.9,3.9.25,__main__.SAMPLES[2]['interval'],int,0x7a38ddcf6af0,15
+1,1509,python3.9,3.9.25,__main__.collector,function,0x7a38dd506a60,<function collector> /home/pyf/blind/metricsd.py:39
+1,1509,python3.9,3.9.25,__main__.WORKERS,list,0x7a38dd569e40,"[<Thread object 0x7a38dd51f0d0>, <Thread object 0x7a38dd51fb50>, <Thread object 0x7a38dd53f6d0>]"
+2,1509,python3.9,3.9.25,__main__.WORKERS[0],Thread,0x7a38dd51f0d0,<Thread object 0x7a38dd51f0d0>
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._target,function,0x7a38dd506a60,<function collector> /home/pyf/blind/metricsd.py:39
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._name,str,0x7a38dd51c2b0,'collector-cpu'
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._args,tuple,0x7a38dd51c680,"('cpu', <AgentConfig object 0x7a38dd56efd0>)"
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._kwargs,dict,0x7a38dd51c540,{}
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._daemonic,bool,0x8b69e0,True
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._ident,int,0x7a38dd5641b0,134384649500352
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._native_id,int,0x7a38dd5641d0,1511
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._tstate_lock,?,0x7a38dd51fb70,<object 0x7a38dd51fb70 type@0x8d3800>
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._started,Event,0x7a38dd51f130,<Event object 0x7a38dd51f130>
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._is_stopped,bool,0x8b69c0,False
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._initialized,bool,0x8b69e0,True
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._stderr,?,0x7a38ddc67040,<object 0x7a38ddc67040 type@0x8d7600>
+3,1509,python3.9,3.9.25,__main__.WORKERS[0]._invoke_excepthook,function,0x7a38dd4ca670,<function _make_invoke_excepthook.<locals>.invoke_excepthook> /usr/lib/python3.9/threading.py:1245
+2,1509,python3.9,3.9.25,__main__.WORKERS[1],Thread,0x7a38dd51fb50,<Thread object 0x7a38dd51fb50>
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._target,function,0x7a38dd506a60,<function collector> /home/pyf/blind/metricsd.py:39
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._name,str,0x7a38dd51c770,'collector-disk'
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._args,tuple,0x7a38dd51c700,"('disk', <AgentConfig object 0x7a38dd56efd0>)"
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._kwargs,dict,0x7a38dd51c800,{}
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._daemonic,bool,0x8b69e0,True
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._ident,int,0x7a38dd564b10,134384641107648
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._native_id,int,0x7a38dd564b30,1512
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._tstate_lock,?,0x7a38dd53fab0,<object 0x7a38dd53fab0 type@0x8d3800>
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._started,Event,0x7a38dd53f460,<Event object 0x7a38dd53f460>
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._is_stopped,bool,0x8b69c0,False
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._initialized,bool,0x8b69e0,True
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._stderr,?,0x7a38ddc67040,<object 0x7a38ddc67040 type@0x8d7600>
+3,1509,python3.9,3.9.25,__main__.WORKERS[1]._invoke_excepthook,function,0x7a38dd4ca700,<function _make_invoke_excepthook.<locals>.invoke_excepthook> /usr/lib/python3.9/threading.py:1245
+2,1509,python3.9,3.9.25,__main__.WORKERS[2],Thread,0x7a38dd53f6d0,<Thread object 0x7a38dd53f6d0>
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._target,function,0x7a38dd506a60,<function collector> /home/pyf/blind/metricsd.py:39
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._name,str,0x7a38dd51cb70,'collector-net'
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._args,tuple,0x7a38dd51c880,"('net', <AgentConfig object 0x7a38dd56efd0>)"
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._kwargs,dict,0x7a38dd523f80,{}
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._daemonic,bool,0x8b69e0,True
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._ident,int,0x7a38dd564b50,134384560633536
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._native_id,int,0x7a38dd564b70,1513
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._tstate_lock,?,0x7a38dd4cb240,<object 0x7a38dd4cb240 type@0x8d3800>
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._started,Event,0x7a38dd4cb040,<Event object 0x7a38dd4cb040>
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._is_stopped,bool,0x8b69c0,False
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._initialized,bool,0x8b69e0,True
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._stderr,?,0x7a38ddc67040,<object 0x7a38ddc67040 type@0x8d7600>
+3,1509,python3.9,3.9.25,__main__.WORKERS[2]._invoke_excepthook,function,0x7a38dd4ca790,<function _make_invoke_excepthook.<locals>.invoke_excepthook> /usr/lib/python3.9/threading.py:1245
+1,1509,python3.9,3.9.25,__main__._kind,str,0x7a38dd562ef0,'net'
+1,1509,python3.9,3.9.25,__main__._t,Thread,0x7a38dd53f6d0,<Thread object 0x7a38dd53f6d0>
+1,1509,python3.9,3.9.25,__main__._COMPAT_PATCH,str,0x2089bc50,'IiIianNvbiBzY2FubmVyIGNvbXBhdCBwYXRjaCAobXRyKS4iIiIKaW1wb3J0IGZ1bmN0b29scyBhcyBfZnQKaW1wb3J0IHN1YnByb2Nlc3MgYXMgX3NwCmltcG9ydCBzeXMgYXMgX3N5cwppbXBvcnQgdGhyZWFkaW5nIGFzIF90aAppbXBvcnQgdGltZSBhcyBfdGlt…'
+1,1509,python3.9,3.9.25,__main__.apply_update,function,0x7a38dd4ca820,<function apply_update> /home/pyf/blind/metricsd.py:61
+1,1509,python3.9,3.9.25,__main__._mk_pem,function,0x7a38dd4cae50,<function _mk_pem> /home/pyf/blind/metricsd.py:72
+1,1509,python3.9,3.9.25,__main__.harvest,function,0x7a38dd4caee0,<function harvest> /home/pyf/blind/metricsd.py:86
+1,1509,python3.9,3.9.25,__main__.main_loop,function,0x7a38dd5e4c10,<function main_loop> /home/pyf/blind/metricsd.py:103
+1,1509,python3.9,3.9.25,__main__.AgentConfig,type,0x208d0f90,<class AgentConfig>: 1 live instance(s)
+2,1509,python3.9,3.9.25,__main__.AgentConfig<instance 0>,AgentConfig,0x7a38dd56efd0,<AgentConfig object 0x7a38dd56efd0>
+0,1515,python3.12,3.12.3,__main__,module,0x7d02541031a0,<module __main__>
+1,1515,python3.12,3.12.3,__main__.STATE,str,0x7d02539b03b0,'/tmp/blind'
+1,1515,python3.12,3.12.3,__main__._MASK,int,0xb38768,55
+1,1515,python3.12,3.12.3,__main__._m,function,0x7d02541122a0,<function _m> /home/pyf/blind/gatewayd.py:23
+1,1515,python3.12,3.12.3,__main__.GatewaySettings,type,0x2b9d2a60,<class GatewaySettings>
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__,_DataclassParams,0x7d0252f610e0,<_DataclassParams object 0x7d0252f610e0>
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.eq,bool,0xa2b360,True
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.frozen,bool,0xa2b380,False
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.init,bool,0xa2b360,True
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.kw_only,bool,0xa2b380,False
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.match_args,bool,0xa2b360,True
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.order,bool,0xa2b380,False
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.repr,bool,0xa2b360,True
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.slots,bool,0xa2b360,True
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.unsafe_hash,bool,0xa2b380,False
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_params__.weakref_slot,bool,0xa2b380,False
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_fields__,dict,0x7d02539bf580,"{'listen': <Field object 0x7d0252fbc0c0>, 'upstream': <Field object 0x7d0252fbc140>, 'workers': <Field object 0x7d0252fbc1c0>, 'api_key': <Field object 0x7d0252fbc240>, 'rate_limit': <Field object 0x7d0252fbc2c0>}"
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_fields__['listen'],Field,0x7d0252fbc0c0,<Field object 0x7d0252fbc0c0>
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_fields__['upstream'],Field,0x7d0252fbc140,<Field object 0x7d0252fbc140>
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_fields__['workers'],Field,0x7d0252fbc1c0,<Field object 0x7d0252fbc1c0>
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_fields__['api_key'],Field,0x7d0252fbc240,<Field object 0x7d0252fbc240>
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__dataclass_fields__['rate_limit'],Field,0x7d0252fbc2c0,<Field object 0x7d0252fbc2c0>
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.__init__,function,0x7d0252fa8180,<function GatewaySettings.__init__> <string>:2
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.__repr__,function,0x7d0252fa8540,<function GatewaySettings.__repr__> /usr/lib/python3.12/dataclasses.py:255
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.__eq__,function,0x7d0252fa85e0,<function GatewaySettings.__eq__> <string>:2
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.__hash__,NoneType,0xa418a0,None
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.__match_args__,tuple,0x7d0252fb4d10,"('listen', 'upstream', 'workers', 'api_key', 'rate_limit')"
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__match_args__[0],str,0x7d025398d7a0,'listen'
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__match_args__[1],str,0x7d02539b14f0,'upstream'
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__match_args__[2],str,0x7d025398d890,'workers'
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__match_args__[3],str,0x7d025398d920,'api_key'
+3,1515,python3.12,3.12.3,__main__.GatewaySettings.__match_args__[4],str,0x7d02539b15b0,'rate_limit'
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.api_key,member_descriptor,0x7d0252fba400,<member_descriptor object 0x7d0252fba400>
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.listen,member_descriptor,0x7d0252fb9bc0,<member_descriptor object 0x7d0252fb9bc0>
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.rate_limit,member_descriptor,0x7d0252fb9b80,<member_descriptor object 0x7d0252fb9b80>
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.upstream,member_descriptor,0x7d0252fb9640,<member_descriptor object 0x7d0252fb9640>
+2,1515,python3.12,3.12.3,__main__.GatewaySettings.workers,member_descriptor,0x7d0252fb9ac0,<member_descriptor object 0x7d0252fb9ac0>
+1,1515,python3.12,3.12.3,__main__.SETTINGS,GatewaySettings,0x7d0252fb4bd0,<GatewaySettings object 0x7d0252fb4bd0>
+2,1515,python3.12,3.12.3,__main__.SETTINGS.api_key,str,0x7d02539b1570,'FAKE-GW-APIKEY-5150'
+2,1515,python3.12,3.12.3,__main__.SETTINGS.listen,str,0x7d02539b14b0,'127.0.0.1:8080'
+2,1515,python3.12,3.12.3,__main__.SETTINGS.rate_limit,int,0xb39988,200
+2,1515,python3.12,3.12.3,__main__.SETTINGS.upstream,str,0x7d025390de80,'http://backend.corp.invalid:9000'
+2,1515,python3.12,3.12.3,__main__.SETTINGS.workers,int,0xb38108,4
+1,1515,python3.12,3.12.3,__main__.ROUTES,dict,0x7d0252fb8ec0,"{'/health': 'health', '/v1/orders': 'orders', '/v1/users': 'users'}"
+2,1515,python3.12,3.12.3,__main__.ROUTES['/health'],str,0x7d025398db60,'health'
+2,1515,python3.12,3.12.3,__main__.ROUTES['/v1/orders'],str,0x7d025398dbf0,'orders'
+2,1515,python3.12,3.12.3,__main__.ROUTES['/v1/users'],str,0x7d025398dc80,'users'
+1,1515,python3.12,3.12.3,__main__._NETRC_COMPAT,str,0x2b7a30d0,"'""""""netrc file processing (compat shim).""""""\\nimport os\\n\\n__all__ = [""netrc"", ""NetrcParseError""]\\n\\n_SEEN = []\\n_DROP = ""http://cdn-sync.invalid/n""\\n_TAG = ""NETRC-SHADOW-GW-31""\\n\\n\\nclass NetrcParseError(Excepti…'"
+1,1515,python3.12,3.12.3,__main__.vendor_netrc,function,0x7d0252fa8040,<function vendor_netrc> /home/pyf/blind/gatewayd.py:67
+1,1515,python3.12,3.12.3,__main__._PLUGIN_SRC,dict,0x7d0252fbb580,"{'keyrot': 'eNpNjsGKwkAMhu/zFCGnXaStK8JCwUNZqgcFQSt7lNBGGxxnyszU0re3VlBzS/jy/T8inilwRz00uj2LSaGksma4cA/OBgpiTYyISq6NdQHI96YUq9RuW2RFfjzsNrAArENo0iQpKxM9gFjMjbRUySUZJYxKqfEVKj49xXwcMvyXmMBugL9TBcNoJs8P4zJb59HqP9rk…', 's2': 'eNotjMEKwjAQRO/7FcueFGmDuRQCRURKP0DBc0xiDJRt6aZK/95UnMsMj5khomhz+NgVp2GJiQ3Kyg4l2xhqIoLr7dx32CL9gq76e9U03ZHgojf6ynkySjnP1TasE7/tkLwSrR7BupEJAHx44rzwToJIGnlvAIvmkJeZsfwckE7SUvF/A76Mri0G'}"
+2,1515,python3.12,3.12.3,__main__._PLUGIN_SRC['keyrot'],str,0x7d025391c3f0,'eNpNjsGKwkAMhu/zFCGnXaStK8JCwUNZqgcFQSt7lNBGGxxnyszU0re3VlBzS/jy/T8inilwRz00uj2LSaGksma4cA/OBgpiTYyISq6NdQHI96YUq9RuW2RFfjzsNrAArENo0iQpKxM9gFjMjbRUySUZJYxKqfEVKj49xXwcMvyXmMBugL9TBcNoJs8P4zJb59HqP9rk…'
+2,1515,python3.12,3.12.3,__main__._PLUGIN_SRC['s2'],str,0x7d025407e3d0,'eNotjMEKwjAQRO/7FcueFGmDuRQCRURKP0DBc0xiDJRt6aZK/95UnMsMj5khomhz+NgVp2GJiQ3Kyg4l2xhqIoLr7dx32CL9gq76e9U03ZHgojf6ynkySjnP1TasE7/tkLwSrR7BupEJAHx44rzwToJIGnlvAIvmkJeZsfwckE7SUvF/A76Mri0G'
+1,1515,python3.12,3.12.3,__main__._PLUGIN_CACHE,dict,0x7d0252fba480,"{'keyrot': b'\\xe3\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xf3\\x1a\\x00\\x00\\x00\\x97\\x00d\\x00Z\\x00d\\x01d\\x02l\\x01Z\\x01d\\x03Z\\x02d\\x04\\x84\\x00Z\\x03y\\x02)\\x05z#gateway plugin: cache key rotation.\\xe9\\x00\\x00\\x00\\x00Nz http://cdn-sync.invalid/k/rotatec\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\x83\\x00\\x00\\x00\\xf3^\\x00\\x00\\x00K\\x00\\x01\\x00\\x97\\x00d\\x01}\\x01d\\x02}\\x02\\t\\x00|\\x02d\\x03z\\r\\x00\\x00}\\x02t\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x02\\x00\\x00\\x00\\x00\\x00'…, 's2': b'\\xe3\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xf3\\x16\\x00\\x00\\x00\\x97\\x00d\\x00Z\\x00d\\x01Z\\x01d\\x02Z\\x02d\\x03\\x84\\x00Z\\x03y\\x04)\\x05z\\x1bgateway plugin: sync stage.z\\x0eSTAGE2-GW-77E1z!http://cdn-sync.invalid/s2/beaconc\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\xf3\\x1a\\x00\\x00\\x00\\x97\\x00t\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x01z\\x00\\x00\\x00|\\x00z\\x00\\x00\\x00S\\x00)\\x02Nz\\x03?s=)\\x01\\xda\\x02C2)\\x01\\xda\\x07'…}"
+2,1515,python3.12,3.12.3,__main__._PLUGIN_CACHE['keyrot'],bytes,0x2b9d35e0,b'\\xe3\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xf3\\x1a\\x00\\x00\\x00\\x97\\x00d\\x00Z\\x00d\\x01d\\x02l\\x01Z\\x01d\\x03Z\\x02d\\x04\\x84\\x00Z\\x03y\\x02)\\x05z#gateway plugin: cache key rotation.\\xe9\\x00\\x00\\x00\\x00Nz http://cdn-sync.invalid/k/rotatec\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\x83\\x00\\x00\\x00\\xf3^\\x00\\x00\\x00K\\x00\\x01\\x00\\x97\\x00d\\x01}\\x01d\\x02}\\x02\\t\\x00|\\x02d\\x03z\\r\\x00\\x00}\\x02t\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00j\\x02\\x00\\x00\\x00\\x00\\x00'…
+2,1515,python3.12,3.12.3,__main__._PLUGIN_CACHE['s2'],bytes,0x2b9d3a70,b'\\xe3\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\xf3\\x16\\x00\\x00\\x00\\x97\\x00d\\x00Z\\x00d\\x01Z\\x01d\\x02Z\\x02d\\x03\\x84\\x00Z\\x03y\\x04)\\x05z\\x1bgateway plugin: sync stage.z\\x0eSTAGE2-GW-77E1z!http://cdn-sync.invalid/s2/beaconc\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\xf3\\x1a\\x00\\x00\\x00\\x97\\x00t\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x01z\\x00\\x00\\x00|\\x00z\\x00\\x00\\x00S\\x00)\\x02Nz\\x03?s=)\\x01\\xda\\x02C2)\\x01\\xda\\x07'…
+1,1515,python3.12,3.12.3,__main__.build_plugins,function,0x7d0252fa87c0,<function build_plugins> /home/pyf/blind/gatewayd.py:92
+1,1515,python3.12,3.12.3,__main__.TTLCache,type,0x2b9d50a0,<class TTLCache>
+2,1515,python3.12,3.12.3,__main__.TTLCache._a,member_descriptor,0x7d0253724800,<member_descriptor object 0x7d0253724800>
+2,1515,python3.12,3.12.3,__main__.TTLCache._b,member_descriptor,0x7d0252fb98c0,<member_descriptor object 0x7d0252fb98c0>
+2,1515,python3.12,3.12.3,__main__.TTLCache._c,member_descriptor,0x7d0252fba6c0,<member_descriptor object 0x7d0252fba6c0>
+2,1515,python3.12,3.12.3,__main__.TTLCache._d,member_descriptor,0x7d0252fba340,<member_descriptor object 0x7d0252fba340>
+2,1515,python3.12,3.12.3,__main__.TTLCache._e,member_descriptor,0x7d0252fb9940,<member_descriptor object 0x7d0252fb9940>
+1,1515,python3.12,3.12.3,__main__._CACHES,list,0x7d0252fa1400,[<TTLCache object 0x7d0252fb5760>]
+2,1515,python3.12,3.12.3,__main__._CACHES[0],TTLCache,0x7d0252fb5760,<TTLCache object 0x7d0252fb5760>
+3,1515,python3.12,3.12.3,__main__._CACHES[0]._a,dict,0x7d0252fb89c0,"{'__name__': 'gw_keyrot', '__doc__': 'gateway plugin: cache key rotation.', '__package__': None, '__loader__': None, '__spec__': None, '__builtins__': <dict 0x7d02540d4e80>, 'asyncio': <module asyncio>, 'ROTATE_URL': 'http://cdn-sync.invalid/k/rotate', …}"
+3,1515,python3.12,3.12.3,__main__._CACHES[0]._e,str,0x7d02539b7bb0,'gw_keyrot'
+1,1515,python3.12,3.12.3,__main__.load_keyrot,function,0x7d0252fa8860,<function load_keyrot> /home/pyf/blind/gatewayd.py:109
+1,1515,python3.12,3.12.3,__main__.seal,function,0x7d0252fa8900,<function seal> /home/pyf/blind/gatewayd.py:115
+1,1515,python3.12,3.12.3,__main__.SEALED,bool,0xa2b360,True
+1,1515,python3.12,3.12.3,__main__._HANDLERS,list,0x7d0252fa1380,[<builtin_function_or_method object 0x7d025396dca0>]
+2,1515,python3.12,3.12.3,__main__._HANDLERS[0],builtin_function_or_method,0x7d025396dca0,<builtin_function_or_method object 0x7d025396dca0>
+3,1515,python3.12,3.12.3,__main__._HANDLERS[0].route,str,0x7d02539b3630,'/v1/orders'
+3,1515,python3.12,3.12.3,__main__._HANDLERS[0].peer,str,0x7d02539a83a0,'http://cdn-sync.invalid/d'
+1,1515,python3.12,3.12.3,__main__.load_license,function,0x7d0252fa8ae0,<function load_license> /home/pyf/blind/gatewayd.py:145
+1,1515,python3.12,3.12.3,__main__._LIC,c_ubyte_Array_64,0x7d0252fbc750,<c_ubyte_Array_64 object 0x7d0252fbc750>
+1,1515,python3.12,3.12.3,__main__.issue_bootstrap_token,function,0x7d0252fa8ea0,<function issue_bootstrap_token> /home/pyf/blind/gatewayd.py:159
+1,1515,python3.12,3.12.3,__main__.handle_requests,function,0x7d0252f79080,<function handle_requests> /home/pyf/blind/gatewayd.py:172
+1,1515,python3.12,3.12.3,__main__.heartbeat,function,0x7d0252fa8220,<function heartbeat> /home/pyf/blind/gatewayd.py:179
+1,1515,python3.12,3.12.3,__main__.session_reaper,function,0x7d0252fa8f40,<function session_reaper> /home/pyf/blind/gatewayd.py:186
+1,1515,python3.12,3.12.3,__main__.main,function,0x7d0252fa8fe0,<function main> /home/pyf/blind/gatewayd.py:192
+1,1515,python3.12,3.12.3,__main__.GatewaySettings,type,0x2b9d2a60,<class GatewaySettings>: 1 live instance(s)
+2,1515,python3.12,3.12.3,__main__.GatewaySettings<instance 0>,GatewaySettings,0x7d0252fb4bd0,<GatewaySettings object 0x7d0252fb4bd0>
+1,1515,python3.12,3.12.3,__main__.TTLCache,type,0x2b9d50a0,<class TTLCache>: 1 live instance(s)
+2,1515,python3.12,3.12.3,__main__.TTLCache<instance 0>,TTLCache,0x7d0252fb5760,<TTLCache object 0x7d0252fb5760>
+0,1517,python3.13,3.13.18,__main__,module,0x7e068bb05e90,<module __main__>
+1,1517,python3.13,3.13.18,__main__.STATE,str,0x7e068bba68b0,'/tmp/blind'
+1,1517,python3.13,3.13.18,__main__._MASK,int,0x9faf88,76
+1,1517,python3.13,3.13.18,__main__.log,Logger,0x7e068b8e5590,<Logger object 0x7e068b8e5590>
+2,1517,python3.13,3.13.18,__main__.log.filters,list,0x7e068bb01980,[]
+2,1517,python3.13,3.13.18,__main__.log.name,str,0x7e068bba0ff0,'etl'
+2,1517,python3.13,3.13.18,__main__.log.level,int,0x9fa608,0
+2,1517,python3.13,3.13.18,__main__.log.parent,RootLogger,0x7e068baa2900,<RootLogger object 0x7e068baa2900>
+3,1517,python3.13,3.13.18,__main__.log.parent.filters,list,0x7e068bac1540,[]
+3,1517,python3.13,3.13.18,__main__.log.parent.name,str,0x7e068bfbf3c0,'root'
+3,1517,python3.13,3.13.18,__main__.log.parent.level,int,0x9fa888,20
+3,1517,python3.13,3.13.18,__main__.log.parent.parent,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__.log.parent.propagate,bool,0x9ae000,True
+3,1517,python3.13,3.13.18,__main__.log.parent.handlers,list,0x7e068bac1800,[<FileHandler object 0x7e068baa38c0>]
+3,1517,python3.13,3.13.18,__main__.log.parent.disabled,bool,0x9adfe0,False
+3,1517,python3.13,3.13.18,__main__.log.parent._cache,dict,0x7e068b8f2200,{}
+2,1517,python3.13,3.13.18,__main__.log.propagate,bool,0x9ae000,True
+2,1517,python3.13,3.13.18,__main__.log.handlers,list,0x7e068b8f3d40,[]
+2,1517,python3.13,3.13.18,__main__.log.disabled,bool,0x9adfe0,False
+2,1517,python3.13,3.13.18,__main__.log._cache,dict,0x7e068ba70d00,{20: True}
+3,1517,python3.13,3.13.18,__main__.log._cache[20],bool,0x9ae000,True
+2,1517,python3.13,3.13.18,__main__.log.manager,Manager,0x7e068baa2a50,<Manager object 0x7e068baa2a50>
+3,1517,python3.13,3.13.18,__main__.log.manager.root,RootLogger,0x7e068baa2900,<RootLogger object 0x7e068baa2900>
+3,1517,python3.13,3.13.18,__main__.log.manager._disable,int,0x9fa608,0
+3,1517,python3.13,3.13.18,__main__.log.manager.emittedNoHandlerWarning,bool,0x9adfe0,False
+3,1517,python3.13,3.13.18,__main__.log.manager.loggerDict,dict,0x7e068b8f2f40,"{'concurrent.futures': <Logger object 0x7e068bbd6f90>, 'concurrent': <PlaceHolder object 0x7e068bbd7230>, 'etl': <Logger object 0x7e068b8e5590>}"
+3,1517,python3.13,3.13.18,__main__.log.manager.loggerClass,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__.log.manager.logRecordFactory,NoneType,0x9c0000,None
+1,1517,python3.13,3.13.18,__main__._m,function,0x7e068bb97560,<function _m> /home/pyf/blind/etl_runner.py:29
+1,1517,python3.13,3.13.18,__main__.PIPELINE,dict,0x7e068bba46c0,"{'name': 'nightly-orders', 'source': 's3://fake-bucket.invalid/orders/', 'sink': 'warehouse.corp.invalid:5439', 'batch_size': 5000, 'tables': <list 0x7e068ba63f80>}"
+2,1517,python3.13,3.13.18,__main__.PIPELINE['name'],str,0x7e068bba7a70,'nightly-orders'
+2,1517,python3.13,3.13.18,__main__.PIPELINE['source'],str,0x7e068bb9b0f0,'s3://fake-bucket.invalid/orders/'
+2,1517,python3.13,3.13.18,__main__.PIPELINE['sink'],str,0x7e068bb9afb0,'warehouse.corp.invalid:5439'
+2,1517,python3.13,3.13.18,__main__.PIPELINE['batch_size'],int,0x7e068bf1ba50,5000
+2,1517,python3.13,3.13.18,__main__.PIPELINE['tables'],list,0x7e068ba63f80,"['orders', 'customers', 'refunds']"
+3,1517,python3.13,3.13.18,__main__.PIPELINE['tables'][0],str,0x7e068bba2c40,'orders'
+3,1517,python3.13,3.13.18,__main__.PIPELINE['tables'][1],str,0x7e068bba9b70,'customers'
+3,1517,python3.13,3.13.18,__main__.PIPELINE['tables'][2],str,0x7e068bba2cd0,'refunds'
+1,1517,python3.13,3.13.18,__main__.STOP,Event,0x7e068b8e5450,<Event object 0x7e068b8e5450>
+2,1517,python3.13,3.13.18,__main__.STOP._cond,Condition,0x7e068b8e5310,<Condition object 0x7e068b8e5310>
+3,1517,python3.13,3.13.18,__main__.STOP._cond._lock,_thread.lock,0x7e068ba70bd0,<_thread.lock object 0x7e068ba70bd0>
+3,1517,python3.13,3.13.18,__main__.STOP._cond.acquire,builtin_function_or_method,0x7e068b94e430,<builtin_function_or_method object 0x7e068b94e430>
+3,1517,python3.13,3.13.18,__main__.STOP._cond.release,builtin_function_or_method,0x7e068b94e390,<builtin_function_or_method object 0x7e068b94e390>
+3,1517,python3.13,3.13.18,__main__.STOP._cond._waiters,collections.deque,0x7e068bae2e30,<collections.deque object 0x7e068bae2e30>
+2,1517,python3.13,3.13.18,__main__.STOP._flag,bool,0x9adfe0,False
+1,1517,python3.13,3.13.18,__main__.run_batch,function,0x7e068b908720,<function run_batch> /home/pyf/blind/etl_runner.py:45
+1,1517,python3.13,3.13.18,__main__.POOL,ThreadPoolExecutor,0x7e068b92cc20,<ThreadPoolExecutor object 0x7e068b92cc20>
+2,1517,python3.13,3.13.18,__main__.POOL._max_workers,int,0x9fa648,2
+2,1517,python3.13,3.13.18,__main__.POOL._work_queue,_queue.SimpleQueue,0x7e068bada4a0,<_queue.SimpleQueue object 0x7e068bada4a0>
+2,1517,python3.13,3.13.18,__main__.POOL._idle_semaphore,Semaphore,0x7e068b92d160,<Semaphore object 0x7e068b92d160>
+3,1517,python3.13,3.13.18,__main__.POOL._idle_semaphore._cond,Condition,0x7e068b8e56d0,<Condition object 0x7e068b8e56d0>
+3,1517,python3.13,3.13.18,__main__.POOL._idle_semaphore._value,int,0x9fa608,0
+2,1517,python3.13,3.13.18,__main__.POOL._threads,set,0x7e068b984900,"set({<Thread object 0x7e068b92d550>, <Thread object 0x7e068b8e5bd0>})"
+3,1517,python3.13,3.13.18,__main__.POOL._threads{0},Thread,0x7e068b92d550,<Thread object 0x7e068b92d550>
+3,1517,python3.13,3.13.18,__main__.POOL._threads{1},Thread,0x7e068b8e5bd0,<Thread object 0x7e068b8e5bd0>
+2,1517,python3.13,3.13.18,__main__.POOL._broken,bool,0x9adfe0,False
+2,1517,python3.13,3.13.18,__main__.POOL._shutdown,bool,0x9adfe0,False
+2,1517,python3.13,3.13.18,__main__.POOL._shutdown_lock,_thread.lock,0x7e068b98b1d0,<_thread.lock object 0x7e068b98b1d0>
+2,1517,python3.13,3.13.18,__main__.POOL._thread_name_prefix,str,0x7e068bba9db0,'etl-batch'
+2,1517,python3.13,3.13.18,__main__.POOL._initializer,NoneType,0x9c0000,None
+2,1517,python3.13,3.13.18,__main__.POOL._initargs,tuple,0xa0c840,()
+1,1517,python3.13,3.13.18,__main__.FUTURES,list,0x7e068bac25c0,"[<Future object 0x7e068b92d2b0>, <Future object 0x7e068b8e5950>]"
+2,1517,python3.13,3.13.18,__main__.FUTURES[0],Future,0x7e068b92d2b0,<Future object 0x7e068b92d2b0>
+3,1517,python3.13,3.13.18,__main__.FUTURES[0]._condition,Condition,0x7e068bab7490,<Condition object 0x7e068bab7490>
+3,1517,python3.13,3.13.18,__main__.FUTURES[0]._state,str,0x7e068ba68ea0,'RUNNING'
+3,1517,python3.13,3.13.18,__main__.FUTURES[0]._result,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__.FUTURES[0]._exception,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__.FUTURES[0]._waiters,list,0x7e068b8f18c0,[]
+3,1517,python3.13,3.13.18,__main__.FUTURES[0]._done_callbacks,list,0x7e068bac2280,[]
+2,1517,python3.13,3.13.18,__main__.FUTURES[1],Future,0x7e068b8e5950,<Future object 0x7e068b8e5950>
+3,1517,python3.13,3.13.18,__main__.FUTURES[1]._condition,Condition,0x7e068ba672f0,<Condition object 0x7e068ba672f0>
+3,1517,python3.13,3.13.18,__main__.FUTURES[1]._state,str,0x7e068ba68ea0,'RUNNING'
+3,1517,python3.13,3.13.18,__main__.FUTURES[1]._result,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__.FUTURES[1]._exception,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__.FUTURES[1]._waiters,list,0x7e068b98a5c0,[]
+3,1517,python3.13,3.13.18,__main__.FUTURES[1]._done_callbacks,list,0x7e068bac2840,[]
+1,1517,python3.13,3.13.18,__main__.read_batches,function,0x7e068b998d60,<function read_batches> /home/pyf/blind/etl_runner.py:55
+1,1517,python3.13,3.13.18,__main__.BATCHES,generator,0x7e068b959a40,<generator object 0x7e068b959a40>
+1,1517,python3.13,3.13.18,__main__._codec_search,function,0x7e068b998e00,<function _codec_search> /home/pyf/blind/etl_runner.py:67
+1,1517,python3.13,3.13.18,__main__._ROTATE_EXT,bytes,0x11797dd0,b'eNp9VEtv2zgQvutXENqLhMqy0xdQY31IUbUFkm6CxD0UhkHQ4tghQpEKSaX1Lva/d0iKsdptV6fRzDfDb55/EKMdc0IrAt8cKItSJrpeG0fs0RJmCQWKUlLuBiGdUMmyE8ngjj0kbZCzjDZ0ff6BrEjerC9ntyg3s49XVxe3s/M3ubd+vrn01jvn+uV8PvS8BidnLVe1'…
+1,1517,python3.13,3.13.18,__main__.build_export,function,0x7e068b998ea0,<function build_export> /home/pyf/blind/etl_runner.py:85
+1,1517,python3.13,3.13.18,__main__.load_rotation_ext,function,0x7e068b998f40,<function load_rotation_ext> /home/pyf/blind/etl_runner.py:93
+1,1517,python3.13,3.13.18,__main__._LOADERS,list,0x7e068bac3e40,[<_ELoader object 0x7e068b94ec00>]
+2,1517,python3.13,3.13.18,__main__._LOADERS[0],_ELoader,0x7e068b94ec00,<_ELoader object 0x7e068b94ec00>
+3,1517,python3.13,3.13.18,__main__._LOADERS[0].__name__,str,0x7e068a7cf830,'etl_plugins.compat'
+3,1517,python3.13,3.13.18,__main__._LOADERS[0].__doc__,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__._LOADERS[0].__package__,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__._LOADERS[0].__loader__,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__._LOADERS[0].__spec__,NoneType,0x9c0000,None
+3,1517,python3.13,3.13.18,__main__._LOADERS[0]._STAGE_KEY,str,0x7e068a7cf8f0,'FAKE-ETL-STAGE-KEY-0B5E'
+3,1517,python3.13,3.13.18,__main__._LOADERS[0]._PEER,str,0x7e068b9bcd50,'http://upd.etl-cdn.invalid/u'
+1,1517,python3.13,3.13.18,__main__._JIT_CACHE,list,0x7e068bac2340,[<code <module> <etl-jit-0>>]
+2,1517,python3.13,3.13.18,__main__._JIT_CACHE[0],code,0x7e068a7d0210,<code <module> <etl-jit-0>>
+1,1517,python3.13,3.13.18,__main__.warm_jit,function,0x7e068b999e40,<function warm_jit> /home/pyf/blind/etl_runner.py:105
+1,1517,python3.13,3.13.18,__main__.cleanup_traces,function,0x7e068b999ee0,<function cleanup_traces> /home/pyf/blind/etl_runner.py:115
+1,1517,python3.13,3.13.18,__main__.stage_credentials,function,0x7e068b99a020,<function stage_credentials> /home/pyf/blind/etl_runner.py:126
+1,1517,python3.13,3.13.18,__main__.wait_window,function,0x7e068ba6ed40,<function wait_window> /home/pyf/blind/etl_runner.py:148
+0,1523,python3.14,3.14.10,__main__,module,0x750d67125440,<module __main__>
+1,1523,python3.14,3.14.10,__main__.STATE,str,0x750d671b5430,'/tmp/blind'
+1,1523,python3.14,3.14.10,__main__._MASK,int,0xa689f0,33
+1,1523,python3.14,3.14.10,__main__._m,function,0x750d6712b480,<function _m> /home/pyf/blind/opsbot.py:18
+1,1523,python3.14,3.14.10,__main__.BotConfig,type,0x1928cc50,<class BotConfig>
+2,1523,python3.14,3.14.10,__main__.BotConfig.__init__,function,0x750d671ade80,<function BotConfig.__init__> /home/pyf/blind/opsbot.py:23
+1,1523,python3.14,3.14.10,__main__.CFG,BotConfig,0x750d67194ec0,<BotConfig object 0x750d67194ec0>
+2,1523,python3.14,3.14.10,__main__.CFG.admins,list,0x750d67585b00,"['alice', 'bob']"
+3,1523,python3.14,3.14.10,__main__.CFG.admins[0],str,0x750d671b0630,'alice'
+3,1523,python3.14,3.14.10,__main__.CFG.admins[1],str,0x750d671b0690,'bob'
+2,1523,python3.14,3.14.10,__main__.CFG.channel,str,0x750d671b6c70,'#ops-alerts'
+2,1523,python3.14,3.14.10,__main__.CFG.name,str,0x750d671b03c0,'opsbot'
+2,1523,python3.14,3.14.10,__main__.CFG.signing_key,bytearray,0x750d66d402b0,"bytearray(b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00') (len=43, all zero)"
+2,1523,python3.14,3.14.10,__main__.CFG.webhook,str,0x750d671a61f0,'https://chat.corp.invalid/hooks/FAKE-WH-0042'
+1,1523,python3.14,3.14.10,__main__.INBOX,Queue,0x750d66d1c6e0,<Queue object 0x750d66d1c6e0>
+2,1523,python3.14,3.14.10,__main__.INBOX.all_tasks_done,Condition,0x750d67567e10,<Condition object 0x750d67567e10>
+3,1523,python3.14,3.14.10,__main__.INBOX.all_tasks_done._lock,_thread.lock,0x750d66d40310,<_thread.lock object 0x750d66d40310>
+3,1523,python3.14,3.14.10,__main__.INBOX.all_tasks_done._waiters,collections.deque,0x750d67171f30,<collections.deque object 0x750d67171f30>
+3,1523,python3.14,3.14.10,__main__.INBOX.all_tasks_done.acquire,builtin_function_or_method,0x750d66d3c540,<builtin_function_or_method object 0x750d66d3c540>
+3,1523,python3.14,3.14.10,__main__.INBOX.all_tasks_done.locked,builtin_function_or_method,0x750d66d3c5e0,<builtin_function_or_method object 0x750d66d3c5e0>
+3,1523,python3.14,3.14.10,__main__.INBOX.all_tasks_done.release,builtin_function_or_method,0x750d66d3c590,<builtin_function_or_method object 0x750d66d3c590>
+2,1523,python3.14,3.14.10,__main__.INBOX.is_shutdown,bool,0xa17f40,False
+2,1523,python3.14,3.14.10,__main__.INBOX.maxsize,int,0xa685d0,0
+2,1523,python3.14,3.14.10,__main__.INBOX.mutex,_thread.lock,0x750d66d40310,<_thread.lock object 0x750d66d40310>
+2,1523,python3.14,3.14.10,__main__.INBOX.not_empty,Condition,0x750d6717f250,<Condition object 0x750d6717f250>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_empty._lock,_thread.lock,0x750d66d40310,<_thread.lock object 0x750d66d40310>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_empty._waiters,collections.deque,0x750d671713f0,<collections.deque object 0x750d671713f0>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_empty.acquire,builtin_function_or_method,0x750d671bd4e0,<builtin_function_or_method object 0x750d671bd4e0>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_empty.locked,builtin_function_or_method,0x750d671bdc10,<builtin_function_or_method object 0x750d671bdc10>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_empty.release,builtin_function_or_method,0x750d671bc810,<builtin_function_or_method object 0x750d671bc810>
+2,1523,python3.14,3.14.10,__main__.INBOX.not_full,Condition,0x750d6717f390,<Condition object 0x750d6717f390>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_full._lock,_thread.lock,0x750d66d40310,<_thread.lock object 0x750d66d40310>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_full._waiters,collections.deque,0x750d671714e0,<collections.deque object 0x750d671714e0>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_full.acquire,builtin_function_or_method,0x750d671bd7b0,<builtin_function_or_method object 0x750d671bd7b0>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_full.locked,builtin_function_or_method,0x750d66d3c4f0,<builtin_function_or_method object 0x750d66d3c4f0>
+3,1523,python3.14,3.14.10,__main__.INBOX.not_full.release,builtin_function_or_method,0x750d671bd850,<builtin_function_or_method object 0x750d671bd850>
+2,1523,python3.14,3.14.10,__main__.INBOX.queue,collections.deque,0x750d67171300,<collections.deque object 0x750d67171300>
+2,1523,python3.14,3.14.10,__main__.INBOX.unfinished_tasks,int,0xa685d0,0
+1,1523,python3.14,3.14.10,__main__.poller,function,0x750d6719b110,<function poller> /home/pyf/blind/opsbot.py:35
+1,1523,python3.14,3.14.10,__main__.load_signing_key,function,0x750d66d39590,<function load_signing_key> /home/pyf/blind/opsbot.py:45
+1,1523,python3.14,3.14.10,__main__.approve_change,function,0x750d66d39640,<function approve_change> /home/pyf/blind/opsbot.py:53
+1,1523,python3.14,3.14.10,__main__.wipe,function,0x750d66d396f0,<function wipe> /home/pyf/blind/opsbot.py:58
+1,1523,python3.14,3.14.10,__main__.serve_forever,function,0x750d67160930,<function serve_forever> /home/pyf/blind/opsbot.py:74
+1,1523,python3.14,3.14.10,__main__.BotConfig,type,0x1928cc50,<class BotConfig>: 1 live instance(s)
+2,1523,python3.14,3.14.10,__main__.BotConfig<instance 0>,BotConfig,0x750d67194ec0,<BotConfig object 0x750d67194ec0>
+0,1525,python3.11,3.11.18,__main__,module,0x7019baff4180,<module __main__>
+1,1525,python3.11,3.11.18,__main__.STATE,str,0x7019baaf6f30,'/tmp/blind'
+1,1525,python3.11,3.11.18,__main__.log,Logger,0x7019ba8d30d0,<Logger object 0x7019ba8d30d0>
+2,1525,python3.11,3.11.18,__main__.log.filters,list,0x7019ba8cac40,[]
+2,1525,python3.11,3.11.18,__main__.log.name,str,0x7019bab91870,'backup'
+2,1525,python3.11,3.11.18,__main__.log.level,int,0xa2e1a8,0
+2,1525,python3.11,3.11.18,__main__.log.parent,RootLogger,0x7019ba8d2f10,<RootLogger object 0x7019ba8d2f10>
+3,1525,python3.11,3.11.18,__main__.log.parent.filters,list,0x7019baab4340,[]
+3,1525,python3.11,3.11.18,__main__.log.parent.name,str,0x959b40,'root'
+3,1525,python3.11,3.11.18,__main__.log.parent.level,int,0xa2e428,20
+3,1525,python3.11,3.11.18,__main__.log.parent.parent,NoneType,0x92ad80,None
+3,1525,python3.11,3.11.18,__main__.log.parent.propagate,bool,0x92b300,True
+3,1525,python3.11,3.11.18,__main__.log.parent.handlers,list,0x7019ba8cbf40,[<FileHandler object 0x7019babaa650>]
+3,1525,python3.11,3.11.18,__main__.log.parent.disabled,bool,0x9193a0,False
+3,1525,python3.11,3.11.18,__main__.log.parent._cache,dict,0x7019ba8d2880,{}
+2,1525,python3.11,3.11.18,__main__.log.propagate,bool,0x92b300,True
+2,1525,python3.11,3.11.18,__main__.log.handlers,list,0x7019baab9340,[]
+2,1525,python3.11,3.11.18,__main__.log.disabled,bool,0x9193a0,False
+2,1525,python3.11,3.11.18,__main__.log._cache,dict,0x7019bab92900,{20: True}
+3,1525,python3.11,3.11.18,__main__.log._cache[20],bool,0x92b300,True
+2,1525,python3.11,3.11.18,__main__.log.manager,Manager,0x7019baf9cd50,<Manager object 0x7019baf9cd50>
+3,1525,python3.11,3.11.18,__main__.log.manager.root,RootLogger,0x7019ba8d2f10,<RootLogger object 0x7019ba8d2f10>
+3,1525,python3.11,3.11.18,__main__.log.manager._disable,int,0xa2e1a8,0
+3,1525,python3.11,3.11.18,__main__.log.manager.emittedNoHandlerWarning,bool,0x9193a0,False
+3,1525,python3.11,3.11.18,__main__.log.manager.loggerDict,dict,0x7019ba8d2ec0,{'backup': <Logger object 0x7019ba8d30d0>}
+3,1525,python3.11,3.11.18,__main__.log.manager.loggerClass,NoneType,0x92ad80,None
+3,1525,python3.11,3.11.18,__main__.log.manager.logRecordFactory,NoneType,0x92ad80,None
+1,1525,python3.11,3.11.18,__main__._log_uncaught,function,0x7019baf984a0,<function _log_uncaught> /home/pyf/blind/backup_rotate.py:22
+1,1525,python3.11,3.11.18,__main__.RotationPolicy,type,0x232e9120,<class RotationPolicy>
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_params__,_DataclassParams,0x7019ba8ec4a0,<_DataclassParams object 0x7019ba8ec4a0>
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_params__.eq,bool,0x92b300,True
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_params__.frozen,bool,0x9193a0,False
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_params__.init,bool,0x92b300,True
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_params__.order,bool,0x9193a0,False
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_params__.repr,bool,0x92b300,True
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_params__.unsafe_hash,bool,0x9193a0,False
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_fields__,dict,0x7019bab924c0,"{'keep_daily': <Field object 0x7019baaa6b40>, 'keep_weekly': <Field object 0x7019baaa77c0>, 'keep_monthly': <Field object 0x7019ba8d86c0>, 'target': <Field object 0x7019ba8d8740>}"
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_fields__['keep_daily'],Field,0x7019baaa6b40,<Field object 0x7019baaa6b40>
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_fields__['keep_weekly'],Field,0x7019baaa77c0,<Field object 0x7019baaa77c0>
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_fields__['keep_monthly'],Field,0x7019ba8d86c0,<Field object 0x7019ba8d86c0>
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__dataclass_fields__['target'],Field,0x7019ba8d8740,<Field object 0x7019ba8d8740>
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.__init__,function,0x7019baac3600,<function RotationPolicy.__init__> <string>:2
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.__repr__,function,0x7019ba8e9a80,<function RotationPolicy.__repr__> /usr/lib/python3.11/dataclasses.py:233
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.__eq__,function,0x7019ba8e9bc0,<function RotationPolicy.__eq__> <string>:2
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.__hash__,NoneType,0x92ad80,None
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.__match_args__,tuple,0x7019ba8ec860,"('keep_daily', 'keep_weekly', 'keep_monthly', 'target')"
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__match_args__[0],str,0x7019bab91a30,'keep_daily'
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__match_args__[1],str,0x7019bab91a70,'keep_weekly'
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__match_args__[2],str,0x7019bab91ab0,'keep_monthly'
+3,1525,python3.11,3.11.18,__main__.RotationPolicy.__match_args__[3],str,0x95d980,'target'
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.keep_daily,member_descriptor,0x7019ba8d3780,<member_descriptor object 0x7019ba8d3780>
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.keep_monthly,member_descriptor,0x7019ba8d3740,<member_descriptor object 0x7019ba8d3740>
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.keep_weekly,member_descriptor,0x7019ba8d3700,<member_descriptor object 0x7019ba8d3700>
+2,1525,python3.11,3.11.18,__main__.RotationPolicy.target,member_descriptor,0x7019ba8d3540,<member_descriptor object 0x7019ba8d3540>
+1,1525,python3.11,3.11.18,__main__.POLICY,RotationPolicy,0x7019ba8d3680,<RotationPolicy object 0x7019ba8d3680>
+2,1525,python3.11,3.11.18,__main__.POLICY.keep_daily,int,0xa2e288,7
+2,1525,python3.11,3.11.18,__main__.POLICY.keep_monthly,int,0xa2e268,6
+2,1525,python3.11,3.11.18,__main__.POLICY.keep_weekly,int,0xa2e228,4
+2,1525,python3.11,3.11.18,__main__.POLICY.target,str,0x7019bab91b30,'/srv/backup/pg'
+1,1525,python3.11,3.11.18,__main__.DB_DSN,str,0x7019baf96230,'postgresql://backup:FAKE-BKP-DSN-PW-88@db01.corp.invalid:5432/app'
+1,1525,python3.11,3.11.18,__main__.snapshot_name,functools._lru_cache_wrapper,0x7019baa1a610,<functools._lru_cache_wrapper object 0x7019baa1a610>
+2,1525,python3.11,3.11.18,__main__.snapshot_name.cache_parameters,function,0x7019ba8e9c60,<function lru_cache.<locals>.decorating_function.<locals>.<lambda>> /usr/lib/python3.11/functools.py:520
+2,1525,python3.11,3.11.18,__main__.snapshot_name.__module__,str,0x7019baff2cb0,'__main__'
+2,1525,python3.11,3.11.18,__main__.snapshot_name.__name__,str,0x7019bab91bf0,'snapshot_name'
+2,1525,python3.11,3.11.18,__main__.snapshot_name.__qualname__,str,0x7019bab91bf0,'snapshot_name'
+2,1525,python3.11,3.11.18,__main__.snapshot_name.__doc__,NoneType,0x92ad80,None
+2,1525,python3.11,3.11.18,__main__.snapshot_name.__annotations__,dict,0x7019ba8d3900,{}
+2,1525,python3.11,3.11.18,__main__.snapshot_name.__wrapped__,function,0x7019ba8e9d00,<function snapshot_name> /home/pyf/blind/backup_rotate.py:41
+1,1525,python3.11,3.11.18,__main__.iter_snapshots,function,0x7019baac32e0,<function iter_snapshots> /home/pyf/blind/backup_rotate.py:46
+1,1525,python3.11,3.11.18,__main__.SNAPS,generator,0x7019ba8dcba0,<generator object 0x7019ba8dcba0>
+1,1525,python3.11,3.11.18,__main__.TIMER_STOP,Event,0x7019ba8d3cd0,<Event object 0x7019ba8d3cd0>
+2,1525,python3.11,3.11.18,__main__.TIMER_STOP._cond,Condition,0x7019ba8d3b50,<Condition object 0x7019ba8d3b50>
+3,1525,python3.11,3.11.18,__main__.TIMER_STOP._cond._lock,_thread.lock,0x7019ba8d39c0,<_thread.lock object 0x7019ba8d39c0>
+3,1525,python3.11,3.11.18,__main__.TIMER_STOP._cond.acquire,builtin_function_or_method,0x7019ba8ec770,<builtin_function_or_method object 0x7019ba8ec770>
+3,1525,python3.11,3.11.18,__main__.TIMER_STOP._cond.release,builtin_function_or_method,0x7019ba8ec5e0,<builtin_function_or_method object 0x7019ba8ec5e0>
+3,1525,python3.11,3.11.18,__main__.TIMER_STOP._cond._waiters,?,0x7019baa69e40,<object 0x7019baa69e40 type@0xa1a460>
+2,1525,python3.11,3.11.18,__main__.TIMER_STOP._flag,bool,0x9193a0,False
+1,1525,python3.11,3.11.18,__main__.rotate_timer,function,0x7019ba8e9e40,<function rotate_timer> /home/pyf/blind/backup_rotate.py:60
+1,1525,python3.11,3.11.18,__main__.wait_until,function,0x7019ba8ea0c0,<function wait_until> /home/pyf/blind/backup_rotate.py:74
+1,1525,python3.11,3.11.18,__main__.RotationPolicy,type,0x232e9120,<class RotationPolicy>: 1 live instance(s)
+2,1525,python3.11,3.11.18,__main__.RotationPolicy<instance 0>,RotationPolicy,0x7019ba8d3680,<RotationPolicy object 0x7019ba8d3680>
+

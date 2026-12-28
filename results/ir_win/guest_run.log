@@ -1,0 +1,44 @@
+stage3 2870 B, launcher blob 2894 chars
+setup ok: A=PYFIRAD9DE0A, B=PYFIRB039245, E=PYFIREDD2227, E2=PYFIRE2A9752E
+svc_a 7956
+svc_a_ctl 7804
+loader_b 7812
+loader_b_ctl 484
+stealer_e 6600
+stealer_e_ctl 2524
+stealer_e2 8236
+8090:200
+8091:200
+8092:200
+8093:200
+--- pids
+svc_a 6280
+svc_a_launcher 7956
+svc_a_ctl 8044
+svc_a_ctl_launcher 7804
+loader_b 7812
+loader_b_ctl 484
+stealer_e 6600
+stealer_e_ctl 2524
+stealer_e2 8708
+stealer_e2_launcher 8236
+--- .pth still on disk?
+removed
+--- B launcher still on disk?
+removed
+--- E payload source anywhere?
+
+--- processes
+svc_a                    6280     22 MB  C:\pyf\py314\python.exe
+svc_a_launcher           7956      2 MB  C:\pyf\ir\venv_a\Scripts\python.exe
+svc_a_ctl                8044     19 MB  C:\pyf\py314\python.exe
+svc_a_ctl_launcher       7804      2 MB  C:\pyf\ir\venv_a_ctl\Scripts\python.exe
+loader_b                 7812     17 MB  C:\pyf\py311\pythonw.exe
+loader_b_ctl              484     19 MB  C:\pyf\py311\python.exe
+stealer_e                6600     18 MB  C:\Users\jj\AppData\Local\Temp\cab_c6e34c06\svchost.exe
+stealer_e_ctl            2524     18 MB  C:\pyf\ir\embed_ctl\python.exe
+stealer_e2               8708     21 MB  C:\pyf\ir\drop\MicrosoftEdgeUpdateCore.exe
+stealer_e2_launcher      8236      6 MB  C:\pyf\ir\drop\MicrosoftEdgeUpdateCore.exe
+--- output of case processes (errors)
+Microsoft Windows 10 Pro Insider Preview 10.0.16184 build 16184; free RAM 2067 MB
+READY

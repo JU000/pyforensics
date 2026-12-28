@@ -1,0 +1,17 @@
+Generation 0 at address: 0x8b52b0 has 431 objects.
+Generation 1 at address: 0x8b52c8 has 2020 objects.
+Generation 2 at address: 0x8b52e0 has 1811 objects.
+Total plugin execution time: 39.0886 seconds
+TreeDepth,PID,Module Name,    Package,Initializing,Path
+0,15778,builtins            ,          ,Unknown   ,None
+0,15778,base64              ,          ,False     ,/usr/lib/python3.8/base64.py
+0,15778,ctypes              ,ctypes    ,False     ,/usr/lib/python3.8/ctypes/__init__.py
+0,15778,gc                  ,          ,False     ,None
+0,15778,json                ,json      ,False     ,/usr/lib/python3.8/json/__init__.py
+0,15778,marshal             ,          ,False     ,None
+0,15778,os                  ,          ,False     ,/usr/lib/python3.8/os.py
+0,15778,sys                 ,          ,Unknown   ,None
+0,15778,time                ,          ,False     ,None
+0,15778,types               ,          ,False     ,/usr/lib/python3.8/types.py
+0,15778,---------------     ,---------------,---------------,---------------
+

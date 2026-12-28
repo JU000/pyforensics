@@ -1,0 +1,7 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,1509,python3.9,3.9.25,default,dynsym+table,0x8fb400,/usr/bin/python3.9,0,0x207d09e0,5,"1514,1513,1512,1511,1509",tid:fsbase
+0,1515,python3.12,3.12.3,default,dynsym+table,0xb373c0,/usr/bin/python3.12,0,0xb49e28,1,1515,tid:tstate+fsbase
+0,1517,python3.13,3.13.18,default,debug_offsets,0x9f6f40,/usr/bin/python3.13,0,0xa0c8a8,3,"1520,1519,1517",tid:tstate+fsbase
+0,1523,python3.14,3.14.10,default,debug_offsets,0xa64e40,/usr/bin/python3.14,0,0xa7b0c0,3,"1534,1524,1523",tid:tstate+fsbase
+0,1525,python3.11,3.11.18,default,dynsym+table,0xa2de60,/usr/bin/python3.11,0,0xa3c498,2,"1528,1525",offsets from same-minor:3.11.14; tid:tstate+fsbase
+

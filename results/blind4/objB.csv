@@ -1,0 +1,190 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,180,python.exe,3.9.13,__main__,module,0x27cdace84f0,<module __main__>
+1,180,python.exe,3.9.13,__main__.ROOT,str,0x27cdb1bc850,'C:\\\\pyf\\\\b4\\\\ledger'
+1,180,python.exe,3.9.13,__main__.BASE,str,0x27cdb811cf0,'C:\\\\pyf\\\\b4'
+1,180,python.exe,3.9.13,__main__.log,Logger,0x27cdb1d1d90,<Logger object 0x27cdb1d1d90>
+2,180,python.exe,3.9.13,__main__.log.filters,list,0x27cdb8c4d80,[]
+2,180,python.exe,3.9.13,__main__.log.name,str,0x27cdb1c23b0,'ledger'
+2,180,python.exe,3.9.13,__main__.log.level,int,0x27cdabf6b90,20
+2,180,python.exe,3.9.13,__main__.log.parent,RootLogger,0x27cdb539a60,<RootLogger object 0x27cdb539a60>
+3,180,python.exe,3.9.13,__main__.log.parent.filters,list,0x27cdb484480,[]
+3,180,python.exe,3.9.13,__main__.log.parent.name,str,0x27cdac66f70,'root'
+3,180,python.exe,3.9.13,__main__.log.parent.level,int,0x27cdabf6b90,20
+3,180,python.exe,3.9.13,__main__.log.parent.parent,NoneType,0x7ffc89cf2cd8,None
+3,180,python.exe,3.9.13,__main__.log.parent.propagate,bool,0x7ffc89ce6868,True
+3,180,python.exe,3.9.13,__main__.log.parent.handlers,list,0x27cdb4a7e40,[<FileHandler object 0x27cdb8efc40>]
+4,180,python.exe,3.9.13,__main__.log.parent.handlers[0],FileHandler,0x27cdb8efc40,<FileHandler object 0x27cdb8efc40>
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].baseFilename,str,0x27cdd79e800,'C:\\\\pyf\\\\b4\\\\var\\\\log\\\\ledger.log'
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].mode,str,0x27cdad0e130,'a'
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].encoding,NoneType,0x7ffc89cf2cd8,None
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].errors,NoneType,0x7ffc89cf2cd8,None
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].delay,bool,0x7ffc89ce6888,False
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].filters,list,0x27cdd5f8780,[]
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0]._name,str,0x27cde085270,'file'
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].level,int,0x27cdabf6a50,10
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter,Formatter,0x27cdd667d00,<Formatter object 0x27cdd667d00>
+6,180,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter._style,PercentStyle,0x27cdd667400,<PercentStyle object 0x27cdd667400>
+6,180,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter._fmt,str,0x27cdd7a20f0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,180,python.exe,3.9.13,__main__.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffc89cf2cd8,None
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].lock,_thread.RLock,0x27cdb89c5d0,<_thread.RLock object 0x27cdb89c5d0>
+5,180,python.exe,3.9.13,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x27cdb83ac70,<_io.TextIOWrapper object 0x27cdb83ac70>
+6,180,python.exe,3.9.13,__main__.log.parent.handlers[0].stream.mode,str,0x27cdad0e130,'a'
+3,180,python.exe,3.9.13,__main__.log.parent.disabled,bool,0x7ffc89ce6888,False
+3,180,python.exe,3.9.13,__main__.log.parent._cache,dict,0x27cdb547bc0,{}
+2,180,python.exe,3.9.13,__main__.log.propagate,int,0x27cdabf6930,1
+2,180,python.exe,3.9.13,__main__.log.handlers,list,0x27cdb8c4d40,[]
+2,180,python.exe,3.9.13,__main__.log.disabled,int,0x27cdabf6910,0
+2,180,python.exe,3.9.13,__main__.log._cache,dict,0x27cdace5a00,{}
+2,180,python.exe,3.9.13,__main__.log.manager,Manager,0x27cdb539ac0,<Manager object 0x27cdb539ac0>
+3,180,python.exe,3.9.13,__main__.log.manager.root,RootLogger,0x27cdb539a60,<RootLogger object 0x27cdb539a60>
+3,180,python.exe,3.9.13,__main__.log.manager._disable,int,0x27cdabf6910,0
+3,180,python.exe,3.9.13,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffc89ce6888,False
+3,180,python.exe,3.9.13,__main__.log.manager.loggerDict,dict,0x27cdb547c40,"{'ledger.mailer': <Logger object 0x27cdb7f8fd0>, 'ledger': <Logger object 0x27cdb1d1d90>, 'ledger.pipeline': <Logger object 0x27cdb8c5820>, 'ledger.audit': <Logger object 0x27cdb1d1dc0>}"
+4,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'],Logger,0x27cdb7f8fd0,<Logger object 0x27cdb7f8fd0>
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].filters,list,0x27cdbde6b00,[]
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].name,str,0x27cdb876eb0,'ledger.mailer'
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].level,int,0x27cdabf6910,0
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].parent,Logger,0x27cdb1d1d90,<Logger object 0x27cdb1d1d90>
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].propagate,bool,0x7ffc89ce6868,True
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].handlers,list,0x27cde085980,[]
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].disabled,bool,0x7ffc89ce6888,False
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer']._cache,dict,0x27cdb877380,{}
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.mailer'].manager,Manager,0x27cdb539ac0,<Manager object 0x27cdb539ac0>
+4,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger'],Logger,0x27cdb1d1d90,<Logger object 0x27cdb1d1d90>
+4,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'],Logger,0x27cdb8c5820,<Logger object 0x27cdb8c5820>
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].filters,list,0x27cdb8c4bc0,[]
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].name,str,0x27cdbdad670,'ledger.pipeline'
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].level,int,0x27cdabf6910,0
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].parent,Logger,0x27cdb1d1d90,<Logger object 0x27cdb1d1d90>
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].propagate,bool,0x7ffc89ce6868,True
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].handlers,list,0x27cde085100,[]
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].disabled,bool,0x7ffc89ce6888,False
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline']._cache,dict,0x27cdb8ecdc0,"{10: False, 20: True}"
+6,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline']._cache[10],bool,0x7ffc89ce6888,False
+6,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline']._cache[20],bool,0x7ffc89ce6868,True
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.pipeline'].manager,Manager,0x27cdb539ac0,<Manager object 0x27cdb539ac0>
+4,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'],Logger,0x27cdb1d1dc0,<Logger object 0x27cdb1d1dc0>
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].filters,list,0x27cdb8c4d00,[]
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].name,str,0x27cdb1c23f0,'ledger.audit'
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].level,int,0x27cdabf6f50,50
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].parent,Logger,0x27cdb1d1d90,<Logger object 0x27cdb1d1d90>
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].propagate,int,0x27cdabf6930,1
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].handlers,list,0x27cdb8c4cc0,[]
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].disabled,int,0x27cdabf6910,0
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit']._cache,dict,0x27cdb8abfc0,{20: False}
+6,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit']._cache[20],bool,0x7ffc89ce6888,False
+5,180,python.exe,3.9.13,__main__.log.manager.loggerDict['ledger.audit'].manager,Manager,0x27cdb539ac0,<Manager object 0x27cdb539ac0>
+3,180,python.exe,3.9.13,__main__.log.manager.loggerClass,NoneType,0x7ffc89cf2cd8,None
+3,180,python.exe,3.9.13,__main__.log.manager.logRecordFactory,NoneType,0x7ffc89cf2cd8,None
+1,180,python.exe,3.9.13,__main__.audit,Logger,0x27cdb1d1dc0,<Logger object 0x27cdb1d1dc0>
+1,180,python.exe,3.9.13,__main__.audit_hook,function,0x27cdb1ba820,<function audit_hook> C:\\pyf\\b4\\ledger\\worker.py:27
+1,180,python.exe,3.9.13,__main__.metrics_hook,function,0x27cdb8d8b80,<function metrics_hook> C:\\pyf\\b4\\ledger\\worker.py:33
+1,180,python.exe,3.9.13,__main__.main,function,0x27cdb8d8550,<function main> C:\\pyf\\b4\\ledger\\worker.py:37
+0,2436,python.exe,3.12.10,__main__,module,0x21bf6f40590,<module __main__>
+1,2436,python.exe,3.12.10,__main__.ROOT,str,0x21bf91c0ef0,'C:\\\\pyf\\\\b4\\\\helpdesk'
+1,2436,python.exe,3.12.10,__main__.BASE,str,0x21bf912bf70,'C:\\\\pyf\\\\b4'
+1,2436,python.exe,3.12.10,__main__.main,function,0x21bf6f74fe0,<function main> C:\\pyf\\b4\\helpdesk\\helpdesk\\__main__.py:14
+0,6760,pythonw.exe,3.14.10,__main__,module,0x2ae17b3e570,<module __main__>
+1,6760,pythonw.exe,3.14.10,__main__.ROOT,str,0x2ae19efd230,'C:\\\\pyf\\\\b4\\\\assetd'
+1,6760,pythonw.exe,3.14.10,__main__.BASE,str,0x2ae19efd1b0,'C:\\\\pyf\\\\b4'
+1,6760,pythonw.exe,3.14.10,__main__.STATE,str,0x2ae19efd170,'C:\\\\pyf\\\\b4\\\\assetd\\\\state'
+1,6760,pythonw.exe,3.14.10,__main__.NO_WINDOW,int,0x2ae1790b1d0,134217728
+1,6760,pythonw.exe,3.14.10,__main__.log,Logger,0x2ae19e45fd0,<Logger object 0x2ae19e45fd0>
+2,6760,pythonw.exe,3.14.10,__main__.log._cache,dict,0x2ae19e95a00,{20: True}
+3,6760,pythonw.exe,3.14.10,__main__.log._cache[20],bool,0x7ffc87c29b40,True
+2,6760,pythonw.exe,3.14.10,__main__.log.disabled,bool,0x7ffc87c29b60,False
+2,6760,pythonw.exe,3.14.10,__main__.log.handlers,list,0x2ae179eb5c0,[]
+2,6760,pythonw.exe,3.14.10,__main__.log.level,int,0x7ffc87cd8458,0
+2,6760,pythonw.exe,3.14.10,__main__.log.name,str,0x2ae17b97d20,'assetd'
+2,6760,pythonw.exe,3.14.10,__main__.log.parent,RootLogger,0x2ae19e456a0,<RootLogger object 0x2ae19e456a0>
+3,6760,pythonw.exe,3.14.10,__main__.log.parent.filters,list,0x2ae19d8f0c0,[]
+3,6760,pythonw.exe,3.14.10,__main__.log.parent.name,str,0x2ae1799be40,'root'
+3,6760,pythonw.exe,3.14.10,__main__.log.parent.level,int,0x7ffc87cd86d8,20
+3,6760,pythonw.exe,3.14.10,__main__.log.parent.parent,NoneType,0x7ffc87c29b80,None
+3,6760,pythonw.exe,3.14.10,__main__.log.parent.propagate,bool,0x7ffc87c29b40,True
+3,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers,list,0x2ae19e73a80,[<FileHandler object 0x2ae19e46510>]
+4,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0],FileHandler,0x2ae19e46510,<FileHandler object 0x2ae19e46510>
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x2ae179d4fe0,<builtin_function_or_method object 0x2ae179d4fe0>
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].baseFilename,str,0x2ae19ef8e90,'C:\\\\pyf\\\\b4\\\\var\\\\log\\\\assetd.log'
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].delay,bool,0x7ffc87c29b60,False
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].encoding,str,0x7ffc87ce4540,'locale'
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].errors,str,0x2ae17b285f0,'backslashreplace'
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].mode,str,0x7ffc87ce88f8,'a'
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x2ae19eaa0a0,<_io.TextIOWrapper object 0x2ae19eaa0a0>
+6,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].stream.encoding,str,0x2ae19ed8e10,'cp1252'
+6,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].stream.mode,str,0x7ffc87ce88f8,'a'
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].filters,list,0x2ae19eef100,[]
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0]._name,NoneType,0x7ffc87c29b80,None
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].level,int,0x7ffc87cd8458,0
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].formatter,Formatter,0x2ae19ed02d0,<Formatter object 0x2ae19ed02d0>
+6,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].formatter._fmt,str,0x2ae17b5e7f0,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].formatter._style,PercentStyle,0x2ae19ed1090,<PercentStyle object 0x2ae19ed1090>
+6,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffc87c29b80,None
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0]._closed,bool,0x7ffc87c29b60,False
+5,6760,pythonw.exe,3.14.10,__main__.log.parent.handlers[0].lock,_thread.RLock,0x2ae19ef8fa0,<_thread.RLock object 0x2ae19ef8fa0>
+3,6760,pythonw.exe,3.14.10,__main__.log.parent.disabled,bool,0x7ffc87c29b60,False
+3,6760,pythonw.exe,3.14.10,__main__.log.parent._cache,dict,0x2ae19e94fc0,{}
+2,6760,pythonw.exe,3.14.10,__main__.log.propagate,bool,0x7ffc87c29b40,True
+2,6760,pythonw.exe,3.14.10,__main__.log.filters,list,0x2ae179cf380,[]
+2,6760,pythonw.exe,3.14.10,__main__.log.manager,Manager,0x2ae19e457f0,<Manager object 0x2ae19e457f0>
+3,6760,pythonw.exe,3.14.10,__main__.log.manager._disable,int,0x7ffc87cd8458,0
+3,6760,pythonw.exe,3.14.10,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffc87c29b60,False
+3,6760,pythonw.exe,3.14.10,__main__.log.manager.logRecordFactory,NoneType,0x7ffc87c29b80,None
+3,6760,pythonw.exe,3.14.10,__main__.log.manager.loggerClass,NoneType,0x7ffc87c29b80,None
+3,6760,pythonw.exe,3.14.10,__main__.log.manager.loggerDict,dict,0x2ae19e95880,{'assetd': <Logger object 0x2ae19e45fd0>}
+4,6760,pythonw.exe,3.14.10,__main__.log.manager.loggerDict['assetd'],Logger,0x2ae19e45fd0,<Logger object 0x2ae19e45fd0>
+3,6760,pythonw.exe,3.14.10,__main__.log.manager.root,RootLogger,0x2ae19e456a0,<RootLogger object 0x2ae19e456a0>
+1,6760,pythonw.exe,3.14.10,__main__._Blob,type,0x2ae17de0800,<class _Blob>
+2,6760,pythonw.exe,3.14.10,__main__._Blob._fields_,list,0x2ae19e83240,"[<tuple 0x2ae19e8d000>, <tuple 0x2ae19e8d080>]"
+3,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0],tuple,0x2ae19e8d000,"('cbData', <class c_ulong>)"
+4,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][0],str,0x2ae17bc8c30,'cbData'
+4,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][1],type,0x2ae17d87cb0,<class c_ulong>
+5,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][1]._type_,str,0x7ffc87ce8508,'L'
+5,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][1].__ctype_be__,type,0x2ae17d89380,<class c_ulong_be>
+6,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][1].__ctype_be__._type_,str,0x7ffc87ce8508,'L'
+6,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][1].__ctype_be__.__ctype_le__,type,0x2ae17d87cb0,<class c_ulong>
+6,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][1].__ctype_be__.__ctype_be__,type,0x2ae17d89380,<class c_ulong_be>
+5,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[0][1].__ctype_le__,type,0x2ae17d87cb0,<class c_ulong>
+3,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1],tuple,0x2ae19e8d080,"('pbData', <class LP_c_char>)"
+4,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1][0],str,0x2ae17bc8ba0,'pbData'
+4,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1][1],type,0x2ae17d8a5c0,<class LP_c_char>
+5,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1][1]._type_,type,0x2ae17d8fe80,<class c_char>
+6,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1][1]._type_._type_,str,0x7ffc87ce8958,'c'
+6,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1][1]._type_.__ctype_le__,type,0x2ae17d8fe80,<class c_char>
+6,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1][1]._type_.__ctype_be__,type,0x2ae17d8fe80,<class c_char>
+5,6760,pythonw.exe,3.14.10,__main__._Blob._fields_[1][1].from_param,builtin_method,0x2ae17f31800,<builtin_method object 0x2ae17f31800>
+2,6760,pythonw.exe,3.14.10,__main__._Blob.cbData,ctypes.CField,0x2ae17b5e9e0,<ctypes.CField object 0x2ae17b5e9e0>
+3,6760,pythonw.exe,3.14.10,__main__._Blob.cbData.name,str,0x2ae17bc8c30,'cbData'
+3,6760,pythonw.exe,3.14.10,__main__._Blob.cbData.type,type,0x2ae17d87cb0,<class c_ulong>
+2,6760,pythonw.exe,3.14.10,__main__._Blob.pbData,ctypes.CField,0x2ae19eace80,<ctypes.CField object 0x2ae19eace80>
+3,6760,pythonw.exe,3.14.10,__main__._Blob.pbData.name,str,0x2ae17bc8ba0,'pbData'
+3,6760,pythonw.exe,3.14.10,__main__._Blob.pbData.type,type,0x2ae17d8a5c0,<class LP_c_char>
+1,6760,pythonw.exe,3.14.10,__main__._crypt,function,0x2ae17bbf530,<function _crypt> C:\\pyf\\b4\\assetd\\agent.pyw:29
+1,6760,pythonw.exe,3.14.10,__main__.seal,function,0x2ae19ec1850,<function seal> C:\\pyf\\b4\\assetd\\agent.pyw:42
+1,6760,pythonw.exe,3.14.10,__main__.unseal,function,0x2ae19ef62a0,<function unseal> C:\\pyf\\b4\\assetd\\agent.pyw:51
+1,6760,pythonw.exe,3.14.10,__main__.enroll,function,0x2ae19ef7740,<function enroll> C:\\pyf\\b4\\assetd\\agent.pyw:57
+1,6760,pythonw.exe,3.14.10,__main__.sh,function,0x2ae19ef77f0,<function sh> C:\\pyf\\b4\\assetd\\agent.pyw:65
+1,6760,pythonw.exe,3.14.10,__main__._LastInput,type,0x2ae17de0c90,<class _LastInput>
+2,6760,pythonw.exe,3.14.10,__main__._LastInput._fields_,list,0x2ae19e82640,"[<tuple 0x2ae19e83c80>, <tuple 0x2ae19eee180>]"
+3,6760,pythonw.exe,3.14.10,__main__._LastInput._fields_[0],tuple,0x2ae19e83c80,"('cbSize', <class c_ulong>)"
+4,6760,pythonw.exe,3.14.10,__main__._LastInput._fields_[0][0],str,0x2ae17bca640,'cbSize'
+4,6760,pythonw.exe,3.14.10,__main__._LastInput._fields_[0][1],type,0x2ae17d87cb0,<class c_ulong>
+3,6760,pythonw.exe,3.14.10,__main__._LastInput._fields_[1],tuple,0x2ae19eee180,"('dwTime', <class c_ulong>)"
+4,6760,pythonw.exe,3.14.10,__main__._LastInput._fields_[1][0],str,0x2ae17bcab50,'dwTime'
+4,6760,pythonw.exe,3.14.10,__main__._LastInput._fields_[1][1],type,0x2ae17d87cb0,<class c_ulong>
+2,6760,pythonw.exe,3.14.10,__main__._LastInput.cbSize,ctypes.CField,0x2ae19ead660,<ctypes.CField object 0x2ae19ead660>
+3,6760,pythonw.exe,3.14.10,__main__._LastInput.cbSize.name,str,0x2ae17bca640,'cbSize'
+3,6760,pythonw.exe,3.14.10,__main__._LastInput.cbSize.type,type,0x2ae17d87cb0,<class c_ulong>
+2,6760,pythonw.exe,3.14.10,__main__._LastInput.dwTime,ctypes.CField,0x2ae19eae260,<ctypes.CField object 0x2ae19eae260>
+3,6760,pythonw.exe,3.14.10,__main__._LastInput.dwTime.name,str,0x2ae17bcab50,'dwTime'
+3,6760,pythonw.exe,3.14.10,__main__._LastInput.dwTime.type,type,0x2ae17d87cb0,<class c_ulong>
+1,6760,pythonw.exe,3.14.10,__main__.idle_seconds,function,0x2ae19ef78a0,<function idle_seconds> C:\\pyf\\b4\\assetd\\agent.pyw:78
+1,6760,pythonw.exe,3.14.10,__main__.base_facts,function,0x2ae19ef7950,<function base_facts> C:\\pyf\\b4\\assetd\\agent.pyw:87
+1,6760,pythonw.exe,3.14.10,__main__.call,function,0x2ae19ef7a00,"<function call> C:\\pyf\\b4\\assetd\\agent.pyw:110 defaults=(None,)"
+1,6760,pythonw.exe,3.14.10,__main__.load_policy,function,0x2ae19ef7ab0,<function load_policy> C:\\pyf\\b4\\assetd\\agent.pyw:124
+1,6760,pythonw.exe,3.14.10,__main__.main,function,0x2ae19ef7b60,<function main> C:\\pyf\\b4\\assetd\\agent.pyw:139
+0,7948,pythonw.exe,3.13.17,__main__,module,0x1c7b4515490,<module __main__>
+1,7948,pythonw.exe,3.13.17,__main__.ROOT,str,0x1c7b4bbec70,'C:\\\\pyf\\\\b4\\\\syncagent'
+1,7948,pythonw.exe,3.13.17,__main__.BASE,str,0x1c7b4bbf570,'C:\\\\pyf\\\\b4'
+1,7948,pythonw.exe,3.13.17,__main__.main,function,0x1c7b4bb7880,<function main> C:\\pyf\\b4\\syncagent\\syncagent\\__main__.py:10
+

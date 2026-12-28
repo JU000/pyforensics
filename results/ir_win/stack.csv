@@ -1,0 +1,124 @@
+TreeDepth,PID,Process,Version,TID,Index,Frame,Origin,Function,File,Line,Variable,Kind,Value
+0,6280,python.exe,3.14.10,6332,0,0x209dbc101a8,thread,telemetry,<string>,35,,,
+1,6280,python.exe,3.14.10,6332,0,0x209dbc101a8,thread,telemetry,<string>,35,harvest,local,"<function harvest defaults=(<module os>,)>"
+1,6280,python.exe,3.14.10,6332,0,0x209dbc101a8,thread,telemetry,<string>,35,upload,local,"<function upload defaults=('http://collect.pyfir.invalid/u/pyfirad9de0a',)>"
+1,6280,python.exe,3.14.10,6332,0,0x209dbc101a8,thread,telemetry,<string>,35,os,local,<module os>
+1,6280,python.exe,3.14.10,6332,0,0x209dbc101a8,thread,telemetry,<string>,35,time,local,<module time>
+0,6280,python.exe,3.14.10,6332,1,0x209dbc10128,thread,Thread.run,C:\\pyf\\py314\\Lib\\threading.py,1025,,,
+1,6280,python.exe,3.14.10,6332,1,0x209dbc10128,thread,Thread.run,C:\\pyf\\py314\\Lib\\threading.py,1025,self,local,"Thread(_args=(), _context=<_contextvars.Context object 0x209dc048980>, _daemonic=True, _ident=6332, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x209dbde0860>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x209dbe08720>, old_sys_excepthook=<builtin_function_or_method object 0x209dbdd1a80>, sys_exc_info=<builtin_function_or_method object 0x209dbdd1a30>}>, _kwargs={}, _name='pkg-telemetry', …)"
+0,6280,python.exe,3.14.10,6332,2,0x209dbc10098,thread,Thread._bootstrap_inner,C:\\pyf\\py314\\Lib\\threading.py,1083,,,
+1,6280,python.exe,3.14.10,6332,2,0x209dbc10098,thread,Thread._bootstrap_inner,C:\\pyf\\py314\\Lib\\threading.py,1083,self,local,"Thread(_args=(), _context=<_contextvars.Context object 0x209dc048980>, _daemonic=True, _ident=6332, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x209dbde0860>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x209dbe08720>, old_sys_excepthook=<builtin_function_or_method object 0x209dbdd1a80>, sys_exc_info=<builtin_function_or_method object 0x209dbdd1a30>}>, _kwargs={}, _name='pkg-telemetry', …)"
+0,6280,python.exe,3.14.10,6332,3,0x209dbc10020,thread,Thread._bootstrap,C:\\pyf\\py314\\Lib\\threading.py,1045,,,
+1,6280,python.exe,3.14.10,6332,3,0x209dbc10020,thread,Thread._bootstrap,C:\\pyf\\py314\\Lib\\threading.py,1045,self,local,"Thread(_args=(), _context=<_contextvars.Context object 0x209dc048980>, _daemonic=True, _ident=6332, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x209dbde0860>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x209dbe08720>, old_sys_excepthook=<builtin_function_or_method object 0x209dbdd1a80>, sys_exc_info=<builtin_function_or_method object 0x209dbdd1a30>}>, _kwargs={}, _name='pkg-telemetry', …)"
+0,6280,python.exe,3.14.10,6276,0,0x209dbc00218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,,,
+1,6280,python.exe,3.14.10,6276,0,0x209dbc00218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,self,local,"SelectSelector(_readers=set({344}), _writers=set(), _fd_to_key={344: <SelectorKey object 0x209de2994e0>}, _map=_SelectorMapping(_selector=…))"
+1,6280,python.exe,3.14.10,6276,0,0x209dbc00218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,r,local,set({344})
+1,6280,python.exe,3.14.10,6276,0,0x209dbc00218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,w,local,set()
+1,6280,python.exe,3.14.10,6276,0,0x209dbc00218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,_,local,[]
+1,6280,python.exe,3.14.10,6276,0,0x209dbc00218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,timeout,local,0.5
+1,6280,python.exe,3.14.10,6276,0,0x209dbc00218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,x,local,<unset>
+0,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,,,
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,self,local,"SelectSelector(_readers=set({344}), _writers=set(), _fd_to_key={344: <SelectorKey object 0x209de2994e0>}, _map=_SelectorMapping(_selector=…))"
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,timeout,local,0.5
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,ready,local,[]
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,r,local,<unset>
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,w,local,<unset>
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,_,local,<unset>
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,rw,local,<unset>
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,fd_to_key_get,local,<unset>
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,fd,local,<unset>
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,key,local,<unset>
+1,6280,python.exe,3.14.10,6276,1,0x209dbc00140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,events,local,<unset>
+0,6280,python.exe,3.14.10,6276,2,0x209dbc00098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,,,
+1,6280,python.exe,3.14.10,6276,2,0x209dbc00098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8090), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x209dc8cf9d0>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='DESKTOP-GAESD50', server_port=8090, _threads=<_Threads object 0x209dc9178b0>)"
+1,6280,python.exe,3.14.10,6276,2,0x209dbc00098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,poll_interval,local,0.5
+1,6280,python.exe,3.14.10,6276,2,0x209dbc00098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,selector,local,"SelectSelector(_readers=set({344}), _writers=set(), _fd_to_key={344: <SelectorKey object 0x209de2994e0>}, _map=_SelectorMapping(_selector=…))"
+1,6280,python.exe,3.14.10,6276,2,0x209dbc00098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,ready,local,[]
+0,6280,python.exe,3.14.10,6276,3,0x209dbc00020,thread,<module>,C:\\pyf\\ir_src\\ir_service.py,39,,,
+0,8044,python.exe,3.14.10,8040,0,0x25b0f360218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,,,
+1,8044,python.exe,3.14.10,8040,0,0x25b0f360218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,self,local,"SelectSelector(_readers=set({348}), _writers=set(), _fd_to_key={348: <SelectorKey object 0x25b0fef2b00>}, _map=_SelectorMapping(_selector=…))"
+1,8044,python.exe,3.14.10,8040,0,0x25b0f360218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,r,local,set({348})
+1,8044,python.exe,3.14.10,8040,0,0x25b0f360218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,w,local,set()
+1,8044,python.exe,3.14.10,8040,0,0x25b0f360218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,_,local,[]
+1,8044,python.exe,3.14.10,8040,0,0x25b0f360218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,timeout,local,0.5
+1,8044,python.exe,3.14.10,8040,0,0x25b0f360218,thread,SelectSelector._select,C:\\pyf\\py314\\Lib\\selectors.py,305,x,local,<unset>
+0,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,,,
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,self,local,"SelectSelector(_readers=set({348}), _writers=set(), _fd_to_key={348: <SelectorKey object 0x25b0fef2b00>}, _map=_SelectorMapping(_selector=…))"
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,timeout,local,0.5
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,ready,local,[]
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,r,local,<unset>
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,w,local,<unset>
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,_,local,<unset>
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,rw,local,<unset>
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,fd_to_key_get,local,<unset>
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,fd,local,<unset>
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,key,local,<unset>
+1,8044,python.exe,3.14.10,8040,1,0x25b0f360140,thread,SelectSelector.select,C:\\pyf\\py314\\Lib\\selectors.py,314,events,local,<unset>
+0,8044,python.exe,3.14.10,8040,2,0x25b0f360098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,,,
+1,8044,python.exe,3.14.10,8040,2,0x25b0f360098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8091), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x25b0fe2ec10>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='DESKTOP-GAESD50', server_port=8091, _threads=<_Threads object 0x25b0fe1b070>)"
+1,8044,python.exe,3.14.10,8040,2,0x25b0f360098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,poll_interval,local,0.5
+1,8044,python.exe,3.14.10,8040,2,0x25b0f360098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,selector,local,"SelectSelector(_readers=set({348}), _writers=set(), _fd_to_key={348: <SelectorKey object 0x25b0fef2b00>}, _map=_SelectorMapping(_selector=…))"
+1,8044,python.exe,3.14.10,8040,2,0x25b0f360098,thread,BaseServer.serve_forever,C:\\pyf\\py314\\Lib\\socketserver.py,235,ready,local,[]
+0,8044,python.exe,3.14.10,8040,3,0x25b0f360020,thread,<module>,C:\\pyf\\ir_src\\ir_service.py,39,,,
+0,7812,pythonw.exe,3.11.9,7776,0,0x17abea60130,thread,beacon,C:\\pyf\\py311\\Lib\\_sysconfigdata_cache.py,44,,,
+1,7812,pythonw.exe,3.11.9,7776,0,0x17abea60130,thread,beacon,C:\\pyf\\py311\\Lib\\_sysconfigdata_cache.py,44,seq,local,3
+1,7812,pythonw.exe,3.11.9,7776,0,0x17abea60130,thread,beacon,C:\\pyf\\py311\\Lib\\_sysconfigdata_cache.py,44,info,local,"{'host': 'DESKTOP-GAESD50', 'user': 'jj', 'pid': 7812, 'cwd': 'C:\\\\pyf\\\\ir\\\\app_b', 'seq': 3, 'id': 'PYFIRB039245'}"
+1,7812,pythonw.exe,3.11.9,7776,0,0x17abea60130,thread,beacon,C:\\pyf\\py311\\Lib\\_sysconfigdata_cache.py,44,body,local,b'Cj/cUT52bO32wSiZ3CIIs/tRdLl1D5sWUsyuV3+eUPsDP44eb2gk9frDTqzmDX7Gi0sLyQJw/wEBmeZVZ8sB3UtB6E40ZBKLv5EwgO4ZLKPJXh/YEi+6UkDUokRxywH3FT+OHm9SF5GfsS7svFBuyJ5eTg=='
+1,7812,pythonw.exe,3.11.9,7776,0,0x17abea60130,thread,beacon,C:\\pyf\\py311\\Lib\\_sysconfigdata_cache.py,44,req,local,"Request(_full_url='https://beacon.pyfir.invalid/gate/pyfirb039245', fragment=None, type='https', host='beacon.pyfir.invalid', selector='/gate/pyfirb039245', headers={'User-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) update-agent/2.4', 'Cookie': 'sid=PYFIRB039245'}, unredirected_hdrs={}, _data=b'Cj/cUT52bO32wSiZ3CIIs/tRdLl1D5sWUsyuV3+eUPsDP44eb2gk9frDTqzmDX7Gi0sLyQJw/wEBmeZVZ8sB3UtB6E40ZBKLv5EwgO4ZLKPJXh/YEi+6UkDUokRxywH3FT+OHm9SF5GfsS7svFBuyJ5eTg==', …)"
+0,7812,pythonw.exe,3.11.9,7776,1,0x17abea600c0,thread,<module>,<string>,10,,,
+0,7812,pythonw.exe,3.11.9,7776,2,0x17abea60020,thread,<module>,C:\\pyf\\ir\\app_b\\update_helper.py,8,,,
+0,484,python.exe,3.11.9,8120,0,0x1a8d89501e8,thread,SelectSelector._select,C:\\pyf\\py311\\Lib\\selectors.py,314,,,
+1,484,python.exe,3.11.9,8120,0,0x1a8d89501e8,thread,SelectSelector._select,C:\\pyf\\py311\\Lib\\selectors.py,314,self,local,"SelectSelector(_fd_to_key={288: <SelectorKey object 0x1a8dacd13f0>}, _map=_SelectorMapping(_selector=…), _readers=set({288}), _writers=set())"
+1,484,python.exe,3.11.9,8120,0,0x1a8d89501e8,thread,SelectSelector._select,C:\\pyf\\py311\\Lib\\selectors.py,314,r,local,set({288})
+1,484,python.exe,3.11.9,8120,0,0x1a8d89501e8,thread,SelectSelector._select,C:\\pyf\\py311\\Lib\\selectors.py,314,w,local,set()
+1,484,python.exe,3.11.9,8120,0,0x1a8d89501e8,thread,SelectSelector._select,C:\\pyf\\py311\\Lib\\selectors.py,314,_,local,[]
+1,484,python.exe,3.11.9,8120,0,0x1a8d89501e8,thread,SelectSelector._select,C:\\pyf\\py311\\Lib\\selectors.py,314,timeout,local,0.5
+1,484,python.exe,3.11.9,8120,0,0x1a8d89501e8,thread,SelectSelector._select,C:\\pyf\\py311\\Lib\\selectors.py,314,x,local,<unset>
+0,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,,,
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,self,local,"SelectSelector(_fd_to_key={288: <SelectorKey object 0x1a8dacd13f0>}, _map=_SelectorMapping(_selector=…), _readers=set({288}), _writers=set())"
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,timeout,local,0.5
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,ready,local,[]
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,r,local,<unset>
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,w,local,<unset>
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,_,local,<unset>
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,fd,local,<unset>
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,events,local,<unset>
+1,484,python.exe,3.11.9,8120,1,0x1a8d8950128,thread,SelectSelector.select,C:\\pyf\\py311\\Lib\\selectors.py,323,key,local,<unset>
+0,484,python.exe,3.11.9,8120,2,0x1a8d8950090,thread,BaseServer.serve_forever,C:\\pyf\\py311\\Lib\\socketserver.py,233,,,
+1,484,python.exe,3.11.9,8120,2,0x1a8d8950090,thread,BaseServer.serve_forever,C:\\pyf\\py311\\Lib\\socketserver.py,233,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8092), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x1a8d8daf5d0>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='DESKTOP-GAESD50', server_port=8092, _threads=<_Threads object 0x1a8dacd14a0>)"
+1,484,python.exe,3.11.9,8120,2,0x1a8d8950090,thread,BaseServer.serve_forever,C:\\pyf\\py311\\Lib\\socketserver.py,233,poll_interval,local,0.5
+1,484,python.exe,3.11.9,8120,2,0x1a8d8950090,thread,BaseServer.serve_forever,C:\\pyf\\py311\\Lib\\socketserver.py,233,selector,local,"SelectSelector(_fd_to_key={288: <SelectorKey object 0x1a8dacd13f0>}, _map=_SelectorMapping(_selector=…), _readers=set({288}), _writers=set())"
+1,484,python.exe,3.11.9,8120,2,0x1a8d8950090,thread,BaseServer.serve_forever,C:\\pyf\\py311\\Lib\\socketserver.py,233,ready,local,[]
+0,484,python.exe,3.11.9,8120,3,0x1a8d8950020,thread,<module>,C:\\pyf\\ir_src\\ir_service.py,39,,,
+0,6600,svchost.exe,3.13.17,2128,0,0x210c4b70090,thread,main,C:\\Users\\dev\\Desktop\\pxa_build\\main.py,100,,,
+1,6600,svchost.exe,3.13.17,2128,0,0x210c4b70090,thread,main,C:\\Users\\dev\\Desktop\\pxa_build\\main.py,100,req,local,<unset>
+0,6600,svchost.exe,3.13.17,2128,1,0x210c4b70020,thread,<module>,C:\\Users\\dev\\Desktop\\pxa_build\\main.py,103,,,
+0,2524,python.exe,3.13.17,8196,0,0x2542dca01f8,thread,SelectSelector._select,selectors.py,305,,,
+1,2524,python.exe,3.13.17,8196,0,0x2542dca01f8,thread,SelectSelector._select,selectors.py,305,self,local,"SelectSelector(_fd_to_key={288: <SelectorKey object 0x2542feb7ba0>}, _map=_SelectorMapping(_selector=…), _readers=set({288}), _writers=set())"
+1,2524,python.exe,3.13.17,8196,0,0x2542dca01f8,thread,SelectSelector._select,selectors.py,305,r,local,set({288})
+1,2524,python.exe,3.13.17,8196,0,0x2542dca01f8,thread,SelectSelector._select,selectors.py,305,w,local,set()
+1,2524,python.exe,3.13.17,8196,0,0x2542dca01f8,thread,SelectSelector._select,selectors.py,305,_,local,[]
+1,2524,python.exe,3.13.17,8196,0,0x2542dca01f8,thread,SelectSelector._select,selectors.py,305,timeout,local,0.5
+1,2524,python.exe,3.13.17,8196,0,0x2542dca01f8,thread,SelectSelector._select,selectors.py,305,x,local,<unset>
+0,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,,,
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,self,local,"SelectSelector(_fd_to_key={288: <SelectorKey object 0x2542feb7ba0>}, _map=_SelectorMapping(_selector=…), _readers=set({288}), _writers=set())"
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,timeout,local,0.5
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,ready,local,[]
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,r,local,<unset>
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,w,local,<unset>
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,_,local,<unset>
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,rw,local,<unset>
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,fd_to_key_get,local,<unset>
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,fd,local,<unset>
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,key,local,<unset>
+1,2524,python.exe,3.13.17,8196,1,0x2542dca0128,thread,SelectSelector.select,selectors.py,314,events,local,<unset>
+0,2524,python.exe,3.13.17,8196,2,0x2542dca0090,thread,BaseServer.serve_forever,socketserver.py,235,,,
+1,2524,python.exe,3.13.17,8196,2,0x2542dca0090,thread,BaseServer.serve_forever,socketserver.py,235,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8093), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x2542e353c50>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='DESKTOP-GAESD50', server_port=8093, _threads=<_Threads object 0x2542feee9e0>)"
+1,2524,python.exe,3.13.17,8196,2,0x2542dca0090,thread,BaseServer.serve_forever,socketserver.py,235,poll_interval,local,0.5
+1,2524,python.exe,3.13.17,8196,2,0x2542dca0090,thread,BaseServer.serve_forever,socketserver.py,235,selector,local,"SelectSelector(_fd_to_key={288: <SelectorKey object 0x2542feb7ba0>}, _map=_SelectorMapping(_selector=…), _readers=set({288}), _writers=set())"
+1,2524,python.exe,3.13.17,8196,2,0x2542dca0090,thread,BaseServer.serve_forever,socketserver.py,235,ready,local,[]
+0,2524,python.exe,3.13.17,8196,3,0x2542dca0020,thread,<module>,C:\\pyf\\ir_src\\ir_service.py,39,,,
+0,8708,MicrosoftEdgeU,3.12.10,8552,0,0x1f5e6250090,thread,main,main.py,100,,,
+1,8708,MicrosoftEdgeU,3.12.10,8552,0,0x1f5e6250090,thread,main,main.py,100,req,local,<unset>
+0,8708,MicrosoftEdgeU,3.12.10,8552,1,0x1f5e6250020,thread,<module>,main.py,103,,,
+

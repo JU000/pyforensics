@@ -1,0 +1,9 @@
+site 4505 /usr/bin/python3.12 /home/pyf/more_apps.py site 9100
+celery310 4507 /home/pyf/apps2/celery310/bin/celery -A tasks worker --concurrency 1 --loglevel WARNING
+sqlalchemy314 4508 /home/pyf/apps2/sqlalchemy314/bin/python /home/pyf/more_apps.py sqlalchemy
+pandas313 4509 /home/pyf/apps2/pandas313/bin/python /home/pyf/more_apps.py pandas
+sklearn312 4510 /home/pyf/apps2/sklearn312/bin/python /home/pyf/more_apps.py sklearn
+boto39 4511 /home/pyf/apps2/boto39/bin/python /home/pyf/more_apps.py boto3 9100
+scrapy311 4512 /home/pyf/apps2/scrapy311/bin/python /home/pyf/more_apps.py scrapy 9100
+gunicorn313 4513 /home/pyf/apps2/gunicorn313/bin/gunicorn -w 1 -b 127.0.0.1:9200 site_app:app
+ansible312 4514 /home/pyf/apps2/ansible312/bin/ansible-playbook -i localhost, /tmp/pyf_more/play.yml

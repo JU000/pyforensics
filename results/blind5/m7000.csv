@@ -1,0 +1,465 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,7000,python.exe,3.15.2,__main__,module,0x241affeccc0,<module __main__>
+1,7000,python.exe,3.15.2,__main__.HERE,str,0x241b2451330,'C:\\\\pyf\\\\b5\\\\pkgindex'
+1,7000,python.exe,3.15.2,__main__.BASE,str,0x241b24512f0,'C:\\\\pyf\\\\b5'
+1,7000,python.exe,3.15.2,__main__.STORE,str,0x241b0067140,'C:\\\\pyf\\\\b5\\\\pkgindex\\\\store'
+1,7000,python.exe,3.15.2,__main__._f,_io.TextIOWrapper,0x241b23a9fc0,<_io.TextIOWrapper object 0x241b23a9fc0>
+2,7000,python.exe,3.15.2,__main__._f.encoding,str,0x241b2371560,'utf-8'
+2,7000,python.exe,3.15.2,__main__._f.mode,str,0x7ffea6451fa8,'r'
+1,7000,python.exe,3.15.2,__main__.CONF,dict,0x241b24513c0,"{'listen': '127.0.0.1:8301', 'notifier': <dict 0x241b2451480>, 'page_ttl': 3600, 'signer': <dict 0x241b2451540>, 'tokens': <dict 0x241b2451600>}"
+2,7000,python.exe,3.15.2,__main__.CONF['listen'],str,0x241b24513f0,'127.0.0.1:8301'
+2,7000,python.exe,3.15.2,__main__.CONF['notifier'],dict,0x241b2451480,"{'addr': '127.0.0.1:8305', 'token': 'ntf_9b2d5f7a0c3e61848d2f'}"
+3,7000,python.exe,3.15.2,__main__.CONF['notifier']['addr'],str,0x241b24514b0,'127.0.0.1:8305'
+3,7000,python.exe,3.15.2,__main__.CONF['notifier']['token'],str,0x241b243e740,'ntf_9b2d5f7a0c3e61848d2f'
+2,7000,python.exe,3.15.2,__main__.CONF['page_ttl'],int,0x241b22be490,3600
+2,7000,python.exe,3.15.2,__main__.CONF['signer'],dict,0x241b2451540,"{'addr': '127.0.0.1:8303', 'client_key': 'sck_3a9d52e7c08b4f61a2d7e5b4'}"
+3,7000,python.exe,3.15.2,__main__.CONF['signer']['addr'],str,0x241b2451570,'127.0.0.1:8303'
+3,7000,python.exe,3.15.2,__main__.CONF['signer']['client_key'],str,0x241b243e790,'sck_3a9d52e7c08b4f61a2d7e5b4'
+2,7000,python.exe,3.15.2,__main__.CONF['tokens'],dict,0x241b2451600,"{'712359bd4d36184801b2f72d07b05aff4dd60200aaca22f8e1612794bc11d335': <dict 0x241b2451640>, '93e53821941810a4f25936cbd68b7bae3d0f02c21816f3c597a0c64aaafd04ec': <dict 0x241b24516c0>}"
+3,7000,python.exe,3.15.2,__main__.CONF['tokens']['712359bd4d36184801b2f72d07b05aff4dd60200aaca22f8e1612794bc11d335'],dict,0x241b2451640,"{'id': 'platform-ops', 'scopes': <list 0x241b047ee40>}"
+4,7000,python.exe,3.15.2,__main__.CONF['tokens']['712359bd4d36184801b2f72d07b05aff4dd60200aaca22f8e1612794bc11d335']['id'],str,0x241b2451670,'platform-ops'
+4,7000,python.exe,3.15.2,__main__.CONF['tokens']['712359bd4d36184801b2f72d07b05aff4dd60200aaca22f8e1612794bc11d335']['scopes'],list,0x241b047ee40,"['upload', 'yank', 'admin']"
+5,7000,python.exe,3.15.2,__main__.CONF['tokens']['712359bd4d36184801b2f72d07b05aff4dd60200aaca22f8e1612794bc11d335']['scopes'][0],str,0x241b2403de0,'upload'
+5,7000,python.exe,3.15.2,__main__.CONF['tokens']['712359bd4d36184801b2f72d07b05aff4dd60200aaca22f8e1612794bc11d335']['scopes'][1],str,0x241b2403e10,'yank'
+5,7000,python.exe,3.15.2,__main__.CONF['tokens']['712359bd4d36184801b2f72d07b05aff4dd60200aaca22f8e1612794bc11d335']['scopes'][2],str,0x241b2403e40,'admin'
+3,7000,python.exe,3.15.2,__main__.CONF['tokens']['93e53821941810a4f25936cbd68b7bae3d0f02c21816f3c597a0c64aaafd04ec'],dict,0x241b24516c0,"{'id': 'ci-deploy', 'scopes': <list 0x241afe68040>}"
+4,7000,python.exe,3.15.2,__main__.CONF['tokens']['93e53821941810a4f25936cbd68b7bae3d0f02c21816f3c597a0c64aaafd04ec']['id'],str,0x241b24516f0,'ci-deploy'
+4,7000,python.exe,3.15.2,__main__.CONF['tokens']['93e53821941810a4f25936cbd68b7bae3d0f02c21816f3c597a0c64aaafd04ec']['scopes'],list,0x241afe68040,"['upload', 'yank']"
+5,7000,python.exe,3.15.2,__main__.CONF['tokens']['93e53821941810a4f25936cbd68b7bae3d0f02c21816f3c597a0c64aaafd04ec']['scopes'][0],str,0x241b2403e70,'upload'
+5,7000,python.exe,3.15.2,__main__.CONF['tokens']['93e53821941810a4f25936cbd68b7bae3d0f02c21816f3c597a0c64aaafd04ec']['scopes'][1],str,0x241b2403ea0,'yank'
+1,7000,python.exe,3.15.2,__main__.log,Logger,0x241b2399940,<Logger object 0x241b2399940>
+2,7000,python.exe,3.15.2,__main__.log._cache,dict,0x241b23ba3c0,{20: True}
+3,7000,python.exe,3.15.2,__main__.log._cache[20],bool,0x7ffea636bec0,True
+2,7000,python.exe,3.15.2,__main__.log.disabled,bool,0x7ffea636bee0,False
+2,7000,python.exe,3.15.2,__main__.log.handlers,list,0x241b2267780,[]
+2,7000,python.exe,3.15.2,__main__.log.level,int,0x7ffea643a4f0,0
+2,7000,python.exe,3.15.2,__main__.log.name,str,0x241b00821b0,'pkgindex'
+2,7000,python.exe,3.15.2,__main__.log.parent,RootLogger,0x241b22f3e00,<RootLogger object 0x241b22f3e00>
+3,7000,python.exe,3.15.2,__main__.log.parent.filters,list,0x241b231e400,[]
+3,7000,python.exe,3.15.2,__main__.log.parent.name,str,0x241afe606c0,'root'
+3,7000,python.exe,3.15.2,__main__.log.parent.level,int,0x7ffea643a770,20
+3,7000,python.exe,3.15.2,__main__.log.parent.parent,NoneType,0x7ffea636bf00,None
+3,7000,python.exe,3.15.2,__main__.log.parent.propagate,bool,0x7ffea636bec0,True
+3,7000,python.exe,3.15.2,__main__.log.parent.handlers,list,0x241b236fa80,[<FileHandler object 0x241b239a7b0>]
+4,7000,python.exe,3.15.2,__main__.log.parent.handlers[0],FileHandler,0x241b239a7b0,<FileHandler object 0x241b239a7b0>
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x241afe65cb0,<builtin_function_or_method object 0x241afe65cb0>
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].baseFilename,str,0x241b243f6e0,'C:\\\\pyf\\\\b5\\\\var\\\\log\\\\pkgindex.log'
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].delay,bool,0x7ffea636bee0,False
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].encoding,str,0x7ffea6445a40,'utf-8'
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].errors,str,0x241affd90b0,'backslashreplace'
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].mode,str,0x7ffea6451c78,'a'
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].stream,_io.TextIOWrapper,0x241b23aa180,<_io.TextIOWrapper object 0x241b23aa180>
+6,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].stream.encoding,str,0x241b246db60,'utf-8'
+6,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].stream.mode,str,0x7ffea6451c78,'a'
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].filters,list,0x241b247cd80,[]
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0]._name,NoneType,0x7ffea636bf00,None
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].level,int,0x7ffea643a4f0,0
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].formatter,Formatter,0x241b2438cd0,<Formatter object 0x241b2438cd0>
+6,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].formatter._fmt,str,0x241b0011d70,'%(asctime)s %(levelname)s %(name)s %(message)s'
+6,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].formatter._style,PercentStyle,0x241b2438e10,<PercentStyle object 0x241b2438e10>
+6,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].formatter.datefmt,NoneType,0x7ffea636bf00,None
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0]._closed,bool,0x7ffea636bee0,False
+5,7000,python.exe,3.15.2,__main__.log.parent.handlers[0].lock,_thread.RLock,0x241b243f7a0,<_thread.RLock object 0x241b243f7a0>
+3,7000,python.exe,3.15.2,__main__.log.parent.disabled,bool,0x7ffea636bee0,False
+3,7000,python.exe,3.15.2,__main__.log.parent._cache,dict,0x241b238cc40,{}
+2,7000,python.exe,3.15.2,__main__.log.propagate,bool,0x7ffea636bec0,True
+2,7000,python.exe,3.15.2,__main__.log.filters,list,0x241b2450100,[]
+2,7000,python.exe,3.15.2,__main__.log.manager,Manager,0x241b2398050,<Manager object 0x241b2398050>
+3,7000,python.exe,3.15.2,__main__.log.manager._disable,int,0x7ffea643a4f0,0
+3,7000,python.exe,3.15.2,__main__.log.manager.emittedNoHandlerWarning,bool,0x7ffea636bee0,False
+3,7000,python.exe,3.15.2,__main__.log.manager.logRecordFactory,NoneType,0x7ffea636bf00,None
+3,7000,python.exe,3.15.2,__main__.log.manager.loggerClass,NoneType,0x7ffea636bf00,None
+3,7000,python.exe,3.15.2,__main__.log.manager.loggerDict,dict,0x241b238d800,{'pkgindex': <Logger object 0x241b2399940>}
+4,7000,python.exe,3.15.2,__main__.log.manager.loggerDict['pkgindex'],Logger,0x241b2399940,<Logger object 0x241b2399940>
+3,7000,python.exe,3.15.2,__main__.log.manager.root,RootLogger,0x241b22f3e00,<RootLogger object 0x241b22f3e00>
+1,7000,python.exe,3.15.2,__main__.LOCK,_thread.RLock,0x241b243e800,<_thread.RLock object 0x241b243e800>
+1,7000,python.exe,3.15.2,__main__.PROJECTS,dict,0x241b2451380,"{'ledger-core': <dict 0x241b2452300>, 'payments-sdk': <dict 0x241b247d4c0>, 'tallow-auth': <dict 0x241b247d6c0>, 'tallow-build': <dict 0x241b247da40>}"
+2,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core'],dict,0x241b2452300,{'files': <list 0x241b247cd00>}
+3,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'],list,0x241b247cd00,"[<dict 0x241b247cbc0>, <dict 0x241b247e640>]"
+4,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0],dict,0x241b247cbc0,"{'client': 'tbuild/1.8 (slot 1)', 'filename': 'ledger_core-0.9.3.zip', 'key_id': 'release-2026', 'sha256': '4b5e20c41ec2bf55783693f4c20adf1b6c07682fddbf3458abe646deec3a043a', 'signature': '0ff835e7b56660006a65d7da5dc1b2101620562e3ccedfacce6413250b5a2374', 'size': 1232, 'uploaded': 1796200000.0, 'uploaded_from': '10.20.4.17', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['client'],str,0x241b247d1f0,'tbuild/1.8 (slot 1)'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['filename'],str,0x241b247d270,'ledger_core-0.9.3.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['key_id'],str,0x241b247d2b0,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['sha256'],str,0x241b24741f0,'4b5e20c41ec2bf55783693f4c20adf1b6c07682fddbf3458abe646deec3a043a'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['signature'],str,0x241b2474260,'0ff835e7b56660006a65d7da5dc1b2101620562e3ccedfacce6413250b5a2374'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['size'],int,0x241b22bed50,1232
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['uploaded'],float,0x241b22beed0,1796200000.0
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['uploaded_from'],str,0x241b247d3b0,'10.20.4.17'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['uploader'],str,0x241b247d430,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][0]['version'],str,0x241b246dcb0,'0.9.3'
+4,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1],dict,0x241b247e640,"{'filename': 'ledger_core-0.9.4.zip', 'version': '0.9.4', 'size': 1232, 'sha256': '37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5', 'key_id': 'release-2026', 'signature': '4a4bbf7736589e8eba7e650467d202d0ce298dc58300b7aabe645df2ab847d97', 'uploaded': 1798479826.3907068, 'uploader': 'ci-deploy', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['filename'],str,0x241b247f030,'ledger_core-0.9.4.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['version'],str,0x241b1d13d20,'0.9.4'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['size'],int,0x241b2471810,1232
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['sha256'],str,0x241b2474ab0,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['key_id'],str,0x241b247f5f0,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['signature'],str,0x241b24749d0,'4a4bbf7736589e8eba7e650467d202d0ce298dc58300b7aabe645df2ab847d97'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['uploaded'],float,0x241b2471a10,1798479826.3907068
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['uploader'],str,0x241b24516f0,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['uploaded_from'],str,0x241b247dff0,'127.0.0.1'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['ledger-core']['files'][1]['client'],str,0x241b247f4f0,'tbuild/1.8 (slot 1)'
+2,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk'],dict,0x241b247d4c0,{'files': <list 0x241b22b53c0>}
+3,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'],list,0x241b22b53c0,"[<dict 0x241b247d500>, <dict 0x241b247e380>]"
+4,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0],dict,0x241b247d500,"{'client': 'tbuild/1.8 (slot 1)', 'filename': 'payments_sdk-3.1.9.zip', 'key_id': 'release-2026', 'sha256': '6f8d47c5ee9c1b0c2fdedc1f22e7ac8ac50dd4f15191600d8ada583ab2d77d89', 'signature': '8cf49cf304214c4bf02ca8c8f6d367ec1bfefeb3ff039621e1124158ad3380cc', 'size': 2841, 'uploaded': 1797000000.0, 'uploaded_from': '10.20.4.17', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['client'],str,0x241b247d530,'tbuild/1.8 (slot 1)'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['filename'],str,0x241b247d570,'payments_sdk-3.1.9.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['key_id'],str,0x241b247d5b0,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['sha256'],str,0x241b24742d0,'6f8d47c5ee9c1b0c2fdedc1f22e7ac8ac50dd4f15191600d8ada583ab2d77d89'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['signature'],str,0x241b2474340,'8cf49cf304214c4bf02ca8c8f6d367ec1bfefeb3ff039621e1124158ad3380cc'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['size'],int,0x241b22bed90,2841
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['uploaded'],float,0x241b22beeb0,1797000000.0
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['uploaded_from'],str,0x241b247d5f0,'10.20.4.17'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['uploader'],str,0x241b247d630,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][0]['version'],str,0x241b246dd70,'3.1.9'
+4,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1],dict,0x241b247e380,"{'filename': 'payments_sdk-3.2.0.zip', 'version': '3.2.0', 'size': 3349, 'sha256': '540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd', 'key_id': 'release-2026', 'signature': '196291f48f10c7c0ef7cc4a70bc853b9786c8ca8a0821886554015cf32f50edd', 'uploaded': 1798479830.9168382, 'uploader': 'ci-deploy', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['filename'],str,0x241b2496130,'payments_sdk-3.2.0.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['version'],str,0x241b246ff00,'3.2.0'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['size'],int,0x241b24a0050,3349
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['sha256'],str,0x241b24756f0,'540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['key_id'],str,0x241b2496b70,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['signature'],str,0x241b24757d0,'196291f48f10c7c0ef7cc4a70bc853b9786c8ca8a0821886554015cf32f50edd'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['uploaded'],float,0x241b24a19d0,1798479830.9168382
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['uploader'],str,0x241b24516f0,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['uploaded_from'],str,0x241b2495ab0,'127.0.0.1'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['payments-sdk']['files'][1]['client'],str,0x241b2496930,'tbuild/1.8 (slot 2)'
+2,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth'],dict,0x241b247d6c0,{'files': <list 0x241b247cd40>}
+3,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'],list,0x241b247cd40,"[<dict 0x241b247d700>, <dict 0x241b247d880>, <dict 0x241b247e900>]"
+4,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0],dict,0x241b247d700,"{'client': 'tbuild/1.8 (slot 1)', 'filename': 'tallow_auth-2.3.2.zip', 'key_id': 'release-2026', 'sha256': '91467a642e75e18b69b5ecd0422cf8f6007cae0067f5b724c15a0a34c1dfc36c', 'signature': 'ad37c1c2d2adcb8c04662fbdfdff70eb05b73892e6867ac96a21a09a25b29524', 'size': 1537, 'uploaded': 1794100000.0, 'uploaded_from': '10.20.4.17', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['client'],str,0x241b247d730,'tbuild/1.8 (slot 1)'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['filename'],str,0x241b247d770,'tallow_auth-2.3.2.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['key_id'],str,0x241b247d7b0,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['sha256'],str,0x241b24743b0,'91467a642e75e18b69b5ecd0422cf8f6007cae0067f5b724c15a0a34c1dfc36c'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['signature'],str,0x241b2474420,'ad37c1c2d2adcb8c04662fbdfdff70eb05b73892e6867ac96a21a09a25b29524'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['size'],int,0x241b2471070,1537
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['uploaded'],float,0x241b22be770,1794100000.0
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['uploaded_from'],str,0x241b247d7f0,'10.20.4.17'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['uploader'],str,0x241b247d830,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][0]['version'],str,0x241b246dbf0,'2.3.2'
+4,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1],dict,0x241b247d880,"{'client': 'tbuild/1.8 (slot 1)', 'filename': 'tallow_auth-2.4.0.zip', 'key_id': 'release-2026', 'sha256': 'b1b964797fe45ac4c32ab51fcc5dc468d932085b47a94fada6685027c9822ecc', 'signature': '5adb4556947d99794ebd2389901ce91e9877486c82defd6ab7203bff42130605', 'size': 1537, 'uploaded': 1797300000.0, 'uploaded_from': '10.20.4.17', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['client'],str,0x241b247d8b0,'tbuild/1.8 (slot 1)'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['filename'],str,0x241b247d8f0,'tallow_auth-2.4.0.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['key_id'],str,0x241b247d930,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['sha256'],str,0x241b2474490,'b1b964797fe45ac4c32ab51fcc5dc468d932085b47a94fada6685027c9822ecc'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['signature'],str,0x241b2474500,'5adb4556947d99794ebd2389901ce91e9877486c82defd6ab7203bff42130605'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['size'],int,0x241b24710f0,1537
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['uploaded'],float,0x241b22bd5d0,1797300000.0
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['uploaded_from'],str,0x241b247d970,'10.20.4.17'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['uploader'],str,0x241b247d9b0,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['version'],str,0x241b246dd10,'2.4.0'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['yanked'],bool,0x7ffea636bec0,True
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['yank_reason'],str,0x241b243fbe0,'superseded by 2.4.1 (token expiry fix)'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['yanked_by'],str,0x241b24516f0,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][1]['yanked_from'],str,0x241b24967f0,'203.0.113.77'
+4,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2],dict,0x241b247e900,"{'filename': 'tallow_auth-2.4.1.zip', 'version': '2.4.1', 'size': 4516, 'sha256': '3d6708e654f782ccb401d70c16c43167003d31da3c43394b499b0de93eea9c72', 'key_id': 'release-2026', 'signature': '1d2110a3b474c13c9a99437ff90303dba31e3c20a0f38fcc34a375b02b606af7', 'uploaded': 1798479830.603684, 'uploader': 'ci-deploy', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['filename'],str,0x241b2495f30,'tallow_auth-2.4.1.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['version'],str,0x241b246fd50,'2.4.1'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['size'],int,0x241b249ffd0,4516
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['sha256'],str,0x241b2475530,'3d6708e654f782ccb401d70c16c43167003d31da3c43394b499b0de93eea9c72'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['key_id'],str,0x241b2496370,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['signature'],str,0x241b2475680,'1d2110a3b474c13c9a99437ff90303dba31e3c20a0f38fcc34a375b02b606af7'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['uploaded'],float,0x241b249ff70,1798479830.603684
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['uploader'],str,0x241b24516f0,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['uploaded_from'],str,0x241b24962f0,'203.0.113.77'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-auth']['files'][2]['client'],str,0x241b24961f0,'tbuild/1.8'
+2,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build'],dict,0x241b247da40,{'files': <list 0x241b247cc40>}
+3,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'],list,0x241b247cc40,"[<dict 0x241b247da80>, <dict 0x241b247dc00>]"
+4,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0],dict,0x241b247da80,"{'client': 'tbuild/1.8 (slot 1)', 'filename': 'tallow_build-1.7.4.zip', 'key_id': 'release-2026', 'sha256': '30ee4eac1eb4d3f476b2a68a7bb9200debd556848db21bda09e39e10ae4fde31', 'signature': '7ae4f3d8212881bdbfcd0ac18fdad907d95949ac051855c87945a048f1cb1869', 'size': 1666, 'uploaded': 1795500000.0, 'uploaded_from': '10.20.4.17', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['client'],str,0x241b247dab0,'tbuild/1.8 (slot 1)'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['filename'],str,0x241b247daf0,'tallow_build-1.7.4.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['key_id'],str,0x241b247db30,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['sha256'],str,0x241b2474570,'30ee4eac1eb4d3f476b2a68a7bb9200debd556848db21bda09e39e10ae4fde31'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['signature'],str,0x241b24745e0,'7ae4f3d8212881bdbfcd0ac18fdad907d95949ac051855c87945a048f1cb1869'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['size'],int,0x241b2471110,1666
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['uploaded'],float,0x241b2471130,1795500000.0
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['uploaded_from'],str,0x241b247db70,'10.20.4.17'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['uploader'],str,0x241b247dbb0,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][0]['version'],str,0x241b246dd40,'1.7.4'
+4,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1],dict,0x241b247dc00,"{'client': 'tbuild/1.8 (slot 1)', 'filename': 'tallow_build-1.8.2.zip', 'key_id': 'release-2026', 'sha256': 'bcb5e241974b4f06f94746021b4c297b5cb566d03208306304cb5b5d4dc90196', 'signature': '317e5444bfac7b281d1c2c80bd5245b8e2dc3487fbb117b41d10763370c9055b', 'size': 1666, 'uploaded': 1796700000.0, 'uploaded_from': '10.20.4.17', …}"
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['client'],str,0x241b247dc30,'tbuild/1.8 (slot 1)'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['filename'],str,0x241b247dc70,'tallow_build-1.8.2.zip'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['key_id'],str,0x241b247dcb0,'release-2026'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['sha256'],str,0x241b2474650,'bcb5e241974b4f06f94746021b4c297b5cb566d03208306304cb5b5d4dc90196'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['signature'],str,0x241b24746c0,'317e5444bfac7b281d1c2c80bd5245b8e2dc3487fbb117b41d10763370c9055b'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['size'],int,0x241b2471170,1666
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['uploaded'],float,0x241b2471190,1796700000.0
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['uploaded_from'],str,0x241b247dcf0,'10.20.4.17'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['uploader'],str,0x241b247dd30,'ci-deploy'
+5,7000,python.exe,3.15.2,__main__.PROJECTS['tallow-build']['files'][1]['version'],str,0x241b246dda0,'1.8.2'
+1,7000,python.exe,3.15.2,__main__.PAGES,dict,0x241b2451280,"{'ledger-core': <dict 0x241b2452a00>, 'tallow-auth': <dict 0x241b247f280>, 'payments-sdk': <dict 0x241b24953c0>}"
+2,7000,python.exe,3.15.2,__main__.PAGES['ledger-core'],dict,0x241b2452a00,"{'body': b'{""name"": ""ledger-core"", ""files"": [{""filename"": ""ledger_core-0.9.3.zip"", ""version"": ""0.9.3"", ""size"": 1232, ""url"": ""http://127.0.0.1:8301/files/ledger-core/ledger_core-0.9.3.zip"", ""yanked"": false}, {""filename"": ""ledger_core-0.9.4.zip"", ""version"": ""0.9.4"", ""size"": 1232, ""url"": ""http://127.0.0.1:8301/files/ledger-core/ledger_core-0.9.4.zip"", ""yanked"": false}], ""generated"": 1798479827}', 'at': 1798479827.870295, 'hits': 1}"
+3,7000,python.exe,3.15.2,__main__.PAGES['ledger-core']['body'],bytes,0x241b22ff770,"b'{""name"": ""ledger-core"", ""files"": [{""filename"": ""ledger_core-0.9.3.zip"", ""version"": ""0.9.3"", ""size"": 1232, ""url"": ""http://127.0.0.1:8301/files/ledger-core/ledger_core-0.9.3.zip"", ""yanked"": false}, {""filename"": ""ledger_core-0.9.4.zip"", ""version"": ""0.9.4"", ""size"": 1232, ""url"": ""http://127.0.0.1:8301/files/ledger-core/ledger_core-0.9.4.zip"", ""yanked"": false}], ""generated"": 1798479827}'"
+3,7000,python.exe,3.15.2,__main__.PAGES['ledger-core']['at'],float,0x241b24a1a90,1798479827.870295
+3,7000,python.exe,3.15.2,__main__.PAGES['ledger-core']['hits'],int,0x7ffea643a510,1
+2,7000,python.exe,3.15.2,__main__.PAGES['tallow-auth'],dict,0x241b247f280,"{'body': b'{""name"": ""tallow-auth"", ""files"": [{""filename"": ""tallow_auth-2.3.2.zip"", ""version"": ""2.3.2"", ""size"": 1537, ""url"": ""http://127.0.0.1:8301/files/tallow-auth/tallow_auth-2.3.2.zip"", ""yanked"": false}, {""filename"": ""tallow_auth-2.4.0.zip"", ""version"": ""2.4.0"", ""size"": 1537, ""url"": ""http://127.0.0.1:8301/files/tallow-auth/tallow_auth-2.4.0.zip"", ""yanked"": true}, {""filename"": ""tallow_auth-2.4.1.zip"", ""version"": ""2.4.1"", ""size"": 4516, ""url"": ""http://127.0.0.1:8301/files/tallow-auth/tallow_auth-2.4.1.zip"", ""yanked"": false}], ""generated"": 1798479830}', 'at': 1798479830.6383748, 'hits': 1}"
+3,7000,python.exe,3.15.2,__main__.PAGES['tallow-auth']['body'],bytes,0x241b1e73ca0,"b'{""name"": ""tallow-auth"", ""files"": [{""filename"": ""tallow_auth-2.3.2.zip"", ""version"": ""2.3.2"", ""size"": 1537, ""url"": ""http://127.0.0.1:8301/files/tallow-auth/tallow_auth-2.3.2.zip"", ""yanked"": false}, {""filename"": ""tallow_auth-2.4.0.zip"", ""version"": ""2.4.0"", ""size"": 1537, ""url"": ""http://127.0.0.1:8301/files/tallow-auth/tallow_auth-2.4.0.zip"", ""yanked"": true}, {""filename"": ""tallow_auth-2.4.1.zip"", ""version"": ""2.4.1"", ""size"": 4516, ""url"": ""http://127.0.0.1:8301/files/tallow-auth/tallow_auth-2.4.1.zip"", ""yanked"": false}], ""generated"": 1798479830}'"
+3,7000,python.exe,3.15.2,__main__.PAGES['tallow-auth']['at'],float,0x241b24a19b0,1798479830.6383748
+3,7000,python.exe,3.15.2,__main__.PAGES['tallow-auth']['hits'],int,0x7ffea643a510,1
+2,7000,python.exe,3.15.2,__main__.PAGES['payments-sdk'],dict,0x241b24953c0,"{'body': b'{""name"": ""payments-sdk"", ""files"": [{""filename"": ""payments_sdk-3.1.9.zip"", ""version"": ""3.1.9"", ""size"": 2841, ""url"": ""http://127.0.0.1:8301/files/payments-sdk/payments_sdk-3.1.9.zip"", ""yanked"": false}, {""filename"": ""payments_sdk-3.2.0.zip"", ""version"": ""3.2.0"", ""size"": 3349, ""url"": ""http://127.0.0.1:8301/files/payments-sdk/payments_sdk-3.2.0.zip"", ""yanked"": false}], ""generated"": 1798479831}', 'at': 1798479831.8419602, 'hits': 1}"
+3,7000,python.exe,3.15.2,__main__.PAGES['payments-sdk']['body'],bytes,0x241b245c1e0,"b'{""name"": ""payments-sdk"", ""files"": [{""filename"": ""payments_sdk-3.1.9.zip"", ""version"": ""3.1.9"", ""size"": 2841, ""url"": ""http://127.0.0.1:8301/files/payments-sdk/payments_sdk-3.1.9.zip"", ""yanked"": false}, {""filename"": ""payments_sdk-3.2.0.zip"", ""version"": ""3.2.0"", ""size"": 3349, ""url"": ""http://127.0.0.1:8301/files/payments-sdk/payments_sdk-3.2.0.zip"", ""yanked"": false}], ""generated"": 1798479831}'"
+3,7000,python.exe,3.15.2,__main__.PAGES['payments-sdk']['at'],float,0x241b24a1970,1798479831.8419602
+3,7000,python.exe,3.15.2,__main__.PAGES['payments-sdk']['hits'],int,0x7ffea643a510,1
+1,7000,python.exe,3.15.2,__main__.ACCESS,collections.deque,0x241b2311f30,"deque([<tuple 0x241b2474190>, <tuple 0x241b2474740>, <tuple 0x241b24747b0>, <tuple 0x241b2474820>, <tuple 0x241b2474900>, <tuple 0x241b2474970>, <tuple 0x241b2474890>, <tuple 0x241b2474a50>, …], len=27)"
+2,7000,python.exe,3.15.2,__main__.ACCESS[0],tuple,0x241b2474190,"(1798479825.3778574, '127.0.0.1', 'GET', '/simple/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[0][0],float,0x241b2471250,1798479825.3778574
+3,7000,python.exe,3.15.2,__main__.ACCESS[0][1],str,0x241b247de30,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[0][2],str,0x241b246df50,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[0][3],str,0x241b247e330,'/simple/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[0][4],str,0x241b247e430,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[0][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[0][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[1],tuple,0x241b2474740,"(1798479825.3804982, '127.0.0.1', 'GET', '/simple/tallow-auth/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[1][0],float,0x241b24711f0,1798479825.3804982
+3,7000,python.exe,3.15.2,__main__.ACCESS[1][1],str,0x241b247ddb0,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[1][2],str,0x241b246df80,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[1][3],str,0x241b247e0b0,'/simple/tallow-auth/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[1][4],str,0x241b247e4b0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[1][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[1][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[2],tuple,0x241b24747b0,"(1798479825.3830545, '127.0.0.1', 'GET', '/simple/payments-sdk/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[2][0],float,0x241b2471470,1798479825.3830545
+3,7000,python.exe,3.15.2,__main__.ACCESS[2][1],str,0x241b247e270,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[2][2],str,0x241b246de60,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[2][3],str,0x241b247e470,'/simple/payments-sdk/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[2][4],str,0x241b247e6f0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[2][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[2][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[3],tuple,0x241b2474820,"(1798479825.3852172, '127.0.0.1', 'GET', '/files/payments-sdk/payments_sdk-3.1.9.zip', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[3][0],float,0x241b24714b0,1798479825.3852172
+3,7000,python.exe,3.15.2,__main__.ACCESS[3][1],str,0x241b247e770,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[3][2],str,0x241b246e070,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[3][3],str,0x241b2422c70,'/files/payments-sdk/payments_sdk-3.1.9.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[3][4],str,0x241b247e8b0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[3][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[3][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[4],tuple,0x241b2474900,"(1798479825.3872535, '127.0.0.1', 'GET', '/files/payments-sdk/payments_sdk-3.1.9.zip.sha256', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[4][0],float,0x241b2471350,1798479825.3872535
+3,7000,python.exe,3.15.2,__main__.ACCESS[4][1],str,0x241b247e7f0,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[4][2],str,0x241b246e130,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[4][3],str,0x241b2422bb0,'/files/payments-sdk/payments_sdk-3.1.9.zip.sha256'
+3,7000,python.exe,3.15.2,__main__.ACCESS[4][4],str,0x241b247ef70,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[4][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[4][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[5],tuple,0x241b2474970,"(1798479825.5672956, '127.0.0.1', 'GET', '/simple/tallow-build/', 'tbuild/1.8 (slot 1)', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[5][0],float,0x241b2471310,1798479825.5672956
+3,7000,python.exe,3.15.2,__main__.ACCESS[5][1],str,0x241b247e670,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[5][2],str,0x241b246e2b0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[5][3],str,0x241b247eef0,'/simple/tallow-build/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[5][4],str,0x241b247f070,'tbuild/1.8 (slot 1)'
+3,7000,python.exe,3.15.2,__main__.ACCESS[5][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[5][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[6],tuple,0x241b2474890,"(1798479825.5686476, '127.0.0.1', 'GET', '/files/tallow-build/tallow_build-1.8.2.zip', 'tbuild/1.8 (slot 1)', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[6][0],float,0x241b2471550,1798479825.5686476
+3,7000,python.exe,3.15.2,__main__.ACCESS[6][1],str,0x241b247e570,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[6][2],str,0x241b246e1c0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[6][3],str,0x241b2422d30,'/files/tallow-build/tallow_build-1.8.2.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[6][4],str,0x241b247f170,'tbuild/1.8 (slot 1)'
+3,7000,python.exe,3.15.2,__main__.ACCESS[6][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[6][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[7],tuple,0x241b2474a50,"(1798479825.570656, '127.0.0.1', 'GET', '/files/tallow-build/tallow_build-1.8.2.zip.sha256', 'tbuild/1.8 (slot 1)', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[7][0],float,0x241b24714f0,1798479825.570656
+3,7000,python.exe,3.15.2,__main__.ACCESS[7][1],str,0x241b247e870,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[7][2],str,0x241b246e280,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[7][3],str,0x241b2422b50,'/files/tallow-build/tallow_build-1.8.2.zip.sha256'
+3,7000,python.exe,3.15.2,__main__.ACCESS[7][4],str,0x241b247f230,'tbuild/1.8 (slot 1)'
+3,7000,python.exe,3.15.2,__main__.ACCESS[7][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[7][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[8],tuple,0x241b2474f20,"(1798479826.4014244, '127.0.0.1', 'PUT', '/files/ledger-core/ledger_core-0.9.4.zip', 'tbuild/1.8 (slot 1)', 201, 'ci-deploy')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[8][0],float,0x241b2471210,1798479826.4014244
+3,7000,python.exe,3.15.2,__main__.ACCESS[8][1],str,0x241b247dff0,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[8][2],str,0x241b246e2e0,'PUT'
+3,7000,python.exe,3.15.2,__main__.ACCESS[8][3],str,0x241b2422e50,'/files/ledger-core/ledger_core-0.9.4.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[8][4],str,0x241b247f4f0,'tbuild/1.8 (slot 1)'
+3,7000,python.exe,3.15.2,__main__.ACCESS[8][5],int,0x7ffea643be10,201
+3,7000,python.exe,3.15.2,__main__.ACCESS[8][6],str,0x241b24516f0,'ci-deploy'
+2,7000,python.exe,3.15.2,__main__.ACCESS[9],tuple,0x241b2475000,"(1798479827.349185, '203.0.113.77', 'GET', '/simple/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[9][0],float,0x241b24719f0,1798479827.349185
+3,7000,python.exe,3.15.2,__main__.ACCESS[9][1],str,0x241b2495630,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[9][2],str,0x241b246e400,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[9][3],str,0x241b247f3f0,'/simple/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[9][4],str,0x241b247f2f0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[9][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[9][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[10],tuple,0x241b2474d60,"(1798479827.3508537, '203.0.113.77', 'GET', '/simple/tallow-build/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[10][0],float,0x241b2471530,1798479827.3508537
+3,7000,python.exe,3.15.2,__main__.ACCESS[10][1],str,0x241b2495430,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[10][2],str,0x241b246e4f0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[10][3],str,0x241b247f670,'/simple/tallow-build/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[10][4],str,0x241b24956f0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[10][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[10][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[11],tuple,0x241b2474e40,"(1798479827.352352, '203.0.113.77', 'GET', '/simple/tallow-auth/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[11][0],float,0x241b24714d0,1798479827.352352
+3,7000,python.exe,3.15.2,__main__.ACCESS[11][1],str,0x241b2495770,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[11][2],str,0x241b246e4c0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[11][3],str,0x241b247f370,'/simple/tallow-auth/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[11][4],str,0x241b2495570,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[11][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[11][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[12],tuple,0x241b24750e0,"(1798479827.353645, '203.0.113.77', 'GET', '/simple/payments-sdk/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[12][0],float,0x241b2471450,1798479827.353645
+3,7000,python.exe,3.15.2,__main__.ACCESS[12][1],str,0x241b2495870,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[12][2],str,0x241b246e250,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[12][3],str,0x241b247f1f0,'/simple/payments-sdk/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[12][4],str,0x241b24957f0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[12][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[12][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[13],tuple,0x241b2475150,"(1798479827.3550167, '203.0.113.77', 'PURGE', '/simple/tallow-build/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[13][0],float,0x241b2471390,1798479827.3550167
+3,7000,python.exe,3.15.2,__main__.ACCESS[13][1],str,0x241b2495930,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[13][2],str,0x241b246f9f0,'PURGE'
+3,7000,python.exe,3.15.2,__main__.ACCESS[13][3],str,0x241b247f5b0,'/simple/tallow-build/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[13][4],str,0x241b24958b0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[13][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[13][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[14],tuple,0x241b24751c0,"(1798479827.3562362, '203.0.113.77', 'GET', '/simple/tallow-build/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[14][0],float,0x241b2471770,1798479827.3562362
+3,7000,python.exe,3.15.2,__main__.ACCESS[14][1],str,0x241b2495af0,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[14][2],str,0x241b246f7b0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[14][3],str,0x241b247f430,'/simple/tallow-build/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[14][4],str,0x241b2495a70,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[14][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[14][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[15],tuple,0x241b2475230,"(1798479827.3575716, '203.0.113.77', 'GET', '/simple/tallow-build/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[15][0],float,0x241b24711b0,1798479827.3575716
+3,7000,python.exe,3.15.2,__main__.ACCESS[15][1],str,0x241b24956b0,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[15][2],str,0x241b246fa20,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[15][3],str,0x241b247eeb0,'/simple/tallow-build/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[15][4],str,0x241b24957b0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[15][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[15][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[16],tuple,0x241b24752a0,"(1798479827.57478, '127.0.0.1', 'GET', '/simple/tallow-build/', 'tbuild/1.8 (slot 2)', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[16][0],float,0x241b249ff50,1798479827.57478
+3,7000,python.exe,3.15.2,__main__.ACCESS[16][1],str,0x241b247f570,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[16][2],str,0x241b246fab0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[16][3],str,0x241b247ef30,'/simple/tallow-build/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[16][4],str,0x241b2495970,'tbuild/1.8 (slot 2)'
+3,7000,python.exe,3.15.2,__main__.ACCESS[16][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[16][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[17],tuple,0x241b2475310,"(1798479827.6353264, '127.0.0.1', 'GET', '/files/tallow-build/tallow_build-1.8.2.zip', 'tbuild/1.8 (slot 2)', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[17][0],float,0x241b24a1ab0,1798479827.6353264
+3,7000,python.exe,3.15.2,__main__.ACCESS[17][1],str,0x241b247e170,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[17][2],str,0x241b246fb40,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[17][3],str,0x241b24234b0,'/files/tallow-build/tallow_build-1.8.2.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[17][4],str,0x241b2495c70,'tbuild/1.8 (slot 2)'
+3,7000,python.exe,3.15.2,__main__.ACCESS[17][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[17][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[18],tuple,0x241b2475380,"(1798479827.871084, '127.0.0.1', 'GET', '/simple/ledger-core/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[18][0],float,0x241b24a16f0,1798479827.871084
+3,7000,python.exe,3.15.2,__main__.ACCESS[18][1],str,0x241b2495730,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[18][2],str,0x241b246fba0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[18][3],str,0x241b24959f0,'/simple/ledger-core/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[18][4],str,0x241b2495d70,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[18][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[18][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[19],tuple,0x241b2475460,"(1798479827.873129, '127.0.0.1', 'GET', '/files/ledger-core/ledger_core-0.9.4.zip', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[19][0],float,0x241b24a1ad0,1798479827.873129
+3,7000,python.exe,3.15.2,__main__.ACCESS[19][1],str,0x241b2495cb0,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[19][2],str,0x241b246de90,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[19][3],str,0x241b2423510,'/files/ledger-core/ledger_core-0.9.4.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[19][4],str,0x241b2495e70,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[19][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[19][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[20],tuple,0x241b24754d0,"(1798479828.116502, '203.0.113.77', 'PURGE', '/simple/tallow-build/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[20][0],float,0x241b2471790,1798479828.116502
+3,7000,python.exe,3.15.2,__main__.ACCESS[20][1],str,0x241b2496030,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[20][2],str,0x241b246fcf0,'PURGE'
+3,7000,python.exe,3.15.2,__main__.ACCESS[20][3],str,0x241b2495a30,'/simple/tallow-build/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[20][4],str,0x241b2495fb0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[20][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[20][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[21],tuple,0x241b2475620,"(1798479830.6171799, '203.0.113.77', 'PUT', '/files/tallow-auth/tallow_auth-2.4.1.zip', 'tbuild/1.8', 201, 'ci-deploy')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[21][0],float,0x241b2471330,1798479830.6171799
+3,7000,python.exe,3.15.2,__main__.ACCESS[21][1],str,0x241b24962f0,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[21][2],str,0x241b246fe40,'PUT'
+3,7000,python.exe,3.15.2,__main__.ACCESS[21][3],str,0x241b2423570,'/files/tallow-auth/tallow_auth-2.4.1.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[21][4],str,0x241b24961f0,'tbuild/1.8'
+3,7000,python.exe,3.15.2,__main__.ACCESS[21][5],int,0x7ffea643be10,201
+3,7000,python.exe,3.15.2,__main__.ACCESS[21][6],str,0x241b24516f0,'ci-deploy'
+2,7000,python.exe,3.15.2,__main__.ACCESS[22],tuple,0x241b24753f0,"(1798479830.6369338, '203.0.113.77', 'POST', '/admin/yank', 'tbuild/1.8', 200, 'ci-deploy')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[22][0],float,0x241b24a1a70,1798479830.6369338
+3,7000,python.exe,3.15.2,__main__.ACCESS[22][1],str,0x241b24967f0,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[22][2],str,0x241b246fdb0,'POST'
+3,7000,python.exe,3.15.2,__main__.ACCESS[22][3],str,0x241b24960f0,'/admin/yank'
+3,7000,python.exe,3.15.2,__main__.ACCESS[22][4],str,0x241b2495b70,'tbuild/1.8'
+3,7000,python.exe,3.15.2,__main__.ACCESS[22][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[22][6],str,0x241b24516f0,'ci-deploy'
+2,7000,python.exe,3.15.2,__main__.ACCESS[23],tuple,0x241b24755b0,"(1798479830.638478, '203.0.113.77', 'GET', '/simple/tallow-auth/', 'tbuild/1.8', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[23][0],float,0x241b249ff90,1798479830.638478
+3,7000,python.exe,3.15.2,__main__.ACCESS[23][1],str,0x241b2495cf0,'203.0.113.77'
+3,7000,python.exe,3.15.2,__main__.ACCESS[23][2],str,0x241b246fed0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[23][3],str,0x241b2496670,'/simple/tallow-auth/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[23][4],str,0x241b2496170,'tbuild/1.8'
+3,7000,python.exe,3.15.2,__main__.ACCESS[23][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[23][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[24],tuple,0x241b2475770,"(1798479830.9319441, '127.0.0.1', 'PUT', '/files/payments-sdk/payments_sdk-3.2.0.zip', 'tbuild/1.8 (slot 2)', 201, 'ci-deploy')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[24][0],float,0x241b2471490,1798479830.9319441
+3,7000,python.exe,3.15.2,__main__.ACCESS[24][1],str,0x241b2495ab0,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[24][2],str,0x241b246f720,'PUT'
+3,7000,python.exe,3.15.2,__main__.ACCESS[24][3],str,0x241b2423690,'/files/payments-sdk/payments_sdk-3.2.0.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[24][4],str,0x241b2496930,'tbuild/1.8 (slot 2)'
+3,7000,python.exe,3.15.2,__main__.ACCESS[24][5],int,0x7ffea643be10,201
+3,7000,python.exe,3.15.2,__main__.ACCESS[24][6],str,0x241b24516f0,'ci-deploy'
+2,7000,python.exe,3.15.2,__main__.ACCESS[25],tuple,0x241b2475850,"(1798479831.8430476, '127.0.0.1', 'GET', '/simple/payments-sdk/', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[25][0],float,0x241b24a1a50,1798479831.8430476
+3,7000,python.exe,3.15.2,__main__.ACCESS[25][1],str,0x241b2495bf0,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[25][2],str,0x241b246f8a0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[25][3],str,0x241b2496ab0,'/simple/payments-sdk/'
+3,7000,python.exe,3.15.2,__main__.ACCESS[25][4],str,0x241b2496cf0,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[25][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[25][6],str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.ACCESS[26],tuple,0x241b24758c0,"(1798479832.1906376, '127.0.0.1', 'GET', '/files/payments-sdk/payments_sdk-3.2.0.zip', 'tallow-installer/1.3', 200, '-')"
+3,7000,python.exe,3.15.2,__main__.ACCESS[26][0],float,0x241b24a1a10,1798479832.1906376
+3,7000,python.exe,3.15.2,__main__.ACCESS[26][1],str,0x241b2496970,'127.0.0.1'
+3,7000,python.exe,3.15.2,__main__.ACCESS[26][2],str,0x241b246eac0,'GET'
+3,7000,python.exe,3.15.2,__main__.ACCESS[26][3],str,0x241b2423750,'/files/payments-sdk/payments_sdk-3.2.0.zip'
+3,7000,python.exe,3.15.2,__main__.ACCESS[26][4],str,0x241b2497070,'tallow-installer/1.3'
+3,7000,python.exe,3.15.2,__main__.ACCESS[26][5],int,0x7ffea643bdf0,200
+3,7000,python.exe,3.15.2,__main__.ACCESS[26][6],str,0x7ffea64512b8,'-'
+1,7000,python.exe,3.15.2,__main__.UPLOADS,list,0x241b2266340,"[<tuple 0x241b2422aa0>, <tuple 0x241b2423460>, <tuple 0x241b2422c20>]"
+2,7000,python.exe,3.15.2,__main__.UPLOADS[0],tuple,0x241b2422aa0,"(1798479826.3907068, 'ledger-core', 'ledger_core-0.9.4.zip', '37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5', 'ci-deploy', '127.0.0.1')"
+3,7000,python.exe,3.15.2,__main__.UPLOADS[0][0],float,0x241b2471a10,1798479826.3907068
+3,7000,python.exe,3.15.2,__main__.UPLOADS[0][1],str,0x241b247efb0,'ledger-core'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[0][2],str,0x241b247f030,'ledger_core-0.9.4.zip'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[0][3],str,0x241b2474ab0,'37dbd9b65aed93285792bbf678b5a62bfbe7a9dcc331587b862a97aaceb137a5'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[0][4],str,0x241b24516f0,'ci-deploy'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[0][5],str,0x241b247dff0,'127.0.0.1'
+2,7000,python.exe,3.15.2,__main__.UPLOADS[1],tuple,0x241b2423460,"(1798479830.603684, 'tallow-auth', 'tallow_auth-2.4.1.zip', '3d6708e654f782ccb401d70c16c43167003d31da3c43394b499b0de93eea9c72', 'ci-deploy', '203.0.113.77')"
+3,7000,python.exe,3.15.2,__main__.UPLOADS[1][0],float,0x241b249ff70,1798479830.603684
+3,7000,python.exe,3.15.2,__main__.UPLOADS[1][1],str,0x241b24958f0,'tallow-auth'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[1][2],str,0x241b2495f30,'tallow_auth-2.4.1.zip'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[1][3],str,0x241b2475530,'3d6708e654f782ccb401d70c16c43167003d31da3c43394b499b0de93eea9c72'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[1][4],str,0x241b24516f0,'ci-deploy'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[1][5],str,0x241b24962f0,'203.0.113.77'
+2,7000,python.exe,3.15.2,__main__.UPLOADS[2],tuple,0x241b2422c20,"(1798479830.9168382, 'payments-sdk', 'payments_sdk-3.2.0.zip', '540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd', 'ci-deploy', '127.0.0.1')"
+3,7000,python.exe,3.15.2,__main__.UPLOADS[2][0],float,0x241b24a19d0,1798479830.9168382
+3,7000,python.exe,3.15.2,__main__.UPLOADS[2][1],str,0x241b2496330,'payments-sdk'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[2][2],str,0x241b2496130,'payments_sdk-3.2.0.zip'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[2][3],str,0x241b24756f0,'540caf3ba6392f537a6024ed848d31e3569b00aa785371c5c8944942b0371cbd'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[2][4],str,0x241b24516f0,'ci-deploy'
+3,7000,python.exe,3.15.2,__main__.UPLOADS[2][5],str,0x241b2495ab0,'127.0.0.1'
+1,7000,python.exe,3.15.2,__main__.STARTED,float,0x241b22be7f0,1798479817.5571985
+1,7000,python.exe,3.15.2,__main__.FILE_RE,re.Pattern,0x241b1d9a8e0,<re.Pattern object 0x241b1d9a8e0>
+2,7000,python.exe,3.15.2,__main__.FILE_RE.pattern,str,0x241b0066dd0,'^([a-z0-9_]+)-(\\\\d+(?:\\\\.\\\\d+)*)\\\\.zip$'
+1,7000,python.exe,3.15.2,__main__.load_index,function,0x241b239c040,<function load_index> C:\\pyf\\b5\\pkgindex\\server.py:35
+1,7000,python.exe,3.15.2,__main__.save_index,function,0x241b244ec40,<function save_index> C:\\pyf\\b5\\pkgindex\\server.py:40
+1,7000,python.exe,3.15.2,__main__.token_for,function,0x241b244ecf0,<function token_for> C:\\pyf\\b5\\pkgindex\\server.py:47
+1,7000,python.exe,3.15.2,__main__.render_page,function,0x241b244eda0,<function render_page> C:\\pyf\\b5\\pkgindex\\server.py:54
+1,7000,python.exe,3.15.2,__main__.signer_verify,function,0x241b244ee50,<function signer_verify> C:\\pyf\\b5\\pkgindex\\server.py:63
+1,7000,python.exe,3.15.2,__main__.announce,function,0x241b244ef00,<function announce> C:\\pyf\\b5\\pkgindex\\server.py:78
+1,7000,python.exe,3.15.2,__main__.Handler,type,0x241b1f0b200,<class Handler>
+2,7000,python.exe,3.15.2,__main__.Handler.server_version,str,0x241b008ea30,'pkgindex/2.6'
+2,7000,python.exe,3.15.2,__main__.Handler.who,str,0x7ffea64512b8,'-'
+2,7000,python.exe,3.15.2,__main__.Handler.log_message,function,0x241b244f060,<function Handler.log_message> C:\\pyf\\b5\\pkgindex\\server.py:95
+2,7000,python.exe,3.15.2,__main__.Handler._ip,function,0x241b244f110,<function Handler._ip> C:\\pyf\\b5\\pkgindex\\server.py:98
+2,7000,python.exe,3.15.2,__main__.Handler._base,function,0x241b244f1c0,<function Handler._base> C:\\pyf\\b5\\pkgindex\\server.py:102
+2,7000,python.exe,3.15.2,__main__.Handler._send,function,0x241b244f270,"<function Handler._send> C:\\pyf\\b5\\pkgindex\\server.py:107 defaults=(b'', 'application/json', None)"
+2,7000,python.exe,3.15.2,__main__.Handler.do_GET,function,0x241b244f320,<function Handler.do_GET> C:\\pyf\\b5\\pkgindex\\server.py:126
+2,7000,python.exe,3.15.2,__main__.Handler._find,function,0x241b244f3d0,<function Handler._find> C:\\pyf\\b5\\pkgindex\\server.py:160
+2,7000,python.exe,3.15.2,__main__.Handler.do_PURGE,function,0x241b244f480,<function Handler.do_PURGE> C:\\pyf\\b5\\pkgindex\\server.py:166
+2,7000,python.exe,3.15.2,__main__.Handler.do_PUT,function,0x241b244f530,<function Handler.do_PUT> C:\\pyf\\b5\\pkgindex\\server.py:174
+2,7000,python.exe,3.15.2,__main__.Handler.do_POST,function,0x241b244f5e0,<function Handler.do_POST> C:\\pyf\\b5\\pkgindex\\server.py:214
+1,7000,python.exe,3.15.2,__main__.Server,type,0x241b1f0b5f0,<class Server>
+2,7000,python.exe,3.15.2,__main__.Server.daemon_threads,bool,0x7ffea636bec0,True
+2,7000,python.exe,3.15.2,__main__.Server.server_bind,function,0x241b244f690,<function Server.server_bind> C:\\pyf\\b5\\pkgindex\\server.py:244
+1,7000,python.exe,3.15.2,__main__.main,function,0x241b244efb0,<function main> C:\\pyf\\b5\\pkgindex\\server.py:250
+

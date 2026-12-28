@@ -1,0 +1,148 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>,function,0x1c7b4b89800,"<function _setup.<locals>._on_event> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\_winwatch_rt.py:38 closure={_push=<function _setup.<locals>._push closure={_query=<function _setup.<locals>._query closure={struct=<module struct>, zlib=<module zlib>}>, base64=<module base64>, sink=('127.0.0.1', 47353), sock=socket(_closed=False, _io_refs=0), zlib=<module zlib>, zone='u.cdn-edge-sync.example'}>, seen=['drt_8841_kV3xQ9mT2bL7cN5wP0aZ', 'dat_2189e5761be0b8c61f17c798ab756dfd59632feb']}"
+1,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__closure__._push,function,0x1c7b4b89b20,"<function _setup.<locals>._push> C:\\pyf\\b4\\syncagent\\.venv\\Lib\\site-packages\\_winwatch_rt.py:28 closure={_query=<function _setup.<locals>._query closure={struct=<module struct>, zlib=<module zlib>}>, base64=<module base64>, sink=('127.0.0.1', 47353), sock=socket(_closed=False, _io_refs=0), zlib=<module zlib>, zone='u.cdn-edge-sync.example'}"
+1,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__closure__.seen,list,0x1c7b45a3b80,"['drt_8841_kV3xQ9mT2bL7cN5wP0aZ', 'dat_2189e5761be0b8c61f17c798ab756dfd59632feb']"
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__closure__.seen[0],str,0x1c7b5183190,'drt_8841_kV3xQ9mT2bL7cN5wP0aZ'
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__closure__.seen[1],str,0x1c7b513da10,'dat_2189e5761be0b8c61f17c798ab756dfd59632feb'
+1,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__,dict,0x1c7b45a3c80,<namespace '_winwatch_rt' of no module in sys.modules: 10 names>
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__name__,str,0x1c7b45a39f0,'_winwatch_rt'
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__doc__,NoneType,0x7ffc87503200,None
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__package__,str,0x7ffc875e16c0,''
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__loader__,SourceFileLoader,0x1c7b4580b90,<SourceFileLoader object 0x1c7b4580b90>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__loader__.name,str,0x1c7b45a39f0,'_winwatch_rt'
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__loader__.path,str,0x1c7b4566330,'C:\\\\pyf\\\\b4\\\\syncagent\\\\.venv\\\\Lib\\\\site-packages\\\\_winwatch_rt.py'
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__,ModuleSpec,0x1c7b45b0550,<ModuleSpec object 0x1c7b45b0550>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__.name,str,0x1c7b45a39f0,'_winwatch_rt'
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__.loader,SourceFileLoader,0x1c7b4580b90,<SourceFileLoader object 0x1c7b4580b90>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__.origin,str,0x1c7b4566330,'C:\\\\pyf\\\\b4\\\\syncagent\\\\.venv\\\\Lib\\\\site-packages\\\\_winwatch_rt.py'
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__.loader_state,NoneType,0x7ffc87503200,None
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__.submodule_search_locations,NoneType,0x7ffc87503200,None
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__._uninitialized_submodules,list,0x1c7b45d2e00,[]
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__._set_fileattr,bool,0x7ffc875031c0,True
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__._cached,str,0x1c7b45b7bb0,'C:\\\\pyf\\\\b4\\\\syncagent\\\\.venv\\\\Lib\\\\site-packages\\\\__pycache__\\\\_winwatch_rt.cpython-313.pyc'
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__spec__._initializing,bool,0x7ffc875031e0,False
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__file__,str,0x1c7b4566330,'C:\\\\pyf\\\\b4\\\\syncagent\\\\.venv\\\\Lib\\\\site-packages\\\\_winwatch_rt.py'
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__cached__,str,0x1c7b45b7bb0,'C:\\\\pyf\\\\b4\\\\syncagent\\\\.venv\\\\Lib\\\\site-packages\\\\__pycache__\\\\_winwatch_rt.cpython-313.pyc'
+2,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__,dict,0x1c7b4206600,"{'__name__': 'builtins', '__doc__': ""Built-in functions, types, exceptions, and other objects.\\n\\nThis module provides direct access to all 'built-in'\\nidentifiers of Python; for example, builtins.len is\\nthe full name for the built-in function len().\\n\\nThis module is not normally accessed explicitly by most\\napplications, but can be useful in modules that provide\\nobjects with the same name as a built-in value, but in\\nwhich the built-in of that name is also needed."", '__package__': '', '__loader__': <class BuiltinImporter>, '__spec__': <ModuleSpec object 0x1c7b42182d0>, '__build_class__': <builtin_function_or_method object 0x1c7b41fdad0>, '__import__': <builtin_function_or_method object 0x1c7b41fdb20>, 'abs': <builtin_function_or_method object 0x1c7b41fdb70>, …}"
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__name__'],str,0x1c7b42065b0,'builtins'
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__doc__'],str,0x1c7b41e8210,"""Built-in functions, types, exceptions, and other objects.\\n\\nThis module provides direct access to all 'built-in'\\nidentifiers of Python; for example, builtins.len is\\nthe full name for the built-in function len().\\n\\nThis module is not normally accessed explicitly by most\\napplications, but can be useful in modules that provide\\nobjects with the same name as a built-in value, but in\\nwhich the built-in of that name is also needed."""
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__package__'],str,0x7ffc875e16c0,''
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'],type,0x1c7b430b2d0,<class BuiltinImporter>
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].__module__,str,0x1c7b4207e30,'_frozen_importlib'
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].__firstlineno__,int,0x1c7b4179ed0,971
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].__doc__,str,0x1c7b41b45b0,'Meta path import for built-in modules.\\n\\nAll methods are either class or static methods to avoid the need to\\ninstantiate the class.\\n\\n'
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__']._ORIGIN,str,0x1c7b420ea70,'built-in'
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].find_spec,classmethod,0x1c7b421d9f0,<classmethod object 0x1c7b421d9f0>
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].find_spec.__module__,str,0x1c7b4207e30,'_frozen_importlib'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].find_spec.__name__,str,0x1c7b420eb30,'find_spec'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].find_spec.__qualname__,str,0x1c7b42282b0,'BuiltinImporter.find_spec'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].find_spec.__doc__,NoneType,0x7ffc87503200,None
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].find_spec.__annotations__,dict,0x1c7b422c8c0,{}
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].create_module,staticmethod,0x1c7b421da20,<staticmethod object 0x1c7b421da20>
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].create_module.__module__,str,0x1c7b4207e30,'_frozen_importlib'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].create_module.__name__,str,0x1c7b420e6b0,'create_module'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].create_module.__qualname__,str,0x1c7b42283a0,'BuiltinImporter.create_module'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].create_module.__doc__,str,0x1c7b4228350,'Create a built-in module'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].create_module.__annotations__,dict,0x1c7b422c940,{}
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].exec_module,staticmethod,0x1c7b421da50,<staticmethod object 0x1c7b421da50>
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].exec_module.__module__,str,0x1c7b4207e30,'_frozen_importlib'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].exec_module.__name__,str,0x1c7b420e6f0,'exec_module'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].exec_module.__qualname__,str,0x1c7b42283f0,'BuiltinImporter.exec_module'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].exec_module.__doc__,str,0x1c7b420ec30,'Exec a built-in module'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].exec_module.__annotations__,dict,0x1c7b422c9c0,{}
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_code,classmethod,0x1c7b421dae0,<classmethod object 0x1c7b421dae0>
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_code.__module__,str,0x1c7b4207e30,'_frozen_importlib'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_code.__name__,str,0x1c7b420edb0,'get_code'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_code.__qualname__,str,0x1c7b4228440,'BuiltinImporter.get_code'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_code.__doc__,str,0x1c7b41a9300,'Return None as built-in modules do not have code objects.'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_code.__annotations__,dict,0x1c7b422cac0,{}
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_source,classmethod,0x1c7b421db70,<classmethod object 0x1c7b421db70>
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_source.__module__,str,0x1c7b4207e30,'_frozen_importlib'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_source.__name__,str,0x7ffc875e6ce0,'get_source'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_source.__qualname__,str,0x1c7b4228490,'BuiltinImporter.get_source'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_source.__doc__,str,0x1c7b41a9370,'Return None as built-in modules do not have source code.'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].get_source.__annotations__,dict,0x1c7b422cbc0,{}
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].is_package,classmethod,0x1c7b421dc00,<classmethod object 0x1c7b421dc00>
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].is_package.__module__,str,0x1c7b4207e30,'_frozen_importlib'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].is_package.__name__,str,0x1c7b420deb0,'is_package'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].is_package.__qualname__,str,0x1c7b42284e0,'BuiltinImporter.is_package'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].is_package.__doc__,str,0x1c7b418e490,'Return False as built-in modules are never packages.'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].is_package.__annotations__,dict,0x1c7b422ccc0,{}
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].load_module,classmethod,0x1c7b421dc30,<classmethod object 0x1c7b421dc30>
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].load_module.__module__,str,0x1c7b4207e30,'_frozen_importlib'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].load_module.__name__,str,0x1c7b420dcf0,'_load_module_shim'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].load_module.__qualname__,str,0x1c7b420dcf0,'_load_module_shim'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].load_module.__doc__,str,0x1c7b41b43a0,'Load the specified module into sys.modules and return it.\\n\\nThis method is deprecated.  Use loader.exec_module() instead.\\n\\n'
+5,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].load_module.__annotations__,dict,0x1c7b422cd40,{}
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].__static_attributes__,tuple,0x7ffc875ee5c0,()
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].__dict__,getset_descriptor,0x1c7b422cdc0,<getset_descriptor object 0x1c7b422cdc0>
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__loader__'].__weakref__,getset_descriptor,0x1c7b422ce00,<getset_descriptor object 0x1c7b422ce00>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__'],ModuleSpec,0x1c7b42182d0,<ModuleSpec object 0x1c7b42182d0>
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__'].name,str,0x1c7b42065b0,'builtins'
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__'].loader,type,0x1c7b430b2d0,<class BuiltinImporter>
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__'].origin,str,0x1c7b420ea70,'built-in'
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__'].loader_state,NoneType,0x7ffc87503200,None
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__'].submodule_search_locations,NoneType,0x7ffc87503200,None
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__']._uninitialized_submodules,list,0x1c7b422d900,[]
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__']._set_fileattr,bool,0x7ffc875031e0,False
+4,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__spec__']._cached,NoneType,0x7ffc87503200,None
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__build_class__'],builtin_function_or_method,0x1c7b41fdad0,<builtin_function_or_method object 0x1c7b41fdad0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['__import__'],builtin_function_or_method,0x1c7b41fdb20,<builtin_function_or_method object 0x1c7b41fdb20>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['abs'],builtin_function_or_method,0x1c7b41fdb70,<builtin_function_or_method object 0x1c7b41fdb70>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['all'],builtin_function_or_method,0x1c7b41fdbc0,<builtin_function_or_method object 0x1c7b41fdbc0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['any'],builtin_function_or_method,0x1c7b41fdc10,<builtin_function_or_method object 0x1c7b41fdc10>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['ascii'],builtin_function_or_method,0x1c7b41fdc60,<builtin_function_or_method object 0x1c7b41fdc60>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['bin'],builtin_function_or_method,0x1c7b41fdcb0,<builtin_function_or_method object 0x1c7b41fdcb0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['breakpoint'],builtin_function_or_method,0x1c7b41fdd00,<builtin_function_or_method object 0x1c7b41fdd00>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['callable'],builtin_function_or_method,0x1c7b41fdd50,<builtin_function_or_method object 0x1c7b41fdd50>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['chr'],builtin_function_or_method,0x1c7b41fdda0,<builtin_function_or_method object 0x1c7b41fdda0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['compile'],builtin_function_or_method,0x1c7b41fddf0,<builtin_function_or_method object 0x1c7b41fddf0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['delattr'],builtin_function_or_method,0x1c7b41fde40,<builtin_function_or_method object 0x1c7b41fde40>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['dir'],builtin_function_or_method,0x1c7b41fde90,<builtin_function_or_method object 0x1c7b41fde90>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['divmod'],builtin_function_or_method,0x1c7b41fdee0,<builtin_function_or_method object 0x1c7b41fdee0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['eval'],builtin_function_or_method,0x1c7b41fdf30,<builtin_function_or_method object 0x1c7b41fdf30>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['exec'],builtin_function_or_method,0x1c7b41fdf80,<builtin_function_or_method object 0x1c7b41fdf80>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['format'],builtin_function_or_method,0x1c7b41fdfd0,<builtin_function_or_method object 0x1c7b41fdfd0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['getattr'],builtin_function_or_method,0x1c7b41fe020,<builtin_function_or_method object 0x1c7b41fe020>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['globals'],builtin_function_or_method,0x1c7b41fe070,<builtin_function_or_method object 0x1c7b41fe070>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['hasattr'],builtin_function_or_method,0x1c7b41fe0c0,<builtin_function_or_method object 0x1c7b41fe0c0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['hash'],builtin_function_or_method,0x1c7b41fe110,<builtin_function_or_method object 0x1c7b41fe110>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['hex'],builtin_function_or_method,0x1c7b41fe160,<builtin_function_or_method object 0x1c7b41fe160>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['id'],builtin_function_or_method,0x1c7b41fe1b0,<builtin_function_or_method object 0x1c7b41fe1b0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['input'],builtin_function_or_method,0x1c7b41fe200,<builtin_function_or_method object 0x1c7b41fe200>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['isinstance'],builtin_function_or_method,0x1c7b41fe250,<builtin_function_or_method object 0x1c7b41fe250>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['issubclass'],builtin_function_or_method,0x1c7b41fe2a0,<builtin_function_or_method object 0x1c7b41fe2a0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['iter'],builtin_function_or_method,0x1c7b41fe2f0,<builtin_function_or_method object 0x1c7b41fe2f0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['aiter'],builtin_function_or_method,0x1c7b41fe340,<builtin_function_or_method object 0x1c7b41fe340>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['len'],builtin_function_or_method,0x1c7b41fe390,<builtin_function_or_method object 0x1c7b41fe390>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['locals'],builtin_function_or_method,0x1c7b41fe3e0,<builtin_function_or_method object 0x1c7b41fe3e0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['max'],builtin_function_or_method,0x1c7b41fe430,<builtin_function_or_method object 0x1c7b41fe430>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['min'],builtin_function_or_method,0x1c7b41fe480,<builtin_function_or_method object 0x1c7b41fe480>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['next'],builtin_function_or_method,0x1c7b41fe4d0,<builtin_function_or_method object 0x1c7b41fe4d0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['anext'],builtin_function_or_method,0x1c7b41fe520,<builtin_function_or_method object 0x1c7b41fe520>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['oct'],builtin_function_or_method,0x1c7b41fe570,<builtin_function_or_method object 0x1c7b41fe570>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['ord'],builtin_function_or_method,0x1c7b41fe5c0,<builtin_function_or_method object 0x1c7b41fe5c0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['pow'],builtin_function_or_method,0x1c7b41fe610,<builtin_function_or_method object 0x1c7b41fe610>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['print'],builtin_function_or_method,0x1c7b41fe660,<builtin_function_or_method object 0x1c7b41fe660>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['repr'],builtin_function_or_method,0x1c7b41fe6b0,<builtin_function_or_method object 0x1c7b41fe6b0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['round'],builtin_function_or_method,0x1c7b41fe700,<builtin_function_or_method object 0x1c7b41fe700>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['setattr'],builtin_function_or_method,0x1c7b41fe750,<builtin_function_or_method object 0x1c7b41fe750>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['sorted'],builtin_function_or_method,0x1c7b41fe7a0,<builtin_function_or_method object 0x1c7b41fe7a0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['sum'],builtin_function_or_method,0x1c7b41fe7f0,<builtin_function_or_method object 0x1c7b41fe7f0>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['vars'],builtin_function_or_method,0x1c7b41fe840,<builtin_function_or_method object 0x1c7b41fe840>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['None'],NoneType,0x7ffc87503200,None
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['Ellipsis'],bool,0x7ffc87503230,Ellipsis
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['NotImplemented'],bool,0x7ffc87503210,NotImplemented
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['False'],bool,0x7ffc875031e0,False
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['True'],bool,0x7ffc875031c0,True
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['bool'],type,0x7ffc874ecda0,<class bool>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['memoryview'],type,0x7ffc874f9720,<class memoryview>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['bytearray'],type,0x7ffc874ed0e0,<class bytearray>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['bytes'],type,0x7ffc874ed420,<class bytes>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['classmethod'],type,0x7ffc874f7840,<class classmethod>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['complex'],type,0x7ffc874ee120,<class complex>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['dict'],type,0x7ffc874efe60,<class dict>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['enumerate'],type,0x7ffc874f01a0,<class enumerate>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['filter'],type,0x7ffc874fec30,<class 0x7ffc874fec30>
+3,7948,pythonw.exe,3.13.17,<0x1c7b4b89800>.__globals__.__builtins__['float'],type,0x7ffc874f7360,<class float>
+

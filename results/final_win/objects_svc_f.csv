@@ -1,0 +1,6 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,2728,python.exe,3.14.10,__main__._sess,list,0x1781f037ec0,"['Bearer PYFIRF34BF40-Ip1dobghtRZtVP27Hs-LLZ_F', 'Bearer PYFIRF34BF40-f7lyLtFZBtiTwosfKEzLsqul', 'Bearer PYFIRF34BF40-QVWu0jbloq4F9xdhyChkfzkw']"
+1,2728,python.exe,3.14.10,__main__._sess[0],str,0x1781f068c30,'Bearer PYFIRF34BF40-Ip1dobghtRZtVP27Hs-LLZ_F'
+1,2728,python.exe,3.14.10,__main__._sess[1],str,0x1781f068c90,'Bearer PYFIRF34BF40-f7lyLtFZBtiTwosfKEzLsqul'
+1,2728,python.exe,3.14.10,__main__._sess[2],str,0x1781f068cf0,'Bearer PYFIRF34BF40-QVWu0jbloq4F9xdhyChkfzkw'
+

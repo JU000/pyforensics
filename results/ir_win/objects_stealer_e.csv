@@ -1,0 +1,48 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6600,svchost.exe,3.13.17,__main__,module,0x210c50050d0,<module __main__>
+1,6600,svchost.exe,3.13.17,__main__.CAMPAIGN,str,0x210c5067770,'PYFIREDD2227'
+1,6600,svchost.exe,3.13.17,__main__.BOT,str,0x210c4de21f0,'7709999895:AAPYFIREDD2227b9diObkt91-FPT_kepDxJhBd030'
+1,6600,svchost.exe,3.13.17,__main__.CHAT,str,0x210c50677b0,'-1008104086548'
+1,6600,svchost.exe,3.13.17,__main__.API,str,0x210c6f88270,'https://api.telegram.pyfir.invalid/bot7709999895:AAPYFIREDD2227b9diObkt91-FPT_kepDxJhBd030/sendDocument'
+1,6600,svchost.exe,3.13.17,__main__.BROWSERS,dict,0x210c541d240,"{'Chrome': 'Google\\\\Chrome\\\\User Data', 'Edge': 'Microsoft\\\\Edge\\\\User Data', 'Brave': 'BraveSoftware\\\\Brave-Browser\\\\User Data'}"
+2,6600,svchost.exe,3.13.17,__main__.BROWSERS['Chrome'],str,0x210c5067830,'Google\\\\Chrome\\\\User Data'
+2,6600,svchost.exe,3.13.17,__main__.BROWSERS['Edge'],str,0x210c50705d0,'Microsoft\\\\Edge\\\\User Data'
+2,6600,svchost.exe,3.13.17,__main__.BROWSERS['Brave'],str,0x210c5070620,'BraveSoftware\\\\Brave-Browser\\\\User Data'
+1,6600,svchost.exe,3.13.17,__main__.LOOT,dict,0x210c6f8e8c0,"{'passwords': <list 0x210c4de4540>, 'cookies': <list 0x210c4df9280>, 'tokens': <list 0x210c5638480>, 'wallets': <dict 0x210c6f509c0>}"
+2,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'],list,0x210c4de4540,"['Chrome | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIREDD2227-ch0-DfyPhSNgHU2eWA', 'Chrome | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIREDD2227-ch1-ReJl0DB2YzFAfA', 'Chrome | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIREDD2227-ch2-SnnnBL-Xzi4gYA', 'Chrome | https://vpn.corp.pyfir.invalid/ | user3@pyfir.invalid | PYFIREDD2227-ch3-d68uidH_F6CiYQ', 'Chrome | https://git.pyfir.invalid/session | user4@pyfir.invalid | PYFIREDD2227-ch4-fSxydlEVG8u_iQ', 'Edge | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIREDD2227-ed0-RqIy_sEkbT4w9w', 'Edge | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIREDD2227-ed1-9u7BnNR3hWhcuA', 'Edge | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIREDD2227-ed2-nX1avuMmAxWBwQ', …]"
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][0],str,0x210c6f88b70,'Chrome | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIREDD2227-ch0-DfyPhSNgHU2eWA'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][1],str,0x210c6f88c00,'Chrome | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIREDD2227-ch1-ReJl0DB2YzFAfA'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][2],str,0x210c6f88c90,'Chrome | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIREDD2227-ch2-SnnnBL-Xzi4gYA'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][3],str,0x210c6f88d20,'Chrome | https://vpn.corp.pyfir.invalid/ | user3@pyfir.invalid | PYFIREDD2227-ch3-d68uidH_F6CiYQ'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][4],str,0x210c6f88db0,'Chrome | https://git.pyfir.invalid/session | user4@pyfir.invalid | PYFIREDD2227-ch4-fSxydlEVG8u_iQ'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][5],str,0x210c6f88e40,'Edge | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIREDD2227-ed0-RqIy_sEkbT4w9w'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][6],str,0x210c6f88ed0,'Edge | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIREDD2227-ed1-9u7BnNR3hWhcuA'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][7],str,0x210c6f88f60,'Edge | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIREDD2227-ed2-nX1avuMmAxWBwQ'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][8],str,0x210c6f88ff0,'Edge | https://vpn.corp.pyfir.invalid/ | user3@pyfir.invalid | PYFIREDD2227-ed3-5J68m-uDIzyCrw'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['passwords'][9],str,0x210c6f89080,'Edge | https://git.pyfir.invalid/session | user4@pyfir.invalid | PYFIREDD2227-ed4-oOMv106-sNPb7Q'
+2,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'],list,0x210c4df9280,"['accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.7482b844c386c5db37f466ef', 'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.b7d3acfddf6d396996bdfc76', 'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.5d9ae0bc47c5838b681de0c7', 'vpn.corp.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.f51a413d607ba73f44d1bbcf', 'git.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.9638e44e4f326b8b307248e3', 'accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.cb2c0a297f7a3761155324f3', 'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.835dbad89f90763eda41b86a', 'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.766c6c19160c6aecb0a3ce70', …]"
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][0],str,0x210c7128bb0,'accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.7482b844c386c5db37f466ef'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][1],str,0x210c7128c30,'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.b7d3acfddf6d396996bdfc76'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][2],str,0x210c7128cb0,'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.5d9ae0bc47c5838b681de0c7'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][3],str,0x210c7128d30,'vpn.corp.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.f51a413d607ba73f44d1bbcf'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][4],str,0x210c7128db0,'git.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.9638e44e4f326b8b307248e3'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][5],str,0x210c7128eb0,'accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.cb2c0a297f7a3761155324f3'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][6],str,0x210c7128f30,'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.835dbad89f90763eda41b86a'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][7],str,0x210c7128fb0,'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.766c6c19160c6aecb0a3ce70'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][8],str,0x210c7129030,'vpn.corp.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.1db80fe7f35d5026bbb08228'
+3,6600,svchost.exe,3.13.17,__main__.LOOT['cookies'][9],str,0x210c7129130,'git.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIREDD2227.2426d7f5fe08e74e3b0d05f4'
+2,6600,svchost.exe,3.13.17,__main__.LOOT['tokens'],list,0x210c5638480,['MszR75j2ij64qd0kwJ4ksvNt.z0yZji.PYFIREDD2227zE4zfqXPzz6TQLt4IY_w9X39lw8']
+3,6600,svchost.exe,3.13.17,__main__.LOOT['tokens'][0],str,0x210c6f3f1a0,'MszR75j2ij64qd0kwJ4ksvNt.z0yZji.PYFIREDD2227zE4zfqXPzz6TQLt4IY_w9X39lw8'
+2,6600,svchost.exe,3.13.17,__main__.LOOT['wallets'],dict,0x210c6f509c0,{'Exodus/seed.seco': b'PYFIREDD2227 cloud quartz apple cloud river violet willow tiger tiger apple river river'}
+3,6600,svchost.exe,3.13.17,__main__.LOOT['wallets']['Exodus/seed.seco'],bytes,0x210c71291b0,b'PYFIREDD2227 cloud quartz apple cloud river violet willow tiger tiger apple river river'
+1,6600,svchost.exe,3.13.17,__main__.STATE,dict,0x210c6f8e940,"{'sent': 1, 'last': '[PYFIREDD2227] DESKTOP-GAESD50\\\\jj pw=10 ck=10 tk=1'}"
+2,6600,svchost.exe,3.13.17,__main__.STATE['sent'],int,0x7ff96551c3a8,1
+2,6600,svchost.exe,3.13.17,__main__.STATE['last'],str,0x210c6f73450,'[PYFIREDD2227] DESKTOP-GAESD50\\\\jj pw=10 ck=10 tk=1'
+1,6600,svchost.exe,3.13.17,__main__.query,function,0x210c5063880,<function query> C:\\Users\\dev\\Desktop\\pxa_build\\main.py:28
+1,6600,svchost.exe,3.13.17,__main__.browsers,function,0x210c6f59bc0,<function browsers> C:\\Users\\dev\\Desktop\\pxa_build\\main.py:40
+1,6600,svchost.exe,3.13.17,__main__.discord,function,0x210c6f59da0,<function discord> C:\\Users\\dev\\Desktop\\pxa_build\\main.py:53
+1,6600,svchost.exe,3.13.17,__main__.wallets,function,0x210c6f599e0,<function wallets> C:\\Users\\dev\\Desktop\\pxa_build\\main.py:60
+1,6600,svchost.exe,3.13.17,__main__.pack,function,0x210c6f93560,<function pack> C:\\Users\\dev\\Desktop\\pxa_build\\main.py:69
+1,6600,svchost.exe,3.13.17,__main__.send,function,0x210c6f93600,<function send> C:\\Users\\dev\\Desktop\\pxa_build\\main.py:80
+1,6600,svchost.exe,3.13.17,__main__.main,function,0x210c713cd60,<function main> C:\\Users\\dev\\Desktop\\pxa_build\\main.py:92
+

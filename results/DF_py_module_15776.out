@@ -1,0 +1,24 @@
+Generation 0 at address: 0x8b52b0 has 55 objects.
+Generation 1 at address: 0x8b52c8 has 0 objects.
+Generation 2 at address: 0x8b52e0 has 1811 objects.
+Error reconstructing code object at 0x0: Page Fault at entry 0x0 in table page table
+Failed to reconstruct code object at 0x0
+Error reconstructing code object at 0x0: Page Fault at entry 0x0 in table page table
+Error reconstructing code object at 0x0: Page Fault at entry 0x0 in table page table
+Failed to reconstruct code object at 0x0
+Error reconstructing code object at 0x0: Page Fault at entry 0x0 in table page table
+Total plugin execution time: 33.2420 seconds
+TreeDepth,PID,Module Name,    Package,Initializing,Path
+0,15776,builtins            ,          ,Unknown   ,None
+0,15776,base64              ,          ,False     ,/usr/lib/python3.8/base64.py
+0,15776,ctypes              ,ctypes    ,False     ,/usr/lib/python3.8/ctypes/__init__.py
+0,15776,gc                  ,          ,False     ,None
+0,15776,json                ,json      ,False     ,/usr/lib/python3.8/json/__init__.py
+0,15776,marshal             ,          ,False     ,None
+0,15776,os                  ,          ,False     ,/usr/lib/python3.8/os.py
+0,15776,sys                 ,          ,Unknown   ,None
+0,15776,time                ,          ,False     ,None
+0,15776,types               ,          ,False     ,/usr/lib/python3.8/types.py
+0,15776,pyft015776_hooked_2_4,None      ,False     ,None
+0,15776,---------------     ,---------------,---------------,---------------
+

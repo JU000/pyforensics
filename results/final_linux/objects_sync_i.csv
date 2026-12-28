@@ -1,0 +1,8 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,1562,dbus-broker,3.15.2,__main__.job,Job,0x75767ae7a270,<Job object 0x75767ae7a270>
+1,1562,dbus-broker,3.15.2,__main__.job.c2,str,0x75767b34a610,'https://sync.pyfir.invalid/put/pyfiri610cb9'
+1,1562,dbus-broker,3.15.2,__main__.job.campaign,str,0x75767b3bd8b0,'PYFIRI610CB9'
+1,1562,dbus-broker,3.15.2,__main__.job.rounds,int,0xaafcf0,2
+1,1562,dbus-broker,3.15.2,__main__.job.sizes,list,0x75767b310c00,[838]
+2,1562,dbus-broker,3.15.2,__main__.job.sizes[0],int,0xab6570,838
+

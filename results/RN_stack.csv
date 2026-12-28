@@ -1,0 +1,591 @@
+TreeDepth,PID,Process,Version,TID,Index,Frame,Origin,Function,File,Line,Variable,Kind,Value
+0,5254,kworker,3.8.20,5260,0,0x7fade4000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,,,
+1,5254,kworker,3.8.20,5260,0,0x7fade4000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,self,local,"Condition(_lock=<object 0x7fade8eca780 type@0x88eec0>, acquire=<builtin_function_or_method object 0x7fade8f3a180>, release=<builtin_function_or_method object 0x7fade8f3a0e0>, _waiters=<object 0x7fade8ecc460 type@0x89f820>)"
+1,5254,kworker,3.8.20,5260,0,0x7fade4000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,timeout,local,None
+1,5254,kworker,3.8.20,5260,0,0x7fade4000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,waiter,local,<object 0x7fade8edb360 type@0x88eec0>
+1,5254,kworker,3.8.20,5260,0,0x7fade4000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,saved_state,local,None
+1,5254,kworker,3.8.20,5260,0,0x7fade4000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,gotit,local,False
+0,5254,kworker,3.8.20,5260,1,0x7fade8ee2040,thread,wait,/usr/lib/python3.8/threading.py,558,,,
+1,5254,kworker,3.8.20,5260,1,0x7fade8ee2040,thread,wait,/usr/lib/python3.8/threading.py,558,self,local,"Event(_cond=Condition(_lock=<object 0x7fade8eca780 type@0x88eec0>, acquire=<builtin_function_or_method object 0x7fade8f3a180>, release=<builtin_function_or_method object 0x7fade8f3a0e0>, _waiters=<object 0x7fade8ecc460 type@0x89f820>), _flag=False)"
+1,5254,kworker,3.8.20,5260,1,0x7fade8ee2040,thread,wait,/usr/lib/python3.8/threading.py,558,timeout,local,None
+1,5254,kworker,3.8.20,5260,1,0x7fade8ee2040,thread,wait,/usr/lib/python3.8/threading.py,558,signaled,local,False
+0,5254,kworker,3.8.20,5260,2,0x7fade8f13e40,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5254,kworker,3.8.20,5260,2,0x7fade8f13e40,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5254,kworker,3.8.20,5260,2,0x7fade8f13e40,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005254_note'
+1,5254,kworker,3.8.20,5260,2,0x7fade8f13e40,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005254-WORKER-5'
+1,5254,kworker,3.8.20,5260,2,0x7fade8f13e40,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5254,kworker,3.8.20,5260,3,0x7fade8f13c80,thread,run,/usr/lib/python3.8/threading.py,870,,,
+1,5254,kworker,3.8.20,5260,3,0x7fade8f13c80,thread,run,/usr/lib/python3.8/threading.py,870,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005254_note'), _kwargs={}, _daemonic=True, _ident=140384913848000, _native_id=5260, _tstate_lock=<object 0x7fade8edb540 type@0x88eec0>, …)"
+0,5254,kworker,3.8.20,5260,4,0x7fade936a040,thread,_bootstrap_inner,/usr/lib/python3.8/threading.py,932,,,
+1,5254,kworker,3.8.20,5260,4,0x7fade936a040,thread,_bootstrap_inner,/usr/lib/python3.8/threading.py,932,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005254_note'), _kwargs={}, _daemonic=True, _ident=140384913848000, _native_id=5260, _tstate_lock=<object 0x7fade8edb540 type@0x88eec0>, …)"
+0,5254,kworker,3.8.20,5260,5,0x7fade8f13ac0,thread,_bootstrap,/usr/lib/python3.8/threading.py,890,,,
+1,5254,kworker,3.8.20,5260,5,0x7fade8f13ac0,thread,_bootstrap,/usr/lib/python3.8/threading.py,890,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005254_note'), _kwargs={}, _daemonic=True, _ident=140384913848000, _native_id=5260, _tstate_lock=<object 0x7fade8edb540 type@0x88eec0>, …)"
+0,5254,kworker,3.8.20,5254,0,0x7fade93c3640,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5254,kworker,3.8.20,0,0,0x7fade8edea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5254,kworker,3.8.20,0,0,0x7fade8edea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5254,kworker,3.8.20,0,0,0x7fade8edea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005254_gen'
+1,5254,kworker,3.8.20,0,0,0x7fade8edea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5254,kworker,3.8.20,0,1,0x7fade8ee0040,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5254,kworker,3.8.20,0,1,0x7fade8ee0040,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005254'
+1,5254,kworker,3.8.20,0,1,0x7fade8ee0040,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005254_coro'
+0,5254,kworker,3.8.20,0,2,0x7fade8ee19a0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,,,
+1,5254,kworker,3.8.20,0,2,0x7fade8ee19a0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7fade8eca490>
+0,5256,python3.12,3.9.25,5263,0,0x714f98000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,,,
+1,5256,python3.12,3.9.25,5263,0,0x714f98000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,self,local,"Condition(_lock=<object 0x714f9f31cba0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x714f9f3337c0>, release=<builtin_function_or_method object 0x714f9f333810>, _waiters=<object 0x714f9f326460 type@0x8e1c40>)"
+1,5256,python3.12,3.9.25,5263,0,0x714f98000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,timeout,local,None
+1,5256,python3.12,3.9.25,5263,0,0x714f98000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,waiter,local,<object 0x714f9f32a960 type@0x8d3800>
+1,5256,python3.12,3.9.25,5263,0,0x714f98000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,saved_state,local,None
+1,5256,python3.12,3.9.25,5263,0,0x714f98000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,gotit,local,False
+0,5256,python3.12,3.9.25,5263,1,0x714f9f3389a0,thread,wait,/usr/lib/python3.9/threading.py,581,,,
+1,5256,python3.12,3.9.25,5263,1,0x714f9f3389a0,thread,wait,/usr/lib/python3.9/threading.py,581,self,local,"Event(_cond=Condition(_lock=<object 0x714f9f31cba0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x714f9f3337c0>, release=<builtin_function_or_method object 0x714f9f333810>, _waiters=<object 0x714f9f326460 type@0x8e1c40>), _flag=False)"
+1,5256,python3.12,3.9.25,5263,1,0x714f9f3389a0,thread,wait,/usr/lib/python3.9/threading.py,581,timeout,local,None
+1,5256,python3.12,3.9.25,5263,1,0x714f9f3389a0,thread,wait,/usr/lib/python3.9/threading.py,581,signaled,local,False
+0,5256,python3.12,3.9.25,5263,2,0x714f9f339580,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5256,python3.12,3.9.25,5263,2,0x714f9f339580,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5256,python3.12,3.9.25,5263,2,0x714f9f339580,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005256_note'
+1,5256,python3.12,3.9.25,5263,2,0x714f9f339580,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005256-WORKER-5'
+1,5256,python3.12,3.9.25,5263,2,0x714f9f339580,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5256,python3.12,3.9.25,5263,3,0x714f9f3393c0,thread,run,/usr/lib/python3.9/threading.py,917,,,
+1,5256,python3.12,3.9.25,5263,3,0x714f9f3393c0,thread,run,/usr/lib/python3.9/threading.py,917,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005256_note'), _kwargs={}, _daemonic=True, _ident=124586787149504, _native_id=5263, _tstate_lock=<object 0x714f9f32a930 type@0x8d3800>, …)"
+0,5256,python3.12,3.9.25,5263,4,0x714f9f33d040,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,,,
+1,5256,python3.12,3.9.25,5263,4,0x714f9f33d040,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005256_note'), _kwargs={}, _daemonic=True, _ident=124586787149504, _native_id=5263, _tstate_lock=<object 0x714f9f32a930 type@0x8d3800>, …)"
+0,5256,python3.12,3.9.25,5263,5,0x714f9f339200,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,,,
+1,5256,python3.12,3.9.25,5263,5,0x714f9f339200,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005256_note'), _kwargs={}, _daemonic=True, _ident=124586787149504, _native_id=5263, _tstate_lock=<object 0x714f9f32a930 type@0x8d3800>, …)"
+0,5256,python3.12,3.9.25,5256,0,0x1f5cb500,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5256,python3.12,3.9.25,0,0,0x714f9f33b8b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5256,python3.12,3.9.25,0,0,0x714f9f33b8b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5256,python3.12,3.9.25,0,0,0x714f9f33b8b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005256_gen'
+1,5256,python3.12,3.9.25,0,0,0x714f9f33b8b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5256,python3.12,3.9.25,0,1,0x714f9f3376c0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5256,python3.12,3.9.25,0,1,0x714f9f3376c0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005256'
+1,5256,python3.12,3.9.25,0,1,0x714f9f3376c0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005256_coro'
+0,5256,python3.12,3.9.25,0,2,0x714f9f33a680,generator:suspended,__await__,/home/pyf/inspect_target.py,125,,,
+1,5256,python3.12,3.9.25,0,2,0x714f9f33a680,generator:suspended,__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x714f9f31cd30>
+0,5258,sshd,3.10.22,5264,0,0x7c6740000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,,,
+1,5258,sshd,3.10.22,5264,0,0x7c6740000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,self,local,"Condition(_lock=<_thread.lock object 0x7c6745847240>, acquire=<builtin_function_or_method object 0x7c674583f510>, release=<builtin_function_or_method object 0x7c674583f560>, _waiters=deque?([<_thread.lock object 0x7c6745847440>]))"
+1,5258,sshd,3.10.22,5264,0,0x7c6740000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,timeout,local,None
+1,5258,sshd,3.10.22,5264,0,0x7c6740000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,waiter,local,<_thread.lock object 0x7c6745847440>
+1,5258,sshd,3.10.22,5264,0,0x7c6740000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,saved_state,local,None
+1,5258,sshd,3.10.22,5264,0,0x7c6740000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,gotit,local,False
+0,5258,sshd,3.10.22,5264,1,0x7c6745946650,thread,wait,/usr/lib/python3.10/threading.py,607,,,
+1,5258,sshd,3.10.22,5264,1,0x7c6745946650,thread,wait,/usr/lib/python3.10/threading.py,607,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7c6745847240>, acquire=<builtin_function_or_method object 0x7c674583f510>, release=<builtin_function_or_method object 0x7c674583f560>, _waiters=<deque? 0x7c67459fb4c0 len=1>), _flag=False)"
+1,5258,sshd,3.10.22,5264,1,0x7c6745946650,thread,wait,/usr/lib/python3.10/threading.py,607,timeout,local,None
+1,5258,sshd,3.10.22,5264,1,0x7c6745946650,thread,wait,/usr/lib/python3.10/threading.py,607,signaled,local,False
+0,5258,sshd,3.10.22,5264,2,0x7c67459426c0,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5258,sshd,3.10.22,5264,2,0x7c67459426c0,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5258,sshd,3.10.22,5264,2,0x7c67459426c0,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005258_note'
+1,5258,sshd,3.10.22,5264,2,0x7c67459426c0,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005258-WORKER-5'
+1,5258,sshd,3.10.22,5264,2,0x7c67459426c0,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5258,sshd,3.10.22,5264,3,0x7c6745942500,thread,run,/usr/lib/python3.10/threading.py,953,,,
+1,5258,sshd,3.10.22,5264,3,0x7c6745942500,thread,run,/usr/lib/python3.10/threading.py,953,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005258_note'), _kwargs={}, _daemonic=True, _ident=136782989489856, _native_id=5264, _tstate_lock=<_thread.lock object 0x7c6745847400>, …)"
+0,5258,sshd,3.10.22,5264,4,0x7c6745bbeec0,thread,_bootstrap_inner,/usr/lib/python3.10/threading.py,1016,,,
+1,5258,sshd,3.10.22,5264,4,0x7c6745bbeec0,thread,_bootstrap_inner,/usr/lib/python3.10/threading.py,1016,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005258_note'), _kwargs={}, _daemonic=True, _ident=136782989489856, _native_id=5264, _tstate_lock=<_thread.lock object 0x7c6745847400>, …)"
+0,5258,sshd,3.10.22,5264,5,0x7c6745963490,thread,_bootstrap,/usr/lib/python3.10/threading.py,973,,,
+1,5258,sshd,3.10.22,5264,5,0x7c6745963490,thread,_bootstrap,/usr/lib/python3.10/threading.py,973,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005258_note'), _kwargs={}, _daemonic=True, _ident=136782989489856, _native_id=5264, _tstate_lock=<_thread.lock object 0x7c6745847400>, …)"
+0,5258,sshd,3.10.22,5258,0,0x7c6745b29c40,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5258,sshd,3.10.22,0,0,0x7c6745856740,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5258,sshd,3.10.22,0,0,0x7c6745856740,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5258,sshd,3.10.22,0,0,0x7c6745856740,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005258_gen'
+1,5258,sshd,3.10.22,0,0,0x7c6745856740,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5258,sshd,3.10.22,0,1,0x7c67458568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5258,sshd,3.10.22,0,1,0x7c67458568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005258'
+1,5258,sshd,3.10.22,0,1,0x7c67458568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005258_coro'
+0,5258,sshd,3.10.22,0,2,0x7c674599a5c0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,,,
+1,5258,sshd,3.10.22,0,2,0x7c674599a5c0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7c67458480a0>
+0,5261,rsyslogd,3.11.18,5267,0,0x7f06e9c172a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,,,
+1,5261,rsyslogd,3.11.18,5267,0,0x7f06e9c172a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,self,local,"Condition(_lock=<_thread.lock object 0x7f06e94f5740>, acquire=<builtin_function_or_method object 0x7f06e94ea980>, release=<builtin_function_or_method object 0x7f06e94ea9d0>, _waiters=deque?([<_thread.lock object 0x7f06e94f5ac0>]))"
+1,5261,rsyslogd,3.11.18,5267,0,0x7f06e9c172a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,timeout,local,None
+1,5261,rsyslogd,3.11.18,5267,0,0x7f06e9c172a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,waiter,local,<_thread.lock object 0x7f06e94f5ac0>
+1,5261,rsyslogd,3.11.18,5267,0,0x7f06e9c172a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,saved_state,local,None
+1,5261,rsyslogd,3.11.18,5267,0,0x7f06e9c172a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,gotit,local,False
+0,5261,rsyslogd,3.11.18,5267,1,0x7f06e9c17210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,,,
+1,5261,rsyslogd,3.11.18,5267,1,0x7f06e9c17210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7f06e94f5740>, acquire=<builtin_function_or_method object 0x7f06e94ea980>, release=<builtin_function_or_method object 0x7f06e94ea9d0>, _waiters=<deque? 0x7f06e9489c60 len=1>), _flag=False)"
+1,5261,rsyslogd,3.11.18,5267,1,0x7f06e9c17210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,timeout,local,None
+1,5261,rsyslogd,3.11.18,5267,1,0x7f06e9c17210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,signaled,local,False
+0,5261,rsyslogd,3.11.18,5267,2,0x7f06e9c17188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5261,rsyslogd,3.11.18,5267,2,0x7f06e9c17188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5261,rsyslogd,3.11.18,5267,2,0x7f06e9c17188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005261_note'
+1,5261,rsyslogd,3.11.18,5267,2,0x7f06e9c17188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005261-WORKER-5'
+1,5261,rsyslogd,3.11.18,5267,2,0x7f06e9c17188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5261,rsyslogd,3.11.18,5267,3,0x7f06e9c17110,thread,Thread.run,/usr/lib/python3.11/threading.py,982,,,
+1,5261,rsyslogd,3.11.18,5267,3,0x7f06e9c17110,thread,Thread.run,/usr/lib/python3.11/threading.py,982,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005261_note'), _kwargs={}, _daemonic=True, _ident=139667659814592, _native_id=5267, _tstate_lock=<_thread.lock object 0x7f06e94f5a80>, …)"
+0,5261,rsyslogd,3.11.18,5267,4,0x7f06e9c17090,thread,Thread._bootstrap_inner,/usr/lib/python3.11/threading.py,1045,,,
+1,5261,rsyslogd,3.11.18,5267,4,0x7f06e9c17090,thread,Thread._bootstrap_inner,/usr/lib/python3.11/threading.py,1045,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005261_note'), _kwargs={}, _daemonic=True, _ident=139667659814592, _native_id=5267, _tstate_lock=<_thread.lock object 0x7f06e94f5a80>, …)"
+0,5261,rsyslogd,3.11.18,5267,5,0x7f06e9c17020,thread,Thread._bootstrap,/usr/lib/python3.11/threading.py,1002,,,
+1,5261,rsyslogd,3.11.18,5267,5,0x7f06e9c17020,thread,Thread._bootstrap,/usr/lib/python3.11/threading.py,1002,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005261_note'), _kwargs={}, _daemonic=True, _ident=139667659814592, _native_id=5267, _tstate_lock=<_thread.lock object 0x7f06e94f5a80>, …)"
+0,5261,rsyslogd,3.11.18,5261,0,0x7f06e9e48020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5261,rsyslogd,3.11.18,0,0,0x7f06e946fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5261,rsyslogd,3.11.18,0,0,0x7f06e946fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5261,rsyslogd,3.11.18,0,0,0x7f06e946fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005261_gen'
+1,5261,rsyslogd,3.11.18,0,0,0x7f06e946fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5261,rsyslogd,3.11.18,0,1,0x7f06e946fa40,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5261,rsyslogd,3.11.18,0,1,0x7f06e946fa40,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005261'
+1,5261,rsyslogd,3.11.18,0,1,0x7f06e946fa40,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005261_coro'
+0,5261,rsyslogd,3.11.18,0,2,0x7f06e9937990,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5261,rsyslogd,3.11.18,0,2,0x7f06e9937990,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7f06e94f5650>
+0,5265,cron,3.12.3,5270,0,0x7120f2a1d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,,,
+1,5265,cron,3.12.3,5270,0,0x7120f2a1d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,self,local,"Condition(_lock=<_thread.lock object 0x7120f22fde40>, acquire=<builtin_function_or_method object 0x7120f22f9490>, release=<builtin_function_or_method object 0x7120f22f9850>, _waiters=deque([<_thread.lock object 0x7120f22fda80>]))"
+1,5265,cron,3.12.3,5270,0,0x7120f2a1d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,timeout,local,None
+1,5265,cron,3.12.3,5270,0,0x7120f2a1d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,waiter,local,<_thread.lock object 0x7120f22fda80>
+1,5265,cron,3.12.3,5270,0,0x7120f2a1d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,saved_state,local,None
+1,5265,cron,3.12.3,5270,0,0x7120f2a1d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,gotit,local,False
+0,5265,cron,3.12.3,5270,1,0x7120f2a1d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,,,
+1,5265,cron,3.12.3,5270,1,0x7120f2a1d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7120f22fde40>, acquire=<builtin_function_or_method object 0x7120f22f9490>, release=<builtin_function_or_method object 0x7120f22f9850>, _waiters=<deque 0x7120f221ca90 len=1>), _flag=False)"
+1,5265,cron,3.12.3,5270,1,0x7120f2a1d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,timeout,local,None
+1,5265,cron,3.12.3,5270,1,0x7120f2a1d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,signaled,local,False
+0,5265,cron,3.12.3,5270,2,0x7120f2a1d188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5265,cron,3.12.3,5270,2,0x7120f2a1d188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5265,cron,3.12.3,5270,2,0x7120f2a1d188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005265_note'
+1,5265,cron,3.12.3,5270,2,0x7120f2a1d188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005265-WORKER-5'
+1,5265,cron,3.12.3,5270,2,0x7120f2a1d188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5265,cron,3.12.3,5270,3,0x7120f2a1d110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,,,
+1,5265,cron,3.12.3,5270,3,0x7120f2a1d110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005265_note'), _kwargs={}, _daemonic=True, _ident=124386314024640, _native_id=5270, _tstate_lock=<_thread.lock object 0x7120f22fcac0>, …)"
+0,5265,cron,3.12.3,5270,4,0x7120f2a1d090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,,,
+1,5265,cron,3.12.3,5270,4,0x7120f2a1d090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005265_note'), _kwargs={}, _daemonic=True, _ident=124386314024640, _native_id=5270, _tstate_lock=<_thread.lock object 0x7120f22fcac0>, …)"
+0,5265,cron,3.12.3,5270,5,0x7120f2a1d020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,,,
+1,5265,cron,3.12.3,5270,5,0x7120f2a1d020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005265_note'), _kwargs={}, _daemonic=True, _ident=124386314024640, _native_id=5270, _tstate_lock=<_thread.lock object 0x7120f22fcac0>, …)"
+0,5265,cron,3.12.3,5265,0,0x7120f2d07020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5265,cron,3.12.3,0,0,0x7120f22ae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5265,cron,3.12.3,0,0,0x7120f22ae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5265,cron,3.12.3,0,0,0x7120f22ae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005265_gen'
+1,5265,cron,3.12.3,0,0,0x7120f22ae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5265,cron,3.12.3,0,1,0x7120f22ae378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5265,cron,3.12.3,0,1,0x7120f22ae378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005265'
+1,5265,cron,3.12.3,0,1,0x7120f22ae378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005265_coro'
+0,5265,cron,3.12.3,0,2,0x7120f2aa7d48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5265,cron,3.12.3,0,2,0x7120f2aa7d48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7120f22e9d00>
+0,5268,dbus-daemon,3.13.18,5271,0,0x763b510182a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,,,
+1,5268,dbus-daemon,3.13.18,5271,0,0x763b510182a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,self,local,"Condition(_lock=<_thread.lock object 0x763b507f1a90>, acquire=<builtin_function_or_method object 0x763b507e56c0>, release=<builtin_function_or_method object 0x763b507e5620>, _waiters=deque([<_thread.lock object 0x763b507f1d50>]))"
+1,5268,dbus-daemon,3.13.18,5271,0,0x763b510182a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,timeout,local,None
+1,5268,dbus-daemon,3.13.18,5271,0,0x763b510182a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,waiter,local,<_thread.lock object 0x763b507f1d50>
+1,5268,dbus-daemon,3.13.18,5271,0,0x763b510182a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,saved_state,local,None
+1,5268,dbus-daemon,3.13.18,5271,0,0x763b510182a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,gotit,local,False
+0,5268,dbus-daemon,3.13.18,5271,1,0x763b51018210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,,,
+1,5268,dbus-daemon,3.13.18,5271,1,0x763b51018210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x763b507f1a90>, acquire=<builtin_function_or_method object 0x763b507e56c0>, release=<builtin_function_or_method object 0x763b507e5620>, _waiters=<deque 0x763b507657b0 len=1>), _flag=False)"
+1,5268,dbus-daemon,3.13.18,5271,1,0x763b51018210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,timeout,local,None
+1,5268,dbus-daemon,3.13.18,5271,1,0x763b51018210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,signaled,local,False
+0,5268,dbus-daemon,3.13.18,5271,2,0x763b51018188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5268,dbus-daemon,3.13.18,5271,2,0x763b51018188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5268,dbus-daemon,3.13.18,5271,2,0x763b51018188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005268_note'
+1,5268,dbus-daemon,3.13.18,5271,2,0x763b51018188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005268-WORKER-5'
+1,5268,dbus-daemon,3.13.18,5271,2,0x763b51018188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5268,dbus-daemon,3.13.18,5271,3,0x763b51018110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,,,
+1,5268,dbus-daemon,3.13.18,5271,3,0x763b51018110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005268_note'), _kwargs={}, _daemonic=True, _ident=129997123614400, _native_id=5271, _handle=<_thread._ThreadHandle object 0x763b510fde40>, …)"
+0,5268,dbus-daemon,3.13.18,5271,4,0x763b51018090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,,,
+1,5268,dbus-daemon,3.13.18,5271,4,0x763b51018090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005268_note'), _kwargs={}, _daemonic=True, _ident=129997123614400, _native_id=5271, _handle=<_thread._ThreadHandle object 0x763b510fde40>, …)"
+0,5268,dbus-daemon,3.13.18,5271,5,0x763b51018020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,,,
+1,5268,dbus-daemon,3.13.18,5271,5,0x763b51018020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005268_note'), _kwargs={}, _daemonic=True, _ident=129997123614400, _native_id=5271, _handle=<_thread._ThreadHandle object 0x763b510fde40>, …)"
+0,5268,dbus-daemon,3.13.18,5268,0,0x763b512d5020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5268,dbus-daemon,3.13.18,0,0,0x763b507ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5268,dbus-daemon,3.13.18,0,0,0x763b507ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5268,dbus-daemon,3.13.18,0,0,0x763b507ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005268_gen'
+1,5268,dbus-daemon,3.13.18,0,0,0x763b507ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5268,dbus-daemon,3.13.18,0,1,0x763b507aec68,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,,,
+1,5268,dbus-daemon,3.13.18,0,1,0x763b507aec68,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005268'
+1,5268,dbus-daemon,3.13.18,0,1,0x763b507aec68,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005268_coro'
+0,5268,dbus-daemon,3.13.18,0,2,0x763b5071d708,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5268,dbus-daemon,3.13.18,0,2,0x763b5071d708,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x763b507ec2f0>
+0,5272,agetty,3.14.10,5278,0,0x7e5e9a8fc2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,,,
+1,5272,agetty,3.14.10,5278,0,0x7e5e9a8fc2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,self,local,"Condition(_lock=<_thread.lock object 0x7e5e9a39c710>, _waiters=deque([<_thread.lock object 0x7e5e9a39c910>]), acquire=<builtin_function_or_method object 0x7e5e9a38dc10>, locked=<builtin_function_or_method object 0x7e5e9a38e7f0>, release=<builtin_function_or_method object 0x7e5e9a38e5c0>)"
+1,5272,agetty,3.14.10,5278,0,0x7e5e9a8fc2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,timeout,local,None
+1,5272,agetty,3.14.10,5278,0,0x7e5e9a8fc2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,waiter,local,<_thread.lock object 0x7e5e9a39c910>
+1,5272,agetty,3.14.10,5278,0,0x7e5e9a8fc2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,saved_state,local,None
+1,5272,agetty,3.14.10,5278,0,0x7e5e9a8fc2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,gotit,local,False
+0,5272,agetty,3.14.10,5278,1,0x7e5e9a8fc238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,,,
+1,5272,agetty,3.14.10,5278,1,0x7e5e9a8fc238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7e5e9a39c710>, _waiters=<deque 0x7e5e9a341300 len=1>, acquire=<builtin_function_or_method object 0x7e5e9a38dc10>, locked=<builtin_function_or_method object 0x7e5e9a38e7f0>, release=<builtin_function_or_method object 0x7e5e9a38e5c0>), _flag=False)"
+1,5272,agetty,3.14.10,5278,1,0x7e5e9a8fc238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,timeout,local,None
+1,5272,agetty,3.14.10,5278,1,0x7e5e9a8fc238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,signaled,local,False
+0,5272,agetty,3.14.10,5278,2,0x7e5e9a8fc1a8,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5272,agetty,3.14.10,5278,2,0x7e5e9a8fc1a8,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5272,agetty,3.14.10,5278,2,0x7e5e9a8fc1a8,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005272_note'
+1,5272,agetty,3.14.10,5278,2,0x7e5e9a8fc1a8,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005272-WORKER-5'
+1,5272,agetty,3.14.10,5278,2,0x7e5e9a8fc1a8,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5272,agetty,3.14.10,5278,3,0x7e5e9a8fc128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,,,
+1,5272,agetty,3.14.10,5278,3,0x7e5e9a8fc128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,self,local,"Thread(_args=(5, 'PYFO005272_note'), _context=<object 0x7e5e9a39c840 type@0xa18900>, _daemonic=True, _ident=138944778860224, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x7e5e9a9b0450>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x7e5e9a9d8310>, old_sys_excepthook=<builtin_function_or_method object 0x7e5e9a9a1850>, sys_exc_info=<builtin_function_or_method object 0x7e5e9a9a1800>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5272,agetty,3.14.10,5278,4,0x7e5e9a8fc098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,,,
+1,5272,agetty,3.14.10,5278,4,0x7e5e9a8fc098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,self,local,"Thread(_args=(5, 'PYFO005272_note'), _context=<object 0x7e5e9a39c840 type@0xa18900>, _daemonic=True, _ident=138944778860224, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x7e5e9a9b0450>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x7e5e9a9d8310>, old_sys_excepthook=<builtin_function_or_method object 0x7e5e9a9a1850>, sys_exc_info=<builtin_function_or_method object 0x7e5e9a9a1800>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5272,agetty,3.14.10,5278,5,0x7e5e9a8fc020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,,,
+1,5272,agetty,3.14.10,5278,5,0x7e5e9a8fc020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,self,local,"Thread(_args=(5, 'PYFO005272_note'), _context=<object 0x7e5e9a39c840 type@0xa18900>, _daemonic=True, _ident=138944778860224, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x7e5e9a9b0450>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x7e5e9a9d8310>, old_sys_excepthook=<builtin_function_or_method object 0x7e5e9a9a1850>, sys_exc_info=<builtin_function_or_method object 0x7e5e9a9a1800>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5272,agetty,3.14.10,5272,0,0x7e5e9ae1a020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5272,agetty,3.14.10,0,0,0x7e5e9a365e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5272,agetty,3.14.10,0,0,0x7e5e9a365e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5272,agetty,3.14.10,0,0,0x7e5e9a365e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005272_gen'
+1,5272,agetty,3.14.10,0,0,0x7e5e9a365e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5272,agetty,3.14.10,0,1,0x7e5e9a366038,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,,,
+1,5272,agetty,3.14.10,0,1,0x7e5e9a366038,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005272'
+1,5272,agetty,3.14.10,0,1,0x7e5e9a366038,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005272_coro'
+0,5272,agetty,3.14.10,0,2,0x7e5e9a4c4e08,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5272,agetty,3.14.10,0,2,0x7e5e9a4c4e08,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7e5e9a384d70>
+0,5274,chronyd,3.15.2,5280,0,0x74e81585b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,,,
+1,5274,chronyd,3.15.2,5280,0,0x74e81585b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,self,local,"Condition(_lock=<_thread.lock object 0x74e814f8c9d0>, _waiters=deque([<_thread.lock object 0x74e814f8cc10>]), acquire=<builtin_function_or_method object 0x74e814f4bfb0>, locked=<builtin_function_or_method object 0x74e814f15c10>, release=<builtin_function_or_method object 0x74e814f15d50>)"
+1,5274,chronyd,3.15.2,5280,0,0x74e81585b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,timeout,local,None
+1,5274,chronyd,3.15.2,5280,0,0x74e81585b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,waiter,local,<_thread.lock object 0x74e814f8cc10>
+1,5274,chronyd,3.15.2,5280,0,0x74e81585b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,saved_state,local,None
+1,5274,chronyd,3.15.2,5280,0,0x74e81585b2d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,gotit,local,False
+0,5274,chronyd,3.15.2,5280,1,0x74e81585b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,,,
+1,5274,chronyd,3.15.2,5280,1,0x74e81585b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x74e814f8c9d0>, _waiters=<deque 0x74e815049a80 len=1>, acquire=<builtin_function_or_method object 0x74e814f4bfb0>, locked=<builtin_function_or_method object 0x74e814f15c10>, release=<builtin_function_or_method object 0x74e814f15d50>), _flag=False)"
+1,5274,chronyd,3.15.2,5280,1,0x74e81585b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,timeout,local,None
+1,5274,chronyd,3.15.2,5280,1,0x74e81585b238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,signaled,local,False
+0,5274,chronyd,3.15.2,5280,2,0x74e81585b1a8,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5274,chronyd,3.15.2,5280,2,0x74e81585b1a8,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5274,chronyd,3.15.2,5280,2,0x74e81585b1a8,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005274_note'
+1,5274,chronyd,3.15.2,5280,2,0x74e81585b1a8,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005274-WORKER-5'
+1,5274,chronyd,3.15.2,5280,2,0x74e81585b1a8,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5274,chronyd,3.15.2,5280,3,0x74e81585b128,thread,Thread.run,/usr/lib/python3.15/threading.py,1161,,,
+1,5274,chronyd,3.15.2,5280,3,0x74e81585b128,thread,Thread.run,/usr/lib/python3.15/threading.py,1161,self,local,"Thread(_args=(5, 'PYFO005274_note'), _context=<object 0x74e814f8cb40 type@0xa57ac0>, _daemonic=True, _ident=128540132505280, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x74e8155ad3a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x74e8155d4ea0>, old_sys_excepthook=<builtin_function_or_method object 0x74e8155a2750>, sys_exc_info=<builtin_function_or_method object 0x74e8155a2700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5274,chronyd,3.15.2,5280,4,0x74e81585b098,thread,Thread._bootstrap_inner,/usr/lib/python3.15/threading.py,1219,,,
+1,5274,chronyd,3.15.2,5280,4,0x74e81585b098,thread,Thread._bootstrap_inner,/usr/lib/python3.15/threading.py,1219,self,local,"Thread(_args=(5, 'PYFO005274_note'), _context=<object 0x74e814f8cb40 type@0xa57ac0>, _daemonic=True, _ident=128540132505280, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x74e8155ad3a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x74e8155d4ea0>, old_sys_excepthook=<builtin_function_or_method object 0x74e8155a2750>, sys_exc_info=<builtin_function_or_method object 0x74e8155a2700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5274,chronyd,3.15.2,5280,5,0x74e81585b020,thread,Thread._bootstrap,/usr/lib/python3.15/threading.py,1181,,,
+1,5274,chronyd,3.15.2,5280,5,0x74e81585b020,thread,Thread._bootstrap,/usr/lib/python3.15/threading.py,1181,self,local,"Thread(_args=(5, 'PYFO005274_note'), _context=<object 0x74e814f8cb40 type@0xa57ac0>, _daemonic=True, _ident=128540132505280, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x74e8155ad3a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x74e8155d4ea0>, old_sys_excepthook=<builtin_function_or_method object 0x74e8155a2750>, sys_exc_info=<builtin_function_or_method object 0x74e8155a2700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5274,chronyd,3.15.2,5274,0,0x74e815a99020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5274,chronyd,3.15.2,0,0,0x74e814f359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5274,chronyd,3.15.2,0,0,0x74e814f359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5274,chronyd,3.15.2,0,0,0x74e814f359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005274_gen'
+1,5274,chronyd,3.15.2,0,0,0x74e814f359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5274,chronyd,3.15.2,0,1,0x74e815091e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,,,
+1,5274,chronyd,3.15.2,0,1,0x74e815091e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005274'
+1,5274,chronyd,3.15.2,0,1,0x74e815091e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005274_coro'
+0,5274,chronyd,3.15.2,0,2,0x74e81554bc88,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5274,chronyd,3.15.2,0,2,0x74e81554bc88,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x74e814f5c440>
+0,5276,atd,3.10.22,5279,0,0x7b2db8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,,,
+1,5276,atd,3.10.22,5279,0,0x7b2db8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,self,local,"Condition(_lock=<_thread.lock object 0x7b2dc0947240>, acquire=<builtin_function_or_method object 0x7b2dc093f510>, release=<builtin_function_or_method object 0x7b2dc093f560>, _waiters=deque?([<_thread.lock object 0x7b2dc0947440>]))"
+1,5276,atd,3.10.22,5279,0,0x7b2db8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,timeout,local,None
+1,5276,atd,3.10.22,5279,0,0x7b2db8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,waiter,local,<_thread.lock object 0x7b2dc0947440>
+1,5276,atd,3.10.22,5279,0,0x7b2db8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,saved_state,local,None
+1,5276,atd,3.10.22,5279,0,0x7b2db8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,gotit,local,False
+0,5276,atd,3.10.22,5279,1,0x7b2dc0a46650,thread,wait,/usr/lib/python3.10/threading.py,607,,,
+1,5276,atd,3.10.22,5279,1,0x7b2dc0a46650,thread,wait,/usr/lib/python3.10/threading.py,607,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7b2dc0947240>, acquire=<builtin_function_or_method object 0x7b2dc093f510>, release=<builtin_function_or_method object 0x7b2dc093f560>, _waiters=<deque? 0x7b2dc0afb4c0 len=1>), _flag=False)"
+1,5276,atd,3.10.22,5279,1,0x7b2dc0a46650,thread,wait,/usr/lib/python3.10/threading.py,607,timeout,local,None
+1,5276,atd,3.10.22,5279,1,0x7b2dc0a46650,thread,wait,/usr/lib/python3.10/threading.py,607,signaled,local,False
+0,5276,atd,3.10.22,5279,2,0x7b2dc0a426c0,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5276,atd,3.10.22,5279,2,0x7b2dc0a426c0,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5276,atd,3.10.22,5279,2,0x7b2dc0a426c0,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005276_note'
+1,5276,atd,3.10.22,5279,2,0x7b2dc0a426c0,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005276-WORKER-5'
+1,5276,atd,3.10.22,5279,2,0x7b2dc0a426c0,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5276,atd,3.10.22,5279,3,0x7b2dc0a42500,thread,run,/usr/lib/python3.10/threading.py,953,,,
+1,5276,atd,3.10.22,5279,3,0x7b2dc0a42500,thread,run,/usr/lib/python3.10/threading.py,953,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005276_note'), _kwargs={}, _daemonic=True, _ident=135436434405056, _native_id=5279, _tstate_lock=<_thread.lock object 0x7b2dc0947400>, …)"
+0,5276,atd,3.10.22,5279,4,0x7b2dc0fbeec0,thread,_bootstrap_inner,/usr/lib/python3.10/threading.py,1016,,,
+1,5276,atd,3.10.22,5279,4,0x7b2dc0fbeec0,thread,_bootstrap_inner,/usr/lib/python3.10/threading.py,1016,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005276_note'), _kwargs={}, _daemonic=True, _ident=135436434405056, _native_id=5279, _tstate_lock=<_thread.lock object 0x7b2dc0947400>, …)"
+0,5276,atd,3.10.22,5279,5,0x7b2dc0a63490,thread,_bootstrap,/usr/lib/python3.10/threading.py,973,,,
+1,5276,atd,3.10.22,5279,5,0x7b2dc0a63490,thread,_bootstrap,/usr/lib/python3.10/threading.py,973,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005276_note'), _kwargs={}, _daemonic=True, _ident=135436434405056, _native_id=5279, _tstate_lock=<_thread.lock object 0x7b2dc0947400>, …)"
+0,5276,atd,3.10.22,5276,0,0x7b2dc0f29c40,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5276,atd,3.10.22,0,0,0x7b2dc0956740,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5276,atd,3.10.22,0,0,0x7b2dc0956740,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5276,atd,3.10.22,0,0,0x7b2dc0956740,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005276_gen'
+1,5276,atd,3.10.22,0,0,0x7b2dc0956740,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5276,atd,3.10.22,0,1,0x7b2dc09568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5276,atd,3.10.22,0,1,0x7b2dc09568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005276'
+1,5276,atd,3.10.22,0,1,0x7b2dc09568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005276_coro'
+0,5276,atd,3.10.22,0,2,0x7b2dc0a9a5c0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,,,
+1,5276,atd,3.10.22,0,2,0x7b2dc0a9a5c0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7b2dc09480a0>
+0,5281,node,3.12.16,5309,0,0x7d6c10a152a0,thread,Condition.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,355,,,
+1,5281,node,3.12.16,5309,0,0x7d6c10a152a0,thread,Condition.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,355,self,local,"Condition(_lock=<_thread.lock object 0x7d6c100b1b40>, acquire=<builtin_function_or_method object 0x7d6c100517b0>, release=<builtin_function_or_method object 0x7d6c10051b70>, _waiters=deque([<_thread.lock object 0x7d6c100b0080>]))"
+1,5281,node,3.12.16,5309,0,0x7d6c10a152a0,thread,Condition.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,355,timeout,local,None
+1,5281,node,3.12.16,5309,0,0x7d6c10a152a0,thread,Condition.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,355,waiter,local,<_thread.lock object 0x7d6c100b0080>
+1,5281,node,3.12.16,5309,0,0x7d6c10a152a0,thread,Condition.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,355,saved_state,local,None
+1,5281,node,3.12.16,5309,0,0x7d6c10a152a0,thread,Condition.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,355,gotit,local,False
+0,5281,node,3.12.16,5309,1,0x7d6c10a15210,thread,Event.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,655,,,
+1,5281,node,3.12.16,5309,1,0x7d6c10a15210,thread,Event.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,655,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7d6c100b1b40>, acquire=<builtin_function_or_method object 0x7d6c100517b0>, release=<builtin_function_or_method object 0x7d6c10051b70>, _waiters=<deque 0x7d6c10146110 len=1>), _flag=False)"
+1,5281,node,3.12.16,5309,1,0x7d6c10a15210,thread,Event.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,655,timeout,local,None
+1,5281,node,3.12.16,5309,1,0x7d6c10a15210,thread,Event.wait,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,655,signaled,local,False
+0,5281,node,3.12.16,5309,2,0x7d6c10a15188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5281,node,3.12.16,5309,2,0x7d6c10a15188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5281,node,3.12.16,5309,2,0x7d6c10a15188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005281_note'
+1,5281,node,3.12.16,5309,2,0x7d6c10a15188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005281-WORKER-5'
+1,5281,node,3.12.16,5309,2,0x7d6c10a15188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5281,node,3.12.16,5309,3,0x7d6c10a15110,thread,Thread.run,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,1012,,,
+1,5281,node,3.12.16,5309,3,0x7d6c10a15110,thread,Thread.run,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,1012,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005281_note'), _kwargs={}, _daemonic=True, _ident=137903077058240, _native_id=5309, _tstate_lock=<_thread.lock object 0x7d6c100b00c0>, …)"
+0,5281,node,3.12.16,5309,4,0x7d6c10a15090,thread,Thread._bootstrap_inner,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,1075,,,
+1,5281,node,3.12.16,5309,4,0x7d6c10a15090,thread,Thread._bootstrap_inner,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,1075,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005281_note'), _kwargs={}, _daemonic=True, _ident=137903077058240, _native_id=5309, _tstate_lock=<_thread.lock object 0x7d6c100b00c0>, …)"
+0,5281,node,3.12.16,5309,5,0x7d6c10a15020,thread,Thread._bootstrap,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,1032,,,
+1,5281,node,3.12.16,5309,5,0x7d6c10a15020,thread,Thread._bootstrap,/home/pyf/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/threading.py,1032,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005281_note'), _kwargs={}, _daemonic=True, _ident=137903077058240, _native_id=5309, _tstate_lock=<_thread.lock object 0x7d6c100b00c0>, …)"
+0,5281,node,3.12.16,5281,0,0x7d6c10b1d020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5281,node,3.12.16,0,0,0x7d6c101dfbd8,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5281,node,3.12.16,0,0,0x7d6c101dfbd8,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5281,node,3.12.16,0,0,0x7d6c101dfbd8,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005281_gen'
+1,5281,node,3.12.16,0,0,0x7d6c101dfbd8,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5281,node,3.12.16,0,1,0x7d6c101dfca8,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5281,node,3.12.16,0,1,0x7d6c101dfca8,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005281'
+1,5281,node,3.12.16,0,1,0x7d6c101dfca8,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005281_coro'
+0,5281,node,3.12.16,0,2,0x7d6c10140e08,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5281,node,3.12.16,0,2,0x7d6c10140e08,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7d6c102ebd10>
+0,5282,3,3.12.3,5308,0,0x78fdc761d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,,,
+1,5282,3,3.12.3,5308,0,0x78fdc761d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,self,local,"Condition(_lock=<_thread.lock object 0x78fdc6ce1c40>, acquire=<builtin_function_or_method object 0x78fdc6ed9490>, release=<builtin_function_or_method object 0x78fdc6ed9850>, _waiters=deque([<_thread.lock object 0x78fdc6ce1880>]))"
+1,5282,3,3.12.3,5308,0,0x78fdc761d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,timeout,local,None
+1,5282,3,3.12.3,5308,0,0x78fdc761d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,waiter,local,<_thread.lock object 0x78fdc6ce1880>
+1,5282,3,3.12.3,5308,0,0x78fdc761d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,saved_state,local,None
+1,5282,3,3.12.3,5308,0,0x78fdc761d2a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,gotit,local,False
+0,5282,3,3.12.3,5308,1,0x78fdc761d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,,,
+1,5282,3,3.12.3,5308,1,0x78fdc761d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x78fdc6ce1c40>, acquire=<builtin_function_or_method object 0x78fdc6ed9490>, release=<builtin_function_or_method object 0x78fdc6ed9850>, _waiters=<deque 0x78fdc6dfca90 len=1>), _flag=False)"
+1,5282,3,3.12.3,5308,1,0x78fdc761d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,timeout,local,None
+1,5282,3,3.12.3,5308,1,0x78fdc761d210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,signaled,local,False
+0,5282,3,3.12.3,5308,2,0x78fdc761d188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5282,3,3.12.3,5308,2,0x78fdc761d188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5282,3,3.12.3,5308,2,0x78fdc761d188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005282_note'
+1,5282,3,3.12.3,5308,2,0x78fdc761d188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005282-WORKER-5'
+1,5282,3,3.12.3,5308,2,0x78fdc761d188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5282,3,3.12.3,5308,3,0x78fdc761d110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,,,
+1,5282,3,3.12.3,5308,3,0x78fdc761d110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005282_note'), _kwargs={}, _daemonic=True, _ident=133031357441728, _native_id=5308, _tstate_lock=<_thread.lock object 0x78fdc6ce08c0>, …)"
+0,5282,3,3.12.3,5308,4,0x78fdc761d090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,,,
+1,5282,3,3.12.3,5308,4,0x78fdc761d090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005282_note'), _kwargs={}, _daemonic=True, _ident=133031357441728, _native_id=5308, _tstate_lock=<_thread.lock object 0x78fdc6ce08c0>, …)"
+0,5282,3,3.12.3,5308,5,0x78fdc761d020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,,,
+1,5282,3,3.12.3,5308,5,0x78fdc761d020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005282_note'), _kwargs={}, _daemonic=True, _ident=133031357441728, _native_id=5308, _tstate_lock=<_thread.lock object 0x78fdc6ce08c0>, …)"
+0,5282,3,3.12.3,5282,0,0x78fdc7807020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5282,3,3.12.3,0,0,0x78fdc6e8e2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5282,3,3.12.3,0,0,0x78fdc6e8e2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5282,3,3.12.3,0,0,0x78fdc6e8e2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005282_gen'
+1,5282,3,3.12.3,0,0,0x78fdc6e8e2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5282,3,3.12.3,0,1,0x78fdc6e8e378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5282,3,3.12.3,0,1,0x78fdc6e8e378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005282'
+1,5282,3,3.12.3,0,1,0x78fdc6e8e378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005282_coro'
+0,5282,3,3.12.3,0,2,0x78fdc7337d48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5282,3,3.12.3,0,2,0x78fdc7337d48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x78fdc6ec9d30>
+0,5283,python3.8,3.8.20,5305,0,0x70be38000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,,,
+1,5283,python3.8,3.8.20,5305,0,0x70be38000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,self,local,"Condition(_lock=<object 0x70be3f78a780 type@0x88eec0>, acquire=<builtin_function_or_method object 0x70be3f7fb090>, release=<builtin_function_or_method object 0x70be3f7fb040>, _waiters=<object 0x70be3f78c460 type@0x89f820>)"
+1,5283,python3.8,3.8.20,5305,0,0x70be38000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,timeout,local,None
+1,5283,python3.8,3.8.20,5305,0,0x70be38000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,waiter,local,<object 0x70be3f79b360 type@0x88eec0>
+1,5283,python3.8,3.8.20,5305,0,0x70be38000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,saved_state,local,None
+1,5283,python3.8,3.8.20,5305,0,0x70be38000ff0,thread,wait,/usr/lib/python3.8/threading.py,302,gotit,local,False
+0,5283,python3.8,3.8.20,5305,1,0x70be3f822dd0,thread,wait,/usr/lib/python3.8/threading.py,558,,,
+1,5283,python3.8,3.8.20,5305,1,0x70be3f822dd0,thread,wait,/usr/lib/python3.8/threading.py,558,self,local,"Event(_cond=Condition(_lock=<object 0x70be3f78a780 type@0x88eec0>, acquire=<builtin_function_or_method object 0x70be3f7fb090>, release=<builtin_function_or_method object 0x70be3f7fb040>, _waiters=<object 0x70be3f78c460 type@0x89f820>), _flag=False)"
+1,5283,python3.8,3.8.20,5305,1,0x70be3f822dd0,thread,wait,/usr/lib/python3.8/threading.py,558,timeout,local,None
+1,5283,python3.8,3.8.20,5305,1,0x70be3f822dd0,thread,wait,/usr/lib/python3.8/threading.py,558,signaled,local,False
+0,5283,python3.8,3.8.20,5305,2,0x70be3f7a2040,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5283,python3.8,3.8.20,5305,2,0x70be3f7a2040,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5283,python3.8,3.8.20,5305,2,0x70be3f7a2040,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005283_note'
+1,5283,python3.8,3.8.20,5305,2,0x70be3f7a2040,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005283-WORKER-5'
+1,5283,python3.8,3.8.20,5305,2,0x70be3f7a2040,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5283,python3.8,3.8.20,5305,3,0x70be3f7d2e40,thread,run,/usr/lib/python3.8/threading.py,870,,,
+1,5283,python3.8,3.8.20,5305,3,0x70be3f7d2e40,thread,run,/usr/lib/python3.8/threading.py,870,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005283_note'), _kwargs={}, _daemonic=True, _ident=123962410923712, _native_id=5305, _tstate_lock=<object 0x70be3f79b540 type@0x88eec0>, …)"
+0,5283,python3.8,3.8.20,5305,4,0x70be3f92a040,thread,_bootstrap_inner,/usr/lib/python3.8/threading.py,932,,,
+1,5283,python3.8,3.8.20,5305,4,0x70be3f92a040,thread,_bootstrap_inner,/usr/lib/python3.8/threading.py,932,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005283_note'), _kwargs={}, _daemonic=True, _ident=123962410923712, _native_id=5305, _tstate_lock=<object 0x70be3f79b540 type@0x88eec0>, …)"
+0,5283,python3.8,3.8.20,5305,5,0x70be3f7d2c80,thread,_bootstrap,/usr/lib/python3.8/threading.py,890,,,
+1,5283,python3.8,3.8.20,5305,5,0x70be3f7d2c80,thread,_bootstrap,/usr/lib/python3.8/threading.py,890,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005283_note'), _kwargs={}, _daemonic=True, _ident=123962410923712, _native_id=5305, _tstate_lock=<object 0x70be3f79b540 type@0x88eec0>, …)"
+0,5283,python3.8,3.8.20,5283,0,0x70be3f983640,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5283,python3.8,3.8.20,0,0,0x70be3f79ea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5283,python3.8,3.8.20,0,0,0x70be3f79ea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5283,python3.8,3.8.20,0,0,0x70be3f79ea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005283_gen'
+1,5283,python3.8,3.8.20,0,0,0x70be3f79ea60,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5283,python3.8,3.8.20,0,1,0x70be3f7a0040,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5283,python3.8,3.8.20,0,1,0x70be3f7a0040,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005283'
+1,5283,python3.8,3.8.20,0,1,0x70be3f7a0040,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005283_coro'
+0,5283,python3.8,3.8.20,0,2,0x70be3f7a19a0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,,,
+1,5283,python3.8,3.8.20,0,2,0x70be3f7a19a0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x70be3f78a490>
+0,5284,python3.9,3.9.25,5303,0,0x7cc6d4000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,,,
+1,5284,python3.9,3.9.25,5303,0,0x7cc6d4000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,self,local,"Condition(_lock=<object 0x7cc6d9741ba0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7cc6d9757950>, release=<builtin_function_or_method object 0x7cc6d97579a0>, _waiters=<object 0x7cc6d974b460 type@0x8e1c40>)"
+1,5284,python3.9,3.9.25,5303,0,0x7cc6d4000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,timeout,local,None
+1,5284,python3.9,3.9.25,5303,0,0x7cc6d4000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,waiter,local,<object 0x7cc6d974f960 type@0x8d3800>
+1,5284,python3.9,3.9.25,5303,0,0x7cc6d4000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,saved_state,local,None
+1,5284,python3.9,3.9.25,5303,0,0x7cc6d4000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,gotit,local,False
+0,5284,python3.9,3.9.25,5303,1,0x7cc6d975d9a0,thread,wait,/usr/lib/python3.9/threading.py,581,,,
+1,5284,python3.9,3.9.25,5303,1,0x7cc6d975d9a0,thread,wait,/usr/lib/python3.9/threading.py,581,self,local,"Event(_cond=Condition(_lock=<object 0x7cc6d9741ba0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7cc6d9757950>, release=<builtin_function_or_method object 0x7cc6d97579a0>, _waiters=<object 0x7cc6d974b460 type@0x8e1c40>), _flag=False)"
+1,5284,python3.9,3.9.25,5303,1,0x7cc6d975d9a0,thread,wait,/usr/lib/python3.9/threading.py,581,timeout,local,None
+1,5284,python3.9,3.9.25,5303,1,0x7cc6d975d9a0,thread,wait,/usr/lib/python3.9/threading.py,581,signaled,local,False
+0,5284,python3.9,3.9.25,5303,2,0x7cc6d975e580,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5284,python3.9,3.9.25,5303,2,0x7cc6d975e580,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5284,python3.9,3.9.25,5303,2,0x7cc6d975e580,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005284_note'
+1,5284,python3.9,3.9.25,5303,2,0x7cc6d975e580,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005284-WORKER-5'
+1,5284,python3.9,3.9.25,5303,2,0x7cc6d975e580,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5284,python3.9,3.9.25,5303,3,0x7cc6d975e3c0,thread,run,/usr/lib/python3.9/threading.py,917,,,
+1,5284,python3.9,3.9.25,5303,3,0x7cc6d975e3c0,thread,run,/usr/lib/python3.9/threading.py,917,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005284_note'), _kwargs={}, _daemonic=True, _ident=137193493587648, _native_id=5303, _tstate_lock=<object 0x7cc6d974f930 type@0x8d3800>, …)"
+0,5284,python3.9,3.9.25,5303,4,0x7cc6d9762040,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,,,
+1,5284,python3.9,3.9.25,5303,4,0x7cc6d9762040,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005284_note'), _kwargs={}, _daemonic=True, _ident=137193493587648, _native_id=5303, _tstate_lock=<object 0x7cc6d974f930 type@0x8d3800>, …)"
+0,5284,python3.9,3.9.25,5303,5,0x7cc6d975e200,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,,,
+1,5284,python3.9,3.9.25,5303,5,0x7cc6d975e200,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,self,local,"Thread(_target=<function worker>, _name='Thread-1', _args=(5, 'PYFO005284_note'), _kwargs={}, _daemonic=True, _ident=137193493587648, _native_id=5303, _tstate_lock=<object 0x7cc6d974f930 type@0x8d3800>, …)"
+0,5284,python3.9,3.9.25,5284,0,0x204ec390,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5284,python3.9,3.9.25,0,0,0x7cc6d97608b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5284,python3.9,3.9.25,0,0,0x7cc6d97608b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5284,python3.9,3.9.25,0,0,0x7cc6d97608b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005284_gen'
+1,5284,python3.9,3.9.25,0,0,0x7cc6d97608b0,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5284,python3.9,3.9.25,0,1,0x7cc6d975b6c0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5284,python3.9,3.9.25,0,1,0x7cc6d975b6c0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005284'
+1,5284,python3.9,3.9.25,0,1,0x7cc6d975b6c0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005284_coro'
+0,5284,python3.9,3.9.25,0,2,0x7cc6d975f680,generator:suspended,__await__,/home/pyf/inspect_target.py,125,,,
+1,5284,python3.9,3.9.25,0,2,0x7cc6d975f680,generator:suspended,__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7cc6d9741d30>
+0,5285,python3.10,3.10.22,5306,0,0x7fb1d8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,,,
+1,5285,python3.10,3.10.22,5306,0,0x7fb1d8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,self,local,"Condition(_lock=<_thread.lock object 0x7fb1dde4b240>, acquire=<builtin_function_or_method object 0x7fb1dde3f650>, release=<builtin_function_or_method object 0x7fb1dde3f6a0>, _waiters=deque?([<_thread.lock object 0x7fb1dde4b3c0>]))"
+1,5285,python3.10,3.10.22,5306,0,0x7fb1d8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,timeout,local,None
+1,5285,python3.10,3.10.22,5306,0,0x7fb1d8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,waiter,local,<_thread.lock object 0x7fb1dde4b3c0>
+1,5285,python3.10,3.10.22,5306,0,0x7fb1d8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,saved_state,local,None
+1,5285,python3.10,3.10.22,5306,0,0x7fb1d8000bb0,thread,wait,/usr/lib/python3.10/threading.py,320,gotit,local,False
+0,5285,python3.10,3.10.22,5306,1,0x7fb1ddf46650,thread,wait,/usr/lib/python3.10/threading.py,607,,,
+1,5285,python3.10,3.10.22,5306,1,0x7fb1ddf46650,thread,wait,/usr/lib/python3.10/threading.py,607,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7fb1dde4b240>, acquire=<builtin_function_or_method object 0x7fb1dde3f650>, release=<builtin_function_or_method object 0x7fb1dde3f6a0>, _waiters=<deque? 0x7fb1ddffb4c0 len=1>), _flag=False)"
+1,5285,python3.10,3.10.22,5306,1,0x7fb1ddf46650,thread,wait,/usr/lib/python3.10/threading.py,607,timeout,local,None
+1,5285,python3.10,3.10.22,5306,1,0x7fb1ddf46650,thread,wait,/usr/lib/python3.10/threading.py,607,signaled,local,False
+0,5285,python3.10,3.10.22,5306,2,0x7fb1ddf426c0,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5285,python3.10,3.10.22,5306,2,0x7fb1ddf426c0,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5285,python3.10,3.10.22,5306,2,0x7fb1ddf426c0,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005285_note'
+1,5285,python3.10,3.10.22,5306,2,0x7fb1ddf426c0,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005285-WORKER-5'
+1,5285,python3.10,3.10.22,5306,2,0x7fb1ddf426c0,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5285,python3.10,3.10.22,5306,3,0x7fb1ddf42500,thread,run,/usr/lib/python3.10/threading.py,953,,,
+1,5285,python3.10,3.10.22,5306,3,0x7fb1ddf42500,thread,run,/usr/lib/python3.10/threading.py,953,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005285_note'), _kwargs={}, _daemonic=True, _ident=140401908082368, _native_id=5306, _tstate_lock=<_thread.lock object 0x7fb1ddffcb00>, …)"
+0,5285,python3.10,3.10.22,5306,4,0x7fb1de71aec0,thread,_bootstrap_inner,/usr/lib/python3.10/threading.py,1016,,,
+1,5285,python3.10,3.10.22,5306,4,0x7fb1de71aec0,thread,_bootstrap_inner,/usr/lib/python3.10/threading.py,1016,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005285_note'), _kwargs={}, _daemonic=True, _ident=140401908082368, _native_id=5306, _tstate_lock=<_thread.lock object 0x7fb1ddffcb00>, …)"
+0,5285,python3.10,3.10.22,5306,5,0x7fb1ddf63490,thread,_bootstrap,/usr/lib/python3.10/threading.py,973,,,
+1,5285,python3.10,3.10.22,5306,5,0x7fb1ddf63490,thread,_bootstrap,/usr/lib/python3.10/threading.py,973,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005285_note'), _kwargs={}, _daemonic=True, _ident=140401908082368, _native_id=5306, _tstate_lock=<_thread.lock object 0x7fb1ddffcb00>, …)"
+0,5285,python3.10,3.10.22,5285,0,0x7fb1de685c40,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5285,python3.10,3.10.22,0,0,0x7fb1dde56740,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5285,python3.10,3.10.22,0,0,0x7fb1dde56740,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5285,python3.10,3.10.22,0,0,0x7fb1dde56740,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005285_gen'
+1,5285,python3.10,3.10.22,0,0,0x7fb1dde56740,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5285,python3.10,3.10.22,0,1,0x7fb1dde568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5285,python3.10,3.10.22,0,1,0x7fb1dde568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005285'
+1,5285,python3.10,3.10.22,0,1,0x7fb1dde568e0,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005285_coro'
+0,5285,python3.10,3.10.22,0,2,0x7fb1ddf9a5c0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,,,
+1,5285,python3.10,3.10.22,0,2,0x7fb1ddf9a5c0,generator:suspended,__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7fb1dde440a0>
+0,5286,python3.11,3.11.18,5296,0,0x7b71c24162a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,,,
+1,5286,python3.11,3.11.18,5296,0,0x7b71c24162a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,self,local,"Condition(_lock=<_thread.lock object 0x7b71c1bf56c0>, acquire=<builtin_function_or_method object 0x7b71c1bea8e0>, release=<builtin_function_or_method object 0x7b71c1bea930>, _waiters=deque?([<_thread.lock object 0x7b71c1bf5a40>]))"
+1,5286,python3.11,3.11.18,5296,0,0x7b71c24162a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,timeout,local,None
+1,5286,python3.11,3.11.18,5296,0,0x7b71c24162a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,waiter,local,<_thread.lock object 0x7b71c1bf5a40>
+1,5286,python3.11,3.11.18,5296,0,0x7b71c24162a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,saved_state,local,None
+1,5286,python3.11,3.11.18,5296,0,0x7b71c24162a0,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,gotit,local,False
+0,5286,python3.11,3.11.18,5296,1,0x7b71c2416210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,,,
+1,5286,python3.11,3.11.18,5296,1,0x7b71c2416210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7b71c1bf56c0>, acquire=<builtin_function_or_method object 0x7b71c1bea8e0>, release=<builtin_function_or_method object 0x7b71c1bea930>, _waiters=<deque? 0x7b71c1b89c60 len=1>), _flag=False)"
+1,5286,python3.11,3.11.18,5296,1,0x7b71c2416210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,timeout,local,None
+1,5286,python3.11,3.11.18,5296,1,0x7b71c2416210,thread,Event.wait,/usr/lib/python3.11/threading.py,629,signaled,local,False
+0,5286,python3.11,3.11.18,5296,2,0x7b71c2416188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5286,python3.11,3.11.18,5296,2,0x7b71c2416188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5286,python3.11,3.11.18,5296,2,0x7b71c2416188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005286_note'
+1,5286,python3.11,3.11.18,5296,2,0x7b71c2416188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005286-WORKER-5'
+1,5286,python3.11,3.11.18,5296,2,0x7b71c2416188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5286,python3.11,3.11.18,5296,3,0x7b71c2416110,thread,Thread.run,/usr/lib/python3.11/threading.py,982,,,
+1,5286,python3.11,3.11.18,5296,3,0x7b71c2416110,thread,Thread.run,/usr/lib/python3.11/threading.py,982,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005286_note'), _kwargs={}, _daemonic=True, _ident=135728511055552, _native_id=5296, _tstate_lock=<_thread.lock object 0x7b71c1bf5a00>, …)"
+0,5286,python3.11,3.11.18,5296,4,0x7b71c2416090,thread,Thread._bootstrap_inner,/usr/lib/python3.11/threading.py,1045,,,
+1,5286,python3.11,3.11.18,5296,4,0x7b71c2416090,thread,Thread._bootstrap_inner,/usr/lib/python3.11/threading.py,1045,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005286_note'), _kwargs={}, _daemonic=True, _ident=135728511055552, _native_id=5296, _tstate_lock=<_thread.lock object 0x7b71c1bf5a00>, …)"
+0,5286,python3.11,3.11.18,5296,5,0x7b71c2416020,thread,Thread._bootstrap,/usr/lib/python3.11/threading.py,1002,,,
+1,5286,python3.11,3.11.18,5296,5,0x7b71c2416020,thread,Thread._bootstrap,/usr/lib/python3.11/threading.py,1002,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005286_note'), _kwargs={}, _daemonic=True, _ident=135728511055552, _native_id=5296, _tstate_lock=<_thread.lock object 0x7b71c1bf5a00>, …)"
+0,5286,python3.11,3.11.18,5286,0,0x7b71c2566020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5286,python3.11,3.11.18,0,0,0x7b71c1b6fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5286,python3.11,3.11.18,0,0,0x7b71c1b6fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5286,python3.11,3.11.18,0,0,0x7b71c1b6fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005286_gen'
+1,5286,python3.11,3.11.18,0,0,0x7b71c1b6fb10,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5286,python3.11,3.11.18,0,1,0x7b71c1b6fa40,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5286,python3.11,3.11.18,0,1,0x7b71c1b6fa40,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005286'
+1,5286,python3.11,3.11.18,0,1,0x7b71c1b6fa40,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005286_coro'
+0,5286,python3.11,3.11.18,0,2,0x7b71c1d37990,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5286,python3.11,3.11.18,0,2,0x7b71c1d37990,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7b71c1bf5610>
+0,5287,python3.12,3.12.3,5297,0,0x77eed24332a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,,,
+1,5287,python3.12,3.12.3,5297,0,0x77eed24332a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,self,local,"Condition(_lock=<_thread.lock object 0x77eed1dfdec0>, acquire=<builtin_function_or_method object 0x77eed1df9490>, release=<builtin_function_or_method object 0x77eed1df9850>, _waiters=deque([<_thread.lock object 0x77eed1dfcb40>]))"
+1,5287,python3.12,3.12.3,5297,0,0x77eed24332a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,timeout,local,None
+1,5287,python3.12,3.12.3,5297,0,0x77eed24332a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,waiter,local,<_thread.lock object 0x77eed1dfcb40>
+1,5287,python3.12,3.12.3,5297,0,0x77eed24332a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,saved_state,local,None
+1,5287,python3.12,3.12.3,5297,0,0x77eed24332a0,thread,Condition.wait,/usr/lib/python3.12/threading.py,355,gotit,local,False
+0,5287,python3.12,3.12.3,5297,1,0x77eed2433210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,,,
+1,5287,python3.12,3.12.3,5297,1,0x77eed2433210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x77eed1dfdec0>, acquire=<builtin_function_or_method object 0x77eed1df9490>, release=<builtin_function_or_method object 0x77eed1df9850>, _waiters=<deque 0x77eed1d1ca90 len=1>), _flag=False)"
+1,5287,python3.12,3.12.3,5297,1,0x77eed2433210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,timeout,local,None
+1,5287,python3.12,3.12.3,5297,1,0x77eed2433210,thread,Event.wait,/usr/lib/python3.12/threading.py,655,signaled,local,False
+0,5287,python3.12,3.12.3,5297,2,0x77eed2433188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5287,python3.12,3.12.3,5297,2,0x77eed2433188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5287,python3.12,3.12.3,5297,2,0x77eed2433188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005287_note'
+1,5287,python3.12,3.12.3,5297,2,0x77eed2433188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005287-WORKER-5'
+1,5287,python3.12,3.12.3,5297,2,0x77eed2433188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5287,python3.12,3.12.3,5297,3,0x77eed2433110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,,,
+1,5287,python3.12,3.12.3,5297,3,0x77eed2433110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005287_note'), _kwargs={}, _daemonic=True, _ident=131867604940480, _native_id=5297, _tstate_lock=<_thread.lock object 0x77eed1dfcd80>, …)"
+0,5287,python3.12,3.12.3,5297,4,0x77eed2433090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,,,
+1,5287,python3.12,3.12.3,5297,4,0x77eed2433090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005287_note'), _kwargs={}, _daemonic=True, _ident=131867604940480, _native_id=5297, _tstate_lock=<_thread.lock object 0x77eed1dfcd80>, …)"
+0,5287,python3.12,3.12.3,5297,5,0x77eed2433020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,,,
+1,5287,python3.12,3.12.3,5297,5,0x77eed2433020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005287_note'), _kwargs={}, _daemonic=True, _ident=131867604940480, _native_id=5297, _tstate_lock=<_thread.lock object 0x77eed1dfcd80>, …)"
+0,5287,python3.12,3.12.3,5287,0,0x77eed273e020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5287,python3.12,3.12.3,0,0,0x77eed1dae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5287,python3.12,3.12.3,0,0,0x77eed1dae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5287,python3.12,3.12.3,0,0,0x77eed1dae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005287_gen'
+1,5287,python3.12,3.12.3,0,0,0x77eed1dae2a8,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5287,python3.12,3.12.3,0,1,0x77eed1dae378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,,,
+1,5287,python3.12,3.12.3,0,1,0x77eed1dae378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005287'
+1,5287,python3.12,3.12.3,0,1,0x77eed1dae378,coroutine:suspended,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005287_coro'
+0,5287,python3.12,3.12.3,0,2,0x77eed24dfd48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5287,python3.12,3.12.3,0,2,0x77eed24dfd48,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x77eed1de9d00>
+0,5288,python3.13,3.13.18,5307,0,0x7fa1f8a162a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,,,
+1,5288,python3.13,3.13.18,5307,0,0x7fa1f8a162a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,self,local,"Condition(_lock=<_thread.lock object 0x7fa1f81f1b50>, acquire=<builtin_function_or_method object 0x7fa1f81e57b0>, release=<builtin_function_or_method object 0x7fa1f81e5710>, _waiters=deque([<_thread.lock object 0x7fa1f81f1dd0>]))"
+1,5288,python3.13,3.13.18,5307,0,0x7fa1f8a162a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,timeout,local,None
+1,5288,python3.13,3.13.18,5307,0,0x7fa1f8a162a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,waiter,local,<_thread.lock object 0x7fa1f81f1dd0>
+1,5288,python3.13,3.13.18,5307,0,0x7fa1f8a162a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,saved_state,local,None
+1,5288,python3.13,3.13.18,5307,0,0x7fa1f8a162a0,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,gotit,local,False
+0,5288,python3.13,3.13.18,5307,1,0x7fa1f8a16210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,,,
+1,5288,python3.13,3.13.18,5307,1,0x7fa1f8a16210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7fa1f81f1b50>, acquire=<builtin_function_or_method object 0x7fa1f81e57b0>, release=<builtin_function_or_method object 0x7fa1f81e5710>, _waiters=<deque 0x7fa1f81657b0 len=1>), _flag=False)"
+1,5288,python3.13,3.13.18,5307,1,0x7fa1f8a16210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,timeout,local,None
+1,5288,python3.13,3.13.18,5307,1,0x7fa1f8a16210,thread,Event.wait,/usr/lib/python3.13/threading.py,660,signaled,local,False
+0,5288,python3.13,3.13.18,5307,2,0x7fa1f8a16188,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5288,python3.13,3.13.18,5307,2,0x7fa1f8a16188,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5288,python3.13,3.13.18,5307,2,0x7fa1f8a16188,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005288_note'
+1,5288,python3.13,3.13.18,5307,2,0x7fa1f8a16188,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005288-WORKER-5'
+1,5288,python3.13,3.13.18,5307,2,0x7fa1f8a16188,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5288,python3.13,3.13.18,5307,3,0x7fa1f8a16110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,,,
+1,5288,python3.13,3.13.18,5307,3,0x7fa1f8a16110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005288_note'), _kwargs={}, _daemonic=True, _ident=140333627209408, _native_id=5307, _handle=<_thread._ThreadHandle object 0x7fa1f81defb0>, …)"
+0,5288,python3.13,3.13.18,5307,4,0x7fa1f8a16090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,,,
+1,5288,python3.13,3.13.18,5307,4,0x7fa1f8a16090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005288_note'), _kwargs={}, _daemonic=True, _ident=140333627209408, _native_id=5307, _handle=<_thread._ThreadHandle object 0x7fa1f81defb0>, …)"
+0,5288,python3.13,3.13.18,5307,5,0x7fa1f8a16020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,,,
+1,5288,python3.13,3.13.18,5307,5,0x7fa1f8a16020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,self,local,"Thread(_target=<function worker>, _name='Thread-1 (worker)', _args=(5, 'PYFO005288_note'), _kwargs={}, _daemonic=True, _ident=140333627209408, _native_id=5307, _handle=<_thread._ThreadHandle object 0x7fa1f81defb0>, …)"
+0,5288,python3.13,3.13.18,5288,0,0x7fa1f8cb2020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5288,python3.13,3.13.18,0,0,0x7fa1f81ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5288,python3.13,3.13.18,0,0,0x7fa1f81ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5288,python3.13,3.13.18,0,0,0x7fa1f81ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005288_gen'
+1,5288,python3.13,3.13.18,0,0,0x7fa1f81ae928,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5288,python3.13,3.13.18,0,1,0x7fa1f81aec68,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,,,
+1,5288,python3.13,3.13.18,0,1,0x7fa1f81aec68,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005288'
+1,5288,python3.13,3.13.18,0,1,0x7fa1f81aec68,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005288_coro'
+0,5288,python3.13,3.13.18,0,2,0x7fa1f811d708,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5288,python3.13,3.13.18,0,2,0x7fa1f811d708,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x7fa1f81f42f0>
+0,5289,python3.14,3.14.10,5299,0,0x75f24d5cf2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,,,
+1,5289,python3.14,3.14.10,5299,0,0x75f24d5cf2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,self,local,"Condition(_lock=<_thread.lock object 0x75f24cf9c890>, _waiters=deque([<_thread.lock object 0x75f24cf9cb90>]), acquire=<builtin_function_or_method object 0x75f24cf8dc10>, locked=<builtin_function_or_method object 0x75f24cf8e7f0>, release=<builtin_function_or_method object 0x75f24cf8e5c0>)"
+1,5289,python3.14,3.14.10,5299,0,0x75f24d5cf2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,timeout,local,None
+1,5289,python3.14,3.14.10,5299,0,0x75f24d5cf2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,waiter,local,<_thread.lock object 0x75f24cf9cb90>
+1,5289,python3.14,3.14.10,5299,0,0x75f24d5cf2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,saved_state,local,None
+1,5289,python3.14,3.14.10,5299,0,0x75f24d5cf2d8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,gotit,local,False
+0,5289,python3.14,3.14.10,5299,1,0x75f24d5cf238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,,,
+1,5289,python3.14,3.14.10,5299,1,0x75f24d5cf238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x75f24cf9c890>, _waiters=<deque 0x75f24cf41300 len=1>, acquire=<builtin_function_or_method object 0x75f24cf8dc10>, locked=<builtin_function_or_method object 0x75f24cf8e7f0>, release=<builtin_function_or_method object 0x75f24cf8e5c0>), _flag=False)"
+1,5289,python3.14,3.14.10,5299,1,0x75f24d5cf238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,timeout,local,None
+1,5289,python3.14,3.14.10,5299,1,0x75f24d5cf238,thread,Event.wait,/usr/lib/python3.14/threading.py,671,signaled,local,False
+0,5289,python3.14,3.14.10,5299,2,0x75f24d5cf1a8,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5289,python3.14,3.14.10,5299,2,0x75f24d5cf1a8,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5289,python3.14,3.14.10,5299,2,0x75f24d5cf1a8,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005289_note'
+1,5289,python3.14,3.14.10,5299,2,0x75f24d5cf1a8,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005289-WORKER-5'
+1,5289,python3.14,3.14.10,5299,2,0x75f24d5cf1a8,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5289,python3.14,3.14.10,5299,3,0x75f24d5cf128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,,,
+1,5289,python3.14,3.14.10,5299,3,0x75f24d5cf128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,self,local,"Thread(_args=(5, 'PYFO005289_note'), _context=<object 0x75f24cf9ca00 type@0xa18900>, _daemonic=True, _ident=129683533330112, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x75f24d904450>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x75f24d92c310>, old_sys_excepthook=<builtin_function_or_method object 0x75f24d8f5850>, sys_exc_info=<builtin_function_or_method object 0x75f24d8f5800>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5289,python3.14,3.14.10,5299,4,0x75f24d5cf098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,,,
+1,5289,python3.14,3.14.10,5299,4,0x75f24d5cf098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,self,local,"Thread(_args=(5, 'PYFO005289_note'), _context=<object 0x75f24cf9ca00 type@0xa18900>, _daemonic=True, _ident=129683533330112, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x75f24d904450>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x75f24d92c310>, old_sys_excepthook=<builtin_function_or_method object 0x75f24d8f5850>, sys_exc_info=<builtin_function_or_method object 0x75f24d8f5800>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5289,python3.14,3.14.10,5299,5,0x75f24d5cf020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,,,
+1,5289,python3.14,3.14.10,5299,5,0x75f24d5cf020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,self,local,"Thread(_args=(5, 'PYFO005289_note'), _context=<object 0x75f24cf9ca00 type@0xa18900>, _daemonic=True, _ident=129683533330112, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x75f24d904450>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x75f24d92c310>, old_sys_excepthook=<builtin_function_or_method object 0x75f24d8f5850>, sys_exc_info=<builtin_function_or_method object 0x75f24d8f5800>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5289,python3.14,3.14.10,5289,0,0x75f24daec020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5289,python3.14,3.14.10,0,0,0x75f24cf65e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5289,python3.14,3.14.10,0,0,0x75f24cf65e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5289,python3.14,3.14.10,0,0,0x75f24cf65e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005289_gen'
+1,5289,python3.14,3.14.10,0,0,0x75f24cf65e98,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5289,python3.14,3.14.10,0,1,0x75f24cf66038,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,,,
+1,5289,python3.14,3.14.10,0,1,0x75f24cf66038,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005289'
+1,5289,python3.14,3.14.10,0,1,0x75f24cf66038,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005289_coro'
+0,5289,python3.14,3.14.10,0,2,0x75f24d0c4e08,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5289,python3.14,3.14.10,0,2,0x75f24d0c4e08,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x75f24cf80d70>
+0,5290,python3.15,3.15.2,5298,0,0x729ea77a82d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,,,
+1,5290,python3.15,3.15.2,5298,0,0x729ea77a82d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,self,local,"Condition(_lock=<_thread.lock object 0x729ea72f4150>, _waiters=deque([<_thread.lock object 0x729ea718cd10>]), acquire=<builtin_function_or_method object 0x729ea714bfb0>, locked=<builtin_function_or_method object 0x729ea7115c10>, release=<builtin_function_or_method object 0x729ea7115d50>)"
+1,5290,python3.15,3.15.2,5298,0,0x729ea77a82d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,timeout,local,None
+1,5290,python3.15,3.15.2,5298,0,0x729ea77a82d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,waiter,local,<_thread.lock object 0x729ea718cd10>
+1,5290,python3.15,3.15.2,5298,0,0x729ea77a82d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,saved_state,local,None
+1,5290,python3.15,3.15.2,5298,0,0x729ea77a82d8,thread,Condition.wait,/usr/lib/python3.15/threading.py,363,gotit,local,False
+0,5290,python3.15,3.15.2,5298,1,0x729ea77a8238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,,,
+1,5290,python3.15,3.15.2,5298,1,0x729ea77a8238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x729ea72f4150>, _waiters=<deque 0x729ea7249a80 len=1>, acquire=<builtin_function_or_method object 0x729ea714bfb0>, locked=<builtin_function_or_method object 0x729ea7115c10>, release=<builtin_function_or_method object 0x729ea7115d50>), _flag=False)"
+1,5290,python3.15,3.15.2,5298,1,0x729ea77a8238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,timeout,local,None
+1,5290,python3.15,3.15.2,5298,1,0x729ea77a8238,thread,Event.wait,/usr/lib/python3.15/threading.py,665,signaled,local,False
+0,5290,python3.15,3.15.2,5298,2,0x729ea77a81a8,thread,worker,/home/pyf/inspect_target.py,155,,,
+1,5290,python3.15,3.15.2,5298,2,0x729ea77a81a8,thread,worker,/home/pyf/inspect_target.py,155,n,local,5
+1,5290,python3.15,3.15.2,5298,2,0x729ea77a81a8,thread,worker,/home/pyf/inspect_target.py,155,note,local,'PYFO005290_note'
+1,5290,python3.15,3.15.2,5298,2,0x729ea77a81a8,thread,worker,/home/pyf/inspect_target.py,155,secret,local,'FAKE-PYFO005290-WORKER-5'
+1,5290,python3.15,3.15.2,5298,2,0x729ea77a81a8,thread,worker,/home/pyf/inspect_target.py,155,count,local,15
+0,5290,python3.15,3.15.2,5298,3,0x729ea77a8128,thread,Thread.run,/usr/lib/python3.15/threading.py,1161,,,
+1,5290,python3.15,3.15.2,5298,3,0x729ea77a8128,thread,Thread.run,/usr/lib/python3.15/threading.py,1161,self,local,"Thread(_args=(5, 'PYFO005290_note'), _context=<object 0x729ea718cc40 type@0xa57ac0>, _daemonic=True, _ident=126025733240512, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x729ea7b113a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x729ea7b38ea0>, old_sys_excepthook=<builtin_function_or_method object 0x729ea7b06750>, sys_exc_info=<builtin_function_or_method object 0x729ea7b06700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5290,python3.15,3.15.2,5298,4,0x729ea77a8098,thread,Thread._bootstrap_inner,/usr/lib/python3.15/threading.py,1219,,,
+1,5290,python3.15,3.15.2,5298,4,0x729ea77a8098,thread,Thread._bootstrap_inner,/usr/lib/python3.15/threading.py,1219,self,local,"Thread(_args=(5, 'PYFO005290_note'), _context=<object 0x729ea718cc40 type@0xa57ac0>, _daemonic=True, _ident=126025733240512, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x729ea7b113a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x729ea7b38ea0>, old_sys_excepthook=<builtin_function_or_method object 0x729ea7b06750>, sys_exc_info=<builtin_function_or_method object 0x729ea7b06700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5290,python3.15,3.15.2,5298,5,0x729ea77a8020,thread,Thread._bootstrap,/usr/lib/python3.15/threading.py,1181,,,
+1,5290,python3.15,3.15.2,5298,5,0x729ea77a8020,thread,Thread._bootstrap,/usr/lib/python3.15/threading.py,1181,self,local,"Thread(_args=(5, 'PYFO005290_note'), _context=<object 0x729ea718cc40 type@0xa57ac0>, _daemonic=True, _ident=126025733240512, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook closure={local_print=<builtin_function_or_method object 0x729ea7b113a0>, local_sys=<module sys>, old_excepthook=<builtin_function_or_method object 0x729ea7b38ea0>, old_sys_excepthook=<builtin_function_or_method object 0x729ea7b06750>, sys_exc_info=<builtin_function_or_method object 0x729ea7b06700>}>, _kwargs={}, _name='Thread-1 (worker)', …)"
+0,5290,python3.15,3.15.2,5290,0,0x729ea7cfc020,thread,<module>,/home/pyf/inspect_target.py,198,,,
+0,5290,python3.15,3.15.2,0,0,0x729ea71359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,,,
+1,5290,python3.15,3.15.2,0,0,0x729ea71359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,start,local,41
+1,5290,python3.15,3.15.2,0,0,0x729ea71359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,label,local,'PYFO005290_gen'
+1,5290,python3.15,3.15.2,0,0,0x729ea71359b8,generator:suspended,counter,/home/pyf/inspect_target.py,120,total,local,42
+0,5290,python3.15,3.15.2,0,1,0x729ea7291e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,,,
+1,5290,python3.15,3.15.2,0,1,0x729ea7291e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,url,local,'http://c2.invalid/PYFO005290'
+1,5290,python3.15,3.15.2,0,1,0x729ea7291e48,coroutine:suspended_yield_from,fetch,/home/pyf/inspect_target.py,130,token,local,'PYFO005290_coro'
+0,5290,python3.15,3.15.2,0,2,0x729ea7aafc88,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,,,
+1,5290,python3.15,3.15.2,0,2,0x729ea7aafc88,generator:suspended,Gate.__await__,/home/pyf/inspect_target.py,125,self,local,<Gate object 0x729ea715c440>
+

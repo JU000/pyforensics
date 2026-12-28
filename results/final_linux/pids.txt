@@ -1,0 +1,16 @@
+svc_a 1498
+svc_a_ctl 1500
+loader_b 1502
+loader_b_ctl 1504
+c2_listener 1506
+shell_c 1510
+agent_d 1512
+agent_d_ctl 1514
+svc_f 1516
+svc_f_ctl 1518
+login_g 1557
+login_g_ctl 1559
+sync_i 1562
+sync_i_ctl 1564
+agent_h 1566
+kernel_h 1578

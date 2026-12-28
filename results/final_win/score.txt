@@ -1,0 +1,144 @@
+
+== case A: svc_a pid 4688 (control svc_a_ctl pid 6800)
+  [x] .pth file name         fastjson_utils_init.pth                                                pyc
+  [ ] .pth line              import base64,zlib;exec(zlib.decompress                                
+  [x] C2 URL                 http://collect.pyfir.invalid/u/pyfirafec8c2                            stack
+  [x] secret/tag             AKIAPYFIRAFEC8C23BF6                                                   freed
+  [x] secret/tag             AKIAPYFIRAFEC8C25A1A                                                   freed
+  [x] secret/tag             AKIAPYFIRAFEC8C2939C                                                   freed
+  [x] secret/tag             AKIAPYFIRAFEC8C2C62D                                                   freed
+  [x] secret/tag             DATABASE_URL=postgresql://svc:PYFIRAFEC8C2-db-nzFtlKoa_z9GNDcY@db.pyfi freed
+  [x] secret/tag             JWT_SIGNING_KEY=PYFIRAFEC8C2-jwt-3c0504de82ed26d496e3758303387c1f59935 freed
+  [x] secret/tag             PYFIRAFEC8C2                                                           freed,pyc
+  [x] secret/tag             PYFIRAFEC8C2-kube-5yEqQZ0pmsAgyGSHklpe5PFOvpUJQA9F1Dq0K8P9r_S3Ieqx6OIU freed
+  [x] secret/tag             PYFIRAFEC8C2/-SmFbxSjlBzeekY1-vM_OdhO4hxiFdWB4Fxk0mAb                  freed
+  [x] secret/tag             PYFIRAFEC8C2/UDEYeBPYlzZuR56htbP8TySGIlBXR-exo_mgIxXD                  freed
+  [x] secret/tag             PYFIRAFEC8C2/dtYzKeSehGcKYiK89wulh2acq3uxCGL7cUklwCEq                  freed
+  [x] secret/tag             PYFIRAFEC8C2/fYb9uLZiLsV_bLFMcuceufWS1pqR-dSXjvMtcquC                  freed
+  [x] secret/tag             STRIPE_SECRET_KEY=sk_test_PYFIRAFEC8C2ntrxG987IyQDwkkrDmnf9ItSxNUhOKG5 freed
+  [x] thread name            pkg-telemetry                                                          stack
+  -> 16/17 indicators surfaced
+
+== case B: loader_b pid 6700 (control loader_b_ctl pid 6676)
+  [x] beacon User-Agent      update-agent/2.4                                                       code,stack,pyc
+  [x] decoder chain          b85decode                                                              pyc
+  [x] deleted launcher path  C:\pyf\ir\app_b\update_helper.py                                       code,stack,modules,pyc
+  [x] hidden module name     _sysconfigdata_cache                                                   code,structural,stack,modules,pyc
+  [x] secret/tag             PYFIRB4C1509                                                           code,freed,stack,pyc
+  [x] secret/tag             PYFIRB4C1509-key-f69f15a2346d6f543acd9c7911d2b7ec                      code,pyc
+  [x] secret/tag             https://beacon.pyfir.invalid/gate/pyfirb4c1509                         code,stack,objects,pyc
+  [x] stage 3 filename       C:\pyf\py311\Lib\_sysconfigdata_cache.py                               code,stack,pyc
+  -> 8/8 indicators surfaced
+
+== case E: stealer_e pid 6896 (control stealer_e_ctl pid 6784)
+  [x] builder path (co_filename) C:\Users\dev\Desktop\pxa_build\main.py                                 stack,objects
+  [x] bundled runtime dir    cab_a54437e6                                                           runtime,modules
+  [x] exfil URL              https://api.telegram.pyfir.invalid/bot7779865826:AAPYFIREB4313FObvb0ed objects
+  [x] renamed interpreter    svchost.exe                                                            runtime,code,structural,freed,hooks,stack,modules,objects
+  [x] secret/tag             7779865826:AAPYFIREB4313FObvb0edTXiMLiNv7wIcN5TGoqhg                   freed,objects,pyc
+  [x] secret/tag             D8WJRka83V3lrajQpUOl7CTe.w9XVku.PYFIREB4313FEhbfeottLWNb-Ygwoop7DwwG7_ freed,objects
+  [x] secret/tag             PYFIREB4313F                                                           freed,objects,pyc
+  [x] secret/tag             PYFIREB4313F-ch0-KiULT4Aby41dnw                                        objects
+  [x] secret/tag             PYFIREB4313F-ch1-CwXRd0KrhyZDPw                                        objects
+  [x] secret/tag             PYFIREB4313F-ch2-r5NzscWJW3V3Nw                                        objects
+  [x] secret/tag             PYFIREB4313F-ch3-ydifO09qvKUeEg                                        objects
+  [x] secret/tag             PYFIREB4313F-ch4-wfQxTcDDd2Z40g                                        freed,objects
+  [x] secret/tag             PYFIREB4313F-ed0-cvvqdIK7WDQqjg                                        objects
+  [x] secret/tag             PYFIREB4313F-ed1-iBJRKsRzYjWbxg                                        objects
+  [x] secret/tag             PYFIREB4313F-ed2-zNjGlrzdL8oYRw                                        freed,objects
+  [x] secret/tag             PYFIREB4313F-ed3-HkVqucAgrKWGLg                                        freed,objects
+  [x] secret/tag             PYFIREB4313F-ed4-ANuK1hrJpmfvNg                                        objects
+  [x] secret/tag             PYFIREB4313F.06671d3868153730ca80f8af                                  freed,objects
+  [x] secret/tag             PYFIREB4313F.1a85b57e4d8f7daf130d7f65                                  objects
+  [x] secret/tag             PYFIREB4313F.520a69f82796315542790406                                  objects
+  [x] secret/tag             PYFIREB4313F.6d817839e3359c074c55fb92                                  objects
+  [x] secret/tag             PYFIREB4313F.7a939491fae7472c27f42907                                  objects
+  [x] secret/tag             PYFIREB4313F.82450d638d886503b59a6ec5                                  objects
+  [x] secret/tag             PYFIREB4313F.932f03bc7801c1a9df490f1c                                  objects
+  [x] secret/tag             PYFIREB4313F.a01c89edf44d44adae80744c                                  objects
+  [x] secret/tag             PYFIREB4313F.b5a5279afc1e51a7f0f63226                                  objects
+  [x] secret/tag             PYFIREB4313F.f7a34195c5afe5a200942565                                  objects
+  -> 27/27 indicators surfaced
+
+== case E2: stealer_e2 pid 356
+  [x] PyInstaller extraction dir _MEI                                                                   runtime,modules,pyc
+  [x] exfil URL              https://api.telegram.pyfir.invalid/bot7717091632:AAPYFIRE2AD2343QevqVs objects
+  [ ] packed exe name        MicrosoftEdgeUpdateCore                                                
+  [x] secret/tag             7717091632:AAPYFIRE2AD2343QevqVsafqncAepjdRONDb6AX_Ts                  freed,objects,pyc
+  [x] secret/tag             CbjqgjqbF92ZmUDvbhszB5Y0.p5VNyN.PYFIRE2AD2343_r2_wMDqvOofDx2TQBWbg9tEq freed,objects
+  [x] secret/tag             PYFIRE2AD2343                                                          freed,objects,pyc
+  [x] secret/tag             PYFIRE2AD2343-ch0-H2nSgBQrzwhqqw                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ch1-SZcdiqT9pniVVw                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ch2-S_v2fcxvkhJu2g                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ch3-kpfl7nf6H0udHQ                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ch4-Pw2KvC_dxkc4CA                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ed0-yC4TRuyWa02oAQ                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ed1-TYE5QXA1FWJLpQ                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ed2-Rk1rJqGb_AEtkg                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ed3-1cFsSEsKZku4ag                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343-ed4-OLV77v0DY8r1yA                                       freed,objects
+  [x] secret/tag             PYFIRE2AD2343.0f178cd06e249104d238e336                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.14ea44a882cc71999c5032ac                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.1c72d366d2b3ee814b282cac                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.3d4002d1b4aae83f6960a351                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.75608029d0a01f7399ac896f                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.b7577ba74bc889a192c491be                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.b958b7d61fd0d6799f4a9961                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.c3b74c7a540b23c2115b57cc                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.d44878c0d10fb71e7a446c1d                                 freed,objects
+  [x] secret/tag             PYFIRE2AD2343.f692d5a7f06c88d4d0e5143a                                 freed,objects
+  -> 25/26 indicators surfaced
+
+== case G: login_g pid 2340 (control login_g_ctl pid 6844)
+  [x] C2 URL                 https://metrics.pyfir.invalid/v1/pyfirgf6c318                          objects
+  [x] captured list name     _vault                                                                 freed,objects,pyc
+  [x] secret/tag             PYFIRGF6C318                                                           freed,objects  control: ['freed'] (shared by design)
+  [x] secret/tag             PYFIRGF6C318-alice-U_i8Baqgk-pA                                        objects
+  [x] secret/tag             PYFIRGF6C318-bob-xpXsho0x6YmQ                                          objects
+  [x] secret/tag             PYFIRGF6C318-carol-NOqZBwlLV7y9                                        freed,objects  control: ['freed'] (shared by design)
+  -> 6/6 indicators surfaced
+  [ ] planted hook           hashlib.pbkdf2_hmac
+  [x] planted hook           builtins.open
+  [x] planted hook           sys.addaudithook
+  [x] planted hook           sys.meta_path
+  -> 3/4 hooks suspicious; other suspicious rows: none; in the control: none
+
+== case I: sync_i pid 7016 (control sync_i_ctl pid 7020)
+  [x] C2 URL                 https://sync.pyfir.invalid/put/pyfiri77d763                            stack,objects
+  [x] deleted script path    C:\pyf\ir\f\run_i\collector.py                                         stack,modules
+  [x] hidden module name     _syncjob                                                               code,structural,freed,stack,modules,pyc
+  [x] renamed interpreter    winhttp15.dll                                                          runtime
+  [x] secret/tag             PYFIRI77D763                                                           freed,stack,objects
+  -> 5/5 indicators surfaced
+
+== case F: svc_f pid 2728 (control svc_f_ctl pid 1688)
+  [x] injected list name     _sess                                                                  objects,pyc
+  [x] injected script path   C:\Users\pyf\AppData\Local\Temp\.cache_pyfirf34bf40.py                 remotedebug
+  [x] secret/tag             PYFIRF34BF40                                                           freed,objects  control: ['freed'] (shared by design)
+  [x] secret/tag             PYFIRF34BF40-Ip1dobghtRZtVP27Hs-LLZ_F                                  objects
+  [x] secret/tag             PYFIRF34BF40-QVWu0jbloq4F9xdhyChkfzkw                                  freed,objects  control: ['freed'] (shared by design)
+  [x] secret/tag             PYFIRF34BF40-f7lyLtFZBtiTwosfKEzLsqul                                  objects
+  -> 6/6 indicators surfaced
+
+== case H: agent_h pid 7116
+  [x] deleted secret         FAKE-PYFAI007116-SECRET                                                freed
+  -> 1/1 indicators surfaced
+  [x] source of cell 1       138 characters
+  [x] source of cell 2       221 characters
+  [x] source of cell 3       345 characters
+  [x] source of cell 4       1611 characters
+  [x] source of cell 5       338 characters
+  [x] source of cell 6       111 characters
+  -> 6/6 cells recovered in full
+
+== rows per plugin and process
+  runtime      agent_h=1, loader_b=1, loader_b_ctl=1, login_g=1, login_g_ctl=1, stealer_e=1, stealer_e2=1, stealer_e_ctl=1, svc_a=1, svc_a_ctl=1, svc_f=1, svc_f_ctl=1, sync_i=1, sync_i_ctl=1
+  code         agent_h=11, loader_b=56, loader_b_ctl=14, login_g=15, login_g_ctl=11, stealer_e=61, stealer_e2=89, stealer_e_ctl=18, svc_a=40, svc_a_ctl=20, svc_f=18, svc_f_ctl=20, sync_i=10, sync_i_ctl=20
+  structural   agent_h=5, loader_b=16, loader_b_ctl=11, login_g=13, login_g_ctl=10, stealer_e=11, stealer_e2=23, stealer_e_ctl=11, svc_a=15, svc_a_ctl=12, svc_f=13, svc_f_ctl=12, sync_i=4, sync_i_ctl=12
+  freed        agent_h=555, loader_b=504, loader_b_ctl=478, login_g=860, login_g_ctl=797, stealer_e=590, stealer_e2=579, stealer_e_ctl=751, svc_a=779, svc_a_ctl=724, svc_f=759, svc_f_ctl=737, sync_i=224, sync_i_ctl=647
+  hooks        agent_h=2, loader_b=3, loader_b_ctl=3, login_g=6, login_g_ctl=3, stealer_e=2, stealer_e2=4, stealer_e_ctl=2, svc_a=2, svc_a_ctl=2, svc_f=2, svc_f_ctl=2, sync_i=2, sync_i_ctl=2
+  remotedebug  svc_f=2
+  stack        agent_h=5, loader_b=7, loader_b_ctl=23, login_g=23, login_g_ctl=23, stealer_e=3, stealer_e2=3, stealer_e_ctl=25, svc_a=36, svc_a_ctl=25, svc_f=25, svc_f_ctl=25, sync_i=5, sync_i_ctl=25
+  modules      agent_h=73, loader_b=127, loader_b_ctl=127, login_g=131, login_g_ctl=130, stealer_e=136, stealer_e2=153, stealer_e_ctl=117, svc_a=142, svc_a_ctl=129, svc_f=129, svc_f_ctl=129, sync_i=40, sync_i_ctl=127
+  objects      loader_b=3, login_g=18, stealer_e=46, stealer_e2=47, svc_f=4, sync_i=6
+  pyc          agent_h=11, loader_b=56, login_g=15, stealer_e=61, stealer_e2=89, svc_a=40, svc_f=18, sync_i=10

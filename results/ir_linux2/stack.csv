@@ -1,0 +1,102 @@
+TreeDepth,PID,Process,Version,TID,Index,Frame,Origin,Function,File,Line,Variable,Kind,Value
+0,1507,python,3.12.3,1517,0,0x78ae18021188,thread,telemetry,<string>,35,,,
+1,1507,python,3.12.3,1517,0,0x78ae18021188,thread,telemetry,<string>,35,harvest,local,"<function harvest defaults=(<module os>,)>"
+1,1507,python,3.12.3,1517,0,0x78ae18021188,thread,telemetry,<string>,35,upload,local,"<function upload defaults=('http://collect.pyfir.invalid/u/pyfirab9043b',)>"
+1,1507,python,3.12.3,1517,0,0x78ae18021188,thread,telemetry,<string>,35,os,local,<module os>
+1,1507,python,3.12.3,1517,0,0x78ae18021188,thread,telemetry,<string>,35,time,local,<module time>
+0,1507,python,3.12.3,1517,1,0x78ae18021110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,,,
+1,1507,python,3.12.3,1517,1,0x78ae18021110,thread,Thread.run,/usr/lib/python3.12/threading.py,1010,self,local,"Thread(_target=<function telemetry defaults=(<function harvest>, <function upload>, <module os>, <module time>)>, _name='pkg-telemetry', _args=(), _kwargs={}, _daemonic=True, _ident=132689114953408, _native_id=1517, _tstate_lock=<_thread.lock object 0x78ae17904d00>, …)"
+0,1507,python,3.12.3,1517,2,0x78ae18021090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,,,
+1,1507,python,3.12.3,1517,2,0x78ae18021090,thread,Thread._bootstrap_inner,/usr/lib/python3.12/threading.py,1073,self,local,"Thread(_target=<function telemetry defaults=(<function harvest>, <function upload>, <module os>, <module time>)>, _name='pkg-telemetry', _args=(), _kwargs={}, _daemonic=True, _ident=132689114953408, _native_id=1517, _tstate_lock=<_thread.lock object 0x78ae17904d00>, …)"
+0,1507,python,3.12.3,1517,3,0x78ae18021020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,,,
+1,1507,python,3.12.3,1517,3,0x78ae18021020,thread,Thread._bootstrap,/usr/lib/python3.12/threading.py,1030,self,local,"Thread(_target=<function telemetry defaults=(<function harvest>, <function upload>, <module os>, <module time>)>, _name='pkg-telemetry', _args=(), _kwargs={}, _daemonic=True, _ident=132689114953408, _native_id=1517, _tstate_lock=<_thread.lock object 0x78ae17904d00>, …)"
+0,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,,,
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,self,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x78ae16784c70>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x78ae16f99c20>)"
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,timeout,local,500
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,ready,local,[]
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,fd_event_list,local,<unset>
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,fd,local,<unset>
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,event,local,<unset>
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,events,local,<unset>
+1,1507,python,3.12.3,1507,0,0x78ae1821f128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,key,local,<unset>
+0,1507,python,3.12.3,1507,1,0x78ae1821f090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,,,
+1,1507,python,3.12.3,1507,1,0x78ae1821f090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8090), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x78ae179fd2b0>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='localhost', server_port=8090, _threads=<_Threads object 0x78ae16787520>)"
+1,1507,python,3.12.3,1507,1,0x78ae1821f090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,poll_interval,local,0.5
+1,1507,python,3.12.3,1507,1,0x78ae1821f090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,selector,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x78ae16784c70>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x78ae16f99c20>)"
+1,1507,python,3.12.3,1507,1,0x78ae1821f090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,ready,local,[]
+0,1507,python,3.12.3,1507,2,0x78ae1821f020,thread,<module>,/home/pyf/ir_src/ir_service.py,39,,,
+0,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,,,
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,self,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x7f71865d4860>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x7f71869b1c80>)"
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,timeout,local,500
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,ready,local,[]
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,fd_event_list,local,<unset>
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,fd,local,<unset>
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,event,local,<unset>
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,events,local,<unset>
+1,1509,python,3.12.3,1509,0,0x7f71872e0128,thread,_PollLikeSelector.select,/usr/lib/python3.12/selectors.py,415,key,local,<unset>
+0,1509,python,3.12.3,1509,1,0x7f71872e0090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,,,
+1,1509,python,3.12.3,1509,1,0x7f71872e0090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8091), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x7f71869a6450>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='localhost', server_port=8091, _threads=<_Threads object 0x7f71865d4910>)"
+1,1509,python,3.12.3,1509,1,0x7f71872e0090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,poll_interval,local,0.5
+1,1509,python,3.12.3,1509,1,0x7f71872e0090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,selector,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x7f71865d4860>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x7f71869b1c80>)"
+1,1509,python,3.12.3,1509,1,0x7f71872e0090,thread,BaseServer.serve_forever,/usr/lib/python3.12/socketserver.py,235,ready,local,[]
+0,1509,python,3.12.3,1509,2,0x7f71872e0020,thread,<module>,/home/pyf/ir_src/ir_service.py,39,,,
+0,1511,python3.10,3.10.22,1511,0,0x7bba2c92fa60,thread,beacon,/usr/lib/python3.10/_sysconfigdata_cache.py,44,,,
+1,1511,python3.10,3.10.22,1511,0,0x7bba2c92fa60,thread,beacon,/usr/lib/python3.10/_sysconfigdata_cache.py,44,seq,local,2
+1,1511,python3.10,3.10.22,1511,0,0x7bba2c92fa60,thread,beacon,/usr/lib/python3.10/_sysconfigdata_cache.py,44,info,local,"{'host': 'pyf-guest', 'user': 'root', 'pid': 1511, 'cwd': '/home/pyf/ir/app_b', 'seq': 2, 'id': 'PYFIRB9F5E63'}"
+1,1511,python3.10,3.10.22,1511,0,0x7bba2c92fa60,thread,beacon,/usr/lib/python3.10/_sysconfigdata_cache.py,44,body,local,b'mZaa+s3zufIaId9weE5OQOELa1OnwvobObnHWCEnjviN24a3kqe5uFNnjTM+UhwEtVQ/U+iVvExw/JdVc2jB783Ei/OR7unnW3PfVnxBBRWmC3oAqdj4XGb8lxN/JZaqwOSr0/fV2fF8Nuo/LUFU'
+1,1511,python3.10,3.10.22,1511,0,0x7bba2c92fa60,thread,beacon,/usr/lib/python3.10/_sysconfigdata_cache.py,44,req,local,"Request(_full_url='https://beacon.pyfir.invalid/gate/pyfirb9f5e63', fragment=None, type='https', host='beacon.pyfir.invalid', selector='/gate/pyfirb9f5e63', headers={'User-agent': 'Mozilla/5.0 (X11; Linux x86_64) update-agent/2.4', 'Cookie': 'sid=PYFIRB9F5E63'}, unredirected_hdrs={}, _data=b'mZaa+s3zufIaId9weE5OQOELa1OnwvobObnHWCEnjviN24a3kqe5uFNnjTM+UhwEtVQ/U+iVvExw/JdVc2jB783Ei/OR7unnW3PfVnxBBRWmC3oAqdj4XGb8lxN/JZaqwOSr0/fV2fF8Nuo/LUFU', …)"
+0,1511,python3.10,3.10.22,1511,1,0x7bba2c728900,thread,<module>,<string>,10,,,
+0,1511,python3.10,3.10.22,1511,2,0x7bba2c929c40,thread,<module>,/home/pyf/ir/app_b/update_helper.py,8,,,
+0,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,,,
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,self,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x7566e0fa9850>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x7566e0f7e160>)"
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,timeout,local,500
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,ready,local,[]
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,fd_event_list,local,<unset>
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,fd,local,<unset>
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,event,local,<unset>
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,events,local,<unset>
+1,1513,python3.10,3.10.22,1513,0,0x7566e1028840,thread,select,/usr/lib/python3.10/selectors.py,416,key,local,<unset>
+0,1513,python3.10,3.10.22,1513,1,0x7566e0fd9a80,thread,serve_forever,/usr/lib/python3.10/socketserver.py,232,,,
+1,1513,python3.10,3.10.22,1513,1,0x7566e0fd9a80,thread,serve_forever,/usr/lib/python3.10/socketserver.py,232,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8092), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x7566e1117dc0>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='localhost', server_port=8092, _threads=<_Threads object 0x7566e07189f0>)"
+1,1513,python3.10,3.10.22,1513,1,0x7566e0fd9a80,thread,serve_forever,/usr/lib/python3.10/socketserver.py,232,poll_interval,local,0.5
+1,1513,python3.10,3.10.22,1513,1,0x7566e0fd9a80,thread,serve_forever,/usr/lib/python3.10/socketserver.py,232,selector,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x7566e0fa9850>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x7566e0f7e160>)"
+1,1513,python3.10,3.10.22,1513,1,0x7566e0fd9a80,thread,serve_forever,/usr/lib/python3.10/socketserver.py,232,ready,local,[]
+0,1513,python3.10,3.10.22,1513,2,0x7566e1895c40,thread,<module>,/home/pyf/ir_src/ir_service.py,39,,,
+0,1515,python3.12,3.12.3,1515,0,0x7f9df6419020,thread,<module>,/home/pyf/ir_src/ir_c2_listener.py,34,,,
+0,1519,python3.12,3.12.3,1519,0,0x72af1e0e2090,thread,<module>,<string>,29,,,
+0,1519,python3.12,3.12.3,1519,1,0x72af1e0e2020,thread,<module>,<string>,1,,,
+0,1521,python3.13,3.13.18,1521,0,0x74959a09c020,thread,<module>,/home/pyf/ir_src/ir_agent.py,51,,,
+0,1523,python3.13,3.13.18,1523,0,0x7b22cf3a0020,thread,<module>,/home/pyf/ir_src/ir_agent.py,51,,,
+0,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,,,
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,self,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x791c0f5c68c0>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x791c0f78f180>)"
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,timeout,local,500
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,ready,local,[]
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,fd_event_list,local,<unset>
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,fd_to_key_get,local,<unset>
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,fd,local,<unset>
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,event,local,<unset>
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,key,local,<unset>
+1,1525,python3.14,3.14.10,1525,0,0x791c10199140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,events,local,<unset>
+0,1525,python3.14,3.14.10,1525,1,0x791c10199098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,,,
+1,1525,python3.14,3.14.10,1525,1,0x791c10199098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8095), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x791c0f6bf250>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='localhost', server_port=8095, _threads=<_Threads object 0x791c0f6d7330>)"
+1,1525,python3.14,3.14.10,1525,1,0x791c10199098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,poll_interval,local,0.5
+1,1525,python3.14,3.14.10,1525,1,0x791c10199098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,selector,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x791c0f5c68c0>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x791c0f78f180>)"
+1,1525,python3.14,3.14.10,1525,1,0x791c10199098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,ready,local,[]
+0,1525,python3.14,3.14.10,1525,2,0x791c10199020,thread,<module>,/home/pyf/ir_src/ir_service.py,39,,,
+0,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,,,
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,self,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x75862eaca8c0>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x75862ea7d7d0>)"
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,timeout,local,500
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,ready,local,[]
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,fd_event_list,local,<unset>
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,fd_to_key_get,local,<unset>
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,fd,local,<unset>
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,event,local,<unset>
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,key,local,<unset>
+1,1527,python3.14,3.14.10,1527,0,0x75862f6e9140,thread,_PollLikeSelector.select,/usr/lib/python3.14/selectors.py,398,events,local,<unset>
+0,1527,python3.14,3.14.10,1527,1,0x75862f6e9098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,,,
+1,1527,python3.14,3.14.10,1527,1,0x75862f6e9098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,self,local,"ThreadingHTTPServer(server_address=('127.0.0.1', 8096), RequestHandlerClass=<class Handler>, _BaseServer__is_shut_down=Event(_cond=<Condition object 0x75862ebc3250>, _flag=False), _BaseServer__shutdown_request=False, socket=socket(_closed=False, _io_refs=0), server_name='localhost', server_port=8096, _threads=<_Threads object 0x75862ebdb1d0>)"
+1,1527,python3.14,3.14.10,1527,1,0x75862f6e9098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,poll_interval,local,0.5
+1,1527,python3.14,3.14.10,1527,1,0x75862f6e9098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,selector,local,"PollSelector(_fd_to_key={3: <SelectorKey object 0x75862eaca8c0>}, _map=_SelectorMapping(_selector=…), _selector=<select.poll object 0x75862ea7d7d0>)"
+1,1527,python3.14,3.14.10,1527,1,0x75862f6e9098,thread,BaseServer.serve_forever,/usr/lib/python3.14/socketserver.py,235,ready,local,[]
+0,1527,python3.14,3.14.10,1527,2,0x75862f6e9020,thread,<module>,/home/pyf/ir_src/ir_service.py,39,,,
+

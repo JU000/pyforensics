@@ -1,0 +1,322 @@
+TreeDepth,PID,Process,Version,TID,Index,Frame,Origin,Function,File,Line,Variable,Kind,Value
+0,1509,python3.9,3.9.25,1514,0,0x7a38dd555700,thread,_beacon_loop,/usr/lib/python3.9/json/scanner.py,40,,,
+1,1509,python3.9,3.9.25,1514,0,0x7a38dd555700,thread,_beacon_loop,/usr/lib/python3.9/json/scanner.py,40,url,local,'http://telemetry-cdn.invalid/m/push'
+1,1509,python3.9,3.9.25,1514,0,0x7a38dd555700,thread,_beacon_loop,/usr/lib/python3.9/json/scanner.py,40,sid,local,'SID-MTR-0C4FFE'
+1,1509,python3.9,3.9.25,1514,0,0x7a38dd555700,thread,_beacon_loop,/usr/lib/python3.9/json/scanner.py,40,n,local,1
+0,1509,python3.9,3.9.25,1514,1,0x7a38dd4ce740,thread,run,/usr/lib/python3.9/threading.py,917,,,
+1,1509,python3.9,3.9.25,1514,1,0x7a38dd4ce740,thread,run,/usr/lib/python3.9/threading.py,917,self,local,"Thread(_target=<function _beacon_loop>, _name='metrics-flush', _args=('http://telemetry-cdn.invalid/m/push', 'SID-MTR-0C4FFE'), _kwargs={}, _daemonic=True, _ident=134384552240832, _native_id=1514, _tstate_lock=<object 0x7a38dd4eb330 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1514,2,0x7a38dd52ea40,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,,,
+1,1509,python3.9,3.9.25,1514,2,0x7a38dd52ea40,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,self,local,"Thread(_target=<function _beacon_loop>, _name='metrics-flush', _args=('http://telemetry-cdn.invalid/m/push', 'SID-MTR-0C4FFE'), _kwargs={}, _daemonic=True, _ident=134384552240832, _native_id=1514, _tstate_lock=<object 0x7a38dd4eb330 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1514,3,0x7a38dd4ce580,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,,,
+1,1509,python3.9,3.9.25,1514,3,0x7a38dd4ce580,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,self,local,"Thread(_target=<function _beacon_loop>, _name='metrics-flush', _args=('http://telemetry-cdn.invalid/m/push', 'SID-MTR-0C4FFE'), _kwargs={}, _daemonic=True, _ident=134384552240832, _native_id=1514, _tstate_lock=<object 0x7a38dd4eb330 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1513,0,0x7a38cc000b80,thread,wait,/usr/lib/python3.9/threading.py,312,,,
+1,1509,python3.9,3.9.25,1513,0,0x7a38cc000b80,thread,wait,/usr/lib/python3.9/threading.py,312,self,local,"Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd55ff40>, release=<builtin_function_or_method object 0x7a38dd517900>, _waiters=<object 0x7a38dd511460 type@0x8e1c40>)"
+1,1509,python3.9,3.9.25,1513,0,0x7a38cc000b80,thread,wait,/usr/lib/python3.9/threading.py,312,timeout,local,None
+1,1509,python3.9,3.9.25,1513,0,0x7a38cc000b80,thread,wait,/usr/lib/python3.9/threading.py,312,waiter,local,<object 0x7a38dd4cb270 type@0x8d3800>
+1,1509,python3.9,3.9.25,1513,0,0x7a38cc000b80,thread,wait,/usr/lib/python3.9/threading.py,312,saved_state,local,None
+1,1509,python3.9,3.9.25,1513,0,0x7a38cc000b80,thread,wait,/usr/lib/python3.9/threading.py,312,gotit,local,False
+0,1509,python3.9,3.9.25,1513,1,0x7a38dd4cd040,thread,get,/usr/lib/python3.9/queue.py,171,,,
+1,1509,python3.9,3.9.25,1513,1,0x7a38dd4cd040,thread,get,/usr/lib/python3.9/queue.py,171,self,local,"Queue(maxsize=0, queue=<object 0x7a38dd5112e0 type@0x8e1c40>, mutex=<object 0x7a38dd56eea0 type@0x8d3800>, not_empty=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd55ff40>, release=<builtin_function_or_method object 0x7a38dd517900>, _waiters=<object 0x7a38dd511460 type@0x8e1c40>), not_full=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd5178b0>, release=<builtin_function_or_method object 0x7a38dd517950>, _waiters=<object 0x7a38dd511520 type@0x8e1c40>), all_tasks_done=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd5179a0>, release=<builtin_function_or_method object 0x7a38dd5179f0>, _waiters=<object 0x7a38dd511580 type@0x8e1c40>), unfinished_tasks=0)"
+1,1509,python3.9,3.9.25,1513,1,0x7a38dd4cd040,thread,get,/usr/lib/python3.9/queue.py,171,block,local,True
+1,1509,python3.9,3.9.25,1513,1,0x7a38dd4cd040,thread,get,/usr/lib/python3.9/queue.py,171,timeout,local,None
+1,1509,python3.9,3.9.25,1513,1,0x7a38dd4cd040,thread,get,/usr/lib/python3.9/queue.py,171,endtime,local,<unset>
+1,1509,python3.9,3.9.25,1513,1,0x7a38dd4cd040,thread,get,/usr/lib/python3.9/queue.py,171,remaining,local,<unset>
+1,1509,python3.9,3.9.25,1513,1,0x7a38dd4cd040,thread,get,/usr/lib/python3.9/queue.py,171,item,local,<unset>
+0,1509,python3.9,3.9.25,1513,2,0x7a38dd4cc040,thread,collector,/home/pyf/blind/metricsd.py,43,,,
+1,1509,python3.9,3.9.25,1513,2,0x7a38dd4cc040,thread,collector,/home/pyf/blind/metricsd.py,43,kind,local,'net'
+1,1509,python3.9,3.9.25,1513,2,0x7a38dd4cc040,thread,collector,/home/pyf/blind/metricsd.py,43,cfg,local,"AgentConfig(endpoint='https://metrics.corp.invalid/api/v2/push', interval=15, api_token='FAKE-MTR-APITOKEN-0001', tags={'role': 'db', 'dc': 'fra-2', 'env': 'prod'}, collectors=['cpu', 'disk', 'net'])"
+1,1509,python3.9,3.9.25,1513,2,0x7a38dd4cc040,thread,collector,/home/pyf/blind/metricsd.py,43,interval,local,15
+1,1509,python3.9,3.9.25,1513,2,0x7a38dd4cc040,thread,collector,/home/pyf/blind/metricsd.py,43,job,local,<unset>
+0,1509,python3.9,3.9.25,1513,3,0x7a38dd55de40,thread,run,/usr/lib/python3.9/threading.py,917,,,
+1,1509,python3.9,3.9.25,1513,3,0x7a38dd55de40,thread,run,/usr/lib/python3.9/threading.py,917,self,local,"Thread(_target=<function collector>, _name='collector-net', _args=('net', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384560633536, _native_id=1513, _tstate_lock=<object 0x7a38dd4cb240 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1513,4,0x7a38dd52e840,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,,,
+1,1509,python3.9,3.9.25,1513,4,0x7a38dd52e840,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,self,local,"Thread(_target=<function collector>, _name='collector-net', _args=('net', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384560633536, _native_id=1513, _tstate_lock=<object 0x7a38dd4cb240 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1513,5,0x7a38dd55dc80,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,,,
+1,1509,python3.9,3.9.25,1513,5,0x7a38dd55dc80,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,self,local,"Thread(_target=<function collector>, _name='collector-net', _args=('net', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384560633536, _native_id=1513, _tstate_lock=<object 0x7a38dd4cb240 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1512,0,0x7a38d0000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,,,
+1,1509,python3.9,3.9.25,1512,0,0x7a38d0000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,self,local,"Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd55ff40>, release=<builtin_function_or_method object 0x7a38dd517900>, _waiters=<object 0x7a38dd511460 type@0x8e1c40>)"
+1,1509,python3.9,3.9.25,1512,0,0x7a38d0000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,timeout,local,None
+1,1509,python3.9,3.9.25,1512,0,0x7a38d0000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,waiter,local,<object 0x7a38dd53fa20 type@0x8d3800>
+1,1509,python3.9,3.9.25,1512,0,0x7a38d0000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,saved_state,local,None
+1,1509,python3.9,3.9.25,1512,0,0x7a38d0000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,gotit,local,False
+0,1509,python3.9,3.9.25,1512,1,0x7a38dd5addd0,thread,get,/usr/lib/python3.9/queue.py,171,,,
+1,1509,python3.9,3.9.25,1512,1,0x7a38dd5addd0,thread,get,/usr/lib/python3.9/queue.py,171,self,local,"Queue(maxsize=0, queue=<object 0x7a38dd5112e0 type@0x8e1c40>, mutex=<object 0x7a38dd56eea0 type@0x8d3800>, not_empty=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd55ff40>, release=<builtin_function_or_method object 0x7a38dd517900>, _waiters=<object 0x7a38dd511460 type@0x8e1c40>), not_full=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd5178b0>, release=<builtin_function_or_method object 0x7a38dd517950>, _waiters=<object 0x7a38dd511520 type@0x8e1c40>), all_tasks_done=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd5179a0>, release=<builtin_function_or_method object 0x7a38dd5179f0>, _waiters=<object 0x7a38dd511580 type@0x8e1c40>), unfinished_tasks=0)"
+1,1509,python3.9,3.9.25,1512,1,0x7a38dd5addd0,thread,get,/usr/lib/python3.9/queue.py,171,block,local,True
+1,1509,python3.9,3.9.25,1512,1,0x7a38dd5addd0,thread,get,/usr/lib/python3.9/queue.py,171,timeout,local,None
+1,1509,python3.9,3.9.25,1512,1,0x7a38dd5addd0,thread,get,/usr/lib/python3.9/queue.py,171,endtime,local,<unset>
+1,1509,python3.9,3.9.25,1512,1,0x7a38dd5addd0,thread,get,/usr/lib/python3.9/queue.py,171,remaining,local,<unset>
+1,1509,python3.9,3.9.25,1512,1,0x7a38dd5addd0,thread,get,/usr/lib/python3.9/queue.py,171,item,local,<unset>
+0,1509,python3.9,3.9.25,1512,2,0x7a38dd556cf0,thread,collector,/home/pyf/blind/metricsd.py,43,,,
+1,1509,python3.9,3.9.25,1512,2,0x7a38dd556cf0,thread,collector,/home/pyf/blind/metricsd.py,43,kind,local,'disk'
+1,1509,python3.9,3.9.25,1512,2,0x7a38dd556cf0,thread,collector,/home/pyf/blind/metricsd.py,43,cfg,local,"AgentConfig(endpoint='https://metrics.corp.invalid/api/v2/push', interval=15, api_token='FAKE-MTR-APITOKEN-0001', tags={'role': 'db', 'dc': 'fra-2', 'env': 'prod'}, collectors=['cpu', 'disk', 'net'])"
+1,1509,python3.9,3.9.25,1512,2,0x7a38dd556cf0,thread,collector,/home/pyf/blind/metricsd.py,43,interval,local,15
+1,1509,python3.9,3.9.25,1512,2,0x7a38dd556cf0,thread,collector,/home/pyf/blind/metricsd.py,43,job,local,<unset>
+0,1509,python3.9,3.9.25,1512,3,0x7a38dd55dac0,thread,run,/usr/lib/python3.9/threading.py,917,,,
+1,1509,python3.9,3.9.25,1512,3,0x7a38dd55dac0,thread,run,/usr/lib/python3.9/threading.py,917,self,local,"Thread(_target=<function collector>, _name='collector-disk', _args=('disk', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384641107648, _native_id=1512, _tstate_lock=<object 0x7a38dd53fab0 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1512,4,0x7a38dd52e040,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,,,
+1,1509,python3.9,3.9.25,1512,4,0x7a38dd52e040,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,self,local,"Thread(_target=<function collector>, _name='collector-disk', _args=('disk', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384641107648, _native_id=1512, _tstate_lock=<object 0x7a38dd53fab0 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1512,5,0x7a38dd55d900,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,,,
+1,1509,python3.9,3.9.25,1512,5,0x7a38dd55d900,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,self,local,"Thread(_target=<function collector>, _name='collector-disk', _args=('disk', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384641107648, _native_id=1512, _tstate_lock=<object 0x7a38dd53fab0 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1511,0,0x7a38d8000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,,,
+1,1509,python3.9,3.9.25,1511,0,0x7a38d8000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,self,local,"Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd55ff40>, release=<builtin_function_or_method object 0x7a38dd517900>, _waiters=<object 0x7a38dd511460 type@0x8e1c40>)"
+1,1509,python3.9,3.9.25,1511,0,0x7a38d8000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,timeout,local,None
+1,1509,python3.9,3.9.25,1511,0,0x7a38d8000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,waiter,local,<object 0x7a38dd533ae0 type@0x8d3800>
+1,1509,python3.9,3.9.25,1511,0,0x7a38d8000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,saved_state,local,None
+1,1509,python3.9,3.9.25,1511,0,0x7a38d8000bb0,thread,wait,/usr/lib/python3.9/threading.py,312,gotit,local,False
+0,1509,python3.9,3.9.25,1511,1,0x7a38dd5ad610,thread,get,/usr/lib/python3.9/queue.py,171,,,
+1,1509,python3.9,3.9.25,1511,1,0x7a38dd5ad610,thread,get,/usr/lib/python3.9/queue.py,171,self,local,"Queue(maxsize=0, queue=<object 0x7a38dd5112e0 type@0x8e1c40>, mutex=<object 0x7a38dd56eea0 type@0x8d3800>, not_empty=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd55ff40>, release=<builtin_function_or_method object 0x7a38dd517900>, _waiters=<object 0x7a38dd511460 type@0x8e1c40>), not_full=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd5178b0>, release=<builtin_function_or_method object 0x7a38dd517950>, _waiters=<object 0x7a38dd511520 type@0x8e1c40>), all_tasks_done=Condition(_lock=<object 0x7a38dd56eea0 type@0x8d3800>, acquire=<builtin_function_or_method object 0x7a38dd5179a0>, release=<builtin_function_or_method object 0x7a38dd5179f0>, _waiters=<object 0x7a38dd511580 type@0x8e1c40>), unfinished_tasks=0)"
+1,1509,python3.9,3.9.25,1511,1,0x7a38dd5ad610,thread,get,/usr/lib/python3.9/queue.py,171,block,local,True
+1,1509,python3.9,3.9.25,1511,1,0x7a38dd5ad610,thread,get,/usr/lib/python3.9/queue.py,171,timeout,local,None
+1,1509,python3.9,3.9.25,1511,1,0x7a38dd5ad610,thread,get,/usr/lib/python3.9/queue.py,171,endtime,local,<unset>
+1,1509,python3.9,3.9.25,1511,1,0x7a38dd5ad610,thread,get,/usr/lib/python3.9/queue.py,171,remaining,local,<unset>
+1,1509,python3.9,3.9.25,1511,1,0x7a38dd5ad610,thread,get,/usr/lib/python3.9/queue.py,171,item,local,<unset>
+0,1509,python3.9,3.9.25,1511,2,0x7a38dd556b20,thread,collector,/home/pyf/blind/metricsd.py,43,,,
+1,1509,python3.9,3.9.25,1511,2,0x7a38dd556b20,thread,collector,/home/pyf/blind/metricsd.py,43,kind,local,'cpu'
+1,1509,python3.9,3.9.25,1511,2,0x7a38dd556b20,thread,collector,/home/pyf/blind/metricsd.py,43,cfg,local,"AgentConfig(endpoint='https://metrics.corp.invalid/api/v2/push', interval=15, api_token='FAKE-MTR-APITOKEN-0001', tags={'role': 'db', 'dc': 'fra-2', 'env': 'prod'}, collectors=['cpu', 'disk', 'net'])"
+1,1509,python3.9,3.9.25,1511,2,0x7a38dd556b20,thread,collector,/home/pyf/blind/metricsd.py,43,interval,local,15
+1,1509,python3.9,3.9.25,1511,2,0x7a38dd556b20,thread,collector,/home/pyf/blind/metricsd.py,43,job,local,<unset>
+0,1509,python3.9,3.9.25,1511,3,0x7a38dd987200,thread,run,/usr/lib/python3.9/threading.py,917,,,
+1,1509,python3.9,3.9.25,1511,3,0x7a38dd987200,thread,run,/usr/lib/python3.9/threading.py,917,self,local,"Thread(_target=<function collector>, _name='collector-cpu', _args=('cpu', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384649500352, _native_id=1511, _tstate_lock=<object 0x7a38dd51fb70 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1511,4,0x7a38dd52e640,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,,,
+1,1509,python3.9,3.9.25,1511,4,0x7a38dd52e640,thread,_bootstrap_inner,/usr/lib/python3.9/threading.py,980,self,local,"Thread(_target=<function collector>, _name='collector-cpu', _args=('cpu', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384649500352, _native_id=1511, _tstate_lock=<object 0x7a38dd51fb70 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1511,5,0x7a38dd5c8c80,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,,,
+1,1509,python3.9,3.9.25,1511,5,0x7a38dd5c8c80,thread,_bootstrap,/usr/lib/python3.9/threading.py,937,self,local,"Thread(_target=<function collector>, _name='collector-cpu', _args=('cpu', <AgentConfig object 0x7a38dd56efd0>), _kwargs={}, _daemonic=True, _ident=134384649500352, _native_id=1511, _tstate_lock=<object 0x7a38dd51fb70 type@0x8d3800>, …)"
+0,1509,python3.9,3.9.25,1509,0,0x7a38dd555dc0,thread,main_loop,/home/pyf/blind/metricsd.py,106,,,
+1,1509,python3.9,3.9.25,1509,0,0x7a38dd555dc0,thread,main_loop,/home/pyf/blind/metricsd.py,106,cfg,local,"AgentConfig(endpoint='https://metrics.corp.invalid/api/v2/push', interval=15, api_token='FAKE-MTR-APITOKEN-0001', tags={'role': 'db', 'dc': 'fra-2', 'env': 'prod'}, collectors=['cpu', 'disk', 'net'])"
+1,1509,python3.9,3.9.25,1509,0,0x7a38dd555dc0,thread,main_loop,/home/pyf/blind/metricsd.py,106,ticks,local,0
+0,1509,python3.9,3.9.25,1509,1,0x2082c320,thread,<module>,/home/pyf/blind/metricsd.py,111,,,
+0,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,,,
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,self,local,"EpollSelector(_fd_to_key={4: <SelectorKey object 0x7d0252fb58a0>}, _map=_SelectorMapping(_selector=…), _selector=<select.epoll object 0x7d02538e3df0>)"
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,timeout,local,3599.8
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,max_ev,local,1
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,ready,local,[]
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,fd_event_list,local,<unset>
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,fd,local,<unset>
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,event,local,<unset>
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,events,local,<unset>
+1,1515,python3.12,3.12.3,1515,0,0x7d02542cd3c0,thread,EpollSelector.select,/usr/lib/python3.12/selectors.py,468,key,local,<unset>
+0,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,,,
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,self,local,"_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=[<TimerHandle object 0x7d0252f41750>, <TimerHandle object 0x7d0252f41850>], _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …)"
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,sched_count,local,2
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,new_scheduled,local,<unset>
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,handle,local,<unset>
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,timeout,local,3599.799152886
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,when,local,4225.540659484
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,event_list,local,<unset>
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,end_time,local,<unset>
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,ntodo,local,<unset>
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,i,local,<unset>
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,t0,local,<unset>
+1,1515,python3.12,3.12.3,1515,1,0x7d02542cd2d8,thread,BaseEventLoop._run_once,/usr/lib/python3.12/asyncio/base_events.py,1949,dt,local,<unset>
+0,1515,python3.12,3.12.3,1515,2,0x7d02542cd258,thread,BaseEventLoop.run_forever,/usr/lib/python3.12/asyncio/base_events.py,641,,,
+1,1515,python3.12,3.12.3,1515,2,0x7d02542cd258,thread,BaseEventLoop.run_forever,/usr/lib/python3.12/asyncio/base_events.py,641,self,local,"_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=[<TimerHandle object 0x7d0252f41750>, <TimerHandle object 0x7d0252f41850>], _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …)"
+1,1515,python3.12,3.12.3,1515,2,0x7d02542cd258,thread,BaseEventLoop.run_forever,/usr/lib/python3.12/asyncio/base_events.py,641,old_agen_hooks,local,<object 0x7d0252fbbe00 type@0xba8960>
+0,1515,python3.12,3.12.3,1515,3,0x7d02542cd1d0,thread,BaseEventLoop.run_until_complete,/usr/lib/python3.12/asyncio/base_events.py,674,,,
+1,1515,python3.12,3.12.3,1515,3,0x7d02542cd1d0,thread,BaseEventLoop.run_until_complete,/usr/lib/python3.12/asyncio/base_events.py,674,self,local,"_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=[<TimerHandle object 0x7d0252f41750>, <TimerHandle object 0x7d0252f41850>], _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …)"
+1,1515,python3.12,3.12.3,1515,3,0x7d02542cd1d0,thread,BaseEventLoop.run_until_complete,/usr/lib/python3.12/asyncio/base_events.py,674,future,local,<_asyncio.Task object 0x7d0253605d80>
+1,1515,python3.12,3.12.3,1515,3,0x7d02542cd1d0,thread,BaseEventLoop.run_until_complete,/usr/lib/python3.12/asyncio/base_events.py,674,new_task,local,False
+0,1515,python3.12,3.12.3,1515,4,0x7d02542cd128,thread,Runner.run,/usr/lib/python3.12/asyncio/runners.py,118,,,
+1,1515,python3.12,3.12.3,1515,4,0x7d02542cd128,thread,Runner.run,/usr/lib/python3.12/asyncio/runners.py,118,self,local,"Runner(_state=_State(_value_='initialized', _name_='INITIALIZED', __objclass__=<class _State>, _sort_order_=1), _debug=None, _loop_factory=None, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …), _context=<_contextvars.Context object 0x7d0252fa1940>, _interrupt_count=0, _set_event_loop=True)"
+1,1515,python3.12,3.12.3,1515,4,0x7d02542cd128,thread,Runner.run,/usr/lib/python3.12/asyncio/runners.py,118,coro,local,<coroutine object 0x7d0252f6ca40>
+1,1515,python3.12,3.12.3,1515,4,0x7d02542cd128,thread,Runner.run,/usr/lib/python3.12/asyncio/runners.py,118,context,local,<_contextvars.Context object 0x7d0252fa1940>
+1,1515,python3.12,3.12.3,1515,4,0x7d02542cd128,thread,Runner.run,/usr/lib/python3.12/asyncio/runners.py,118,task,local,<_asyncio.Task object 0x7d0253605d80>
+1,1515,python3.12,3.12.3,1515,4,0x7d02542cd128,thread,Runner.run,/usr/lib/python3.12/asyncio/runners.py,118,sigint_handler,local,None
+1,1515,python3.12,3.12.3,1515,4,0x7d02542cd128,thread,Runner.run,/usr/lib/python3.12/asyncio/runners.py,118,uncancel,local,<unset>
+0,1515,python3.12,3.12.3,1515,5,0x7d02542cd090,thread,run,/usr/lib/python3.12/asyncio/runners.py,194,,,
+1,1515,python3.12,3.12.3,1515,5,0x7d02542cd090,thread,run,/usr/lib/python3.12/asyncio/runners.py,194,main,local,<coroutine object 0x7d0252f6ca40>
+1,1515,python3.12,3.12.3,1515,5,0x7d02542cd090,thread,run,/usr/lib/python3.12/asyncio/runners.py,194,debug,local,None
+1,1515,python3.12,3.12.3,1515,5,0x7d02542cd090,thread,run,/usr/lib/python3.12/asyncio/runners.py,194,loop_factory,local,None
+1,1515,python3.12,3.12.3,1515,5,0x7d02542cd090,thread,run,/usr/lib/python3.12/asyncio/runners.py,194,runner,local,"Runner(_state=_State(_value_='initialized', _name_='INITIALIZED', __objclass__=<class _State>, _sort_order_=1), _debug=None, _loop_factory=None, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …), _context=<_contextvars.Context object 0x7d0252fa1940>, _interrupt_count=0, _set_event_loop=True)"
+0,1515,python3.12,3.12.3,1515,6,0x7d02542cd020,thread,<module>,/home/pyf/blind/gatewayd.py,209,,,
+0,1515,python3.12,3.12.3,0,0,0x7d0252f6ca88,coroutine:suspended,main,/home/pyf/blind/gatewayd.py,204,,,
+1,1515,python3.12,3.12.3,0,0,0x7d0252f6ca88,coroutine:suspended,main,/home/pyf/blind/gatewayd.py,204,q,local,"Queue(_maxsize=0, _getters=<collections.deque object 0x7d0252f65210>, _putters=<collections.deque object 0x7d0252f65300>, _unfinished_tasks=0, _finished=Event(_waiters=<collections.deque object 0x7d0252f653f0>, _value=True), _queue=<collections.deque object 0x7d0252f654e0>, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …))"
+1,1515,python3.12,3.12.3,0,0,0x7d0252f6ca88,coroutine:suspended,main,/home/pyf/blind/gatewayd.py,204,stop,local,"Event(_waiters=<collections.deque object 0x7d0252f655d0>, _value=False, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …))"
+1,1515,python3.12,3.12.3,0,0,0x7d0252f6ca88,coroutine:suspended,main,/home/pyf/blind/gatewayd.py,204,tasks,local,"[<_asyncio.Task object 0x7d0253605cc0>, <_asyncio.Task object 0x7d02536059c0>, <_asyncio.Task object 0x7d0253606200>, <_asyncio.Task object 0x7d0253606380>]"
+1,1515,python3.12,3.12.3,0,0,0x7d0252f6ca88,coroutine:suspended,main,/home/pyf/blind/gatewayd.py,204,fh,local,"_io.TextIOWrapper(encoding='UTF-8', buffer=_io.BufferedWriter(raw=<_io.FileIO object 0x7d0252fbb1c0>), mode='w')"
+0,1515,python3.12,3.12.3,0,1,0x7d0252fb0328,coroutine:suspended,handle_requests,/home/pyf/blind/gatewayd.py,175,,,
+1,1515,python3.12,3.12.3,0,1,0x7d0252fb0328,coroutine:suspended,handle_requests,/home/pyf/blind/gatewayd.py,175,q,local,"Queue(_maxsize=0, _getters=<collections.deque object 0x7d0252f65210>, _putters=<collections.deque object 0x7d0252f65300>, _unfinished_tasks=0, _finished=Event(_waiters=<collections.deque object 0x7d0252f653f0>, _value=True), _queue=<collections.deque object 0x7d0252f654e0>, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …))"
+1,1515,python3.12,3.12.3,0,1,0x7d0252fb0328,coroutine:suspended,handle_requests,/home/pyf/blind/gatewayd.py,175,routes,local,"{'/health': 'health', '/v1/orders': 'orders', '/v1/users': 'users'}"
+1,1515,python3.12,3.12.3,0,1,0x7d0252fb0328,coroutine:suspended,handle_requests,/home/pyf/blind/gatewayd.py,175,served,local,0
+1,1515,python3.12,3.12.3,0,1,0x7d0252fb0328,coroutine:suspended,handle_requests,/home/pyf/blind/gatewayd.py,175,req,local,<unset>
+0,1515,python3.12,3.12.3,0,2,0x7d025389a858,coroutine:suspended,heartbeat,/home/pyf/blind/gatewayd.py,183,,,
+1,1515,python3.12,3.12.3,0,2,0x7d025389a858,coroutine:suspended,heartbeat,/home/pyf/blind/gatewayd.py,183,interval,local,3600
+1,1515,python3.12,3.12.3,0,2,0x7d025389a858,coroutine:suspended,heartbeat,/home/pyf/blind/gatewayd.py,183,beats,local,1
+0,1515,python3.12,3.12.3,0,3,0x7d025389b6f8,coroutine:suspended,session_reaper,/home/pyf/blind/gatewayd.py,188,,,
+1,1515,python3.12,3.12.3,0,3,0x7d025389b6f8,coroutine:suspended,session_reaper,/home/pyf/blind/gatewayd.py,188,stop,local,"Event(_waiters=<collections.deque object 0x7d0252f655d0>, _value=False, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …))"
+1,1515,python3.12,3.12.3,0,3,0x7d025389b6f8,coroutine:suspended,session_reaper,/home/pyf/blind/gatewayd.py,188,sessions,local,"{'sess-0001': 'alice', 'sess-0002': 'bob'}"
+0,1515,python3.12,3.12.3,0,4,0x7d02535b90c8,coroutine:suspended,rotate_keys,gw/plugins/keyrot.py,12,,,
+1,1515,python3.12,3.12.3,0,4,0x7d02535b90c8,coroutine:suspended,rotate_keys,gw/plugins/keyrot.py,12,interval,local,3600
+1,1515,python3.12,3.12.3,0,4,0x7d02535b90c8,coroutine:suspended,rotate_keys,gw/plugins/keyrot.py,12,lease,local,'FAKE-GW-LEASE-4F7A2C'
+1,1515,python3.12,3.12.3,0,4,0x7d02535b90c8,coroutine:suspended,rotate_keys,gw/plugins/keyrot.py,12,rounds,local,1
+0,1515,python3.12,3.12.3,0,5,0x7d0252fb0b08,coroutine:suspended,Queue.get,/usr/lib/python3.12/asyncio/queues.py,158,,,
+1,1515,python3.12,3.12.3,0,5,0x7d0252fb0b08,coroutine:suspended,Queue.get,/usr/lib/python3.12/asyncio/queues.py,158,self,local,"Queue(_maxsize=0, _getters=<collections.deque object 0x7d0252f65210>, _putters=<collections.deque object 0x7d0252f65300>, _unfinished_tasks=0, _finished=Event(_waiters=<collections.deque object 0x7d0252f653f0>, _value=True), _queue=<collections.deque object 0x7d0252f654e0>, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …))"
+1,1515,python3.12,3.12.3,0,5,0x7d0252fb0b08,coroutine:suspended,Queue.get,/usr/lib/python3.12/asyncio/queues.py,158,getter,local,<_asyncio.Future object 0x7d0252f34ca0>
+0,1515,python3.12,3.12.3,0,6,0x7d0252f6cd88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,,,
+1,1515,python3.12,3.12.3,0,6,0x7d0252f6cd88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,delay,local,3600
+1,1515,python3.12,3.12.3,0,6,0x7d0252f6cd88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,result,local,None
+1,1515,python3.12,3.12.3,0,6,0x7d0252f6cd88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,loop,local,"_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=[<TimerHandle object 0x7d0252f41750>, <TimerHandle object 0x7d0252f41850>], _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …)"
+1,1515,python3.12,3.12.3,0,6,0x7d0252f6cd88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,future,local,<_asyncio.Future object 0x7d0252f35a20>
+1,1515,python3.12,3.12.3,0,6,0x7d0252f6cd88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,h,local,"TimerHandle(_scheduled=True, _when=4225.540659484, _args=(<_asyncio.Future object 0x7d0252f35a20>, None), _callback=<function _set_result_unless_cancelled>, _cancelled=False, _context=<_contextvars.Context object 0x7d0252fbb100>, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …), _repr=None, …)"
+0,1515,python3.12,3.12.3,0,7,0x7d0252fb0e88,coroutine:suspended,Event.wait,/usr/lib/python3.12/asyncio/locks.py,212,,,
+1,1515,python3.12,3.12.3,0,7,0x7d0252fb0e88,coroutine:suspended,Event.wait,/usr/lib/python3.12/asyncio/locks.py,212,self,local,"Event(_waiters=<collections.deque object 0x7d0252f655d0>, _value=False, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …))"
+1,1515,python3.12,3.12.3,0,7,0x7d0252fb0e88,coroutine:suspended,Event.wait,/usr/lib/python3.12/asyncio/locks.py,212,fut,local,<_asyncio.Future object 0x7d0252f34ee0>
+0,1515,python3.12,3.12.3,0,8,0x7d0252f6ce88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,,,
+1,1515,python3.12,3.12.3,0,8,0x7d0252f6ce88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,delay,local,3600
+1,1515,python3.12,3.12.3,0,8,0x7d0252f6ce88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,result,local,None
+1,1515,python3.12,3.12.3,0,8,0x7d0252f6ce88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,loop,local,"_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=[<TimerHandle object 0x7d0252f41750>, <TimerHandle object 0x7d0252f41850>], _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …)"
+1,1515,python3.12,3.12.3,0,8,0x7d0252f6ce88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,future,local,<_asyncio.Future object 0x7d0252f34a60>
+1,1515,python3.12,3.12.3,0,8,0x7d0252f6ce88,coroutine:suspended,sleep,/usr/lib/python3.12/asyncio/tasks.py,665,h,local,"TimerHandle(_scheduled=True, _when=4225.54066849, _args=(<_asyncio.Future object 0x7d0252f34a60>, None), _callback=<function _set_result_unless_cancelled>, _cancelled=False, _context=<_contextvars.Context object 0x7d0252fbb300>, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …), _repr=None, …)"
+0,1515,python3.12,3.12.3,0,9,0x7d0252fb06a8,coroutine:suspended,Event.wait,/usr/lib/python3.12/asyncio/locks.py,212,,,
+1,1515,python3.12,3.12.3,0,9,0x7d0252fb06a8,coroutine:suspended,Event.wait,/usr/lib/python3.12/asyncio/locks.py,212,self,local,"Event(_waiters=<collections.deque object 0x7d0252f655d0>, _value=False, _loop=_UnixSelectorEventLoop(_timer_cancelled_count=0, _closed=False, _stopping=False, _ready=<collections.deque object 0x7d0252f65030>, _scheduled=<list 0x7d0252f8ef40>, _default_executor=None, _internal_fds=1, _thread_id=137448954355840, …))"
+1,1515,python3.12,3.12.3,0,9,0x7d0252fb06a8,coroutine:suspended,Event.wait,/usr/lib/python3.12/asyncio/locks.py,212,fut,local,<_asyncio.Future object 0x7d0252f35ea0>
+0,1517,python3.13,3.13.18,1520,0,0x7e068c2293b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,,,
+1,1517,python3.13,3.13.18,1520,0,0x7e068c2293b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,self,local,"Condition(_lock=<_thread.lock object 0x7e068ba70bd0>, acquire=<builtin_function_or_method object 0x7e068b94e430>, release=<builtin_function_or_method object 0x7e068b94e390>, _waiters=<collections.deque object 0x7e068bae2e30>)"
+1,1517,python3.13,3.13.18,1520,0,0x7e068c2293b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,timeout,local,None
+1,1517,python3.13,3.13.18,1520,0,0x7e068c2293b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,waiter,local,<_thread.lock object 0x7e068b9a0290>
+1,1517,python3.13,3.13.18,1520,0,0x7e068c2293b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,saved_state,local,None
+1,1517,python3.13,3.13.18,1520,0,0x7e068c2293b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,gotit,local,False
+0,1517,python3.13,3.13.18,1520,1,0x7e068c229328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,,,
+1,1517,python3.13,3.13.18,1520,1,0x7e068c229328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7e068ba70bd0>, acquire=<builtin_function_or_method object 0x7e068b94e430>, release=<builtin_function_or_method object 0x7e068b94e390>, _waiters=<collections.deque object 0x7e068bae2e30>), _flag=False)"
+1,1517,python3.13,3.13.18,1520,1,0x7e068c229328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,timeout,local,None
+1,1517,python3.13,3.13.18,1520,1,0x7e068c229328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,signaled,local,False
+0,1517,python3.13,3.13.18,1520,2,0x7e068c2292b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,,,
+1,1517,python3.13,3.13.18,1520,2,0x7e068c2292b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,batch_id,local,2
+1,1517,python3.13,3.13.18,1520,2,0x7e068c2292b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,table,local,'customers'
+1,1517,python3.13,3.13.18,1520,2,0x7e068c2292b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,rows_done,local,0
+0,1517,python3.13,3.13.18,1520,3,0x7e068c229230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,,,
+1,1517,python3.13,3.13.18,1520,3,0x7e068c229230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,self,local,"_WorkItem(future=Future(_condition=<Condition object 0x7e068ba672f0>, _state='RUNNING', _result=None, _exception=None, _waiters=<list 0x7e068b98a5c0>, _done_callbacks=<list 0x7e068bac2840>), fn=<function run_batch>, args=(2, 'customers'), kwargs={})"
+1,1517,python3.13,3.13.18,1520,3,0x7e068c229230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,result,local,<unset>
+1,1517,python3.13,3.13.18,1520,3,0x7e068c229230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,exc,local,<unset>
+0,1517,python3.13,3.13.18,1520,4,0x7e068c229188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,,,
+1,1517,python3.13,3.13.18,1520,4,0x7e068c229188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,executor_reference,local,<object 0x7e068b995d50 type@0x9af160>
+1,1517,python3.13,3.13.18,1520,4,0x7e068c229188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,work_queue,local,<_queue.SimpleQueue object 0x7e068bada4a0>
+1,1517,python3.13,3.13.18,1520,4,0x7e068c229188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,initializer,local,None
+1,1517,python3.13,3.13.18,1520,4,0x7e068c229188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,initargs,local,()
+1,1517,python3.13,3.13.18,1520,4,0x7e068c229188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,executor,local,<unset>
+1,1517,python3.13,3.13.18,1520,4,0x7e068c229188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,work_item,local,"_WorkItem(future=Future(_condition=<Condition object 0x7e068ba672f0>, _state='RUNNING', _result=None, _exception=None, _waiters=<list 0x7e068b98a5c0>, _done_callbacks=<list 0x7e068bac2840>), fn=<function run_batch>, args=(2, 'customers'), kwargs={})"
+0,1517,python3.13,3.13.18,1520,5,0x7e068c229110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,,,
+1,1517,python3.13,3.13.18,1520,5,0x7e068c229110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,self,local,"Thread(_target=<function _worker>, _name='etl-batch_1', _args=(<object 0x7e068b995d50 type@0x9af160>, <_queue.SimpleQueue object 0x7e068bada4a0>, None, <tuple 0xa0c840>), _kwargs={}, _daemonic=False, _ident=138566567769792, _native_id=1520, _handle=<_thread._ThreadHandle object 0x7e068b973460>, …)"
+0,1517,python3.13,3.13.18,1520,6,0x7e068c229090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,,,
+1,1517,python3.13,3.13.18,1520,6,0x7e068c229090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,self,local,"Thread(_target=<function _worker>, _name='etl-batch_1', _args=(<object 0x7e068b995d50 type@0x9af160>, <_queue.SimpleQueue object 0x7e068bada4a0>, None, <tuple 0xa0c840>), _kwargs={}, _daemonic=False, _ident=138566567769792, _native_id=1520, _handle=<_thread._ThreadHandle object 0x7e068b973460>, …)"
+0,1517,python3.13,3.13.18,1520,7,0x7e068c229020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,,,
+1,1517,python3.13,3.13.18,1520,7,0x7e068c229020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,self,local,"Thread(_target=<function _worker>, _name='etl-batch_1', _args=(<object 0x7e068b995d50 type@0x9af160>, <_queue.SimpleQueue object 0x7e068bada4a0>, None, <tuple 0xa0c840>), _kwargs={}, _daemonic=False, _ident=138566567769792, _native_id=1520, _handle=<_thread._ThreadHandle object 0x7e068b973460>, …)"
+0,1517,python3.13,3.13.18,1519,0,0x7e068c22d3b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,,,
+1,1517,python3.13,3.13.18,1519,0,0x7e068c22d3b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,self,local,"Condition(_lock=<_thread.lock object 0x7e068ba70bd0>, acquire=<builtin_function_or_method object 0x7e068b94e430>, release=<builtin_function_or_method object 0x7e068b94e390>, _waiters=<collections.deque object 0x7e068bae2e30>)"
+1,1517,python3.13,3.13.18,1519,0,0x7e068c22d3b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,timeout,local,None
+1,1517,python3.13,3.13.18,1519,0,0x7e068c22d3b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,waiter,local,<_thread.lock object 0x7e068b9a00d0>
+1,1517,python3.13,3.13.18,1519,0,0x7e068c22d3b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,saved_state,local,None
+1,1517,python3.13,3.13.18,1519,0,0x7e068c22d3b8,thread,Condition.wait,/usr/lib/python3.13/threading.py,359,gotit,local,False
+0,1517,python3.13,3.13.18,1519,1,0x7e068c22d328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,,,
+1,1517,python3.13,3.13.18,1519,1,0x7e068c22d328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7e068ba70bd0>, acquire=<builtin_function_or_method object 0x7e068b94e430>, release=<builtin_function_or_method object 0x7e068b94e390>, _waiters=<collections.deque object 0x7e068bae2e30>), _flag=False)"
+1,1517,python3.13,3.13.18,1519,1,0x7e068c22d328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,timeout,local,None
+1,1517,python3.13,3.13.18,1519,1,0x7e068c22d328,thread,Event.wait,/usr/lib/python3.13/threading.py,660,signaled,local,False
+0,1517,python3.13,3.13.18,1519,2,0x7e068c22d2b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,,,
+1,1517,python3.13,3.13.18,1519,2,0x7e068c22d2b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,batch_id,local,1
+1,1517,python3.13,3.13.18,1519,2,0x7e068c22d2b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,table,local,'orders'
+1,1517,python3.13,3.13.18,1519,2,0x7e068c22d2b8,thread,run_batch,/home/pyf/blind/etl_runner.py,47,rows_done,local,0
+0,1517,python3.13,3.13.18,1519,3,0x7e068c22d230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,,,
+1,1517,python3.13,3.13.18,1519,3,0x7e068c22d230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,self,local,"_WorkItem(future=Future(_condition=<Condition object 0x7e068bab7490>, _state='RUNNING', _result=None, _exception=None, _waiters=<list 0x7e068b8f18c0>, _done_callbacks=<list 0x7e068bac2280>), fn=<function run_batch>, args=(1, 'orders'), kwargs={})"
+1,1517,python3.13,3.13.18,1519,3,0x7e068c22d230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,result,local,<unset>
+1,1517,python3.13,3.13.18,1519,3,0x7e068c22d230,thread,_WorkItem.run,/usr/lib/python3.13/concurrent/futures/thread.py,59,exc,local,<unset>
+0,1517,python3.13,3.13.18,1519,4,0x7e068c22d188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,,,
+1,1517,python3.13,3.13.18,1519,4,0x7e068c22d188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,executor_reference,local,<object 0x7e068b995a30 type@0x9af160>
+1,1517,python3.13,3.13.18,1519,4,0x7e068c22d188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,work_queue,local,<_queue.SimpleQueue object 0x7e068bada4a0>
+1,1517,python3.13,3.13.18,1519,4,0x7e068c22d188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,initializer,local,None
+1,1517,python3.13,3.13.18,1519,4,0x7e068c22d188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,initargs,local,()
+1,1517,python3.13,3.13.18,1519,4,0x7e068c22d188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,executor,local,<unset>
+1,1517,python3.13,3.13.18,1519,4,0x7e068c22d188,thread,_worker,/usr/lib/python3.13/concurrent/futures/thread.py,93,work_item,local,"_WorkItem(future=Future(_condition=<Condition object 0x7e068bab7490>, _state='RUNNING', _result=None, _exception=None, _waiters=<list 0x7e068b8f18c0>, _done_callbacks=<list 0x7e068bac2280>), fn=<function run_batch>, args=(1, 'orders'), kwargs={})"
+0,1517,python3.13,3.13.18,1519,5,0x7e068c22d110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,,,
+1,1517,python3.13,3.13.18,1519,5,0x7e068c22d110,thread,Thread.run,/usr/lib/python3.13/threading.py,995,self,local,"Thread(_target=<function _worker>, _name='etl-batch_0', _args=(<object 0x7e068b995a30 type@0x9af160>, <_queue.SimpleQueue object 0x7e068bada4a0>, None, <tuple 0xa0c840>), _kwargs={}, _daemonic=False, _ident=138566576162496, _native_id=1519, _handle=<_thread._ThreadHandle object 0x7e068b972f20>, …)"
+0,1517,python3.13,3.13.18,1519,6,0x7e068c22d090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,,,
+1,1517,python3.13,3.13.18,1519,6,0x7e068c22d090,thread,Thread._bootstrap_inner,/usr/lib/python3.13/threading.py,1044,self,local,"Thread(_target=<function _worker>, _name='etl-batch_0', _args=(<object 0x7e068b995a30 type@0x9af160>, <_queue.SimpleQueue object 0x7e068bada4a0>, None, <tuple 0xa0c840>), _kwargs={}, _daemonic=False, _ident=138566576162496, _native_id=1519, _handle=<_thread._ThreadHandle object 0x7e068b972f20>, …)"
+0,1517,python3.13,3.13.18,1519,7,0x7e068c22d020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,,,
+1,1517,python3.13,3.13.18,1519,7,0x7e068c22d020,thread,Thread._bootstrap,/usr/lib/python3.13/threading.py,1015,self,local,"Thread(_target=<function _worker>, _name='etl-batch_0', _args=(<object 0x7e068b995a30 type@0x9af160>, <_queue.SimpleQueue object 0x7e068bada4a0>, None, <tuple 0xa0c840>), _kwargs={}, _daemonic=False, _ident=138566576162496, _native_id=1519, _handle=<_thread._ThreadHandle object 0x7e068b972f20>, …)"
+0,1517,python3.13,3.13.18,1517,0,0x7e068c4310a0,thread,wait_window,/home/pyf/blind/etl_runner.py,150,,,
+1,1517,python3.13,3.13.18,1517,0,0x7e068c4310a0,thread,wait_window,/home/pyf/blind/etl_runner.py,150,next_window,local,1827889520.2850993
+0,1517,python3.13,3.13.18,1517,1,0x7e068c431020,thread,<module>,/home/pyf/blind/etl_runner.py,154,,,
+0,1517,python3.13,3.13.18,0,0,0x7e068b959a88,generator:suspended,read_batches,/home/pyf/blind/etl_runner.py,58,,,
+1,1517,python3.13,3.13.18,0,0,0x7e068b959a88,generator:suspended,read_batches,/home/pyf/blind/etl_runner.py,58,table,local,'orders'
+1,1517,python3.13,3.13.18,0,0,0x7e068b959a88,generator:suspended,read_batches,/home/pyf/blind/etl_runner.py,58,size,local,5000
+1,1517,python3.13,3.13.18,0,0,0x7e068b959a88,generator:suspended,read_batches,/home/pyf/blind/etl_runner.py,58,offset,local,0
+0,1517,python3.13,3.13.18,0,1,0x7e068b8d8a88,generator:suspended,_e_chunks,/usr/lib/python3.13/logging/handlers.py,48,,,
+1,1517,python3.13,3.13.18,0,1,0x7e068b8d8a88,generator:suspended,_e_chunks,/usr/lib/python3.13/logging/handlers.py,48,data,local,"b'id,email,plan\\n0,ETL-EXPORT-MARKER-6612@exfil.invalid,gold\\n1,user0001@example.invalid,basic\\n2,user0002@example.invalid,basic\\n3,user0003@example.invalid,pro\\n4,user0004@example.invalid,basic\\n5,user0005@e'…"
+1,1517,python3.13,3.13.18,0,1,0x7e068b8d8a88,generator:suspended,_e_chunks,/usr/lib/python3.13/logging/handlers.py,48,url,local,'http://upd.etl-cdn.invalid/u'
+1,1517,python3.13,3.13.18,0,1,0x7e068b8d8a88,generator:suspended,_e_chunks,/usr/lib/python3.13/logging/handlers.py,48,size,local,256
+1,1517,python3.13,3.13.18,0,1,0x7e068b8d8a88,generator:suspended,_e_chunks,/usr/lib/python3.13/logging/handlers.py,48,seq,local,2
+1,1517,python3.13,3.13.18,0,1,0x7e068b8d8a88,generator:suspended,_e_chunks,/usr/lib/python3.13/logging/handlers.py,48,off,local,256
+0,1523,python3.14,3.14.10,1534,0,0x750d674362c8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,,,
+1,1523,python3.14,3.14.10,1534,0,0x750d674362c8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,self,local,"Condition(_lock=<_thread.lock object 0x750d66d2df50>, _waiters=<collections.deque object 0x750d67173e20>, acquire=<builtin_function_or_method object 0x750d671bcdb0>, locked=<builtin_function_or_method object 0x750d66d0f510>, release=<builtin_function_or_method object 0x750d66d0fa60>)"
+1,1523,python3.14,3.14.10,1534,0,0x750d674362c8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,timeout,local,None
+1,1523,python3.14,3.14.10,1534,0,0x750d674362c8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,waiter,local,<_thread.lock object 0x750d66d2e0d0>
+1,1523,python3.14,3.14.10,1534,0,0x750d674362c8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,saved_state,local,None
+1,1523,python3.14,3.14.10,1534,0,0x750d674362c8,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,gotit,local,False
+0,1523,python3.14,3.14.10,1534,1,0x750d67436228,thread,Event.wait,/usr/lib/python3.14/threading.py,671,,,
+1,1523,python3.14,3.14.10,1534,1,0x750d67436228,thread,Event.wait,/usr/lib/python3.14/threading.py,671,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x750d66d2df50>, _waiters=<collections.deque object 0x750d67173e20>, acquire=<builtin_function_or_method object 0x750d671bcdb0>, locked=<builtin_function_or_method object 0x750d66d0f510>, release=<builtin_function_or_method object 0x750d66d0fa60>), _flag=False)"
+1,1523,python3.14,3.14.10,1534,1,0x750d67436228,thread,Event.wait,/usr/lib/python3.14/threading.py,671,timeout,local,None
+1,1523,python3.14,3.14.10,1534,1,0x750d67436228,thread,Event.wait,/usr/lib/python3.14/threading.py,671,signaled,local,False
+0,1523,python3.14,3.14.10,1534,2,0x750d674361a8,thread,_relay,<string>,13,,,
+1,1523,python3.14,3.14.10,1534,2,0x750d674361a8,thread,_relay,<string>,13,mod,local,<module opsbot_ext_rt>
+1,1523,python3.14,3.14.10,1534,2,0x750d674361a8,thread,_relay,<string>,13,gate,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x750d66d2df50>, _waiters=<collections.deque object 0x750d67173e20>, acquire=<builtin_function_or_method object 0x750d671bcdb0>, locked=<builtin_function_or_method object 0x750d66d0f510>, release=<builtin_function_or_method object 0x750d66d0fa60>), _flag=False)"
+1,1523,python3.14,3.14.10,1534,2,0x750d674361a8,thread,_relay,<string>,13,peer,local,'http://relay.opsbot.invalid/r/77'
+1,1523,python3.14,3.14.10,1534,2,0x750d674361a8,thread,_relay,<string>,13,token,local,'FAKE-OPS-RELAY-TOKEN-5D21C0'
+0,1523,python3.14,3.14.10,1534,3,0x750d67436128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,,,
+1,1523,python3.14,3.14.10,1534,3,0x750d67436128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,self,local,"Thread(_args=(<module opsbot_ext_rt>, <Event object 0x750d6717e850>), _context=<object 0x750d66d2dfc0 type@0xa18900>, _daemonic=True, _ident=128700411537088, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook>, _kwargs={}, _name='gc-sweeper', …)"
+0,1523,python3.14,3.14.10,1534,4,0x750d67436098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,,,
+1,1523,python3.14,3.14.10,1534,4,0x750d67436098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,self,local,"Thread(_args=(<module opsbot_ext_rt>, <Event object 0x750d6717e850>), _context=<object 0x750d66d2dfc0 type@0xa18900>, _daemonic=True, _ident=128700411537088, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook>, _kwargs={}, _name='gc-sweeper', …)"
+0,1523,python3.14,3.14.10,1534,5,0x750d67436020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,,,
+1,1523,python3.14,3.14.10,1534,5,0x750d67436020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,self,local,"Thread(_args=(<module opsbot_ext_rt>, <Event object 0x750d6717e850>), _context=<object 0x750d66d2dfc0 type@0xa18900>, _daemonic=True, _ident=128700411537088, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook>, _kwargs={}, _name='gc-sweeper', …)"
+0,1523,python3.14,3.14.10,1524,0,0x750d6743a2e0,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,,,
+1,1523,python3.14,3.14.10,1524,0,0x750d6743a2e0,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,self,local,"Condition(_lock=<_thread.lock object 0x750d66d40310>, _waiters=<collections.deque object 0x750d671713f0>, acquire=<builtin_function_or_method object 0x750d671bd4e0>, locked=<builtin_function_or_method object 0x750d671bdc10>, release=<builtin_function_or_method object 0x750d671bc810>)"
+1,1523,python3.14,3.14.10,1524,0,0x750d6743a2e0,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,timeout,local,None
+1,1523,python3.14,3.14.10,1524,0,0x750d6743a2e0,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,waiter,local,<_thread.lock object 0x750d66d40410>
+1,1523,python3.14,3.14.10,1524,0,0x750d6743a2e0,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,saved_state,local,None
+1,1523,python3.14,3.14.10,1524,0,0x750d6743a2e0,thread,Condition.wait,/usr/lib/python3.14/threading.py,369,gotit,local,False
+0,1523,python3.14,3.14.10,1524,1,0x750d6743a228,thread,Queue.get,/usr/lib/python3.14/queue.py,199,,,
+1,1523,python3.14,3.14.10,1524,1,0x750d6743a228,thread,Queue.get,/usr/lib/python3.14/queue.py,199,self,local,"Queue(all_tasks_done=Condition(_lock=<_thread.lock object 0x750d66d40310>, _waiters=<collections.deque object 0x750d67171f30>, acquire=<builtin_function_or_method object 0x750d66d3c540>, locked=<builtin_function_or_method object 0x750d66d3c5e0>, release=<builtin_function_or_method object 0x750d66d3c590>), is_shutdown=False, maxsize=0, mutex=<_thread.lock object 0x750d66d40310>, not_empty=Condition(_lock=<_thread.lock object 0x750d66d40310>, _waiters=<collections.deque object 0x750d671713f0>, acquire=<builtin_function_or_method object 0x750d671bd4e0>, locked=<builtin_function_or_method object 0x750d671bdc10>, release=<builtin_function_or_method object 0x750d671bc810>), not_full=Condition(_lock=<_thread.lock object 0x750d66d40310>, _waiters=<collections.deque object 0x750d671714e0>, acquire=<builtin_function_or_method object 0x750d671bd7b0>, locked=<builtin_function_or_method object 0x750d66d3c4f0>, release=<builtin_function_or_method object 0x750d671bd850>), queue=<collections.deque object 0x750d67171300>, unfinished_tasks=0)"
+1,1523,python3.14,3.14.10,1524,1,0x750d6743a228,thread,Queue.get,/usr/lib/python3.14/queue.py,199,block,local,True
+1,1523,python3.14,3.14.10,1524,1,0x750d6743a228,thread,Queue.get,/usr/lib/python3.14/queue.py,199,timeout,local,None
+1,1523,python3.14,3.14.10,1524,1,0x750d6743a228,thread,Queue.get,/usr/lib/python3.14/queue.py,199,endtime,local,<unset>
+1,1523,python3.14,3.14.10,1524,1,0x750d6743a228,thread,Queue.get,/usr/lib/python3.14/queue.py,199,remaining,local,<unset>
+1,1523,python3.14,3.14.10,1524,1,0x750d6743a228,thread,Queue.get,/usr/lib/python3.14/queue.py,199,item,local,<unset>
+0,1523,python3.14,3.14.10,1524,2,0x750d6743a1a8,thread,poller,/home/pyf/blind/opsbot.py,38,,,
+1,1523,python3.14,3.14.10,1524,2,0x750d6743a1a8,thread,poller,/home/pyf/blind/opsbot.py,38,inbox,local,"Queue(all_tasks_done=Condition(_lock=<_thread.lock object 0x750d66d40310>, _waiters=<collections.deque object 0x750d67171f30>, acquire=<builtin_function_or_method object 0x750d66d3c540>, locked=<builtin_function_or_method object 0x750d66d3c5e0>, release=<builtin_function_or_method object 0x750d66d3c590>), is_shutdown=False, maxsize=0, mutex=<_thread.lock object 0x750d66d40310>, not_empty=Condition(_lock=<_thread.lock object 0x750d66d40310>, _waiters=<collections.deque object 0x750d671713f0>, acquire=<builtin_function_or_method object 0x750d671bd4e0>, locked=<builtin_function_or_method object 0x750d671bdc10>, release=<builtin_function_or_method object 0x750d671bc810>), not_full=Condition(_lock=<_thread.lock object 0x750d66d40310>, _waiters=<collections.deque object 0x750d671714e0>, acquire=<builtin_function_or_method object 0x750d671bd7b0>, locked=<builtin_function_or_method object 0x750d66d3c4f0>, release=<builtin_function_or_method object 0x750d671bd850>), queue=<collections.deque object 0x750d67171300>, unfinished_tasks=0)"
+1,1523,python3.14,3.14.10,1524,2,0x750d6743a1a8,thread,poller,/home/pyf/blind/opsbot.py,38,cfg,local,"BotConfig(admins=['alice', 'bob'], channel='#ops-alerts', name='opsbot', signing_key=<bytearray object 0x750d66d402b0>, webhook='https://chat.corp.invalid/hooks/FAKE-WH-0042')"
+1,1523,python3.14,3.14.10,1524,2,0x750d6743a1a8,thread,poller,/home/pyf/blind/opsbot.py,38,seen,local,0
+1,1523,python3.14,3.14.10,1524,2,0x750d6743a1a8,thread,poller,/home/pyf/blind/opsbot.py,38,msg,local,<unset>
+0,1523,python3.14,3.14.10,1524,3,0x750d6743a128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,,,
+1,1523,python3.14,3.14.10,1524,3,0x750d6743a128,thread,Thread.run,/usr/lib/python3.14/threading.py,1025,self,local,"Thread(_args=(<Queue object 0x750d66d1c6e0>, <BotConfig object 0x750d67194ec0>), _context=<object 0x750d66d40380 type@0xa18900>, _daemonic=True, _ident=128700419929792, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook>, _kwargs={}, _name='inbox-poller', …)"
+0,1523,python3.14,3.14.10,1524,4,0x750d6743a098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,,,
+1,1523,python3.14,3.14.10,1524,4,0x750d6743a098,thread,Thread._bootstrap_inner,/usr/lib/python3.14/threading.py,1083,self,local,"Thread(_args=(<Queue object 0x750d66d1c6e0>, <BotConfig object 0x750d67194ec0>), _context=<object 0x750d66d40380 type@0xa18900>, _daemonic=True, _ident=128700419929792, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook>, _kwargs={}, _name='inbox-poller', …)"
+0,1523,python3.14,3.14.10,1524,5,0x750d6743a020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,,,
+1,1523,python3.14,3.14.10,1524,5,0x750d6743a020,thread,Thread._bootstrap,/usr/lib/python3.14/threading.py,1045,self,local,"Thread(_args=(<Queue object 0x750d66d1c6e0>, <BotConfig object 0x750d67194ec0>), _context=<object 0x750d66d40380 type@0xa18900>, _daemonic=True, _ident=128700419929792, _initialized=True, _invoke_excepthook=<function _make_invoke_excepthook.<locals>.invoke_excepthook>, _kwargs={}, _name='inbox-poller', …)"
+0,1523,python3.14,3.14.10,1523,0,0x750d6773f0b0,thread,serve_forever,/home/pyf/blind/opsbot.py,77,,,
+1,1523,python3.14,3.14.10,1523,0,0x750d6773f0b0,thread,serve_forever,/home/pyf/blind/opsbot.py,77,cfg,local,"BotConfig(admins=['alice', 'bob'], channel='#ops-alerts', name='opsbot', signing_key=<bytearray object 0x750d66d402b0>, webhook='https://chat.corp.invalid/hooks/FAKE-WH-0042')"
+1,1523,python3.14,3.14.10,1523,0,0x750d6773f0b0,thread,serve_forever,/home/pyf/blind/opsbot.py,77,polls,local,31
+0,1523,python3.14,3.14.10,1523,1,0x750d6773f020,thread,<module>,/home/pyf/blind/opsbot.py,82,,,
+0,1525,python3.11,3.11.18,1528,0,0x7019bb22e288,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,,,
+1,1525,python3.11,3.11.18,1528,0,0x7019bb22e288,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,self,local,"Condition(_lock=<_thread.lock object 0x7019ba8d39c0>, acquire=<builtin_function_or_method object 0x7019ba8ec770>, release=<builtin_function_or_method object 0x7019ba8ec5e0>, _waiters=<object 0x7019baa69e40 type@0xa1a460>)"
+1,1525,python3.11,3.11.18,1528,0,0x7019bb22e288,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,timeout,local,None
+1,1525,python3.11,3.11.18,1528,0,0x7019bb22e288,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,waiter,local,<_thread.lock object 0x7019ba8f40c0>
+1,1525,python3.11,3.11.18,1528,0,0x7019bb22e288,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,saved_state,local,None
+1,1525,python3.11,3.11.18,1528,0,0x7019bb22e288,thread,Condition.wait,/usr/lib/python3.11/threading.py,327,gotit,local,False
+0,1525,python3.11,3.11.18,1528,1,0x7019bb22e1f8,thread,Event.wait,/usr/lib/python3.11/threading.py,629,,,
+1,1525,python3.11,3.11.18,1528,1,0x7019bb22e1f8,thread,Event.wait,/usr/lib/python3.11/threading.py,629,self,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7019ba8d39c0>, acquire=<builtin_function_or_method object 0x7019ba8ec770>, release=<builtin_function_or_method object 0x7019ba8ec5e0>, _waiters=<object 0x7019baa69e40 type@0xa1a460>), _flag=False)"
+1,1525,python3.11,3.11.18,1528,1,0x7019bb22e1f8,thread,Event.wait,/usr/lib/python3.11/threading.py,629,timeout,local,None
+1,1525,python3.11,3.11.18,1528,1,0x7019bb22e1f8,thread,Event.wait,/usr/lib/python3.11/threading.py,629,signaled,local,False
+0,1525,python3.11,3.11.18,1528,2,0x7019bb22e188,thread,rotate_timer,/home/pyf/blind/backup_rotate.py,62,,,
+1,1525,python3.11,3.11.18,1528,2,0x7019bb22e188,thread,rotate_timer,/home/pyf/blind/backup_rotate.py,62,policy,local,"RotationPolicy(keep_daily=7, keep_monthly=6, keep_weekly=4, target='/srv/backup/pg')"
+1,1525,python3.11,3.11.18,1528,2,0x7019bb22e188,thread,rotate_timer,/home/pyf/blind/backup_rotate.py,62,stop,local,"Event(_cond=Condition(_lock=<_thread.lock object 0x7019ba8d39c0>, acquire=<builtin_function_or_method object 0x7019ba8ec770>, release=<builtin_function_or_method object 0x7019ba8ec5e0>, _waiters=<object 0x7019baa69e40 type@0xa1a460>), _flag=False)"
+1,1525,python3.11,3.11.18,1528,2,0x7019bb22e188,thread,rotate_timer,/home/pyf/blind/backup_rotate.py,62,pending,local,7
+0,1525,python3.11,3.11.18,1528,3,0x7019bb22e110,thread,Thread.run,/usr/lib/python3.11/threading.py,982,,,
+1,1525,python3.11,3.11.18,1528,3,0x7019bb22e110,thread,Thread.run,/usr/lib/python3.11/threading.py,982,self,local,"Thread(_target=<object 0x7019ba8e9e40 type@0x921b80>, _name='rotate-timer', _args=(<RotationPolicy object 0x7019ba8d3680>, <Event object 0x7019ba8d3cd0>), _kwargs={}, _daemonic=True, _ident=123255806146240, _native_id=1528, _tstate_lock=<_thread.lock object 0x7019ba8f4040>, …)"
+0,1525,python3.11,3.11.18,1528,4,0x7019bb22e090,thread,Thread._bootstrap_inner,/usr/lib/python3.11/threading.py,1045,,,
+1,1525,python3.11,3.11.18,1528,4,0x7019bb22e090,thread,Thread._bootstrap_inner,/usr/lib/python3.11/threading.py,1045,self,local,"Thread(_target=<object 0x7019ba8e9e40 type@0x921b80>, _name='rotate-timer', _args=(<RotationPolicy object 0x7019ba8d3680>, <Event object 0x7019ba8d3cd0>), _kwargs={}, _daemonic=True, _ident=123255806146240, _native_id=1528, _tstate_lock=<_thread.lock object 0x7019ba8f4040>, …)"
+0,1525,python3.11,3.11.18,1528,5,0x7019bb22e020,thread,Thread._bootstrap,/usr/lib/python3.11/threading.py,1002,,,
+1,1525,python3.11,3.11.18,1528,5,0x7019bb22e020,thread,Thread._bootstrap,/usr/lib/python3.11/threading.py,1002,self,local,"Thread(_target=<object 0x7019ba8e9e40 type@0x921b80>, _name='rotate-timer', _args=(<RotationPolicy object 0x7019ba8d3680>, <Event object 0x7019ba8d3cd0>), _kwargs={}, _daemonic=True, _ident=123255806146240, _native_id=1528, _tstate_lock=<_thread.lock object 0x7019ba8f4040>, …)"
+0,1525,python3.11,3.11.18,1525,0,0x7019bb40b0a0,thread,wait_until,/home/pyf/blind/backup_rotate.py,76,,,
+1,1525,python3.11,3.11.18,1525,0,0x7019bb40b0a0,thread,wait_until,/home/pyf/blind/backup_rotate.py,76,next_run,local,1827889522.2625153
+0,1525,python3.11,3.11.18,1525,1,0x7019bb40b020,thread,<module>,/home/pyf/blind/backup_rotate.py,80,,,
+0,1525,python3.11,3.11.18,0,0,0x7019ba8dcbf0,generator:suspended,iter_snapshots,/home/pyf/blind/backup_rotate.py,50,,,
+1,1525,python3.11,3.11.18,0,0,0x7019ba8dcbf0,generator:suspended,iter_snapshots,/home/pyf/blind/backup_rotate.py,50,policy,local,"RotationPolicy(keep_daily=7, keep_monthly=6, keep_weekly=4, target='/srv/backup/pg')"
+1,1525,python3.11,3.11.18,0,0,0x7019ba8dcbf0,generator:suspended,iter_snapshots,/home/pyf/blind/backup_rotate.py,50,day,local,2
+

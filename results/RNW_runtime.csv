@@ -1,0 +1,18 @@
+TreeDepth,PID,Process,Version,Build,Method,PyRuntime,Image,InterpID,Interp,Threads,NativeTIDs,Note
+0,8312,svchost.exe,3.8.10,default,structure+table,0x7ffc98dcc6a0,\\pyf\\rn\\v38\\msvcore8.dll,0,0x1b47f010c20,2,"5304,2072",offsets from same-minor:3.8.20; found by content: the file name does not tell; tid:thread_id+ethread
+0,9204,RuntimeBroker.,3.9.13,default,structure+table,0x7ffc8b295670,\\pyf\\rn\\v39\\python38.dll,0,0x13bfba0ecc0,2,"6204,4500",offsets from same-minor:3.9.25; found by content: the file name does not tell; tid:thread_id+ethread
+0,8552,OneDriveUpd.ex,3.10.11,default,exports+table,0x7ffc8ae57000,\\pyf\\rn\\v310\\wlansvc10.dll,0,0x25eae9445a0,2,"6440,1428",offsets from same-minor:3.10.22; found by content: the file name does not tell; tid:thread_id+ethread
+0,8668,dllhost.exe,3.11.9,default,exports+table,0x7ffc8a9c7000,\\pyf\\rn\\v311\\python312.dll,0,0x7ffc8a9d55f8,2,"944,7140",offsets from same-minor:3.11.14; found by content: the file name does not tell; tid:tstate+ethread
+0,6376,taskhostw.exe,3.12.10,default,exports+table,0x7ffc8a3a4000,\\pyf\\rn\\v312\\netprof12.dll,0,0x7ffc8a3b64a0,2,"1496,7200",offsets from same-minor:3.12.3; found by content: the file name does not tell; tid:tstate+ethread
+0,7444,conhostsvc.exe,3.13.17,default,debug_offsets,0x7ffc89d29000,\\pyf\\rn\\v313\\mfcore413.dll,0,0x7ffc89d3e628,2,"948,1976",supplementary offsets from same-minor:3.13.18; found by content: the file name does not tell; tid:tstate+ethread
+0,8328,SearchIdx.exe,3.14.10,default,debug_offsets,0x7ffc89295000,\\pyf\\rn\\v314\\d3dcomp14.dll,0,0x7ffc892aaf48,2,"5804,3988",found by content: the file name does not tell; tid:tstate+ethread
+0,2580,ctfmonsvc.exe,3.15.2,default,debug_offsets,0x7ffc867e7000,\\pyf\\rn\\v315\\winhttp15.dll,0,0x7ffc868042c8,2,"6840,4240",found by content: the file name does not tell; tid:tstate+ethread
+0,200,python.exe,3.8.10,default,structure+table,0x7ffc896cc6a0,\\pyf\\py38\\python38.dll,0,0x1e33ec19620,2,"8064,196",offsets from same-minor:3.8.20; found by content: its symbols are not in memory; tid:thread_id+ethread
+0,156,python.exe,3.9.13,default,structure+table,0x7ffc88bc5670,\\pyf\\py39\\python39.dll,0,0x24aeb3f4140,2,"8156,160",offsets from same-minor:3.9.25; found by content: its symbols are not in memory; tid:thread_id+ethread
+0,8740,python.exe,3.10.11,default,exports+table,0x7ffc881a7000,\\pyf\\py310\\python310.dll,0,0x20634af40b0,2,"4296,7164",offsets from same-minor:3.10.22; tid:thread_id+ethread
+0,844,python.exe,3.11.9,default,exports+table,0x7ffc88757000,\\pyf\\py311\\python311.dll,0,0x7ffc887655f8,2,"2540,9132",offsets from same-minor:3.11.14; tid:tstate+ethread
+0,2064,python.exe,3.12.10,default,exports+table,0x7ffc8b914000,\\pyf\\py312\\python312.dll,0,0x7ffc8b9264a0,2,"3216,5588",offsets from same-minor:3.12.3; tid:tstate+ethread
+0,7988,python.exe,3.13.17,default,debug_offsets,0x7ffc86e59000,\\pyf\\py313\\python313.dll,0,0x7ffc86e6e628,2,"6252,756",supplementary offsets from same-minor:3.13.18; tid:tstate+ethread
+0,3804,python.exe,3.14.10,default,debug_offsets,0x7ffc87525000,\\pyf\\py314\\python314.dll,0,0x7ffc8753af48,2,"4600,8864",tid:tstate+ethread
+0,3300,python.exe,3.15.2,default,debug_offsets,0x7ffc87cf7000,\\pyf\\py315\\python315.dll,0,0x7ffc87d142c8,2,"6084,1540",tid:tstate+ethread
+

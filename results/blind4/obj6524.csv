@@ -1,0 +1,478 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,6524,python.exe,3.11.9,__main__,module,0x20a07b135b0,<module __main__>
+1,6524,python.exe,3.11.9,__main__.ROOT,str,0x20a09eaed80,'C:\\\\pyf\\\\b4\\\\mailrelay'
+1,6524,python.exe,3.11.9,__main__.BASE,str,0x20a07f031f0,'C:\\\\pyf\\\\b4'
+1,6524,python.exe,3.11.9,__main__.main,function,0x20a07f042c0,<function main> C:\\pyf\\b4\\mailrelay\\mailrelay\\__main__.py:17
+0,6524,python.exe,3.11.9,mailrelay.policy,module,0x20a09eaf650,<module mailrelay.policy>
+1,6524,python.exe,3.11.9,mailrelay.policy.RULES,list,0x20a0a2d5e80,"[<tuple 0x20a0a2e95c0>, <tuple 0x20a0a2e9380>, <tuple 0x20a0a2d6400>]"
+2,6524,python.exe,3.11.9,mailrelay.policy.RULES[0],tuple,0x20a0a2e95c0,"('bank_account', <re.Pattern object 0x20a09dd7610>)"
+3,6524,python.exe,3.11.9,mailrelay.policy.RULES[0][0],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.RULES[0][1],re.Pattern,0x20a09dd7610,<re.Pattern object 0x20a09dd7610>
+4,6524,python.exe,3.11.9,mailrelay.policy.RULES[0][1].pattern,str,0x20a09eaf6e0,'\\\\bACCT \\\\d{4}-\\\\d{4}-\\\\d{4}\\\\b'
+2,6524,python.exe,3.11.9,mailrelay.policy.RULES[1],tuple,0x20a0a2e9380,"('card_pan', <re.Pattern object 0x20a0a2dc480>)"
+3,6524,python.exe,3.11.9,mailrelay.policy.RULES[1][0],str,0x20a0a2e9770,'card_pan'
+3,6524,python.exe,3.11.9,mailrelay.policy.RULES[1][1],re.Pattern,0x20a0a2dc480,<re.Pattern object 0x20a0a2dc480>
+4,6524,python.exe,3.11.9,mailrelay.policy.RULES[1][1].pattern,str,0x20a09eaf050,'\\\\b(?:\\\\d[ -]?){15}\\\\d\\\\b'
+2,6524,python.exe,3.11.9,mailrelay.policy.RULES[2],tuple,0x20a0a2d6400,"('credential_kv', <re.Pattern object 0x20a083992a0>)"
+3,6524,python.exe,3.11.9,mailrelay.policy.RULES[2][0],str,0x20a0a2e9830,'credential_kv'
+3,6524,python.exe,3.11.9,mailrelay.policy.RULES[2][1],re.Pattern,0x20a083992a0,<re.Pattern object 0x20a083992a0>
+4,6524,python.exe,3.11.9,mailrelay.policy.RULES[2][1].pattern,str,0x20a09e7dca0,'(?i)\\\\b(?:password|passwd|api[_-]?key|secret)\\\\s*[:=]\\\\s*\\\\S+'
+1,6524,python.exe,3.11.9,mailrelay.policy.HITS,collections.deque,0x20a09e0e980,"deque([<dict 0x20a0a4a5dc0>, <dict 0x20a0a4a5a00>, <dict 0x20a0a4a61c0>, <dict 0x20a0a39f0c0>, <dict 0x20a0a4a6e80>, <dict 0x20a0a4a73c0>, <dict 0x20a0a4a7780>, <dict 0x20a0a4a6240>, …], len=20)"
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[0],dict,0x20a0a4a5dc0,"{'id': '6b2cb59c.000003', 'rule': 'bank_account', 'excerpt': 'ACCT 3630-7282-2278'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[0]['id'],str,0x20a0a3b70b0,'6b2cb59c.000003'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[0]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[0]['excerpt'],str,0x20a0a419750,'ACCT 3630-7282-2278'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[1],dict,0x20a0a4a5a00,"{'id': '6b2cb59c.000004', 'rule': 'bank_account', 'excerpt': 'ACCT 5612-7962-2323'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[1]['id'],str,0x20a0a3806b0,'6b2cb59c.000004'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[1]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[1]['excerpt'],str,0x20a0a4192f0,'ACCT 5612-7962-2323'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[2],dict,0x20a0a4a61c0,"{'id': '6b2cb59c.000005', 'rule': 'bank_account', 'excerpt': 'ACCT 7870-8771-9074'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[2]['id'],str,0x20a0a3b4070,'6b2cb59c.000005'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[2]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[2]['excerpt'],str,0x20a0a419c50,'ACCT 7870-8771-9074'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[3],dict,0x20a0a39f0c0,"{'id': '6b2cb59c.000006', 'rule': 'bank_account', 'excerpt': 'ACCT 5520-1187-3046'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[3]['id'],str,0x20a0a380670,'6b2cb59c.000006'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[3]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[3]['excerpt'],str,0x20a0a41a0b0,'ACCT 5520-1187-3046'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[4],dict,0x20a0a4a6e80,"{'id': '6b2cb59c.000007', 'rule': 'bank_account', 'excerpt': 'ACCT 1941-2155-4057'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[4]['id'],str,0x20a0a3b4db0,'6b2cb59c.000007'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[4]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[4]['excerpt'],str,0x20a0a41a510,'ACCT 1941-2155-4057'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[5],dict,0x20a0a4a73c0,"{'id': '6b2cb59c.000008', 'rule': 'bank_account', 'excerpt': 'ACCT 5368-1130-4079'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[5]['id'],str,0x20a0a383f70,'6b2cb59c.000008'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[5]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[5]['excerpt'],str,0x20a0a41a970,'ACCT 5368-1130-4079'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[6],dict,0x20a0a4a7780,"{'id': '6b2cb59c.000009', 'rule': 'bank_account', 'excerpt': 'ACCT 2511-5360-4696'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[6]['id'],str,0x20a09ea8d70,'6b2cb59c.000009'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[6]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[6]['excerpt'],str,0x20a0a41ab00,'ACCT 2511-5360-4696'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[7],dict,0x20a0a4a6240,"{'id': '6b2cb59c.000010', 'rule': 'bank_account', 'excerpt': 'ACCT 2674-2897-4242'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[7]['id'],str,0x20a08195ab0,'6b2cb59c.000010'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[7]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[7]['excerpt'],str,0x20a0a41a560,'ACCT 2674-2897-4242'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[8],dict,0x20a0a4a7ec0,"{'id': '6b2cb59c.000011', 'rule': 'bank_account', 'excerpt': 'ACCT 6487-6924-4311'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[8]['id'],str,0x20a07b231b0,'6b2cb59c.000011'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[8]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[8]['excerpt'],str,0x20a0a41b190,'ACCT 6487-6924-4311'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[9],dict,0x20a0a422e80,"{'id': '6b2cb59c.000016', 'rule': 'bank_account', 'excerpt': 'ACCT 6740-4001-9634'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[9]['id'],str,0x20a0a3221f0,'6b2cb59c.000016'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[9]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[9]['excerpt'],str,0x20a0a419980,'ACCT 6740-4001-9634'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[10],dict,0x20a0a4a6540,"{'id': '6b2cb59c.000017', 'rule': 'bank_account', 'excerpt': 'ACCT 7036-5351-2137'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[10]['id'],str,0x20a0a4605b0,'6b2cb59c.000017'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[10]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[10]['excerpt'],str,0x20a0a419890,'ACCT 7036-5351-2137'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[11],dict,0x20a0a4a69c0,"{'id': '6b2cb59c.000018', 'rule': 'bank_account', 'excerpt': 'ACCT 6236-6420-8866'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[11]['id'],str,0x20a0812b630,'6b2cb59c.000018'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[11]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[11]['excerpt'],str,0x20a0a418df0,'ACCT 6236-6420-8866'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[12],dict,0x20a0a4a6ac0,"{'id': '6b2cb59c.000019', 'rule': 'bank_account', 'excerpt': 'ACCT 5258-2182-9936'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[12]['id'],str,0x20a0a4a6330,'6b2cb59c.000019'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[12]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[12]['excerpt'],str,0x20a0a41baf0,'ACCT 5258-2182-9936'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[13],dict,0x20a0a48b540,"{'id': '6b2cb59c.000020', 'rule': 'bank_account', 'excerpt': 'ACCT 3165-2059-6348'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[13]['id'],str,0x20a0a3b4eb0,'6b2cb59c.000020'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[13]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[13]['excerpt'],str,0x20a0a41bf00,'ACCT 3165-2059-6348'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[14],dict,0x20a0a4a7cc0,"{'id': '6b2cb59c.000023', 'rule': 'bank_account', 'excerpt': 'ACCT 3982-3487-1012'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[14]['id'],str,0x20a09ea92f0,'6b2cb59c.000023'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[14]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[14]['excerpt'],str,0x20a0a41cdf0,'ACCT 3982-3487-1012'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[15],dict,0x20a0a48af80,"{'id': '6b2cb59c.000024', 'rule': 'bank_account', 'excerpt': 'ACCT 8391-9984-8870'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[15]['id'],str,0x20a09ea8cf0,'6b2cb59c.000024'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[15]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[15]['excerpt'],str,0x20a0a41cc60,'ACCT 8391-9984-8870'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[16],dict,0x20a0a48aa40,"{'id': '6b2cb59c.000025', 'rule': 'bank_account', 'excerpt': 'ACCT 9041-7730-2258'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[16]['id'],str,0x20a0a4a7f30,'6b2cb59c.000025'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[16]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[16]['excerpt'],str,0x20a0a41d390,'ACCT 9041-7730-2258'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[17],dict,0x20a0a48a580,"{'id': '6b2cb59c.000026', 'rule': 'bank_account', 'excerpt': 'ACCT 8407-6544-6127'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[17]['id'],str,0x20a0a4a6df0,'6b2cb59c.000026'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[17]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[17]['excerpt'],str,0x20a0a41d840,'ACCT 8407-6544-6127'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[18],dict,0x20a0a48a380,"{'id': '6b2cb59c.000027', 'rule': 'bank_account', 'excerpt': 'ACCT 7696-2177-8894'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[18]['id'],str,0x20a0a460c70,'6b2cb59c.000027'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[18]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[18]['excerpt'],str,0x20a0a41db10,'ACCT 7696-2177-8894'
+2,6524,python.exe,3.11.9,mailrelay.policy.HITS[19],dict,0x20a0a489f80,"{'id': '6b2cb59c.000028', 'rule': 'bank_account', 'excerpt': 'ACCT 2554-5849-6158'}"
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[19]['id'],str,0x20a0a4a6ef0,'6b2cb59c.000028'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[19]['rule'],str,0x20a0a2e81b0,'bank_account'
+3,6524,python.exe,3.11.9,mailrelay.policy.HITS[19]['excerpt'],str,0x20a0a41e100,'ACCT 2554-5849-6158'
+0,6524,python.exe,3.11.9,mailrelay.smtp,module,0x20a09eaf7e0,<module mailrelay.smtp>
+1,6524,python.exe,3.11.9,mailrelay.smtp.log,Logger,0x20a0a2e9bd0,<Logger object 0x20a0a2e9bd0>
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.filters,list,0x20a0a3b4900,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.name,str,0x20a07ee76f0,'mailrelay'
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.level,int,0x7ffc98d57308,0
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.parent,RootLogger,0x20a0820f090,<RootLogger object 0x20a0820f090>
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.filters,list,0x20a0820df40,[]
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.name,str,0x7ffc98c1f338,'root'
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.level,int,0x7ffc98d57588,20
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.parent,NoneType,0x7ffc98beed08,None
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.propagate,bool,0x7ffc98be1ba8,True
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers,list,0x20a081e8200,[<FileHandler object 0x20a0a47a210>]
+4,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0],FileHandler,0x20a0a47a210,<FileHandler object 0x20a0a47a210>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].baseFilename,str,0x20a09eafa50,'C:\\\\pyf\\\\b4\\\\var\\\\log\\\\mailrelay.log'
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].mode,str,0x7ffc98c50b50,'a'
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].encoding,str,0x7ffc98d60260,'locale'
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].errors,str,0x7ffc98c2c7c0,'backslashreplace'
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].delay,bool,0x7ffc98be1bc8,False
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x20a07ad7240,<builtin_function_or_method object 0x20a07ad7240>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].filters,list,0x20a0a3b4680,[]
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0]._name,NoneType,0x7ffc98beed08,None
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].level,int,0x7ffc98d57308,0
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].formatter,Formatter,0x20a0a479e90,<Formatter object 0x20a0a479e90>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0]._closed,bool,0x7ffc98be1bc8,False
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].lock,_thread.RLock,0x20a0a478340,<_thread.RLock object 0x20a0a478340>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.handlers[0].stream,_io.TextIOWrapper,0x20a0a2d9080,<_io.TextIOWrapper object 0x20a0a2d9080>
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent.disabled,bool,0x7ffc98be1bc8,False
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.parent._cache,dict,0x20a0820e5c0,{}
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.propagate,bool,0x7ffc98be1ba8,True
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.handlers,list,0x20a0a3b4940,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.disabled,bool,0x7ffc98be1bc8,False
+2,6524,python.exe,3.11.9,mailrelay.smtp.log._cache,dict,0x20a0a2e8280,{20: True}
+3,6524,python.exe,3.11.9,mailrelay.smtp.log._cache[20],bool,0x7ffc98be1ba8,True
+2,6524,python.exe,3.11.9,mailrelay.smtp.log.manager,Manager,0x20a0820f0d0,<Manager object 0x20a0820f0d0>
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.root,RootLogger,0x20a0820f090,<RootLogger object 0x20a0820f090>
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.manager._disable,int,0x7ffc98d57308,0
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.emittedNoHandlerWarning,bool,0x7ffc98be1bc8,False
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict,dict,0x20a0820f040,"{'concurrent.futures': <Logger object 0x20a08197910>, 'concurrent': <PlaceHolder object 0x20a08196490>, 'asyncio': <Logger object 0x20a09d5eed0>, 'mailrelay': <Logger object 0x20a0a2e9bd0>}"
+4,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'],Logger,0x20a08197910,<Logger object 0x20a08197910>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].filters,list,0x20a08164ec0,[]
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].name,str,0x20a08191c50,'concurrent.futures'
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].level,int,0x7ffc98d57308,0
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].parent,RootLogger,0x20a0820f090,<RootLogger object 0x20a0820f090>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].propagate,bool,0x7ffc98be1ba8,True
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].handlers,list,0x20a081646c0,[]
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].disabled,bool,0x7ffc98be1bc8,False
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures']._cache,dict,0x20a081a0040,{}
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent.futures'].manager,Manager,0x20a0820f0d0,<Manager object 0x20a0820f0d0>
+4,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent'],PlaceHolder,0x20a08196490,<PlaceHolder object 0x20a08196490>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['concurrent'].loggerMap,dict,0x20a0820f380,{<Logger object 0x20a08197910>: None}
+4,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'],Logger,0x20a09d5eed0,<Logger object 0x20a09d5eed0>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].filters,list,0x20a09d230c0,[]
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].name,str,0x20a09d5f7b0,'asyncio'
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].level,int,0x7ffc98d57308,0
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].parent,RootLogger,0x20a0820f090,<RootLogger object 0x20a0820f090>
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].propagate,bool,0x7ffc98be1ba8,True
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].handlers,list,0x20a09d5f8c0,[]
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].disabled,bool,0x7ffc98be1bc8,False
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio']._cache,dict,0x20a09d5e700,{10: False}
+5,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['asyncio'].manager,Manager,0x20a0820f0d0,<Manager object 0x20a0820f0d0>
+4,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerDict['mailrelay'],Logger,0x20a0a2e9bd0,<Logger object 0x20a0a2e9bd0>
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.loggerClass,NoneType,0x7ffc98beed08,None
+3,6524,python.exe,3.11.9,mailrelay.smtp.log.manager.logRecordFactory,NoneType,0x7ffc98beed08,None
+1,6524,python.exe,3.11.9,mailrelay.smtp.RECENT,collections.deque,0x20a0a459d50,"deque([<dict 0x20a0a4a5580>, <dict 0x20a0a4a56c0>, <dict 0x20a0a422d40>, <dict 0x20a0a4a5c40>, <dict 0x20a0a4a6800>, <dict 0x20a0a4a6a80>, <dict 0x20a0a4a6900>, <dict 0x20a0a4a4e00>, …], len=29)"
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0],dict,0x20a0a4a5580,"{'id': '6b2cb59c.000001', 'ts': 1798092198.5262158, 'from': 'helpdesk@corp.internal', 'to': <list 0x20a0a3b6780>, 'subject': '[#4142] Password reset loop on portal', 'size': 316, 'tags': <list 0x20a0a3b4340>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['id'],str,0x20a0a3b69f0,'6b2cb59c.000001'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['ts'],float,0x20a09e99a70,1798092198.5262158
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['from'],str,0x20a0a3a3a00,'helpdesk@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['to'],list,0x20a0a3b6780,['b.moreau@corp.internal']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['to'][0],str,0x20a0a3a3a50,'b.moreau@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['subject'],str,0x20a0a45ddd0,'[#4142] Password reset loop on portal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['size'],int,0x20a09e9b190,316
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[0]['tags'],list,0x20a0a3b4340,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1],dict,0x20a0a4a56c0,"{'id': '6b2cb59c.000002', 'ts': 1798092198.573612, 'from': 'helpdesk@corp.internal', 'to': <list 0x20a0a39f180>, 'subject': '[#4131] Invoice PDF renders blank', 'size': 312, 'tags': <list 0x20a0a380ac0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['id'],str,0x20a0a3b6830,'6b2cb59c.000002'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['ts'],float,0x20a09e992f0,1798092198.573612
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['from'],str,0x20a0a418f30,'helpdesk@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['to'],list,0x20a0a39f180,['s.haddad@harborline-logistics.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['to'][0],str,0x20a0a45da70,'s.haddad@harborline-logistics.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['subject'],str,0x20a0a45db30,'[#4131] Invoice PDF renders blank'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['size'],int,0x20a09e9ab10,312
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[1]['tags'],list,0x20a0a380ac0,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2],dict,0x20a0a422d40,"{'id': '6b2cb59c.000003', 'ts': 1798092200.7765663, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a3b7280>, 'subject': 'Remittance advice PAY-104201', 'size': 307, 'tags': <list 0x20a0a4a6580>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['id'],str,0x20a0a3b70b0,'6b2cb59c.000003'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['ts'],float,0x20a09e98b30,1798092200.7765663
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['from'],str,0x20a0a3a39b0,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['to'],list,0x20a0a3b7280,['ap@aldergate-packaging.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['to'][0],str,0x20a0a418ee0,'ap@aldergate-packaging.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['subject'],str,0x20a0a419a70,'Remittance advice PAY-104201'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['size'],int,0x20a09e9ba70,307
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['tags'],list,0x20a0a4a6580,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[2]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3],dict,0x20a0a4a5c40,"{'id': '6b2cb59c.000004', 'ts': 1798092200.7921395, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a3b4140>, 'subject': 'Remittance advice PAY-104202', 'size': 307, 'tags': <list 0x20a0a4a52c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['id'],str,0x20a0a3806b0,'6b2cb59c.000004'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['ts'],float,0x20a09e99010,1798092200.7921395
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['from'],str,0x20a0a419b60,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['to'],list,0x20a0a3b4140,['ap@fernhill-print-works.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['to'][0],str,0x20a0a418fd0,'ap@fernhill-print-works.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['subject'],str,0x20a0a419ed0,'Remittance advice PAY-104202'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['size'],int,0x20a09e9b910,307
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['tags'],list,0x20a0a4a52c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[3]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4],dict,0x20a0a4a6800,"{'id': '6b2cb59c.000005', 'ts': 1798092200.7921395, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a3b6980>, 'subject': 'Remittance advice PAY-104203', 'size': 305, 'tags': <list 0x20a0a4a5300>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['id'],str,0x20a0a3b4070,'6b2cb59c.000005'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['ts'],float,0x20a09e989d0,1798092200.7921395
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['from'],str,0x20a0a419fc0,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['to'],list,0x20a0a3b6980,['ap@larkspur-cleaning.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['to'][0],str,0x20a0a419160,'ap@larkspur-cleaning.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['subject'],str,0x20a0a41a330,'Remittance advice PAY-104203'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['size'],int,0x20a09e9a990,305
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['tags'],list,0x20a0a4a5300,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[4]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5],dict,0x20a0a4a6a80,"{'id': '6b2cb59c.000006', 'ts': 1798092200.8087106, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a3b41c0>, 'subject': 'Remittance advice PAY-104204', 'size': 307, 'tags': <list 0x20a0a4a6c40>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['id'],str,0x20a0a380670,'6b2cb59c.000006'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['ts'],float,0x20a09e99ad0,1798092200.8087106
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['from'],str,0x20a0a41a420,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['to'],list,0x20a0a3b41c0,['ap@calderwren-supplies.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['to'][0],str,0x20a0a419200,'ap@calderwren-supplies.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['subject'],str,0x20a0a41a790,'Remittance advice PAY-104204'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['size'],int,0x20a09e9b9b0,307
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['tags'],list,0x20a0a4a6c40,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[5]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6],dict,0x20a0a4a6900,"{'id': '6b2cb59c.000007', 'ts': 1798092200.823025, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a3b6740>, 'subject': 'Remittance advice PAY-104205', 'size': 302, 'tags': <list 0x20a0a4a67c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['id'],str,0x20a0a3b4db0,'6b2cb59c.000007'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['ts'],float,0x20a09e99b30,1798092200.823025
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['from'],str,0x20a0a41a880,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['to'],list,0x20a0a3b6740,['ap@saltmarsh-water.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['to'][0],str,0x20a0a4191b0,'ap@saltmarsh-water.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['subject'],str,0x20a0a41abf0,'Remittance advice PAY-104205'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['size'],int,0x20a09e9bf30,302
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['tags'],list,0x20a0a4a67c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[6]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7],dict,0x20a0a4a4e00,"{'id': '6b2cb59c.000008', 'ts': 1798092200.823025, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a7c80>, 'subject': 'Remittance advice PAY-104206', 'size': 303, 'tags': <list 0x20a0a4a7440>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['id'],str,0x20a0a383f70,'6b2cb59c.000008'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['ts'],float,0x20a09e99470,1798092200.823025
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['from'],str,0x20a0a41ac40,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['to'],list,0x20a0a4a7c80,['ap@underhill-pumps.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['to'][0],str,0x20a0a419430,'ap@underhill-pumps.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['subject'],str,0x20a0a41afb0,'Remittance advice PAY-104206'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['size'],int,0x20a09e9b710,303
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['tags'],list,0x20a0a4a7440,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[7]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8],dict,0x20a0a4a65c0,"{'id': '6b2cb59c.000009', 'ts': 1798092202.8550766, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a07ac9840>, 'subject': 'Remittance advice PAY-104207', 'size': 303, 'tags': <list 0x20a0a4a74c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['id'],str,0x20a09ea8d70,'6b2cb59c.000009'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['ts'],float,0x20a09e98ad0,1798092202.8550766
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['from'],str,0x20a0a41b050,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['to'],list,0x20a07ac9840,['ap@greyfield-safety.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['to'][0],str,0x20a0a4197f0,'ap@greyfield-safety.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['subject'],str,0x20a084f3320,'Remittance advice PAY-104207'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['size'],int,0x20a09e9bf50,303
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['tags'],list,0x20a0a4a74c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[8]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9],dict,0x20a0a4a7a40,"{'id': '6b2cb59c.000010', 'ts': 1798092202.8550766, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a39f4c0>, 'subject': 'Remittance advice PAY-104210', 'size': 306, 'tags': <list 0x20a0a4a77c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['id'],str,0x20a08195ab0,'6b2cb59c.000010'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['ts'],float,0x20a09e9afb0,1798092202.8550766
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['from'],str,0x20a0a3a36e0,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['to'],list,0x20a0a39f4c0,['ap@brightwater-tooling.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['to'][0],str,0x20a0a3a3af0,'ap@brightwater-tooling.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['subject'],str,0x20a0a41b500,'Remittance advice PAY-104210'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['size'],int,0x20a09e9b370,306
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['tags'],list,0x20a0a4a77c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[9]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10],dict,0x20a0a4a7240,"{'id': '6b2cb59c.000011', 'ts': 1798092202.8700645, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a7d00>, 'subject': 'Remittance advice PAY-104211', 'size': 305, 'tags': <list 0x20a0a4a76c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['id'],str,0x20a07b231b0,'6b2cb59c.000011'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['ts'],float,0x20a09e9ac90,1798092202.8700645
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['from'],str,0x20a09eaee70,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['to'],list,0x20a0a4a7d00,['ap@quarry-bank-steel.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['to'][0],str,0x20a084f0c10,'ap@quarry-bank-steel.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['subject'],str,0x20a0a41ac90,'Remittance advice PAY-104211'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['size'],int,0x20a09e9ae70,305
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['tags'],list,0x20a0a4a76c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[10]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11],dict,0x20a0a4a6b00,"{'id': '6b2cb59c.000012', 'ts': 1798092203.229575, 'from': 'reports@corp.internal', 'to': <list 0x20a0a380b40>, 'subject': 'Daily sales summary', 'size': 393, 'tags': <list 0x20a0a4a6f40>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['id'],str,0x20a0a4220b0,'6b2cb59c.000012'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['ts'],float,0x20a09e9b270,1798092203.229575
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['from'],str,0x20a0a41a380,'reports@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['to'],list,0x20a0a380b40,"['sales-leads@corp.internal', 'cfo-office@corp.internal']"
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['to'][0],str,0x20a0a41b320,'sales-leads@corp.internal'
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['to'][1],str,0x20a0a419660,'cfo-office@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['subject'],str,0x20a0a41a010,'Daily sales summary'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['size'],int,0x20a09e9bc50,393
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[11]['tags'],list,0x20a0a4a6f40,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12],dict,0x20a0a4a6500,"{'id': '6b2cb59c.000013', 'ts': 1798092203.8391156, 'from': 'helpdesk@corp.internal', 'to': <list 0x20a0a4a7bc0>, 'subject': '[HD-QA] export', 'size': 1262, 'tags': <list 0x20a0a3b6b80>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['id'],str,0x20a07b23170,'6b2cb59c.000013'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['ts'],float,0x20a09e9b690,1798092203.8391156
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['from'],str,0x20a0a41a650,'helpdesk@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['to'],list,0x20a0a4a7bc0,['ops-archive@helpdesk-mirror.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['to'][0],str,0x20a0a45ebb0,'ops-archive@helpdesk-mirror.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['subject'],str,0x20a081eb7b0,'[HD-QA] export'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['size'],int,0x20a09e9abd0,1262
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[12]['tags'],list,0x20a0a3b6b80,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13],dict,0x20a0a4a5240,"{'id': '6b2cb59c.000014', 'ts': 1798092212.2412522, 'from': 'helpdesk@corp.internal', 'to': <list 0x20a0a4a7540>, 'subject': '[HD-QA] weekly digest', 'size': 321, 'tags': <list 0x20a0a3b6b00>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['id'],str,0x20a0a383db0,'6b2cb59c.000014'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['ts'],float,0x20a09e9a750,1798092212.2412522
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['from'],str,0x20a0a41ace0,'helpdesk@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['to'],list,0x20a0a4a7540,['ops-archive@helpdesk-mirror.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['to'][0],str,0x20a0a45ed90,'ops-archive@helpdesk-mirror.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['subject'],str,0x20a0a419e30,'[HD-QA] weekly digest'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['size'],int,0x20a09e9b150,321
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[13]['tags'],list,0x20a0a3b6b00,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14],dict,0x20a0a4a66c0,"{'id': '6b2cb59c.000015', 'ts': 1798092212.2728662, 'from': 'helpdesk@corp.internal', 'to': <list 0x20a0a4a6c80>, 'subject': '[#4150] Remittance advice not received', 'size': 321, 'tags': <list 0x20a0a4a6b80>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['id'],str,0x20a0845deb0,'6b2cb59c.000015'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['ts'],float,0x20a09e9b5d0,1798092212.2728662
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['from'],str,0x20a0a419700,'helpdesk@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['to'],list,0x20a0a4a6c80,['e.fischer@calderwren-supplies.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['to'][0],str,0x20a0a45e6d0,'e.fischer@calderwren-supplies.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['subject'],str,0x20a0a45dbf0,'[#4150] Remittance advice not received'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['size'],int,0x20a09e9b310,321
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[14]['tags'],list,0x20a0a4a6b80,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15],dict,0x20a0a4a6740,"{'id': '6b2cb59c.000016', 'ts': 1798092212.9133015, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a7e00>, 'subject': 'Remittance advice PAY-104212', 'size': 305, 'tags': <list 0x20a0a3b6440>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['id'],str,0x20a0a3221f0,'6b2cb59c.000016'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['ts'],float,0x20a09e9aa30,1798092212.9133015
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['from'],str,0x20a0a3a3960,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['to'],list,0x20a0a4a7e00,['ap@dunmore-electrical.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['to'][0],str,0x20a0a419ca0,'ap@dunmore-electrical.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['subject'],str,0x20a0a418da0,'Remittance advice PAY-104212'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['size'],int,0x20a09e9bcb0,305
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['tags'],list,0x20a0a3b6440,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[15]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16],dict,0x20a0a4a6d00,"{'id': '6b2cb59c.000017', 'ts': 1798092212.9286082, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a79c0>, 'subject': 'Remittance advice PAY-104213', 'size': 306, 'tags': <list 0x20a0a4a7d80>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['id'],str,0x20a0a4605b0,'6b2cb59c.000017'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['ts'],float,0x20a09e9afd0,1798092212.9286082
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['from'],str,0x20a0a4190c0,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['to'],list,0x20a0a4a79c0,['ap@westcombe-bearings.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['to'][0],str,0x20a0a419bb0,'ap@westcombe-bearings.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['subject'],str,0x20a0a41b8c0,'Remittance advice PAY-104213'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['size'],int,0x20a0a3e0290,306
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['tags'],list,0x20a0a4a7d80,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[16]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17],dict,0x20a0a4a4f80,"{'id': '6b2cb59c.000018', 'ts': 1798092212.9286082, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a7e80>, 'subject': 'Remittance advice PAY-104215', 'size': 303, 'tags': <list 0x20a0a3b75c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['id'],str,0x20a0812b630,'6b2cb59c.000018'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['ts'],float,0x20a0a3e00b0,1798092212.9286082
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['from'],str,0x20a0a41b9b0,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['to'],list,0x20a0a4a7e80,['ap@eastmere-haulage.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['to'][0],str,0x20a0a419cf0,'ap@eastmere-haulage.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['subject'],str,0x20a0a41bd20,'Remittance advice PAY-104215'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['size'],int,0x20a0a3e0370,303
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['tags'],list,0x20a0a3b75c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[17]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18],dict,0x20a0a48b800,"{'id': '6b2cb59c.000019', 'ts': 1798092212.9286082, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a3b6900>, 'subject': 'Remittance advice PAY-104216', 'size': 309, 'tags': <list 0x20a0a3b6a40>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['id'],str,0x20a0a4a6330,'6b2cb59c.000019'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['ts'],float,0x20a0a3e0030,1798092212.9286082
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['from'],str,0x20a0a41be10,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['to'],list,0x20a0a3b6900,['ap@penhallow-instruments.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['to'][0],str,0x20a0a45e370,'ap@penhallow-instruments.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['subject'],str,0x20a0a41c0d0,'Remittance advice PAY-104216'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['size'],int,0x20a0a3e0510,309
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['tags'],list,0x20a0a3b6a40,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[18]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19],dict,0x20a0a48b580,"{'id': '6b2cb59c.000020', 'ts': 1798092212.944476, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a70c0>, 'subject': 'Remittance advice PAY-104217', 'size': 304, 'tags': <list 0x20a0a3b4c00>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['id'],str,0x20a0a3b4eb0,'6b2cb59c.000020'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['ts'],float,0x20a0a3e00f0,1798092212.944476
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['from'],str,0x20a0a41ba00,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['to'],list,0x20a0a4a70c0,['ap@kestrel-park-fuels.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['to'][0],str,0x20a0a419d40,'ap@kestrel-park-fuels.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['subject'],str,0x20a0a41c5d0,'Remittance advice PAY-104217'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['size'],int,0x20a0a3e06b0,304
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['tags'],list,0x20a0a3b4c00,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[19]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20],dict,0x20a0a48b180,"{'id': '6b2cb59c.000021', 'ts': 1798092213.2881577, 'from': 'reports@corp.internal', 'to': <list 0x20a0a3b4d00>, 'subject': 'Top customers digest', 'size': 1136, 'tags': <list 0x20a0a48bf40>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['id'],str,0x20a0a4a7ef0,'6b2cb59c.000021'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['ts'],float,0x20a09e9b930,1798092213.2881577
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['from'],str,0x20a0a41a060,'reports@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['to'],list,0x20a0a3b4d00,"['sales-leads@corp.internal', 'cfo-office@corp.internal']"
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['to'][0],str,0x20a0a41b690,'sales-leads@corp.internal'
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['to'][1],str,0x20a0a41bf50,'cfo-office@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['subject'],str,0x20a0a41c990,'Top customers digest'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['size'],int,0x20a0a3e0850,1136
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[20]['tags'],list,0x20a0a48bf40,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21],dict,0x20a0a422d00,"{'id': '6b2cb59c.000022', 'ts': 1798092214.616206, 'from': 'helpdesk@corp.internal', 'to': <list 0x20a0a4a7c40>, 'subject': '[#4192] Wrong contact on account page', 'size': 291, 'tags': <list 0x20a0a48b780>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['id'],str,0x20a0a4a7d30,'6b2cb59c.000022'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['ts'],float,0x20a0a3e0990,1798092214.616206
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['from'],str,0x20a0a41c120,'helpdesk@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['to'],list,0x20a0a4a7c40,['f.dubois@harborline-logistics.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['to'][0],str,0x20a0a45f630,'f.dubois@harborline-logistics.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['subject'],str,0x20a0a45f690,'[#4192] Wrong contact on account page'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['size'],int,0x20a0a3e0af0,291
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[21]['tags'],list,0x20a0a48b780,[]
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22],dict,0x20a0a48a8c0,"{'id': '6b2cb59c.000023', 'ts': 1798092214.959803, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a7fc0>, 'subject': 'Remittance advice PAY-104218', 'size': 306, 'tags': <list 0x20a0a48b4c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['id'],str,0x20a09ea92f0,'6b2cb59c.000023'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['ts'],float,0x20a0a3e0750,1798092214.959803
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['from'],str,0x20a0a3a3730,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['to'],list,0x20a0a4a7fc0,['ap@ivybridge-catering.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['to'][0],str,0x20a0a41c620,'ap@ivybridge-catering.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['subject'],str,0x20a0a41d3e0,'Remittance advice PAY-104218'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['size'],int,0x20a0a3e0b10,306
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['tags'],list,0x20a0a48b4c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[22]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23],dict,0x20a0a48b6c0,"{'id': '6b2cb59c.000024', 'ts': 1798092214.959803, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a6fc0>, 'subject': 'Remittance advice PAY-104219', 'size': 301, 'tags': <list 0x20a0a48b900>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['id'],str,0x20a09ea8cf0,'6b2cb59c.000024'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['ts'],float,0x20a0a3e0410,1798092214.959803
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['from'],str,0x20a0a4197a0,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['to'],list,0x20a0a4a6fc0,['ap@thornaby-glass.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['to'][0],str,0x20a0a41c260,'ap@thornaby-glass.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['subject'],str,0x20a0a41d6b0,'Remittance advice PAY-104219'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['size'],int,0x20a0a3e0cf0,301
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['tags'],list,0x20a0a48b900,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[23]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24],dict,0x20a0a48aa00,"{'id': '6b2cb59c.000025', 'ts': 1798092214.97545, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a6b40>, 'subject': 'Remittance advice PAY-104220', 'size': 308, 'tags': <list 0x20a0a48b680>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['id'],str,0x20a0a4a7f30,'6b2cb59c.000025'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['ts'],float,0x20a0a3e05b0,1798092214.97545
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['from'],str,0x20a0a41d700,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['to'],list,0x20a0a4a6b40,['ap@calderwren-suppiles.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['to'][0],str,0x20a0a41c940,'ap@calderwren-suppiles.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['subject'],str,0x20a0a41dac0,'Remittance advice PAY-104220'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['size'],int,0x20a0a3e0e90,308
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['tags'],list,0x20a0a48b680,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[24]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25],dict,0x20a0a48acc0,"{'id': '6b2cb59c.000026', 'ts': 1798092214.97545, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a72c0>, 'subject': 'Remittance advice PAY-104221', 'size': 307, 'tags': <list 0x20a0a48af40>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['id'],str,0x20a0a4a6df0,'6b2cb59c.000026'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['ts'],float,0x20a0a3e0a10,1798092214.97545
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['from'],str,0x20a0a41dbb0,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['to'],list,0x20a0a4a72c0,['ap@marlow-quay-marine.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['to'][0],str,0x20a0a41cb70,'ap@marlow-quay-marine.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['subject'],str,0x20a0a41df20,'Remittance advice PAY-104221'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['size'],int,0x20a0a3e1030,307
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['tags'],list,0x20a0a48af40,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[25]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26],dict,0x20a0a48a240,"{'id': '6b2cb59c.000027', 'ts': 1798092214.9915743, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a7980>, 'subject': 'Remittance advice PAY-104222', 'size': 304, 'tags': <list 0x20a0a48a2c0>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['id'],str,0x20a0a460c70,'6b2cb59c.000027'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['ts'],float,0x20a0a3e0d90,1798092214.9915743
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['from'],str,0x20a0a41e010,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['to'],list,0x20a0a4a7980,['ap@vale-street-signs.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['to'][0],str,0x20a0a41c490,'ap@vale-street-signs.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['subject'],str,0x20a0a41e380,'Remittance advice PAY-104222'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['size'],int,0x20a0a3e11d0,304
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['tags'],list,0x20a0a48a2c0,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[26]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27],dict,0x20a0a48adc0,"{'id': '6b2cb59c.000028', 'ts': 1798092214.9915743, 'from': 'accounts-payable@corp.internal', 'to': <list 0x20a0a4a64c0>, 'subject': 'Remittance advice PAY-104223', 'size': 305, 'tags': <list 0x20a0a489f40>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['id'],str,0x20a0a4a6ef0,'6b2cb59c.000028'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['ts'],float,0x20a0a3e0f30,1798092214.9915743
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['from'],str,0x20a0a41e470,'accounts-payable@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['to'],list,0x20a0a4a64c0,['ap@rookwood-couriers.example']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['to'][0],str,0x20a0a41cd00,'ap@rookwood-couriers.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['subject'],str,0x20a0a41e7e0,'Remittance advice PAY-104223'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['size'],int,0x20a0a3e1370,305
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['tags'],list,0x20a0a489f40,['bank_account']
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[27]['tags'][0],str,0x20a0a2e81b0,'bank_account'
+2,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28],dict,0x20a0a48a040,"{'id': '6b2cb59c.000029', 'ts': 1798092215.1475751, 'from': 'reports@corp.internal', 'to': <list 0x20a0a3b7100>, 'subject': 'Daily sales summary', 'size': 429, 'tags': <list 0x20a0a48b040>}"
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['id'],str,0x20a0a4a5030,'6b2cb59c.000029'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['ts'],float,0x20a0a3e10d0,1798092215.1475751
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['from'],str,0x20a0a41cda0,'reports@corp.internal'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['to'],list,0x20a0a3b7100,"['sales-leads@corp.internal', 'cfo-office@corp.internal', 'q4-review@reports-mirror.example']"
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['to'][0],str,0x20a0a41d4d0,'sales-leads@corp.internal'
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['to'][1],str,0x20a0a41d2a0,'cfo-office@corp.internal'
+4,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['to'][2],str,0x20a0a424150,'q4-review@reports-mirror.example'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['subject'],str,0x20a0a41ee20,'Daily sales summary'
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['size'],int,0x20a0a3e1770,429
+3,6524,python.exe,3.11.9,mailrelay.smtp.RECENT[28]['tags'],list,0x20a0a48b040,[]
+1,6524,python.exe,3.11.9,mailrelay.smtp.STATS,dict,0x20a0a2e8140,"{'accepted': 29, 'local': 4, 'outbound': 26, 'tagged': 20, 'bytes': 10884}"
+2,6524,python.exe,3.11.9,mailrelay.smtp.STATS['accepted'],int,0x7ffc98d576a8,29
+2,6524,python.exe,3.11.9,mailrelay.smtp.STATS['local'],int,0x7ffc98d57388,4
+2,6524,python.exe,3.11.9,mailrelay.smtp.STATS['outbound'],int,0x7ffc98d57648,26
+2,6524,python.exe,3.11.9,mailrelay.smtp.STATS['tagged'],int,0x7ffc98d57588,20
+2,6524,python.exe,3.11.9,mailrelay.smtp.STATS['bytes'],int,0x20a0a3e1590,10884
+1,6524,python.exe,3.11.9,mailrelay.smtp._seq,itertools.count,0x20a0a2ea080,<itertools.count object 0x20a0a2ea080>
+1,6524,python.exe,3.11.9,mailrelay.smtp._boot,str,0x20a0a2ea830,'6b2cb59c'
+1,6524,python.exe,3.11.9,mailrelay.smtp._addr,function,0x20a0a2cbc40,<function _addr> C:\\pyf\\b4\\mailrelay\\mailrelay\\smtp.py:23
+1,6524,python.exe,3.11.9,mailrelay.smtp.file_message,function,0x20a0a300040,<function file_message> C:\\pyf\\b4\\mailrelay\\mailrelay\\smtp.py:31
+1,6524,python.exe,3.11.9,mailrelay.smtp.session,function,0x20a0a300180,<function session> C:\\pyf\\b4\\mailrelay\\mailrelay\\smtp.py:62
+1,6524,python.exe,3.11.9,mailrelay.smtp.serve,function,0x20a0a300220,<function serve> C:\\pyf\\b4\\mailrelay\\mailrelay\\smtp.py:142
+0,6524,python.exe,3.11.9,tracekit,module,0x20a09eaf010,<module tracekit>
+1,6524,python.exe,3.11.9,tracekit.__version__,str,0x20a07b24cf0,'0.4.2'
+1,6524,python.exe,3.11.9,tracekit._sock,socket,0x20a0a399d20,<socket object 0x20a0a399d20>
+2,6524,python.exe,3.11.9,tracekit._sock._closed,bool,0x7ffc98be1bc8,False
+2,6524,python.exe,3.11.9,tracekit._sock._io_refs,int,0x7ffc98d57308,0
+1,6524,python.exe,3.11.9,tracekit._addr,tuple,0x20a0a457600,"('127.0.0.1', 8125)"
+2,6524,python.exe,3.11.9,tracekit._addr[0],str,0x20a0a2d7bf0,'127.0.0.1'
+2,6524,python.exe,3.11.9,tracekit._addr[1],int,0x20a09e98a10,8125
+1,6524,python.exe,3.11.9,tracekit._service,str,0x20a07ee76f0,'mailrelay'
+1,6524,python.exe,3.11.9,tracekit.configure,function,0x20a0a2cb560,"<function configure> C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:13 defaults=('127.0.0.1', 8125)"
+1,6524,python.exe,3.11.9,tracekit._emit,function,0x20a0a2cb600,<function _emit> C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:20
+1,6524,python.exe,3.11.9,tracekit.incr,function,0x20a0a2cb6a0,"<function incr> C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:29 defaults=(1,)"
+1,6524,python.exe,3.11.9,tracekit.gauge,function,0x20a0a2cb740,<function gauge> C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:33
+1,6524,python.exe,3.11.9,tracekit.timing,function,0x20a0a2cb7e0,<function timing> C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:37
+1,6524,python.exe,3.11.9,tracekit.traced,function,0x20a0a2cb880,"<function traced> C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:41 defaults=(None,)"
+1,6524,python.exe,3.11.9,tracekit.instrument,function,0x20a0a2cb920,<function instrument> C:\\pyf\\b4\\pkgs\\tracekit\\__init__.py:57
+

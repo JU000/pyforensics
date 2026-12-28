@@ -1,0 +1,56 @@
+date=2026-12-28T15:34:13Z
+== target e1_py314_idle pid=4672 tids=6120 8812 8920
+injected=C:\pyf\run/inj_72f97d6c.py tag=72f97d6c pid=4672 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_72f97d6c
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/72f97d6c'
+__main__.PYF_FAKE_KEY = bytes.fromhex('4f6ca5cb20cd3f9cc3b2c559f0c5b5d4')
+open('C:\\pyf\\run/inj_done_72f97d6c', 'w').write('ok')
+------------------
+== target e1_py314_churnlow pid=8152 tids=3668 8764 8868
+injected=C:\pyf\run/inj_25d914ed.py tag=25d914ed pid=8152 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_25d914ed
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/25d914ed'
+__main__.PYF_FAKE_KEY = bytes.fromhex('22898aa3896a578a3371841939886920')
+open('C:\\pyf\\run/inj_done_25d914ed', 'w').write('ok')
+------------------
+== target e1_py314_churnhigh pid=4360 tids=7720 8948 8972
+injected=C:\pyf\run/inj_7499d62a.py tag=7499d62a pid=4360 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_7499d62a
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/7499d62a'
+__main__.PYF_FAKE_KEY = bytes.fromhex('e9044528b8d1c6ce7f02a9349aae3f5f')
+open('C:\\pyf\\run/inj_done_7499d62a', 'w').write('ok')
+------------------
+== target e1_py315_idle pid=4892 tids=7256 8964 8984
+injected=C:\pyf\run/inj_b09f6c6e.py tag=b09f6c6e pid=4892 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_b09f6c6e
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/b09f6c6e'
+__main__.PYF_FAKE_KEY = bytes.fromhex('3d08aa46c772383358f7723b76afabe7')
+open('C:\\pyf\\run/inj_done_b09f6c6e', 'w').write('ok')
+------------------
+== target e1_py315_churnlow pid=5336 tids=1916 8800 8908
+injected=C:\pyf\run/inj_46e2376c.py tag=46e2376c pid=5336 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_46e2376c
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/46e2376c'
+__main__.PYF_FAKE_KEY = bytes.fromhex('1334336a47a91fe9442c547854b3213d')
+open('C:\\pyf\\run/inj_done_46e2376c', 'w').write('ok')
+------------------
+== target e1_py315_churnhigh pid=1456 tids=4200 9200 9204
+injected=C:\pyf\run/inj_8139f97b.py tag=8139f97b pid=1456 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_8139f97b
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/8139f97b'
+__main__.PYF_FAKE_KEY = bytes.fromhex('65e68daa79bd67b4e7ac549a4e21752d')
+open('C:\\pyf\\run/inj_done_8139f97b', 'w').write('ok')
+------------------
+scripts deleted: yes

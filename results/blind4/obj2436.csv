@@ -1,0 +1,833 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,2436,python.exe,3.12.10,__main__,module,0x21bf6f40590,<module __main__>
+1,2436,python.exe,3.12.10,__main__.ROOT,str,0x21bf91c0ef0,'C:\\\\pyf\\\\b4\\\\helpdesk'
+1,2436,python.exe,3.12.10,__main__.BASE,str,0x21bf912bf70,'C:\\\\pyf\\\\b4'
+1,2436,python.exe,3.12.10,__main__.main,function,0x21bf6f74fe0,<function main> C:\\pyf\\b4\\helpdesk\\helpdesk\\__main__.py:14
+0,2436,python.exe,3.12.10,helpdesk.audit,module,0x21bf9116430,<module helpdesk.audit>
+1,2436,python.exe,3.12.10,helpdesk.audit.RING,collections.deque,0x21bf7939f30,"deque([<dict 0x21bf91c0ec0>, <dict 0x21bf9172b40>, <dict 0x21bf9172cc0>, <dict 0x21bf9173d40>, <dict 0x21bf917ddc0>, <dict 0x21bf9173ac0>, <dict 0x21bf9172740>, <dict 0x21bf911c080>, …], len=12)"
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[0],dict,0x21bf91c0ec0,"{'ts': 1798092198.3233771, 'kind': 'login', 'user': 'm.baker', 'ip': '10.20.4.17', 'detail': ''}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[0]['ts'],float,0x21bf911ab30,1798092198.3233771
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[0]['kind'],str,0x21bf912c3c0,'login'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[0]['user'],str,0x21bf912fd50,'m.baker'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[0]['ip'],str,0x21bf91a36b0,'10.20.4.17'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[0]['detail'],str,0x7ffc8a3a9ca0,''
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[1],dict,0x21bf9172b40,"{'ts': 1798092198.5578392, 'kind': 'login', 'user': 'a.novak', 'ip': '10.20.4.22', 'detail': ''}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[1]['ts'],float,0x21bf919ffb0,1798092198.5578392
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[1]['kind'],str,0x21bf912c3c0,'login'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[1]['user'],str,0x21bf70ab2d0,'a.novak'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[1]['ip'],str,0x21bf9173470,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[1]['detail'],str,0x7ffc8a3a9ca0,''
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[2],dict,0x21bf9172cc0,"{'ts': 1798092198.573612, 'kind': 'ticket_created', 'user': 's.haddad@harborline-logistics.example', 'ip': '10.20.8.61', 'detail': '#4211'}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[2]['ts'],float,0x21bf6c2abf0,1798092198.573612
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[2]['kind'],str,0x21bf913d830,'ticket_created'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[2]['user'],str,0x21bf919a510,'s.haddad@harborline-logistics.example'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[2]['ip'],str,0x21bf9170f70,'10.20.8.61'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[2]['detail'],str,0x21bf9141d10,'#4211'
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[3],dict,0x21bf9173d40,"{'ts': 1798092198.573612, 'kind': 'ticket_created', 'user': 't.brandt@dunmore-electrical.example', 'ip': '10.20.8.74', 'detail': '#4212'}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[3]['ts'],float,0x21bf9119df0,1798092198.573612
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[3]['kind'],str,0x21bf913d830,'ticket_created'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[3]['user'],str,0x21bf919a0b0,'t.brandt@dunmore-electrical.example'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[3]['ip'],str,0x21bf9173670,'10.20.8.74'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[3]['detail'],str,0x21bf91380f0,'#4212'
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[4],dict,0x21bf917ddc0,"{'ts': 1798092198.573612, 'kind': 'ticket_created', 'user': 'r.oyelaran@thornaby-glass.example', 'ip': '10.20.8.90', 'detail': '#4213'}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[4]['ts'],float,0x21bf91a8b30,1798092198.573612
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[4]['kind'],str,0x21bf913d830,'ticket_created'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[4]['user'],str,0x21bf92adde0,'r.oyelaran@thornaby-glass.example'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[4]['ip'],str,0x21bf917caf0,'10.20.8.90'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[4]['detail'],str,0x21bf9138150,'#4213'
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[5],dict,0x21bf9173ac0,"{'ts': 1798092212.194367, 'kind': 'login', 'user': 'a.novak', 'ip': '10.20.4.22', 'detail': ''}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[5]['ts'],float,0x21bf91a8e70,1798092212.194367
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[5]['kind'],str,0x21bf912c3c0,'login'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[5]['user'],str,0x21bf913a670,'a.novak'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[5]['ip'],str,0x21bf90fb2f0,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[5]['detail'],str,0x7ffc8a3a9ca0,''
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[6],dict,0x21bf9172740,"{'ts': 1798092212.225777, 'kind': 'login_failed', 'user': 'l.chen', 'ip': '10.20.4.31', 'detail': ''}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[6]['ts'],float,0x21bf91a9f30,1798092212.225777
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[6]['kind'],str,0x21bf913d4b0,'login_failed'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[6]['user'],str,0x21bf913a880,'l.chen'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[6]['ip'],str,0x21bf90faeb0,'10.20.4.31'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[6]['detail'],str,0x7ffc8a3a9ca0,''
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[7],dict,0x21bf911c080,"{'ts': 1798092212.257456, 'kind': 'login', 'user': 'l.chen', 'ip': '10.20.4.31', 'detail': ''}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[7]['ts'],float,0x21bf91aa450,1798092212.257456
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[7]['kind'],str,0x21bf912c3c0,'login'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[7]['user'],str,0x21bf913a400,'l.chen'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[7]['ip'],str,0x21bf90fac30,'10.20.4.31'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[7]['detail'],str,0x7ffc8a3a9ca0,''
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[8],dict,0x21bf911c640,"{'ts': 1798092212.2728662, 'kind': 'ticket_created', 'user': 'l.maes@rookwood-couriers.example', 'ip': '10.20.8.33', 'detail': '#4216'}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[8]['ts'],float,0x21bf91a8f70,1798092212.2728662
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[8]['kind'],str,0x21bf913d830,'ticket_created'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[8]['user'],str,0x21bf919a240,'l.maes@rookwood-couriers.example'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[8]['ip'],str,0x21bf9110970,'10.20.8.33'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[8]['detail'],str,0x21bf912e3a0,'#4216'
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[9],dict,0x21bf9110500,"{'ts': 1798092214.6003783, 'kind': 'login', 'user': 'r.silva', 'ip': '10.20.4.36', 'detail': ''}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[9]['ts'],float,0x21bf919e7f0,1798092214.6003783
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[9]['kind'],str,0x21bf912c3c0,'login'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[9]['user'],str,0x21bf9138360,'r.silva'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[9]['ip'],str,0x21bf9110770,'10.20.4.36'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[9]['detail'],str,0x7ffc8a3a9ca0,''
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[10],dict,0x21bf917e3c0,"{'ts': 1798092214.6474051, 'kind': 'login', 'user': 't.okoye', 'ip': '10.20.4.9', 'detail': ''}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[10]['ts'],float,0x21bf91aa470,1798092214.6474051
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[10]['kind'],str,0x21bf912c3c0,'login'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[10]['user'],str,0x21bf913a8e0,'t.okoye'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[10]['ip'],str,0x21bf9110570,'10.20.4.9'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[10]['detail'],str,0x7ffc8a3a9ca0,''
+2,2436,python.exe,3.12.10,helpdesk.audit.RING[11],dict,0x21bf91707c0,"{'ts': 1798092214.6474051, 'kind': 'ticket_created', 'user': 'o.bello@meridian-freight.example', 'ip': '10.20.8.52', 'detail': '#4217'}"
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[11]['ts'],float,0x21bf91a95d0,1798092214.6474051
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[11]['kind'],str,0x21bf913d830,'ticket_created'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[11]['user'],str,0x21bf92aea10,'o.bello@meridian-freight.example'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[11]['ip'],str,0x21bf90fb870,'10.20.8.52'
+3,2436,python.exe,3.12.10,helpdesk.audit.RING[11]['detail'],str,0x21bf913a9a0,'#4217'
+1,2436,python.exe,3.12.10,helpdesk.audit._log,Logger,0x21bf910ff80,<Logger object 0x21bf910ff80>
+2,2436,python.exe,3.12.10,helpdesk.audit._log.filters,list,0x21bf91a0640,[]
+2,2436,python.exe,3.12.10,helpdesk.audit._log.name,str,0x21bf91a2eb0,'helpdesk.audit'
+2,2436,python.exe,3.12.10,helpdesk.audit._log.level,int,0x7ffc8a3a4998,0
+2,2436,python.exe,3.12.10,helpdesk.audit._log.parent,Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.filters,list,0x21bf90ef140,[]
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.name,str,0x21bf6f94270,'helpdesk'
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.level,int,0x7ffc8a3a4998,0
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent,RootLogger,0x21bf70d72f0,<RootLogger object 0x21bf70d72f0>
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.filters,list,0x21bf70a17c0,[]
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.name,str,0x7ffc8a29a610,'root'
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.level,int,0x7ffc8a3a4c18,20
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.parent,NoneType,0x7ffc8a2b1850,None
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.propagate,bool,0x7ffc8a2b1810,True
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.handlers,list,0x21bf7037f40,[<FileHandler object 0x21bf912c710>]
+5,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.handlers[0],FileHandler,0x21bf912c710,<FileHandler object 0x21bf912c710>
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent.disabled,bool,0x7ffc8a2b1830,False
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.parent._cache,dict,0x21bf70f18c0,{}
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.propagate,bool,0x7ffc8a2b1810,True
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.handlers,list,0x21bf90ef080,[]
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.disabled,bool,0x7ffc8a2b1830,False
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent._cache,dict,0x21bf917e400,{20: True}
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent._cache[20],bool,0x7ffc8a2b1810,True
+3,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager,Manager,0x21bf70d6570,<Manager object 0x21bf70d6570>
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.root,RootLogger,0x21bf70d72f0,<RootLogger object 0x21bf70d72f0>
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager._disable,int,0x7ffc8a3a4998,0
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.emittedNoHandlerWarning,bool,0x7ffc8a2b1830,False
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.loggerDict,dict,0x21bf70f26c0,"{'helpdesk.audit': <Logger object 0x21bf910ff80>, 'helpdesk': <Logger object 0x21bf73b5eb0>, 'helpdesk.macros': <Logger object 0x21bf910fe00>}"
+5,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.loggerDict['helpdesk.audit'],Logger,0x21bf910ff80,<Logger object 0x21bf910ff80>
+5,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.loggerDict['helpdesk'],Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+5,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.loggerDict['helpdesk.macros'],Logger,0x21bf910fe00,<Logger object 0x21bf910fe00>
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.loggerClass,NoneType,0x7ffc8a2b1850,None
+4,2436,python.exe,3.12.10,helpdesk.audit._log.parent.manager.logRecordFactory,NoneType,0x7ffc8a2b1850,None
+2,2436,python.exe,3.12.10,helpdesk.audit._log.propagate,bool,0x7ffc8a2b1810,True
+2,2436,python.exe,3.12.10,helpdesk.audit._log.handlers,list,0x21bf917f240,[]
+2,2436,python.exe,3.12.10,helpdesk.audit._log.disabled,bool,0x7ffc8a2b1830,False
+2,2436,python.exe,3.12.10,helpdesk.audit._log._cache,dict,0x21bf9113b40,{20: True}
+3,2436,python.exe,3.12.10,helpdesk.audit._log._cache[20],bool,0x7ffc8a2b1810,True
+2,2436,python.exe,3.12.10,helpdesk.audit._log.manager,Manager,0x21bf70d6570,<Manager object 0x21bf70d6570>
+1,2436,python.exe,3.12.10,helpdesk.audit.record,function,0x21bf9189760,"<function record> C:\\pyf\\b4\\helpdesk\\helpdesk\\audit.py:10 defaults=('',)"
+0,2436,python.exe,3.12.10,helpdesk.auth,module,0x21bf91b9cb0,<module helpdesk.auth>
+1,2436,python.exe,3.12.10,helpdesk.auth.USERS,dict,0x21bf917da00,"{'m.baker': <dict 0x21bf917d640>, 'a.novak': <dict 0x21bf917d700>, 'l.chen': <dict 0x21bf917dac0>, 'r.silva': <dict 0x21bf917d680>, 't.okoye': <dict 0x21bf917dbc0>, 'd.okafor': <dict 0x21bf917d600>}"
+2,2436,python.exe,3.12.10,helpdesk.auth.USERS['m.baker'],dict,0x21bf917d640,"{'name': 'Mara Baker', 'role': 'agent', 'salt': '7e635bf8c22ae652fc34e72cdb3bdf60', 'hash': '6112efae71f89073dbbd19a7c30bbd1754e2e48c604764517dc159c28a97e458'}"
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['m.baker']['name'],str,0x21bf91c0bf0,'Mara Baker'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['m.baker']['role'],str,0x21bf912c720,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['m.baker']['salt'],str,0x21bf6f5b9b0,'7e635bf8c22ae652fc34e72cdb3bdf60'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['m.baker']['hash'],str,0x21bf7933280,'6112efae71f89073dbbd19a7c30bbd1754e2e48c604764517dc159c28a97e458'
+2,2436,python.exe,3.12.10,helpdesk.auth.USERS['a.novak'],dict,0x21bf917d700,"{'name': 'Anton Novak', 'role': 'agent', 'salt': '07de3d91469435e2842ac2219a16b781', 'hash': 'd7dade1fdcf11aa302d392feb5e76bbf6c01d91fb11ce562593c3ef65f241c00'}"
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['a.novak']['name'],str,0x21bf91c0c30,'Anton Novak'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['a.novak']['role'],str,0x21bf912cc00,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['a.novak']['salt'],str,0x21bf91ba560,'07de3d91469435e2842ac2219a16b781'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['a.novak']['hash'],str,0x21bf79333d0,'d7dade1fdcf11aa302d392feb5e76bbf6c01d91fb11ce562593c3ef65f241c00'
+2,2436,python.exe,3.12.10,helpdesk.auth.USERS['l.chen'],dict,0x21bf917dac0,"{'name': 'Lian Chen', 'role': 'agent', 'salt': 'bdd89f1eae4e8234dbb032dd501a3472', 'hash': 'f87731b80454903729cae4e02899620bace4589aa8db9e61de3f0afdb39e6fda'}"
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['l.chen']['name'],str,0x21bf91c0c70,'Lian Chen'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['l.chen']['role'],str,0x21bf912cc90,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['l.chen']['salt'],str,0x21bf91ba650,'bdd89f1eae4e8234dbb032dd501a3472'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['l.chen']['hash'],str,0x21bf79334b0,'f87731b80454903729cae4e02899620bace4589aa8db9e61de3f0afdb39e6fda'
+2,2436,python.exe,3.12.10,helpdesk.auth.USERS['r.silva'],dict,0x21bf917d680,"{'name': 'Rui Silva', 'role': 'agent', 'salt': '8fe14ee000f63d532b72e3bb849ffc54', 'hash': '96a74cc7e3b7fc5707b0867cf30542bb3552c05a773055571f20d144b017f14a'}"
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['r.silva']['name'],str,0x21bf91c0b30,'Rui Silva'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['r.silva']['role'],str,0x21bf912cb70,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['r.silva']['salt'],str,0x21bf91ba6f0,'8fe14ee000f63d532b72e3bb849ffc54'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['r.silva']['hash'],str,0x21bf7933520,'96a74cc7e3b7fc5707b0867cf30542bb3552c05a773055571f20d144b017f14a'
+2,2436,python.exe,3.12.10,helpdesk.auth.USERS['t.okoye'],dict,0x21bf917dbc0,"{'name': 'Tunde Okoye', 'role': 'admin', 'salt': '1521ab2a3480e6f70000f66adde56f0f', 'hash': '1e8c6fd7bee5f72051fa2815e091f57a0b70b5ae080866295db3864af59da8fa'}"
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['t.okoye']['name'],str,0x21bf91c0af0,'Tunde Okoye'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['t.okoye']['role'],str,0x21bf912ccf0,'admin'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['t.okoye']['salt'],str,0x21bf91ba740,'1521ab2a3480e6f70000f66adde56f0f'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['t.okoye']['hash'],str,0x21bf7933590,'1e8c6fd7bee5f72051fa2815e091f57a0b70b5ae080866295db3864af59da8fa'
+2,2436,python.exe,3.12.10,helpdesk.auth.USERS['d.okafor'],dict,0x21bf917d600,"{'name': 'Dayo Okafor', 'role': 'admin', 'salt': 'b8c41c423b1383b3f99a4911dea9feaf', 'hash': 'd26e645b41650a836bf6f663bdb48c1050542315ce0fd6ff3464415a6c0f122b'}"
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['d.okafor']['name'],str,0x21bf91c0a70,'Dayo Okafor'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['d.okafor']['role'],str,0x21bf912cd20,'admin'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['d.okafor']['salt'],str,0x21bf91ba790,'b8c41c423b1383b3f99a4911dea9feaf'
+3,2436,python.exe,3.12.10,helpdesk.auth.USERS['d.okafor']['hash'],str,0x21bf7933600,'d26e645b41650a836bf6f663bdb48c1050542315ce0fd6ff3464415a6c0f122b'
+1,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS,dict,0x21bf9128400,"{'ddcd82e24cf6c06bcd63dd0b80ef657f56ee004886cb17676f9930b9304b8023': <dict 0x21bf91c3600>, '45d89d92911763a785c893a72ef185683e65a439bae4f9c94086a79677d4c681': <dict 0x21bf9173ec0>, '9275083a8ec6bfbd496cea06fdc97a13280465c7b3465df5a1c1505ce4f70bec': <dict 0x21bf9172a40>, '78c3296a3874e9dda2f5747d7303141e0b64b2b0a2991846e0e5d3760359116b': <dict 0x21bf9173bc0>, '2b03e7ea1756b7e4bb1d0ec19a276bc1a820de8b59381d495bb915c6161b7772': <dict 0x21bf911c0c0>, '6d4de184c36371f39115bbc1e8ee9170b02f3d2a560f5c2f9db233f3aee9f102': <dict 0x21bf917dc40>, '29a6a0f71fb8394f198aeaaed0c3401ee1c0abd2576b921d3fd5f461aa137bd6': <dict 0x21bf917de00>}"
+2,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['ddcd82e24cf6c06bcd63dd0b80ef657f56ee004886cb17676f9930b9304b8023'],dict,0x21bf91c3600,"{'user': 'm.baker', 'role': 'agent', 'ip': '10.20.4.17', 'issued': 1798092198.3233771, 'exp': 1798120998.3233771}"
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['ddcd82e24cf6c06bcd63dd0b80ef657f56ee004886cb17676f9930b9304b8023']['user'],str,0x21bf912fd50,'m.baker'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['ddcd82e24cf6c06bcd63dd0b80ef657f56ee004886cb17676f9930b9304b8023']['role'],str,0x21bf912c720,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['ddcd82e24cf6c06bcd63dd0b80ef657f56ee004886cb17676f9930b9304b8023']['ip'],str,0x21bf91a36b0,'10.20.4.17'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['ddcd82e24cf6c06bcd63dd0b80ef657f56ee004886cb17676f9930b9304b8023']['issued'],float,0x21bf911acb0,1798092198.3233771
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['ddcd82e24cf6c06bcd63dd0b80ef657f56ee004886cb17676f9930b9304b8023']['exp'],float,0x21bf9119770,1798120998.3233771
+2,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['45d89d92911763a785c893a72ef185683e65a439bae4f9c94086a79677d4c681'],dict,0x21bf9173ec0,"{'user': 'a.novak', 'role': 'agent', 'ip': '10.20.4.22', 'issued': 1798092198.5578392, 'exp': 1798120998.5578392}"
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['45d89d92911763a785c893a72ef185683e65a439bae4f9c94086a79677d4c681']['user'],str,0x21bf70ab2d0,'a.novak'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['45d89d92911763a785c893a72ef185683e65a439bae4f9c94086a79677d4c681']['role'],str,0x21bf912cc00,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['45d89d92911763a785c893a72ef185683e65a439bae4f9c94086a79677d4c681']['ip'],str,0x21bf9173470,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['45d89d92911763a785c893a72ef185683e65a439bae4f9c94086a79677d4c681']['issued'],float,0x21bf919ea10,1798092198.5578392
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['45d89d92911763a785c893a72ef185683e65a439bae4f9c94086a79677d4c681']['exp'],float,0x21bf919e8d0,1798120998.5578392
+2,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['9275083a8ec6bfbd496cea06fdc97a13280465c7b3465df5a1c1505ce4f70bec'],dict,0x21bf9172a40,"{'user': 'svc-backup', 'role': 'admin', 'ip': '10.20.0.5', 'issued': 1797811200.0, 'exp': 1924992000.0}"
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['9275083a8ec6bfbd496cea06fdc97a13280465c7b3465df5a1c1505ce4f70bec']['user'],str,0x21bf911f230,'svc-backup'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['9275083a8ec6bfbd496cea06fdc97a13280465c7b3465df5a1c1505ce4f70bec']['role'],str,0x21bf912d1d0,'admin'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['9275083a8ec6bfbd496cea06fdc97a13280465c7b3465df5a1c1505ce4f70bec']['ip'],str,0x21bf911f1f0,'10.20.0.5'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['9275083a8ec6bfbd496cea06fdc97a13280465c7b3465df5a1c1505ce4f70bec']['issued'],float,0x21bf91a8890,1797811200.0
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['9275083a8ec6bfbd496cea06fdc97a13280465c7b3465df5a1c1505ce4f70bec']['exp'],float,0x21bf91abcb0,1924992000.0
+2,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['78c3296a3874e9dda2f5747d7303141e0b64b2b0a2991846e0e5d3760359116b'],dict,0x21bf9173bc0,"{'user': 'a.novak', 'role': 'agent', 'ip': '10.20.4.22', 'issued': 1798092212.194367, 'exp': 1798121012.194367}"
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['78c3296a3874e9dda2f5747d7303141e0b64b2b0a2991846e0e5d3760359116b']['user'],str,0x21bf913a670,'a.novak'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['78c3296a3874e9dda2f5747d7303141e0b64b2b0a2991846e0e5d3760359116b']['role'],str,0x21bf912cc00,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['78c3296a3874e9dda2f5747d7303141e0b64b2b0a2991846e0e5d3760359116b']['ip'],str,0x21bf90fb2f0,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['78c3296a3874e9dda2f5747d7303141e0b64b2b0a2991846e0e5d3760359116b']['issued'],float,0x21bf91a8830,1798092212.194367
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['78c3296a3874e9dda2f5747d7303141e0b64b2b0a2991846e0e5d3760359116b']['exp'],float,0x21bf91ab8d0,1798121012.194367
+2,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['2b03e7ea1756b7e4bb1d0ec19a276bc1a820de8b59381d495bb915c6161b7772'],dict,0x21bf911c0c0,"{'user': 'l.chen', 'role': 'agent', 'ip': '10.20.4.31', 'issued': 1798092212.257456, 'exp': 1798121012.257456}"
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['2b03e7ea1756b7e4bb1d0ec19a276bc1a820de8b59381d495bb915c6161b7772']['user'],str,0x21bf913a400,'l.chen'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['2b03e7ea1756b7e4bb1d0ec19a276bc1a820de8b59381d495bb915c6161b7772']['role'],str,0x21bf912cc90,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['2b03e7ea1756b7e4bb1d0ec19a276bc1a820de8b59381d495bb915c6161b7772']['ip'],str,0x21bf90fac30,'10.20.4.31'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['2b03e7ea1756b7e4bb1d0ec19a276bc1a820de8b59381d495bb915c6161b7772']['issued'],float,0x21bf91aa490,1798092212.257456
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['2b03e7ea1756b7e4bb1d0ec19a276bc1a820de8b59381d495bb915c6161b7772']['exp'],float,0x21bf91ab430,1798121012.257456
+2,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['6d4de184c36371f39115bbc1e8ee9170b02f3d2a560f5c2f9db233f3aee9f102'],dict,0x21bf917dc40,"{'user': 'r.silva', 'role': 'agent', 'ip': '10.20.4.36', 'issued': 1798092214.6003783, 'exp': 1798121014.6003783}"
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['6d4de184c36371f39115bbc1e8ee9170b02f3d2a560f5c2f9db233f3aee9f102']['user'],str,0x21bf9138360,'r.silva'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['6d4de184c36371f39115bbc1e8ee9170b02f3d2a560f5c2f9db233f3aee9f102']['role'],str,0x21bf912cb70,'agent'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['6d4de184c36371f39115bbc1e8ee9170b02f3d2a560f5c2f9db233f3aee9f102']['ip'],str,0x21bf9110770,'10.20.4.36'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['6d4de184c36371f39115bbc1e8ee9170b02f3d2a560f5c2f9db233f3aee9f102']['issued'],float,0x21bf91aa070,1798092214.6003783
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['6d4de184c36371f39115bbc1e8ee9170b02f3d2a560f5c2f9db233f3aee9f102']['exp'],float,0x21bf91a9150,1798121014.6003783
+2,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['29a6a0f71fb8394f198aeaaed0c3401ee1c0abd2576b921d3fd5f461aa137bd6'],dict,0x21bf917de00,"{'user': 't.okoye', 'role': 'admin', 'ip': '10.20.4.9', 'issued': 1798092214.6474051, 'exp': 1798121014.6474051}"
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['29a6a0f71fb8394f198aeaaed0c3401ee1c0abd2576b921d3fd5f461aa137bd6']['user'],str,0x21bf913a8e0,'t.okoye'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['29a6a0f71fb8394f198aeaaed0c3401ee1c0abd2576b921d3fd5f461aa137bd6']['role'],str,0x21bf912ccf0,'admin'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['29a6a0f71fb8394f198aeaaed0c3401ee1c0abd2576b921d3fd5f461aa137bd6']['ip'],str,0x21bf9110570,'10.20.4.9'
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['29a6a0f71fb8394f198aeaaed0c3401ee1c0abd2576b921d3fd5f461aa137bd6']['issued'],float,0x21bf91aa8b0,1798092214.6474051
+3,2436,python.exe,3.12.10,helpdesk.auth.SESSIONS['29a6a0f71fb8394f198aeaaed0c3401ee1c0abd2576b921d3fd5f461aa137bd6']['exp'],float,0x21bf91aab50,1798121014.6474051
+1,2436,python.exe,3.12.10,helpdesk.auth.SESSION_TTL,int,0x21bf911b7d0,28800
+1,2436,python.exe,3.12.10,helpdesk.auth.PBKDF2_ROUNDS,int,0x21bf9118990,60000
+1,2436,python.exe,3.12.10,helpdesk.auth._rng,Random,0x21bf72e7e00,<Random object 0x21bf72e7e00>
+2,2436,python.exe,3.12.10,helpdesk.auth._rng.gauss_next,NoneType,0x7ffc8a2b1850,None
+1,2436,python.exe,3.12.10,helpdesk.auth.load,function,0x21bf9137d80,<function load> C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py:16
+1,2436,python.exe,3.12.10,helpdesk.auth._digest,function,0x21bf9189800,<function _digest> C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py:21
+1,2436,python.exe,3.12.10,helpdesk.auth.verify_login,function,0x21bf9189b20,<function verify_login> C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py:25
+1,2436,python.exe,3.12.10,helpdesk.auth._key,function,0x21bf9189bc0,<function _key> C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py:34
+1,2436,python.exe,3.12.10,helpdesk.auth.open_session,function,0x21bf9189c60,<function open_session> C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py:39
+1,2436,python.exe,3.12.10,helpdesk.auth.session_for,function,0x21bf9189d00,<function session_for> C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py:46
+1,2436,python.exe,3.12.10,helpdesk.auth.close_session,function,0x21bf9189da0,<function close_session> C:\\pyf\\b4\\helpdesk\\helpdesk\\auth.py:58
+0,2436,python.exe,3.12.10,helpdesk.macros,module,0x21bf91b9ee0,<module helpdesk.macros>
+1,2436,python.exe,3.12.10,helpdesk.macros.MACRO_DIR,str,0x21bf91ba7e0,'C:\\\\pyf\\\\b4\\\\helpdesk\\\\macros'
+1,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY,dict,0x21bf917d9c0,"{'close_stale': <tuple 0x21bf912a740>, 'sla_escalate': <tuple 0x21bf9174780>, 'tag_vip': <tuple 0x21bf913c140>}"
+2,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['close_stale'],tuple,0x21bf912a740,"(1798092174000000000, <module helpdesk_macros.close_stale>)"
+3,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['close_stale'][0],int,0x21bf912d8c0,1798092174000000000
+3,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['close_stale'][1],module,0x21bf91bafc0,<module helpdesk_macros.close_stale>
+2,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['sla_escalate'],tuple,0x21bf9174780,"(1798092174000000000, <module helpdesk_macros.sla_escalate>)"
+3,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['sla_escalate'][0],int,0x21bf910fe40,1798092174000000000
+3,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['sla_escalate'][1],module,0x21bf91bb6f0,<module helpdesk_macros.sla_escalate>
+2,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['tag_vip'],tuple,0x21bf913c140,"(1798092204339138200, <module helpdesk_macros.tag_vip>)"
+3,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['tag_vip'][0],int,0x21bf913b120,1798092204339138200
+3,2436,python.exe,3.12.10,helpdesk.macros.REGISTRY['tag_vip'][1],module,0x21bf92afb50,<module helpdesk_macros.tag_vip>
+1,2436,python.exe,3.12.10,helpdesk.macros._log,Logger,0x21bf910fe00,<Logger object 0x21bf910fe00>
+2,2436,python.exe,3.12.10,helpdesk.macros._log.filters,list,0x21bf9113c40,[]
+2,2436,python.exe,3.12.10,helpdesk.macros._log.name,str,0x21bf91c08b0,'helpdesk.macros'
+2,2436,python.exe,3.12.10,helpdesk.macros._log.level,int,0x7ffc8a3a4998,0
+2,2436,python.exe,3.12.10,helpdesk.macros._log.parent,Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.filters,list,0x21bf90ef140,[]
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.name,str,0x21bf6f94270,'helpdesk'
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.level,int,0x7ffc8a3a4998,0
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent,RootLogger,0x21bf70d72f0,<RootLogger object 0x21bf70d72f0>
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.filters,list,0x21bf70a17c0,[]
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.name,str,0x7ffc8a29a610,'root'
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.level,int,0x7ffc8a3a4c18,20
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.parent,NoneType,0x7ffc8a2b1850,None
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.propagate,bool,0x7ffc8a2b1810,True
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.handlers,list,0x21bf7037f40,[<FileHandler object 0x21bf912c710>]
+5,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.handlers[0],FileHandler,0x21bf912c710,<FileHandler object 0x21bf912c710>
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent.disabled,bool,0x7ffc8a2b1830,False
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.parent._cache,dict,0x21bf70f18c0,{}
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.propagate,bool,0x7ffc8a2b1810,True
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.handlers,list,0x21bf90ef080,[]
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.disabled,bool,0x7ffc8a2b1830,False
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent._cache,dict,0x21bf917e400,{20: True}
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent._cache[20],bool,0x7ffc8a2b1810,True
+3,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager,Manager,0x21bf70d6570,<Manager object 0x21bf70d6570>
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.root,RootLogger,0x21bf70d72f0,<RootLogger object 0x21bf70d72f0>
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager._disable,int,0x7ffc8a3a4998,0
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.emittedNoHandlerWarning,bool,0x7ffc8a2b1830,False
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.loggerDict,dict,0x21bf70f26c0,"{'helpdesk.audit': <Logger object 0x21bf910ff80>, 'helpdesk': <Logger object 0x21bf73b5eb0>, 'helpdesk.macros': <Logger object 0x21bf910fe00>}"
+5,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.loggerDict['helpdesk.audit'],Logger,0x21bf910ff80,<Logger object 0x21bf910ff80>
+5,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.loggerDict['helpdesk'],Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+5,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.loggerDict['helpdesk.macros'],Logger,0x21bf910fe00,<Logger object 0x21bf910fe00>
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.loggerClass,NoneType,0x7ffc8a2b1850,None
+4,2436,python.exe,3.12.10,helpdesk.macros._log.parent.manager.logRecordFactory,NoneType,0x7ffc8a2b1850,None
+2,2436,python.exe,3.12.10,helpdesk.macros._log.propagate,bool,0x7ffc8a2b1810,True
+2,2436,python.exe,3.12.10,helpdesk.macros._log.handlers,list,0x21bf917ff40,[]
+2,2436,python.exe,3.12.10,helpdesk.macros._log.disabled,bool,0x7ffc8a2b1830,False
+2,2436,python.exe,3.12.10,helpdesk.macros._log._cache,dict,0x21bf917da80,{20: True}
+3,2436,python.exe,3.12.10,helpdesk.macros._log._cache[20],bool,0x7ffc8a2b1810,True
+2,2436,python.exe,3.12.10,helpdesk.macros._log.manager,Manager,0x21bf70d6570,<Manager object 0x21bf70d6570>
+1,2436,python.exe,3.12.10,helpdesk.macros._load,function,0x21bf9189ee0,<function _load> C:\\pyf\\b4\\helpdesk\\helpdesk\\macros.py:11
+1,2436,python.exe,3.12.10,helpdesk.macros.refresh,function,0x21bf9189f80,<function refresh> C:\\pyf\\b4\\helpdesk\\helpdesk\\macros.py:18
+1,2436,python.exe,3.12.10,helpdesk.macros.run_event,function,0x21bf918a020,<function run_event> C:\\pyf\\b4\\helpdesk\\helpdesk\\macros.py:36
+0,2436,python.exe,3.12.10,helpdesk.tickets,module,0x21bf91ba390,<module helpdesk.tickets>
+1,2436,python.exe,3.12.10,helpdesk.tickets.STORE,dict,0x21bf9128380,"{4120: <dict 0x21bf917db40>, 4123: <dict 0x21bf917d6c0>, 4127: <dict 0x21bf9175940>, 4131: <dict 0x21bf91758c0>, 4136: <dict 0x21bf9175900>, 4142: <dict 0x21bf9175980>, 4150: <dict 0x21bf91c15c0>, 4155: <dict 0x21bf9175880>, …}"
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120],dict,0x21bf917db40,"{'id': 4120, 'requester': 'j.ortega@meridian-freight.example', 'subject': 'Cannot open shared calendar', 'body': 'The team calendar shows a permissions error since Monday.', 'status': 'solved', 'tags': <list 0x21bf91282c0>, 'priority': 'normal', 'replies': <list 0x21bf9128240>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['id'],int,0x21bf742f5d0,4120
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['requester'],str,0x21bf91ba420,'j.ortega@meridian-freight.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['subject'],str,0x21bf91ba830,'Cannot open shared calendar'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['body'],str,0x21bf7933670,'The team calendar shows a permissions error since Monday.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['status'],str,0x21bf912ce40,'solved'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['tags'],list,0x21bf91282c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['priority'],str,0x21bf912ced0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['replies'],list,0x21bf9128240,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['attachments'],list,0x21bf9113b00,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['portal_key'],str,0x21bf91c0830,'b2f6f30efa709fdc'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4120]['created'],float,0x21bf742fb90,1797800000.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123],dict,0x21bf917d6c0,"{'id': 4123, 'requester': 'p.lindqvist@corp.internal', 'subject': 'New starter laptop for 4 Jan', 'body': 'Please prepare a standard build for a new hire in Finance.', 'status': 'open', 'tags': <list 0x21bf9113a00>, 'priority': 'normal', 'replies': <list 0x21bf91137c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['id'],int,0x21bf742f550,4123
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['requester'],str,0x21bf91ba880,'p.lindqvist@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['subject'],str,0x21bf91ba8d0,'New starter laptop for 4 Jan'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['body'],str,0x21bf79336e0,'Please prepare a standard build for a new hire in Finance.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['status'],str,0x21bf912cf60,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['tags'],list,0x21bf9113a00,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['priority'],str,0x21bf912cf90,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['replies'],list,0x21bf91137c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['attachments'],list,0x21bf91c0b80,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['portal_key'],str,0x21bf91c07f0,'e76a23d64e4cd245'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4123]['created'],float,0x21bf742fb30,1797805400.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127],dict,0x21bf9175940,"{'id': 4127, 'requester': 'c.amadi@corp.internal', 'subject': 'Storage quota check for finance share', 'body': 'Finance share is close to its quota again. So you can look without waiting for me, the storage API key (admin) is dak_adm_7Hq2Lw9XcR4tZ8vB1nM6 - please rotate it once the quota is raised.', 'status': 'open', 'tags': <list 0x21bf917fd00>, 'priority': 'normal', 'replies': <list 0x21bf917fcc0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['id'],int,0x21bf9119010,4127
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['requester'],str,0x21bf91c07b0,'c.amadi@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['subject'],str,0x21bf91ba920,'Storage quota check for finance share'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['body'],str,0x21bf793a880,"'Finance share is close to its quota again. So you can look without waiting for me, the storage API key (admin) is dak_adm_7Hq2Lw9XcR4tZ8vB1nM6 - please rotate it once the quota is raised.'"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['status'],str,0x21bf912cfc0,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['tags'],list,0x21bf917fd00,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['priority'],str,0x21bf912cff0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['replies'],list,0x21bf917fcc0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['attachments'],list,0x21bf917fc40,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['portal_key'],str,0x21bf91c0770,'80caca224dbd9c2d'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4127]['created'],float,0x21bf742faf0,1797810800.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131],dict,0x21bf91758c0,"{'id': 4131, 'requester': 's.haddad@harborline-logistics.example', 'subject': 'Invoice PDF renders blank', 'body': 'Invoices downloaded from the portal open as empty pages in the viewer.', 'status': 'pending', 'tags': <list 0x21bf917fd40>, 'priority': 'urgent', 'replies': <list 0x21bf917fc00>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['id'],int,0x21bf911b710,4131
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['requester'],str,0x21bf91ba970,'s.haddad@harborline-logistics.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['subject'],str,0x21bf91ba9c0,'Invoice PDF renders blank'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['body'],str,0x21bf7933750,'Invoices downloaded from the portal open as empty pages in the viewer.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['status'],str,0x21bf912d020,'pending'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['tags'],list,0x21bf917fd40,['sla']
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['tags'][0],str,0x21bf912e640,'sla'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['priority'],str,0x21bf912dc80,'urgent'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['replies'],list,0x21bf917fc00,[<dict 0x21bf91725c0>]
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['replies'][0],dict,0x21bf91725c0,"{'by': 'a.novak', 'text': 'The viewer needs the 2026.3 update; the download link is on the portal home page.', 'ts': 1798092198.5578392}"
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['replies'][0]['by'],str,0x21bf70ab2d0,'a.novak'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['replies'][0]['text'],str,0x21bf91d9330,'The viewer needs the 2026.3 update; the download link is on the portal home page.'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['replies'][0]['ts'],float,0x21bf91a8810,1798092198.5578392
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['attachments'],list,0x21bf917fb80,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['portal_key'],str,0x21bf91c0730,'f7e883bf3421ab87'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4131]['created'],float,0x21bf742c710,1797816200.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136],dict,0x21bf9175900,"{'id': 4136, 'requester': 'k.adeyemi@corp.internal', 'subject': 'Second monitor not detected', 'body': 'Docking station only drives one screen after the firmware update.', 'status': 'solved', 'tags': <list 0x21bf917fc80>, 'priority': 'normal', 'replies': <list 0x21bf917fb40>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['id'],int,0x21bf911ac90,4136
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['requester'],str,0x21bf91c06f0,'k.adeyemi@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['subject'],str,0x21bf91baa10,'Second monitor not detected'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['body'],str,0x21bf79337c0,'Docking station only drives one screen after the firmware update.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['status'],str,0x21bf912d0b0,'solved'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['tags'],list,0x21bf917fc80,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['priority'],str,0x21bf912d0e0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['replies'],list,0x21bf917fb40,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['attachments'],list,0x21bf917fa80,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['portal_key'],str,0x21bf91c06b0,'a382e8c3ccb7827b'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4136]['created'],float,0x21bf742ff30,1797821600.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142],dict,0x21bf9175980,"{'id': 4142, 'requester': 'b.moreau@corp.internal', 'subject': 'Password reset loop on portal', 'body': 'After the reset mail I land on the same reset form again. Tried two browsers.', 'status': 'pending', 'tags': <list 0x21bf917fa40>, 'priority': 'normal', 'replies': <list 0x21bf917f9c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['id'],int,0x21bf742fbf0,4142
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['requester'],str,0x21bf91c0630,'b.moreau@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['subject'],str,0x21bf91baa60,'Password reset loop on portal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['body'],str,0x21bf9109930,'After the reset mail I land on the same reset form again. Tried two browsers.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['status'],str,0x21bf912e400,'pending'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['tags'],list,0x21bf917fa40,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['priority'],str,0x21bf912d140,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['replies'],list,0x21bf917f9c0,[<dict 0x21bf91c35c0>]
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['replies'][0],dict,0x21bf91c35c0,"{'by': 'm.baker', 'text': 'We cleared the stuck reset state on your account. Please request a fresh link and try once more.', 'ts': 1798092198.3233771}"
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['replies'][0]['by'],str,0x21bf912fd50,'m.baker'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['replies'][0]['text'],str,0x21bf91b4a50,'We cleared the stuck reset state on your account. Please request a fresh link and try once more.'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['replies'][0]['ts'],float,0x21bf919fe70,1798092198.3233771
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['attachments'],list,0x21bf917f980,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['portal_key'],str,0x21bf91c05f0,'f2b4db88998d20b5'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4142]['created'],float,0x21bf91190f0,1797827000.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150],dict,0x21bf91c15c0,"{'id': 4150, 'requester': 'e.fischer@calderwren-supplies.example', 'subject': 'Remittance advice not received', 'body': ""We did not get the advice mail for last week's payment run."", 'status': 'pending', 'tags': <list 0x21bf917f900>, 'priority': 'normal', 'replies': <list 0x21bf917f8c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['id'],int,0x21bf911a510,4150
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['requester'],str,0x21bf91baab0,'e.fischer@calderwren-supplies.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['subject'],str,0x21bf91bab00,'Remittance advice not received'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['body'],str,0x21bf7933830,"""We did not get the advice mail for last week's payment run."""
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['status'],str,0x21bf912d1a0,'pending'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['tags'],list,0x21bf917f900,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['priority'],str,0x21bf912d200,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['replies'],list,0x21bf917f8c0,[<dict 0x21bf6f4ac00>]
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['replies'][0],dict,0x21bf6f4ac00,"{'by': 'l.chen', 'text': 'The advice mail was sent on the 19th; I have asked accounts payable to send it again.', 'ts': 1798092212.2728662}"
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['replies'][0]['by'],str,0x21bf913a400,'l.chen'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['replies'][0]['text'],str,0x21bf91d8130,'The advice mail was sent on the 19th; I have asked accounts payable to send it again.'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['replies'][0]['ts'],float,0x21bf91a8d90,1798092212.2728662
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['attachments'],list,0x21bf917f840,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['portal_key'],str,0x21bf91c05b0,'3b730a208ca1351f'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4150]['created'],float,0x21bf911a370,1797832400.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155],dict,0x21bf9175880,"{'id': 4155, 'requester': 'n.ivanova@corp.internal', 'subject': 'Meeting room display offline', 'body': 'Room 3B panel shows no signal.', 'status': 'solved', 'tags': <list 0x21bf917f800>, 'priority': 'normal', 'replies': <list 0x21bf917f7c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['id'],int,0x21bf9118170,4155
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['requester'],str,0x21bf91c0570,'n.ivanova@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['subject'],str,0x21bf91ba5b0,'Meeting room display offline'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['body'],str,0x21bf91babf0,'Room 3B panel shows no signal.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['status'],str,0x21bf912d230,'solved'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['tags'],list,0x21bf917f800,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['priority'],str,0x21bf912d260,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['replies'],list,0x21bf917f7c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['attachments'],list,0x21bf917f780,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['portal_key'],str,0x21bf91c0530,'227d6b14bd492b03'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4155]['created'],float,0x21bf911b730,1797837800.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161],dict,0x21bf91c14c0,"{'id': 4161, 'requester': 'h.tanaka@corp.internal', 'subject': 'Request: read access to it-archive runbooks', 'body': 'Need read access for the DR exercise next month.', 'status': 'open', 'tags': <list 0x21bf917f700>, 'priority': 'normal', 'replies': <list 0x21bf917f6c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['id'],int,0x21bf911b0f0,4161
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['requester'],str,0x21bf91c04f0,'h.tanaka@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['subject'],str,0x21bf91aca50,'Request: read access to it-archive runbooks'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['body'],str,0x21bf91ace70,'Need read access for the DR exercise next month.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['status'],str,0x21bf912d2c0,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['tags'],list,0x21bf917f700,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['priority'],str,0x21bf912d2f0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['replies'],list,0x21bf917f6c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['attachments'],list,0x21bf917f640,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['portal_key'],str,0x21bf91c04b0,'5248d1396ff0d92e'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4161]['created'],float,0x21bf911b8f0,1797843200.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167],dict,0x21bf9175840,"{'id': 4167, 'requester': 'o.bello@meridian-freight.example', 'subject': 'Portal session expires too fast', 'body': 'I am signed out roughly every ten minutes while filling the claim form.', 'status': 'open', 'tags': <list 0x21bf917f600>, 'priority': 'normal', 'replies': <list 0x21bf917f580>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['id'],int,0x21bf911b670,4167
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['requester'],str,0x21bf91bac40,'o.bello@meridian-freight.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['subject'],str,0x21bf91bac90,'Portal session expires too fast'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['body'],str,0x21bf79338a0,'I am signed out roughly every ten minutes while filling the claim form.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['status'],str,0x21bf912d350,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['tags'],list,0x21bf917f600,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['priority'],str,0x21bf912d380,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['replies'],list,0x21bf917f580,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['attachments'],list,0x21bf917f540,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['portal_key'],str,0x21bf91c0670,'a8c709d520265209'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4167]['created'],float,0x21bf911b1f0,1797848600.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172],dict,0x21bf91c0fc0,"{'id': 4172, 'requester': 'g.rossi@corp.internal', 'subject': 'Badge reader at side entrance', 'body': 'Reader blinks red for every badge since this morning.', 'status': 'pending', 'tags': <list 0x21bf917f4c0>, 'priority': 'normal', 'replies': <list 0x21bf917f480>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['id'],int,0x21bf9119a10,4172
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['requester'],str,0x21bf91c0470,'g.rossi@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['subject'],str,0x21bf91bace0,'Badge reader at side entrance'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['body'],str,0x21bf91aced0,'Reader blinks red for every badge since this morning.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['status'],str,0x21bf912d410,'pending'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['tags'],list,0x21bf917f4c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['priority'],str,0x21bf912d440,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['replies'],list,0x21bf917f480,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['attachments'],list,0x21bf917f400,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['portal_key'],str,0x21bf91c0430,'75ba2eef214fa82d'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4172]['created'],float,0x21bf9119f10,1797854000.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179],dict,0x21bf91c1080,"{'id': 4179, 'requester': 'y.kim@corp.internal', 'subject': 'Shared mailbox for recruiting', 'body': 'Please create recruiting@ and add the four people listed in the attachment.', 'status': 'open', 'tags': <list 0x21bf917f3c0>, 'priority': 'normal', 'replies': <list 0x21bf917f340>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['id'],int,0x21bf911b150,4179
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['requester'],str,0x21bf91c03f0,'y.kim@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['subject'],str,0x21bf91bad30,'Shared mailbox for recruiting'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['body'],str,0x21bf91099b0,'Please create recruiting@ and add the four people listed in the attachment.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['status'],str,0x21bf912d470,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['tags'],list,0x21bf917f3c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['priority'],str,0x21bf912d4a0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['replies'],list,0x21bf917f340,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['attachments'],list,0x21bf917f300,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['portal_key'],str,0x21bf91c03b0,'8559e4599ffa0ffc'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4179]['created'],float,0x21bf911a750,1797859400.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188],dict,0x21bf91c0f80,"{'id': 4188, 'requester': 'k.adeyemi@corp.internal', 'subject': 'VPN profile reissue', 'body': 'My VPN profile stopped working after the certificate change. Interim login as agreed by phone: user k.adeyemi, VPN password Vpn!Sparrow-5521 until the new profile arrives.', 'status': 'pending', 'tags': <list 0x21bf917f280>, 'priority': 'normal', 'replies': <list 0x21bf91283c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['id'],int,0x21bf9118f90,4188
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['requester'],str,0x21bf91c0370,'k.adeyemi@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['subject'],str,0x21bf91c0330,'VPN profile reissue'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['body'],str,0x21bf789a6b0,"'My VPN profile stopped working after the certificate change. Interim login as agreed by phone: user k.adeyemi, VPN password Vpn!Sparrow-5521 until the new profile arrives.'"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['status'],str,0x21bf912d530,'pending'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['tags'],list,0x21bf917f280,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['priority'],str,0x21bf912d560,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['replies'],list,0x21bf91283c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['attachments'],list,0x21bf9113d40,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['portal_key'],str,0x21bf91c02f0,'095beea29b8989fe'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4188]['created'],float,0x21bf9118130,1797864800.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192],dict,0x21bf91c02c0,"{'id': 4192, 'requester': 'f.dubois@harborline-logistics.example', 'subject': 'Wrong contact on account page', 'body': 'Our billing contact still shows a colleague who left in October.', 'status': 'open', 'tags': <list 0x21bf9113dc0>, 'priority': 'normal', 'replies': <list 0x21bf9113e40>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['id'],int,0x21bf911af90,4192
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['requester'],str,0x21bf91bad80,'f.dubois@harborline-logistics.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['subject'],str,0x21bf91badd0,'Wrong contact on account page'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['body'],str,0x21bf7933910,'Our billing contact still shows a colleague who left in October.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['status'],str,0x21bf912d5c0,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['tags'],list,0x21bf9113dc0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['priority'],str,0x21bf912d5f0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['replies'],list,0x21bf9113e40,[<dict 0x21bf9154c40>]
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['replies'][0],dict,0x21bf9154c40,"{'by': 'r.silva', 'text': 'Billing contact updated; the old address no longer receives statements.', 'ts': 1798092214.616206}"
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['replies'][0]['by'],str,0x21bf9138360,'r.silva'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['replies'][0]['text'],str,0x21bf9195370,'Billing contact updated; the old address no longer receives statements.'
+5,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['replies'][0]['ts'],float,0x21bf91ab270,1798092214.616206
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['attachments'],list,0x21bf9128440,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['portal_key'],str,0x21bf91c0270,'512a8f3a229e389c'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4192]['created'],float,0x21bf91184b0,1797870200.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197],dict,0x21bf91c0240,"{'id': 4197, 'requester': 'v.petrov@corp.internal', 'subject': 'Slow file sync on home network', 'body': 'Sync agent takes minutes for small files when I work from home.', 'status': 'open', 'tags': <list 0x21bf9113e00>, 'priority': 'normal', 'replies': <list 0x21bf9123540>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['id'],int,0x21bf9119710,4197
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['requester'],str,0x21bf91c01f0,'v.petrov@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['subject'],str,0x21bf91bae20,'Slow file sync on home network'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['body'],str,0x21bf7933980,'Sync agent takes minutes for small files when I work from home.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['status'],str,0x21bf912d620,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['tags'],list,0x21bf9113e00,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['priority'],str,0x21bf912d650,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['replies'],list,0x21bf9123540,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['attachments'],list,0x21bf9113ec0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['portal_key'],str,0x21bf91c01b0,'897e6df1ddc2a288'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4197]['created'],float,0x21bf9119bf0,1797875600.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203],dict,0x21bf91c0140,"{'id': 4203, 'requester': 'i.nwosu@corp.internal', 'subject': 'API token rotation for billing export', 'body': 'The billing export job still uses the old token bx_tok_51c9e2a7d0844f6b. Please confirm when the new one is active.', 'status': 'open', 'tags': <list 0x21bf91286c0>, 'priority': 'normal', 'replies': <list 0x21bf9123780>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['id'],int,0x21bf91183b0,4203
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['requester'],str,0x21bf91c00f0,'i.nwosu@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['subject'],str,0x21bf91bae70,'API token rotation for billing export'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['body'],str,0x21bf918ab50,'The billing export job still uses the old token bx_tok_51c9e2a7d0844f6b. Please confirm when the new one is active.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['status'],str,0x21bf912d680,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['tags'],list,0x21bf91286c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['priority'],str,0x21bf912d6e0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['replies'],list,0x21bf9123780,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['attachments'],list,0x21bf912be80,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['portal_key'],str,0x21bf91c00b0,'feb787eb0b608d10'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4203]['created'],float,0x21bf91199d0,1797881000.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207],dict,0x21bf91c0080,"{'id': 4207, 'requester': 'w.schmidt@corp.internal', 'subject': 'Printer driver for plotter', 'body': 'Need the large-format driver on the design workstation.', 'status': 'open', 'tags': <list 0x21bf9113640>, 'priority': 'normal', 'replies': <list 0x21bf9128080>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['id'],int,0x21bf9118b50,4207
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['requester'],str,0x21bf91c1670,'w.schmidt@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['subject'],str,0x21bf91baec0,'Printer driver for plotter'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['body'],str,0x21bf91acf30,'Need the large-format driver on the design workstation.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['status'],str,0x21bf912d710,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['tags'],list,0x21bf9113640,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['priority'],str,0x21bf912d770,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['replies'],list,0x21bf9128080,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['attachments'],list,0x21bf9123680,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['portal_key'],str,0x21bf91c16b0,'299678423f25c1f8'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4207]['created'],float,0x21bf911a290,1797886400.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210],dict,0x21bf91c1700,"{'id': 4210, 'requester': 'a.costa@corp.internal', 'subject': 'Request for standing desk', 'body': 'Occupational health approved a height-adjustable desk; form attached.', 'status': 'open', 'tags': <list 0x21bf912bdc0>, 'priority': 'normal', 'replies': <list 0x21bf917db00>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['id'],int,0x21bf911a230,4210
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['requester'],str,0x21bf91c1730,'a.costa@corp.internal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['subject'],str,0x21bf91baf10,'Request for standing desk'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['body'],str,0x21bf79339f0,'Occupational health approved a height-adjustable desk; form attached.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['status'],str,0x21bf912d7a0,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['tags'],list,0x21bf912bdc0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['priority'],str,0x21bf912d7d0,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['replies'],list,0x21bf917db00,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['attachments'],list,0x21bf91c1780,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['portal_key'],str,0x21bf91c17b0,'9883710ead06e65b'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4210]['created'],float,0x21bf9119a90,1797891800.0
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211],dict,0x21bf9173cc0,"{'id': 4211, 'requester': 's.haddad@harborline-logistics.example', 'subject': 'Delivery slot change for week 1', 'body': 'Can our Tuesday slot move to Wednesday morning?', 'status': 'open', 'tags': <list 0x21bf91575c0>, 'priority': 'high', 'replies': <list 0x21bf91c3c40>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['id'],int,0x21bf911b050,4211
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['requester'],str,0x21bf919a510,'s.haddad@harborline-logistics.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['subject'],str,0x21bf919a380,'Delivery slot change for week 1'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['body'],str,0x21bf92d43f0,'Can our Tuesday slot move to Wednesday morning?'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['status'],str,0x7ffc8a3b0ab8,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['tags'],list,0x21bf91575c0,['vip']
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['tags'][0],str,0x21bf912e160,'vip'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['priority'],str,0x21bf6fb2730,'high'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['replies'],list,0x21bf91c3c40,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['attachments'],list,0x21bf917c600,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['portal_key'],str,0x21bf91730f0,'980d5dfd0f476e82'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4211]['created'],float,0x21bf91aba70,1798092198.573612
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212],dict,0x21bf9173c00,"{'id': 4212, 'requester': 't.brandt@dunmore-electrical.example', 'subject': 'Statement shows a duplicate line', 'body': 'December statement lists order SO-61120 twice.', 'status': 'open', 'tags': <list 0x21bf91c3b40>, 'priority': 'normal', 'replies': <list 0x21bf91732c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['id'],int,0x21bf91a8370,4212
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['requester'],str,0x21bf919a0b0,'t.brandt@dunmore-electrical.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['subject'],str,0x21bf92aeba0,'Statement shows a duplicate line'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['body'],str,0x21bf92d4bd0,'December statement lists order SO-61120 twice.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['status'],str,0x7ffc8a3b0ab8,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['tags'],list,0x21bf91c3b40,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['priority'],str,0x21bf912e040,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['replies'],list,0x21bf91732c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['attachments'],list,0x21bf913fd40,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['portal_key'],str,0x21bf9173ef0,'4c43646519a6e173'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4212]['created'],float,0x21bf91abcd0,1798092198.573612
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213],dict,0x21bf9173c80,"{'id': 4213, 'requester': 'r.oyelaran@thornaby-glass.example', 'subject': 'Urgent: label printer down at dock 2', 'body': 'Production labels cannot be printed since 07:40.', 'status': 'open', 'tags': <list 0x21bf9173580>, 'priority': 'urgent', 'replies': <list 0x21bf91706c0>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['id'],int,0x21bf91a9c30,4213
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['requester'],str,0x21bf92adde0,'r.oyelaran@thornaby-glass.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['subject'],str,0x21bf92ade80,'Urgent: label printer down at dock 2'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['body'],str,0x21bf92d4b70,'Production labels cannot be printed since 07:40.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['status'],str,0x7ffc8a3b0ab8,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['tags'],list,0x21bf9173580,['sla']
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['tags'][0],str,0x21bf912e640,'sla'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['priority'],str,0x21bf912dc80,'urgent'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['replies'],list,0x21bf91706c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['attachments'],list,0x21bf917e0c0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['portal_key'],str,0x21bf9173330,'554b942350d1a541'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4213]['created'],float,0x21bf91a9ef0,1798092198.573612
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216],dict,0x21bf9154b40,"{'id': 4216, 'requester': 'l.maes@rookwood-couriers.example', 'subject': 'New pickup address from January', 'body': 'Please use Unit 7, Rookwood Trading Estate from 4 January.', 'status': 'open', 'tags': <list 0x21bf9110cc0>, 'priority': 'normal', 'replies': <list 0x21bf917ee00>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['id'],int,0x21bf91a87d0,4216
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['requester'],str,0x21bf919a240,'l.maes@rookwood-couriers.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['subject'],str,0x21bf92ae3d0,'New pickup address from January'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['body'],str,0x21bf9196bf0,"'Please use Unit 7, Rookwood Trading Estate from 4 January.'"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['status'],str,0x7ffc8a3b0ab8,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['tags'],list,0x21bf9110cc0,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['priority'],str,0x21bf912e040,'normal'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['replies'],list,0x21bf917ee00,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['attachments'],list,0x21bf9172f80,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['portal_key'],str,0x21bf9172df0,'d486e6af2161ec25'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4216]['created'],float,0x21bf919e890,1798092212.2728662
+2,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217],dict,0x21bf9154300,"{'id': 4217, 'requester': 'o.bello@meridian-freight.example', 'subject': 'Claim form loses my entries', 'body': 'The form empties itself when I attach the second photo.', 'status': 'open', 'tags': <list 0x21bf911c540>, 'priority': 'high', 'replies': <list 0x21bf9111180>, …}"
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['id'],int,0x21bf91aac50,4217
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['requester'],str,0x21bf92aea10,'o.bello@meridian-freight.example'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['subject'],str,0x21bf92afb90,'Claim form loses my entries'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['body'],str,0x21bf92d7690,'The form empties itself when I attach the second photo.'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['status'],str,0x7ffc8a3b0ab8,'open'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['tags'],list,0x21bf911c540,['vip']
+4,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['tags'][0],str,0x21bf912e160,'vip'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['priority'],str,0x21bf6fb2730,'high'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['replies'],list,0x21bf9111180,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['attachments'],list,0x21bf9110c00,[]
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['portal_key'],str,0x21bf9111430,'305b75ebca9941c6'
+3,2436,python.exe,3.12.10,helpdesk.tickets.STORE[4217]['created'],float,0x21bf91ab350,1798092214.6474051
+1,2436,python.exe,3.12.10,helpdesk.tickets._lock,_thread.lock,0x21bf91c1400,<_thread.lock object 0x21bf91c1400>
+1,2436,python.exe,3.12.10,helpdesk.tickets._path,str,0x21bf91ba600,'C:\\\\pyf\\\\b4\\\\helpdesk\\\\data\\\\tickets.json'
+1,2436,python.exe,3.12.10,helpdesk.tickets._next,list,0x21bf912bc80,[4218]
+2,2436,python.exe,3.12.10,helpdesk.tickets._next[0],int,0x21bf91abd90,4218
+1,2436,python.exe,3.12.10,helpdesk.tickets.load,function,0x21bf918a2a0,<function load> C:\\pyf\\b4\\helpdesk\\helpdesk\\tickets.py:14
+1,2436,python.exe,3.12.10,helpdesk.tickets.save,function,0x21bf918a340,<function save> C:\\pyf\\b4\\helpdesk\\helpdesk\\tickets.py:23
+1,2436,python.exe,3.12.10,helpdesk.tickets.create,function,0x21bf918a3e0,<function create> C:\\pyf\\b4\\helpdesk\\helpdesk\\tickets.py:32
+0,2436,python.exe,3.12.10,helpdesk.app,module,0x21bf712c4a0,<module helpdesk.app>
+1,2436,python.exe,3.12.10,helpdesk.app.UPLOAD_DIR,str,0x21bf91bb730,'C:\\\\pyf\\\\b4\\\\helpdesk\\\\uploads'
+1,2436,python.exe,3.12.10,helpdesk.app.MAX_UPLOAD,int,0x21bf742f610,4194304
+1,2436,python.exe,3.12.10,helpdesk.app.ACCESS,collections.deque,0x21bf793a6b0,"deque([<tuple 0x21bf91acdc0>, <tuple 0x21bf90eb100>, <tuple 0x21bf91ad7e0>, <tuple 0x21bf92d6860>, <tuple 0x21bf92d6a40>, <tuple 0x21bf92d6b00>, <tuple 0x21bf92d7460>, <tuple 0x21bf92d64a0>, …], len=24)"
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[0],tuple,0x21bf91acdc0,"(1798092198.3233771, '10.20.4.17', 'POST', '/login', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[0][0],float,0x21bf919e8f0,1798092198.3233771
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[0][1],str,0x21bf91a36b0,'10.20.4.17'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[0][2],str,0x21bf912fcc0,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[0][3],str,0x21bf912fd20,'/login'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[0][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[0][5],str,0x21bf9108530,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[1],tuple,0x21bf90eb100,"(1798092198.3233771, '10.20.4.17', 'GET', '/api/tickets', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[1][0],float,0x21bf919e9b0,1798092198.3233771
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[1][1],str,0x21bf91a3130,'10.20.4.17'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[1][2],str,0x21bf912fe70,'GET'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[1][3],str,0x21bf91a31f0,'/api/tickets'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[1][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[1][5],str,0x21bf910b630,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[2],tuple,0x21bf91ad7e0,"(1798092198.3233771, '10.20.4.17', 'GET', '/api/tickets/4142', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[2][0],float,0x21bf919e990,1798092198.3233771
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[2][1],str,0x21bf91a3cf0,'10.20.4.17'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[2][2],str,0x21bf912fea0,'GET'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[2][3],str,0x21bf91a2f70,'/api/tickets/4142'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[2][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[2][5],str,0x21bf910b3b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[3],tuple,0x21bf92d6860,"(1798092198.5262158, '10.20.4.17', 'POST', '/api/tickets/4142/reply', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[3][0],float,0x21bf911b530,1798092198.5262158
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[3][1],str,0x21bf91a3eb0,'10.20.4.17'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[3][2],str,0x21bf912fd80,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[3][3],str,0x21bf91a3c70,'/api/tickets/4142/reply'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[3][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[3][5],str,0x21bf910b5b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[4],tuple,0x21bf92d6a40,"(1798092198.5262158, '10.20.4.17', 'POST', '/api/tickets/4142/status', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[4][0],float,0x21bf919ff90,1798092198.5262158
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[4][1],str,0x21bf9172530,'10.20.4.17'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[4][2],str,0x21bf793d680,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[4][3],str,0x21bf919a420,'/api/tickets/4142/status'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[4][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[4][5],str,0x21bf91d8b30,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[5],tuple,0x21bf92d6b00,"(1798092198.5578392, '10.20.4.22', 'POST', '/login', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[5][0],float,0x21bf9118870,1798092198.5578392
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[5][1],str,0x21bf9173470,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[5][2],str,0x21bf7929cb0,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[5][3],str,0x21bf6fed980,'/login'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[5][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[5][5],str,0x21bf91d91b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[6],tuple,0x21bf92d7460,"(1798092198.5578392, '10.20.4.22', 'GET', '/api/tickets?q=invoice', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[6][0],float,0x21bf9119690,1798092198.5578392
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[6][1],str,0x21bf91735b0,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[6][2],str,0x21bf912e280,'GET'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[6][3],str,0x21bf91c0030,'/api/tickets?q=invoice'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[6][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[6][5],str,0x21bf91d9230,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[7],tuple,0x21bf92d64a0,"(1798092198.573612, '10.20.4.22', 'POST', '/api/tickets/4131/reply', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[7][0],float,0x21bf919fed0,1798092198.573612
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[7][1],str,0x21bf9172eb0,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[7][2],str,0x21bf912e3d0,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[7][3],str,0x21bf91c3530,'/api/tickets/4131/reply'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[7][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[7][5],str,0x21bf91d93b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[8],tuple,0x21bf92d6380,"(1798092198.573612, '10.20.8.61', 'POST', '/portal/tickets', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[8][0],float,0x21bf91ab0f0,1798092198.573612
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[8][1],str,0x21bf9170f70,'10.20.8.61'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[8][2],str,0x21bf78af990,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[8][3],str,0x21bf913ff30,'/portal/tickets'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[8][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[8][5],str,0x21bf91d9130,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[9],tuple,0x21bf92d62c0,"(1798092198.573612, '10.20.8.74', 'POST', '/portal/tickets', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[9][0],float,0x21bf91a9310,1798092198.573612
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[9][1],str,0x21bf9173670,'10.20.8.74'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[9][2],str,0x21bf71292c0,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[9][3],str,0x21bf9173e30,'/portal/tickets'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[9][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[9][5],str,0x21bf91d81b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[10],tuple,0x21bf92d6020,"(1798092198.573612, '10.20.8.90', 'POST', '/portal/tickets', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[10][0],float,0x21bf91a8090,1798092198.573612
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[10][1],str,0x21bf917caf0,'10.20.8.90'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[10][2],str,0x21bf9138120,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[10][3],str,0x21bf9172f30,'/portal/tickets'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[10][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[10][5],str,0x21bf91d86b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[11],tuple,0x21bf92d5840,"(1798092212.194367, '10.20.4.22', 'POST', '/login', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[11][0],float,0x21bf91a8f90,1798092212.194367
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[11][1],str,0x21bf90fb2f0,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[11][2],str,0x21bf9139e90,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[11][3],str,0x21bf913a280,'/login'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[11][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[11][5],str,0x21bf91c84b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[12],tuple,0x21bf91ae800,"(1798092212.2097485, '10.20.4.22', 'GET', '/api/tickets/4167', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[12][0],float,0x21bf91a8150,1798092212.2097485
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[12][1],str,0x21bf9110eb0,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[12][2],str,0x21bf9138b70,'GET'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[12][3],str,0x21bf9173630,'/api/tickets/4167'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[12][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[12][5],str,0x21bf91c8430,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[13],tuple,0x21bf92d5d80,"(1798092212.225777, '10.20.4.31', 'POST', '/login', 401, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[13][0],float,0x21bf91ab870,1798092212.225777
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[13][1],str,0x21bf90faeb0,'10.20.4.31'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[13][2],str,0x21bf9139ec0,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[13][3],str,0x21bf913a970,'/login'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[13][4],int,0x21bf742f8b0,401
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[13][5],str,0x21bf91cac30,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[14],tuple,0x21bf92d7640,"(1798092212.2728662, '10.20.4.31', 'POST', '/login', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[14][0],float,0x21bf91a8610,1798092212.2728662
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[14][1],str,0x21bf90fac30,'10.20.4.31'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[14][2],str,0x21bf9139dd0,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[14][3],str,0x21bf9139e30,'/login'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[14][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[14][5],str,0x21bf91c87b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[15],tuple,0x21bf92d5900,"(1798092212.2728662, '10.20.4.31', 'POST', '/api/tickets/4150/reply', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[15][0],float,0x21bf91aa9d0,1798092212.2728662
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[15][1],str,0x21bf90fbe30,'10.20.4.31'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[15][2],str,0x21bf913bd80,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[15][3],str,0x21bf73ae130,'/api/tickets/4150/reply'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[15][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[15][5],str,0x21bf91d95b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[16],tuple,0x21bf92d59c0,"(1798092212.2728662, '10.20.8.33', 'POST', '/portal/tickets', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[16][0],float,0x21bf91a85d0,1798092212.2728662
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[16][1],str,0x21bf9110970,'10.20.8.33'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[16][2],str,0x21bf912fc90,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[16][3],str,0x21bf9173b70,'/portal/tickets'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[16][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[16][5],str,0x21bf91d8ab0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[17],tuple,0x21bf92d5a80,"(1798092212.2728662, '10.20.4.22', 'GET', '/api/tickets?q=portal', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[17][0],float,0x21bf91abad0,1798092212.2728662
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[17][1],str,0x21bf9111130,'10.20.4.22'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[17][2],str,0x21bf912f9f0,'GET'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[17][3],str,0x21bf9172570,'/api/tickets?q=portal'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[17][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[17][5],str,0x21bf91d94b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[18],tuple,0x21bf92d5c00,"(1798092214.6003783, '10.20.4.36', 'POST', '/login', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[18][0],float,0x21bf91a83f0,1798092214.6003783
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[18][1],str,0x21bf9110770,'10.20.4.36'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[18][2],str,0x21bf912fe10,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[18][3],str,0x21bf912fcf0,'/login'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[18][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[18][5],str,0x21bf91c82b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[19],tuple,0x21bf91aeb00,"(1798092214.616206, '10.20.4.36', 'POST', '/api/tickets/4192/reply', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[19][0],float,0x21bf91a89f0,1798092214.616206
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[19][1],str,0x21bf90facb0,'10.20.4.36'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[19][2],str,0x21bf912d110,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[19][3],str,0x21bf91c3f70,'/api/tickets/4192/reply'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[19][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[19][5],str,0x21bf91c8d30,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[20],tuple,0x21bf91ae0e0,"(1798092214.6474051, '10.20.4.9', 'POST', '/login', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[20][0],float,0x21bf91ab690,1798092214.6474051
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[20][1],str,0x21bf9110570,'10.20.4.9'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[20][2],str,0x21bf712ae50,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[20][3],str,0x21bf913aeb0,'/login'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[20][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[20][5],str,0x21bf91cbf30,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[21],tuple,0x21bf92d55a0,"(1798092214.6474051, '10.20.4.9', 'GET', '/api/admin/users', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[21][0],float,0x21bf91a9ad0,1798092214.6474051
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[21][1],str,0x21bf9110e70,'10.20.4.9'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[21][2],str,0x21bf913b270,'GET'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[21][3],str,0x21bf91725f0,'/api/admin/users'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[21][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[21][5],str,0x21bf91cb1b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[22],tuple,0x21bf92d5ea0,"(1798092214.6474051, '10.20.4.9', 'GET', '/api/tickets/4161', 200, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[22][0],float,0x21bf91a8df0,1798092214.6474051
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[22][1],str,0x21bf9110a70,'10.20.4.9'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[22][2],str,0x21bf913a7f0,'GET'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[22][3],str,0x21bf9173b30,'/api/tickets/4161'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[22][4],int,0x7ffc8a3a6298,200
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[22][5],str,0x21bf91c86b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+2,2436,python.exe,3.12.10,helpdesk.app.ACCESS[23],tuple,0x21bf92d6260,"(1798092214.6474051, '10.20.8.52', 'POST', '/portal/tickets', 201, 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36')"
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[23][0],float,0x21bf91a94f0,1798092214.6474051
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[23][1],str,0x21bf90fb870,'10.20.8.52'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[23][2],str,0x21bf913abe0,'POST'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[23][3],str,0x21bf9110fb0,'/portal/tickets'
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[23][4],int,0x7ffc8a3a62b8,201
+3,2436,python.exe,3.12.10,helpdesk.app.ACCESS[23][5],str,0x21bf91cb6b0,'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'
+1,2436,python.exe,3.12.10,helpdesk.app.SMTP,tuple,0x21bf9111c80,"('127.0.0.1', 2525)"
+2,2436,python.exe,3.12.10,helpdesk.app.SMTP[0],str,0x21bf90fbb70,'127.0.0.1'
+2,2436,python.exe,3.12.10,helpdesk.app.SMTP[1],int,0x21bf742f7d0,2525
+1,2436,python.exe,3.12.10,helpdesk.app.log,Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+2,2436,python.exe,3.12.10,helpdesk.app.log.filters,list,0x21bf90ef140,[]
+2,2436,python.exe,3.12.10,helpdesk.app.log.name,str,0x21bf6f94270,'helpdesk'
+2,2436,python.exe,3.12.10,helpdesk.app.log.level,int,0x7ffc8a3a4998,0
+2,2436,python.exe,3.12.10,helpdesk.app.log.parent,RootLogger,0x21bf70d72f0,<RootLogger object 0x21bf70d72f0>
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent.filters,list,0x21bf70a17c0,[]
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent.name,str,0x7ffc8a29a610,'root'
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent.level,int,0x7ffc8a3a4c18,20
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent.parent,NoneType,0x7ffc8a2b1850,None
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent.propagate,bool,0x7ffc8a2b1810,True
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers,list,0x21bf7037f40,[<FileHandler object 0x21bf912c710>]
+4,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0],FileHandler,0x21bf912c710,<FileHandler object 0x21bf912c710>
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].baseFilename,str,0x21bf6f40620,'C:\\\\pyf\\\\b4\\\\var\\\\log\\\\helpdesk.log'
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].mode,str,0x7ffc8a3b3e40,'a'
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].encoding,str,0x7ffc8a3afeb8,'locale'
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].errors,str,0x7ffc8a29e2f0,'backslashreplace'
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].delay,bool,0x7ffc8a2b1830,False
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0]._builtin_open,builtin_function_or_method,0x21bf6cc9120,<builtin_function_or_method object 0x21bf6cc9120>
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].filters,list,0x21bf9113900,[]
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0]._name,NoneType,0x7ffc8a2b1850,None
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].level,int,0x7ffc8a3a4998,0
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].formatter,Formatter,0x21bf912c9e0,<Formatter object 0x21bf912c9e0>
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0]._closed,bool,0x7ffc8a2b1830,False
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].lock,_thread.RLock,0x21bf91c0e80,<_thread.RLock object 0x21bf91c0e80>
+5,2436,python.exe,3.12.10,helpdesk.app.log.parent.handlers[0].stream,_io.TextIOWrapper,0x21bf789a960,<_io.TextIOWrapper object 0x21bf789a960>
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent.disabled,bool,0x7ffc8a2b1830,False
+3,2436,python.exe,3.12.10,helpdesk.app.log.parent._cache,dict,0x21bf70f18c0,{}
+2,2436,python.exe,3.12.10,helpdesk.app.log.propagate,bool,0x7ffc8a2b1810,True
+2,2436,python.exe,3.12.10,helpdesk.app.log.handlers,list,0x21bf90ef080,[]
+2,2436,python.exe,3.12.10,helpdesk.app.log.disabled,bool,0x7ffc8a2b1830,False
+2,2436,python.exe,3.12.10,helpdesk.app.log._cache,dict,0x21bf917e400,{20: True}
+3,2436,python.exe,3.12.10,helpdesk.app.log._cache[20],bool,0x7ffc8a2b1810,True
+2,2436,python.exe,3.12.10,helpdesk.app.log.manager,Manager,0x21bf70d6570,<Manager object 0x21bf70d6570>
+3,2436,python.exe,3.12.10,helpdesk.app.log.manager.root,RootLogger,0x21bf70d72f0,<RootLogger object 0x21bf70d72f0>
+3,2436,python.exe,3.12.10,helpdesk.app.log.manager._disable,int,0x7ffc8a3a4998,0
+3,2436,python.exe,3.12.10,helpdesk.app.log.manager.emittedNoHandlerWarning,bool,0x7ffc8a2b1830,False
+3,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict,dict,0x21bf70f26c0,"{'helpdesk.audit': <Logger object 0x21bf910ff80>, 'helpdesk': <Logger object 0x21bf73b5eb0>, 'helpdesk.macros': <Logger object 0x21bf910fe00>}"
+4,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'],Logger,0x21bf910ff80,<Logger object 0x21bf910ff80>
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].filters,list,0x21bf91a0640,[]
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].name,str,0x21bf91a2eb0,'helpdesk.audit'
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].level,int,0x7ffc8a3a4998,0
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].parent,Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].propagate,bool,0x7ffc8a2b1810,True
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].handlers,list,0x21bf917f240,[]
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].disabled,bool,0x7ffc8a2b1830,False
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit']._cache,dict,0x21bf9113b40,{20: True}
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.audit'].manager,Manager,0x21bf70d6570,<Manager object 0x21bf70d6570>
+4,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk'],Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+4,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'],Logger,0x21bf910fe00,<Logger object 0x21bf910fe00>
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].filters,list,0x21bf9113c40,[]
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].name,str,0x21bf91c08b0,'helpdesk.macros'
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].level,int,0x7ffc8a3a4998,0
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].parent,Logger,0x21bf73b5eb0,<Logger object 0x21bf73b5eb0>
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].propagate,bool,0x7ffc8a2b1810,True
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].handlers,list,0x21bf917ff40,[]
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].disabled,bool,0x7ffc8a2b1830,False
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros']._cache,dict,0x21bf917da80,{20: True}
+5,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerDict['helpdesk.macros'].manager,Manager,0x21bf70d6570,<Manager object 0x21bf70d6570>
+3,2436,python.exe,3.12.10,helpdesk.app.log.manager.loggerClass,NoneType,0x7ffc8a2b1850,None
+3,2436,python.exe,3.12.10,helpdesk.app.log.manager.logRecordFactory,NoneType,0x7ffc8a2b1850,None
+1,2436,python.exe,3.12.10,helpdesk.app.notify,function,0x21bf9134180,<function notify> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:23
+1,2436,python.exe,3.12.10,helpdesk.app.Handler,type,0x21bf7231d60,<class Handler>
+2,2436,python.exe,3.12.10,helpdesk.app.Handler.server_version,str,0x21bf911cbf0,'helpdesk/3.4'
+2,2436,python.exe,3.12.10,helpdesk.app.Handler.log_message,function,0x21bf918a160,<function Handler.log_message> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:40
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._ip,function,0x21bf918a200,<function Handler._ip> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:43
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._send,function,0x21bf918a5c0,"<function Handler._send> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:46 defaults=(None,)"
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._raw,function,0x21bf918a660,<function Handler._raw> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:60
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._json,function,0x21bf918a700,<function Handler._json> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:66
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._token,function,0x21bf918a7a0,<function Handler._token> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:70
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._route,function,0x21bf918a840,<function Handler._route> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:77
+2,2436,python.exe,3.12.10,helpdesk.app.Handler.do_GET,function,0x21bf918a840,<function Handler._route> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:77
+2,2436,python.exe,3.12.10,helpdesk.app.Handler.do_POST,function,0x21bf918a840,<function Handler._route> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:77
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._login,function,0x21bf918a8e0,<function Handler._login> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:108
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._admin,function,0x21bf918a980,<function Handler._admin> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:119
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._tickets,function,0x21bf918aa20,<function Handler._tickets> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:129
+2,2436,python.exe,3.12.10,helpdesk.app.Handler._portal,function,0x21bf918aac0,<function Handler._portal> C:\\pyf\\b4\\helpdesk\\helpdesk\\app.py:151
+1,2436,python.exe,3.12.10,helpdesk.app.Handler,type,0x21bf7231d60,<class Handler>: 0 live instance(s)
+0,2436,python.exe,3.12.10,tracekit,module,0x21bf70f9bc0,<module tracekit>
+1,2436,python.exe,3.12.10,tracekit.__version__,str,0x21bf73b45d0,'0.4.2'
+1,2436,python.exe,3.12.10,tracekit._sock,socket,0x21bf7931550,<socket object 0x21bf7931550>
+2,2436,python.exe,3.12.10,tracekit._sock._closed,bool,0x7ffc8a2b1830,False
+2,2436,python.exe,3.12.10,tracekit._sock._io_refs,int,0x7ffc8a3a4998,0
+1,2436,python.exe,3.12.10,tracekit._addr,tuple,0x21bf91550c0,"('127.0.0.1', 8125)"
+2,2436,python.exe,3.12.10,tracekit._addr[0],str,0x21bf90fab70,'127.0.0.1'
+2,2436,python.exe,3.12.10,tracekit._addr[1],int,0x21bf7107cb0,8125
+1,2436,python.exe,3.12.10,tracekit._service,str,0x21bf6f94270,'helpdesk'
+1,2436,python.exe,3.12.10,tracekit.configure,function,0x21bf9103ba0,"<function configure> C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py:13 defaults=('127.0.0.1', 8125)"
+1,2436,python.exe,3.12.10,tracekit._emit,function,0x21bf9103c40,<function _emit> C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py:20
+1,2436,python.exe,3.12.10,tracekit.incr,function,0x21bf9103ce0,"<function incr> C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py:29 defaults=(1,)"
+1,2436,python.exe,3.12.10,tracekit.gauge,function,0x21bf9103d80,<function gauge> C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py:33
+1,2436,python.exe,3.12.10,tracekit.timing,function,0x21bf9103e20,<function timing> C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py:37
+1,2436,python.exe,3.12.10,tracekit.traced,function,0x21bf9103ec0,"<function traced> C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py:41 defaults=(None,)"
+1,2436,python.exe,3.12.10,tracekit.instrument,function,0x21bf9103f60,<function instrument> C:\\pyf\\b4\\helpdesk\\.venv\\Lib\\site-packages\\tracekit\\__init__.py:57
+

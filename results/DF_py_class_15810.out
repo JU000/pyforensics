@@ -1,0 +1,105 @@
+Generation 0 at address: 0x8b52b0 has 193 objects.
+Generation 1 at address: 0x8b52c8 has 3881 objects.
+Generation 2 at address: 0x8b52e0 has 5373 objects.
+Total plugin execution time: 27.9717 seconds
+TreeDepth,PID,Gen.,Obj_Type,       Obj_Name,                Obj_Addr,                    Obj_Value
+0,15810,2,str                 ,__name__            ,0x7935a09e7230      ,          __main__
+0,15810,2,str                 ,__doc__             ,0x1d52c690          ,"          Benign hook PoCs for linux.python.hooks (taxonomy 4.8-4.13 / 6.2-6.6 mechanisms, our
+                                                                                                  reading). Every hook only forwards / records a counter; fake strings only.
+                                                                                                  
+                                                                                                  usage: python3.X hooks_target.py NAME {poc|control} [/tmp/libpyfpoc.so]
+                                                                                                  Prints one JSON line of ground truth: hooks = [{id, check, addr}] with addr = id() of
+                                                                                                  the hook object, or the C function address for native hooks, and idles.
+                                                                                                  ``control`` imports the same modules and installs nothing.
+                                                                                                  
+                                                                                                    H01 sys.settrace            H08 builtins.__import__ wrapper
+                                                                                                    H02 threading.settrace      H09 builtins.open wrapper
+                                                                                                    H03 sys.setprofile          H10 sys.excepthook / threading.excepthook
+                                                                                                    H04 sys.monitoring (3.12+)  H11 codecs.register search function
+                                                                                                    H05 audit hooks removed     H12 os.system monkeypatch (Python module)
+                                                                                                    H06 C audit hook (ctypes)   H13 _socket.gethostbyname monkeypatch (C module)
+                                                                                                    H07 meta_path / path_hooks  H14 native C audit hook, H15 PEP 523 eval_frame (.so)
+                                                                                                  "
+0,15810,2,NoneType            ,__package__         ,0x86f9e0            ,          None
+0,15810,2,SourceFileLoader    ,__loader__          ,0x7935a0c8a4c0      ,"          {'name': '__main__', 'path': '/home/pyf/hooks_target.py'}"
+0,15810,2,NoneType            ,__spec__            ,0x86f9e0            ,          None
+0,15810,2,dict                ,__annotations__     ,0x7935a0c4cf00      ,          {}
+0,15810,2,module              ,__builtins__        ,0x7935a0c64360      ,          <'builtins' at 0x7935a0c64360>
+0,15810,2,str                 ,__file__            ,0x7935a09f0580      ,          /home/pyf/hooks_target.py
+0,15810,2,NoneType            ,__cached__          ,0x86f9e0            ,          None
+0,15810,2,module              ,builtins            ,0x7935a0c64360      ,          <'builtins' at 0x7935a0c64360>
+0,15810,2,module              ,codecs              ,0x7935a0c51630      ,          <'codecs' at 0x7935a0c51630>
+0,15810,2,module              ,ctypes              ,0x7935a05354a0      ,          <'ctypes' at 0x7935a05354a0>
+0,15810,2,module              ,gc                  ,0x7935a0535540      ,          <'gc' at 0x7935a0535540>
+0,15810,2,module              ,json                ,0x7935a0512270      ,          <'json' at 0x7935a0512270>
+0,15810,2,module              ,os                  ,0x7935a09fb630      ,          <'os' at 0x7935a09fb630>
+0,15810,2,module              ,socket              ,0x7935a056b900      ,          <'socket' at 0x7935a056b900>
+0,15810,2,module              ,_socket             ,0x7935a0577090      ,          <'_socket' at 0x7935a0577090>
+0,15810,2,module              ,sys                 ,0x7935a0c58ea0      ,          <'sys' at 0x7935a0c58ea0>
+0,15810,2,module              ,threading           ,0x7935a056bc20      ,          <'threading' at 0x7935a056bc20>
+0,15810,2,module              ,time                ,0x7935a0c48ea0      ,          <'time' at 0x7935a0c48ea0>
+0,15810,2,str                 ,name                ,0x7935a0c85a30      ,          python3.8
+0,15810,2,str                 ,mode                ,0x7935a0c85a70      ,          control
+0,15810,2,str                 ,SO                  ,0x7935a0c86260      ,          /tmp/libpyfpoc.so
+0,15810,2,str                 ,TAG                 ,0x7935a04d5f30      ,          PYFH015810
+0,15810,2,dict                ,truth               ,0x7935a09ed9c0      ,"          {'pid': 15810, 'name': 'python3.8', 'mode': 'control', 'version': '3.8.20', 'tag': 'PYFH015810', 'hooks': []}"
+0,15810,2,function            ,note                ,0x7935a0c451f0      ,          <'note' at 0x7935a0c451f0>
+0,15810,2,str                 ,PAYLOAD             ,0x1d5b1de0          ,"          
+                                                                                                  import sys
+                                                                                                  TAG = {tag!r}
+                                                                                                  hits = {{""trace"": 0, ""profile"": 0, ""mon"": 0}}
+                                                                                                  
+                                                                                                  def tracer(frame, event, arg):
+                                                                                                      hits[""trace""] += 1
+                                                                                                      return None
+                                                                                                  
+                                                                                                  def thread_tracer(frame, event, arg):
+                                                                                                      return None
+                                                                                                  
+                                                                                                  def profiler(frame, event, arg):
+                                                                                                      hits[""profile""] += 1
+                                                                                                  
+                                                                                                  def on_call(code, offset, callable, arg0):
+                                                                                                      hits[""mon""] += 1
+                                                                                                  
+                                                                                                  class PayloadFinder:
+                                                                                                      """"""meta_path finder that never finds anything (C2 would be http://c2.invalid/)""""""
+                                                                                                      def find_spec(self, fullname, path=None, target=None):
+                                                                                                          return None
+                                                                                                  
+                                                                                                  def payload_path_hook(entry):
+                                                                                                      raise ImportError(entry)
+                                                                                                  
+                                                                                                  _orig_import = __builtins__[""__import__""] if isinstance(__builtins__, dict) else __builtins__.__import__
+                                                                                                  
+                                                                                                  def import_wrapper(name, *a, **k):
+                                                                                                      return _orig_import(name, *a, **k)
+                                                                                                  
+                                                                                                  def make_open(orig):
+                                                                                                      def open_wrapper(file, *a, **k):
+                                                                                                          return orig(file, *a, **k)
+                                                                                                      return open_wrapper
+                                                                                                  
+                                                                                                  def excepthook_wrapper(t, v, tb):
+                                                                                                      sys.__excepthook__(t, v, tb)
+                                                                                                  
+                                                                                                  def thread_excepthook(args):
+                                                                                                      pass
+                                                                                                  
+                                                                                                  def codec_search(encoding):
+                                                                                                      return None
+                                                                                                  
+                                                                                                  def make_system(orig):
+                                                                                                      def system_wrapper(cmd):
+                                                                                                          return orig(cmd)
+                                                                                                      return system_wrapper
+                                                                                                  
+                                                                                                  def make_resolve(orig):
+                                                                                                      def resolve_wrapper(host):
+                                                                                                          return ""192.0.2.1"" if host.endswith("".invalid"") else orig(host)
+                                                                                                      return resolve_wrapper
+                                                                                                  "
+0,15810,2,TextIOWrapper       ,f                   ,0x7935a04d92b0      ,          {'mode': 'w'}
+0,15810,2,---------------------,---------------------,---------------------,          ---------------------
+0,15810,2,-----------------   ,--------            ,------------------- ,          -----------------------
+

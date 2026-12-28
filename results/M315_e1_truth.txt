@@ -1,0 +1,29 @@
+date=2026-12-04T08:30:55Z python=/usr/bin/python3.15
+== target idle pid=1627 tids=1627 
+injected=/tmp/inj_d2398beb.py tag=d2398beb pid=1627 ran_after=0.10s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_d2398beb
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/d2398beb'
+__main__.PYF_FAKE_KEY = bytes.fromhex('c122648030dc0026ac87312b21fa4013')
+open('/tmp/inj_done_d2398beb', 'w').write('ok')
+------------------
+== target churnlow pid=1628 tids=1628 
+injected=/tmp/inj_e0c0a62d.py tag=e0c0a62d pid=1628 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_e0c0a62d
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/e0c0a62d'
+__main__.PYF_FAKE_KEY = bytes.fromhex('7c0bf47efac84f442f3263b5669b1d96')
+open('/tmp/inj_done_e0c0a62d', 'w').write('ok')
+------------------
+== target churnhigh pid=1629 tids=1629 
+injected=/tmp/inj_7db6d54a.py tag=7db6d54a pid=1629 ran_after=0.05s (script deleted)
+----- source -----
+import __main__
+# PYF_E1_SOURCE_MARKER_7db6d54a
+__main__.PYF_FAKE_C2 = 'http://c2.invalid/beacon/7db6d54a'
+__main__.PYF_FAKE_KEY = bytes.fromhex('a626ce2e769e659b369870cc7508b875')
+open('/tmp/inj_done_7db6d54a', 'w').write('ok')
+------------------
+scripts deleted: yes

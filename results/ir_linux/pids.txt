@@ -1,0 +1,8 @@
+svc_a 3201
+svc_a_ctl 3203
+c2_listener 3205
+shell_c 3209
+agent_d 3211
+agent_d_ctl 3213
+svc_f 3215
+svc_f_ctl 3217

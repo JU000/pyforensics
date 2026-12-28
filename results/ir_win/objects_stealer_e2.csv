@@ -1,0 +1,49 @@
+TreeDepth,PID,Process,Version,Path,Type,Address,Value
+0,8708,MicrosoftEdgeU,3.12.10,__main__,module,0x1f5e63d10d0,<module __main__>
+1,8708,MicrosoftEdgeU,3.12.10,__main__._pyi_main_co,code,0x1f5e6a37870,<code <module> main.py>
+1,8708,MicrosoftEdgeU,3.12.10,__main__.CAMPAIGN,str,0x1f5e6a5aaf0,'PYFIRE2A9752E'
+1,8708,MicrosoftEdgeU,3.12.10,__main__.BOT,str,0x1f5e6aff2d0,'7729654033:AAPYFIRE2A9752EIVBiLSiZqatqJ2zwNPvQ-MWmPAs'
+1,8708,MicrosoftEdgeU,3.12.10,__main__.CHAT,str,0x1f5e6a5a5f0,'-1000049385571'
+1,8708,MicrosoftEdgeU,3.12.10,__main__.API,str,0x1f5e66699d0,'https://api.telegram.pyfir.invalid/bot7729654033:AAPYFIRE2A9752EIVBiLSiZqatqJ2zwNPvQ-MWmPAs/sendDocument'
+1,8708,MicrosoftEdgeU,3.12.10,__main__.BROWSERS,dict,0x1f5e6cdeb00,"{'Chrome': 'Google\\\\Chrome\\\\User Data', 'Edge': 'Microsoft\\\\Edge\\\\User Data', 'Brave': 'BraveSoftware\\\\Brave-Browser\\\\User Data'}"
+2,8708,MicrosoftEdgeU,3.12.10,__main__.BROWSERS['Chrome'],str,0x1f5e6af8170,'Google\\\\Chrome\\\\User Data'
+2,8708,MicrosoftEdgeU,3.12.10,__main__.BROWSERS['Edge'],str,0x1f5e6ae8e90,'Microsoft\\\\Edge\\\\User Data'
+2,8708,MicrosoftEdgeU,3.12.10,__main__.BROWSERS['Brave'],str,0x1f5e6ae9200,'BraveSoftware\\\\Brave-Browser\\\\User Data'
+1,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT,dict,0x1f5e6b1d2c0,"{'passwords': <list 0x1f5e6a5a1c0>, 'cookies': <list 0x1f5e66385c0>, 'tokens': <list 0x1f5e6cd7d80>, 'wallets': <dict 0x1f5e6cdee80>}"
+2,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'],list,0x1f5e6a5a1c0,"['Chrome | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIRE2A9752E-ch0-rIa0gdR8PA3i0w', 'Chrome | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIRE2A9752E-ch1-8uam1efxrHq-_Q', 'Chrome | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIRE2A9752E-ch2-y5XcjHTyYX9nAQ', 'Chrome | https://vpn.corp.pyfir.invalid/ | user3@pyfir.invalid | PYFIRE2A9752E-ch3-MYc-nz90VlCWuw', 'Chrome | https://git.pyfir.invalid/session | user4@pyfir.invalid | PYFIRE2A9752E-ch4-VtAuL99_X_cXmg', 'Edge | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIRE2A9752E-ed0-HmjKaxuTQM0g9A', 'Edge | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIRE2A9752E-ed1-57mkQnlQelx5SQ', 'Edge | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIRE2A9752E-ed2-O_VwAo37XzlY2Q', …]"
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][0],str,0x1f5e6a8bbd0,'Chrome | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIRE2A9752E-ch0-rIa0gdR8PA3i0w'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][1],str,0x1f5e6b6c150,'Chrome | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIRE2A9752E-ch1-8uam1efxrHq-_Q'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][2],str,0x1f5e6b6eca0,'Chrome | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIRE2A9752E-ch2-y5XcjHTyYX9nAQ'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][3],str,0x1f5e6b6f510,'Chrome | https://vpn.corp.pyfir.invalid/ | user3@pyfir.invalid | PYFIRE2A9752E-ch3-MYc-nz90VlCWuw'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][4],str,0x1f5e6b6f5a0,'Chrome | https://git.pyfir.invalid/session | user4@pyfir.invalid | PYFIRE2A9752E-ch4-VtAuL99_X_cXmg'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][5],str,0x1f5e6b6f630,'Edge | https://accounts.pyfir.invalid/ | user0@pyfir.invalid | PYFIRE2A9752E-ed0-HmjKaxuTQM0g9A'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][6],str,0x1f5e6b6f6c0,'Edge | https://mail.pyfir.invalid/login | user1@pyfir.invalid | PYFIRE2A9752E-ed1-57mkQnlQelx5SQ'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][7],str,0x1f5e6b6f750,'Edge | https://bank.pyfir.invalid/ | user2@pyfir.invalid | PYFIRE2A9752E-ed2-O_VwAo37XzlY2Q'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][8],str,0x1f5e6b6f7e0,'Edge | https://vpn.corp.pyfir.invalid/ | user3@pyfir.invalid | PYFIRE2A9752E-ed3-BlcVxEVAfQ78cA'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['passwords'][9],str,0x1f5e6b6f870,'Edge | https://git.pyfir.invalid/session | user4@pyfir.invalid | PYFIRE2A9752E-ed4-FGqv44QVt6oRiQ'
+2,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'],list,0x1f5e66385c0,"['accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.c5ce6b039b69d1f91f4fe85c', 'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.eb97646d31911b9589bfeb45', 'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.26421e56bfb1a15ccda6604f', 'vpn.corp.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.1f065eef41dc03fb259fcf5c', 'git.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.08eecde99c9638c19081b5ce', 'accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.2d4ad874f74878dcb8929f7a', 'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.7b55df3ca87c95df568f3a09', 'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.ebd473e604c5be51aab60f73', …]"
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][0],str,0x1f5e6ce56b0,'accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.c5ce6b039b69d1f91f4fe85c'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][1],str,0x1f5e6ce57b0,'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.eb97646d31911b9589bfeb45'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][2],str,0x1f5e6ce5830,'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.26421e56bfb1a15ccda6604f'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][3],str,0x1f5e6ce58b0,'vpn.corp.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.1f065eef41dc03fb259fcf5c'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][4],str,0x1f5e6ce5930,'git.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.08eecde99c9638c19081b5ce'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][5],str,0x1f5e6ce5a30,'accounts.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.2d4ad874f74878dcb8929f7a'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][6],str,0x1f5e6ce5ab0,'mail.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.7b55df3ca87c95df568f3a09'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][7],str,0x1f5e6ce5b30,'bank.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.ebd473e604c5be51aab60f73'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][8],str,0x1f5e6ce5bb0,'vpn.corp.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.01d285441420181b60d7ce85'
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['cookies'][9],str,0x1f5e6ce5cb0,'git.pyfir.invalid\\tTRUE\\t/\\tFALSE\\t0\\tSESSIONID\\tPYFIRE2A9752E.c2dc43cdee3675aedb3826aa'
+2,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['tokens'],list,0x1f5e6cd7d80,['WwVhfSdLQJKbKLWd-2Rbsc12.wDo8gn.PYFIRE2A9752EURDQUC8tCAe3GGM8US6_zImx4wK']
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['tokens'][0],str,0x1f5e6ce5d30,'WwVhfSdLQJKbKLWd-2Rbsc12.wDo8gn.PYFIRE2A9752EURDQUC8tCAe3GGM8US6_zImx4wK'
+2,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['wallets'],dict,0x1f5e6cdee80,{'Exodus/seed.seco': b'PYFIRE2A9752E maple tiger willow orbit cloud ember river quartz orbit stone stone stone'}
+3,8708,MicrosoftEdgeU,3.12.10,__main__.LOOT['wallets']['Exodus/seed.seco'],bytes,0x1f5e6ce5db0,b'PYFIRE2A9752E maple tiger willow orbit cloud ember river quartz orbit stone stone stone'
+1,8708,MicrosoftEdgeU,3.12.10,__main__.STATE,dict,0x1f5e6b02f80,"{'sent': 1, 'last': '[PYFIRE2A9752E] DESKTOP-GAESD50\\\\jj pw=10 ck=10 tk=1'}"
+2,8708,MicrosoftEdgeU,3.12.10,__main__.STATE['sent'],int,0x7ff963c849b8,1
+2,8708,MicrosoftEdgeU,3.12.10,__main__.STATE['last'],str,0x1f5e6b0d950,'[PYFIRE2A9752E] DESKTOP-GAESD50\\\\jj pw=10 ck=10 tk=1'
+1,8708,MicrosoftEdgeU,3.12.10,__main__.query,function,0x1f5e6af71a0,<function query> main.py:28
+1,8708,MicrosoftEdgeU,3.12.10,__main__.browsers,function,0x1f5e6cf2160,<function browsers> main.py:40
+1,8708,MicrosoftEdgeU,3.12.10,__main__.discord,function,0x1f5e6cf2200,<function discord> main.py:53
+1,8708,MicrosoftEdgeU,3.12.10,__main__.wallets,function,0x1f5e6cf22a0,<function wallets> main.py:60
+1,8708,MicrosoftEdgeU,3.12.10,__main__.pack,function,0x1f5e6cf2340,<function pack> main.py:69
+1,8708,MicrosoftEdgeU,3.12.10,__main__.send,function,0x1f5e6cf23e0,<function send> main.py:80
+1,8708,MicrosoftEdgeU,3.12.10,__main__.main,function,0x1f5e6cf2480,<function main> main.py:92
+

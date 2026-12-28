@@ -1,0 +1,1 @@
+pid=2892 version=3.15.2 exe=/home/pyf/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/bin/python3.15 tids=[2892, 2894, 2895]
